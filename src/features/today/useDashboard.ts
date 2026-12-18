@@ -1,7 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useMemo } from 'react'
 import { db } from '../../db/db'
-import { content } from '../../content'
+import { content } from '../../content/study'
 import type { Profile, Skill, WordState, Attempt, DailyStat } from '../../db/types'
 import { SKILLS } from '../../db/types'
 import { CEFR_LEVELS } from '../../content/schema'

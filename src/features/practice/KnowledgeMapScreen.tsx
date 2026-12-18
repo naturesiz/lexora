@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
-import { content } from '../../content'
+import { content } from '../../content/study'
 import { CATEGORIES, CEFR_LEVELS } from '../../content/schema'
 import { db } from '../../db/db'
 import { learningScore } from '../../engine/learningScore'

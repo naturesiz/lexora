@@ -7,7 +7,7 @@ import { planMinutes, planProgress, type PlanItem } from '../../engine/dailyPlan
 import { planRoute, useDashboard } from './useDashboard'
 import { SKILLS } from '../../db/types'
 import { CEFR_LEVELS } from '../../content/schema'
-import { content } from '../../content'
+import { content } from '../../content/study'
 import type { TFn } from '../../i18n'
 
 const PLAN_ICON = { review: RotateCcw, learn: BookOpen, radar: Radar, skill: Target, mistakes: Wrench, placement: Gauge }

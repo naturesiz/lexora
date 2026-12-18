@@ -1,5 +1,4 @@
 import type { Cefr, Word } from '../content/schema'
-import { content } from '../content'
 import { db } from './db'
 import { NO_DUE, newProfile, newWordState } from './defaults'
 import type {
@@ -67,7 +66,10 @@ export function customToWord(c: CustomWord): Word {
 }
 
 export async function allWordsFor(profileId: string): Promise<Word[]> {
-  const custom = await db.customWords.where('profileId').equals(profileId).toArray()
+  const [{ content }, custom] = await Promise.all([
+    import('../content/study'),
+    db.customWords.where('profileId').equals(profileId).toArray(),
+  ])
   return [...content.words, ...custom.map(customToWord)]
 }
 

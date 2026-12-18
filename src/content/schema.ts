@@ -7,14 +7,12 @@ import { z } from 'zod'
  * In vocabulary examples the target form is wrapped in braces: "She was {reluctant} to…".
  */
 
-export const CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const
+import { CEFR_LEVELS, CATEGORIES } from './constants'
+export { CEFR_LEVELS, CATEGORIES } from './constants'
+
 export const cefrSchema = z.enum(CEFR_LEVELS)
 export type Cefr = z.infer<typeof cefrSchema>
 
-export const CATEGORIES = [
-  'general', 'daily', 'academic', 'business', 'travel',
-  'technology', 'science', 'ielts', 'toefl', 'grammar',
-] as const
 export const categorySchema = z.enum(CATEGORIES)
 export type Category = z.infer<typeof categorySchema>
 

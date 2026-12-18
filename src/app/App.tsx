@@ -9,14 +9,15 @@ import { PwaPrompt } from './PwaPrompt'
 import { Toasts } from '../components/ui'
 import { requestPersistentStorage } from '../db/db'
 import { ProfilesScreen } from '../features/profiles/ProfilesScreen'
-import { OnboardingScreen } from '../features/profiles/OnboardingScreen'
-import { WelcomeScreen } from '../features/profiles/WelcomeScreen'
-import { TodayScreen } from '../features/today/TodayScreen'
-import { LearnScreen } from '../features/learn/LearnScreen'
-import { LearnSession } from '../features/learn/LearnSession'
-import { ReviewSession } from '../features/learn/ReviewSession'
-import { PlacementSession } from '../features/placement/PlacementSession'
-import { QuizSession } from '../features/practice/QuizSession'
+
+const OnboardingScreen = lazy(() => import('../features/profiles/OnboardingScreen').then(m => ({ default: m.OnboardingScreen })))
+const WelcomeScreen = lazy(() => import('../features/profiles/WelcomeScreen').then(m => ({ default: m.WelcomeScreen })))
+const TodayScreen = lazy(() => import('../features/today/TodayScreen').then(m => ({ default: m.TodayScreen })))
+const LearnScreen = lazy(() => import('../features/learn/LearnScreen').then(m => ({ default: m.LearnScreen })))
+const LearnSession = lazy(() => import('../features/learn/LearnSession').then(m => ({ default: m.LearnSession })))
+const ReviewSession = lazy(() => import('../features/learn/ReviewSession').then(m => ({ default: m.ReviewSession })))
+const PlacementSession = lazy(() => import('../features/placement/PlacementSession').then(m => ({ default: m.PlacementSession })))
+const QuizSession = lazy(() => import('../features/practice/QuizSession').then(m => ({ default: m.QuizSession })))
 
 // Secondary screens are code-split to keep first load fast.
 const PracticeScreen = lazy(() => import('../features/practice/PracticeScreen'))

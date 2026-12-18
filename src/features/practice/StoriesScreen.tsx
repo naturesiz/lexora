@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ChevronRight } from 'lucide-react'
-import { content } from '../../content'
+import { content } from '../../content/study'
 import type { Story } from '../../content/schema'
 import { recordAnswer } from '../../db/repo'
 import { readingQuestion } from '../../engine/questions/generate'

@@ -40,3 +40,13 @@ describe('comprehension checks match their sentence', () => {
     }
   })
 })
+
+it('keeps all study data available without the deferred activities', async () => {
+  const { content: study } = await import('./study')
+  expect(study.errors).toEqual([])
+  expect(study.words).toEqual(content.words)
+  expect(study.grammarTopics).toEqual(content.grammarTopics)
+  expect(study.grammarItems).toEqual(content.grammarItems)
+  expect(study.stories).toEqual(content.stories)
+  expect(study.packs.length).toBeLessThan(content.packs.length)
+})
