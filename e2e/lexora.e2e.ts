@@ -99,6 +99,7 @@ test('restore a downloaded profile alongside a new profile', async ({ page }) =>
   await page.locator('input[type=file]').setInputFiles(path)
   await expect(page.getByText(/^Restored: [1-9]/)).toBeVisible()
   await button(page, 'Switch profile').click()
+  await expect(page.getByRole('heading', { name: "Who's learning?" })).toBeVisible()
   await expect(page.getByText('Leo', { exact: true })).toBeVisible()
   await page.getByText('Mira', { exact: true }).click()
   await expect(page.getByRole('heading', { name: /, Mira$/ })).toBeVisible()
