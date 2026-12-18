@@ -206,9 +206,10 @@ describe('memory radar & mistakes', () => {
 
 describe('new word selection', () => {
   it('prefers the learner level, then one above', () => {
-    const picked = selectNewWords(content.words, new Map(), 'B1', [], 25)
-    expect(picked.slice(0, 20).every((w) => w.level === 'B1')).toBe(true)
-    expect(picked[20]!.level).toBe('B2')
+    const count = content.words.filter((w) => w.level === 'B1').length
+    const picked = selectNewWords(content.words, new Map(), 'B1', [], count + 1)
+    expect(picked.slice(0, count).every((w) => w.level === 'B1')).toBe(true)
+    expect(picked[count]!.level).toBe('B2')
   })
 })
 

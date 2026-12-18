@@ -50,3 +50,22 @@ it('keeps all study data available without the deferred activities', async () =>
   expect(study.stories).toEqual(content.stories)
   expect(study.packs.length).toBeLessThan(content.packs.length)
 })
+
+describe('vocabulary quality guards', () => {
+  it('no word appears twice across packs', () => {
+    const seen = new Map<string, string>()
+    for (const w of content.words) {
+      const k = w.word.toLowerCase()
+      expect([k, seen.get(k)]).toEqual([k, undefined])
+      seen.set(k, w.id)
+    }
+  })
+  it('no example sentence is reused', () => {
+    const all = content.words.flatMap((w) => w.examples.map((e) => e.replace(/[{}]/g, '').toLowerCase()))
+    expect(all.length - new Set(all).size).toBe(0)
+  })
+  it('comprehension checks do not just ask for a person\'s name', () => {
+    const nameOnly = content.words.filter((w) => w.check && /^who\b/i.test(w.check.q) && /^[A-Z][a-z]+$/.test(w.check.options[0] ?? ''))
+    expect(nameOnly.map((w) => w.id)).toEqual([])
+  })
+})
