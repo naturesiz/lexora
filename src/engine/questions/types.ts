@@ -1,0 +1,49 @@
+import type { Cefr } from '../../content/schema'
+import type { QuestionKind, Skill } from '../../db/types'
+
+export type QuestionFormat = 'choice' | 'typed' | 'match' | 'order'
+
+export interface Question {
+  /** Unique per generated instance */
+  uid: string
+  kind: QuestionKind
+  format: QuestionFormat
+  skill: Skill
+  itemId: string
+  wordId?: string
+  topic?: string
+  level?: Cefr
+  /** Short instruction, e.g. "Choose the meaning" */
+  instruction: string
+  /** Main stimulus (word, sentence or question) */
+  prompt: string
+  /** Optional longer context (passage, full sentence) */
+  context?: string
+  contextTitle?: string
+  /** Text to be spoken with TTS */
+  audio?: string
+  /** Hide prompt until audio is played (listening) */
+  audioOnly?: boolean
+  options?: string[]
+  /** Correct option text (choice) or canonical answer (typed / order) */
+  answer: string
+  accept?: string[]
+  /** Matching pairs: left → right */
+  pairs?: Array<[string, string]>
+  /** Ordering tokens (already shuffled) */
+  tokens?: string[]
+  /** Hint shown on request (typed) */
+  hint?: string
+  /** Always shown after answering */
+  explanation: string
+  /** Extra explanation keyed by the wrong option the learner chose */
+  whyWrong?: Record<string, string>
+}
+
+export interface AnswerResult {
+  correct: boolean
+  /** typed answers with a small typo */
+  typo?: boolean
+  chosen: string
+  ms: number
+}

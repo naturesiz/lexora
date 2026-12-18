@@ -1,0 +1,167 @@
+import type { Category, Cefr } from '../content/schema'
+
+/** Every user-owned record carries `profileId` (data isolation) and `updatedAt` (future sync). */
+
+export type Skill = 'vocabulary' | 'grammar' | 'reading' | 'listening'
+export const SKILLS: Skill[] = ['vocabulary', 'grammar', 'reading', 'listening']
+
+export type ThemeMode = 'system' | 'light' | 'dark'
+export type UiLang = 'tr' | 'en'
+export type Accent = 'en-GB' | 'en-US'
+
+export interface ProfileSettings {
+  uiLang: UiLang
+  accent: Accent
+  dailyMinutes: number
+  newWordsPerDay: number
+  theme: ThemeMode
+  fontScale: number
+  speechRate: number
+  autoPlayAudio: boolean
+  reminders: boolean
+  focusCategories: Category[]
+  reduceMotion: boolean
+}
+
+export interface SkillLevels {
+  overall: Cefr | null
+  vocabulary: Cefr | null
+  grammar: Cefr | null
+  reading: Cefr | null
+  listening: Cefr | null
+}
+
+export interface Profile {
+  id: string
+  name: string
+  color: string
+  createdAt: number
+  updatedAt: number
+  level: SkillLevels
+  placementAt: number | null
+  settings: ProfileSettings
+}
+
+/** Serialisable FSRS card (dates stored as epoch ms). */
+export interface StoredCard {
+  due: number
+  stability: number
+  difficulty: number
+  elapsed_days: number
+  scheduled_days: number
+  learning_steps: number
+  reps: number
+  lapses: number
+  state: number
+  last_review: number | null
+}
+
+/** One evidence channel of Word DNA: exponentially weighted accuracy. */
+export interface DnaChannel {
+  n: number
+  correct: number
+  ema: number
+  lastAt: number | null
+}
+
+export type DnaKey = 'recognition' | 'recall' | 'listening' | 'usage'
+export type WordDna = Record<DnaKey, DnaChannel>
+
+export type WordStatus = 'new' | 'learning' | 'review' | 'suspended'
+
+export interface WordState {
+  profileId: string
+  wordId: string
+  status: WordStatus
+  /** Index of the next step in the in-session learning loop (see engine/learningLoop.ts). */
+  stage: number
+  card: StoredCard | null
+  /** Mirror of card.due for indexing; Infinity-like large number when no card. */
+  due: number
+  dna: WordDna
+  favorite: boolean
+  introducedAt: number | null
+  updatedAt: number
+}
+
+export type QuestionKind =
+  | 'meaning-choice' | 'reverse-choice' | 'recall-typed' | 'cloze' | 'cloze-context'
+  | 'comprehension' | 'listening-word' | 'listening-sentence' | 'synonym' | 'antonym'
+  | 'true-false' | 'word-formation' | 'matching' | 'ordering'
+  | 'grammar' | 'error-correction' | 'reading' | 'scenario'
+
+export interface Attempt {
+  id: string
+  profileId: string
+  at: number
+  kind: QuestionKind
+  skill: Skill
+  itemId: string
+  wordId?: string
+  topic?: string
+  level?: Cefr
+  correct: boolean
+  ms: number
+  chosen?: string
+  expected?: string
+  context: 'learn' | 'review' | 'practice' | 'placement' | 'exam'
+  updatedAt: number
+}
+
+export interface ReviewLogEntry {
+  id: string
+  profileId: string
+  wordId: string
+  at: number
+  rating: 1 | 2 | 3 | 4
+  ms: number
+  stateBefore: number
+  retrievability: number | null
+  updatedAt: number
+}
+
+export interface DailyStat {
+  profileId: string
+  /** Local date YYYY-MM-DD */
+  date: string
+  activeMs: number
+  reviews: number
+  newWords: number
+  answered: number
+  correct: number
+  updatedAt: number
+}
+
+export interface PlacementSkillResult {
+  level: Cefr
+  theta: number
+  se: number
+  answered: number
+  correct: number
+}
+
+export interface PlacementResult {
+  id: string
+  profileId: string
+  at: number
+  overall: Cefr
+  skills: Record<Skill, PlacementSkillResult>
+  updatedAt: number
+}
+
+export interface CustomWord {
+  id: string
+  profileId: string
+  word: string
+  pos: string
+  level: Cefr
+  categories: Category[]
+  tr: string
+  definition: string
+  examples: string[]
+  ipa?: string
+  synonyms: string[]
+  antonyms: string[]
+  createdAt: number
+  updatedAt: number
+}

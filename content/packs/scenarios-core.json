@@ -1,0 +1,54 @@
+{
+  "id": "core-scenarios",
+  "kind": "scenarios",
+  "title": "Real Life Simulator",
+  "version": 1,
+  "license": "Original LEXORA content, CC BY 4.0",
+  "scenarios": [
+    {"id":"sc-restaurant","level":"A2","title":"Ordering at a restaurant","setting":"A small restaurant in London. A waiter comes to your table.","start":"n1","nodes":{
+      "n1":{"speaker":"Waiter","line":"Good evening! Are you ready to order, or do you need a few more minutes?","choices":[
+        {"text":"Could I have a few more minutes, please?","next":"n2a","quality":"great","feedback":"Polite and natural. 'Could I have…' is a perfect request form."},
+        {"text":"Yes, I'm ready. I'd like the chicken salad, please.","next":"n2b","quality":"great","feedback":"'I'd like…' is the standard polite way to order."},
+        {"text":"Give me chicken.","next":"n2b","quality":"awkward","feedback":"Understandable but sounds rude. Try: 'I'd like the chicken, please.'"}]},
+      "n2a":{"speaker":"Waiter","line":"Of course. Take your time. … So, what can I get you?","choices":[
+        {"text":"I'd like the chicken salad, please.","next":"n2b","quality":"great","feedback":"Clear and polite."},
+        {"text":"What do you recommend?","next":"n2c","quality":"great","feedback":"A great question when you're not sure — waiters love it."}]},
+      "n2c":{"speaker":"Waiter","line":"The fish of the day is very popular — it's sea bass with vegetables.","choices":[
+        {"text":"That sounds lovely. I'll have that, please.","next":"n3","quality":"great","feedback":"'I'll have…' is a natural way to accept a suggestion."},
+        {"text":"I don't like fish. I'll have the chicken salad, then.","next":"n2b","quality":"ok","feedback":"Fine! A softer version: 'I'm not really a fan of fish…'"}]},
+      "n2b":{"speaker":"Waiter","line":"Great choice. And anything to drink?","choices":[
+        {"text":"Just a glass of water, please.","next":"n3","quality":"great","feedback":"Natural and polite."},
+        {"text":"Water.","next":"n3","quality":"ok","feedback":"Understandable, but adding 'please' makes a big difference in English."}]},
+      "n3":{"speaker":"Waiter","line":"Here you are. … Is everything all right with your meal?","choices":[
+        {"text":"It's delicious, thank you.","next":"n4","quality":"great","feedback":"Perfect."},
+        {"text":"Actually, it's a bit cold. Could you warm it up?","next":"n4b","quality":"great","feedback":"Excellent: 'Actually…' + 'a bit' makes a complaint polite."},
+        {"text":"It is cold. Bad.","next":"n4b","quality":"awkward","feedback":"Too direct. Try: 'Sorry, it's a bit cold. Could you warm it up, please?'"}]},
+      "n4b":{"speaker":"Waiter","line":"I'm so sorry about that. I'll bring you a fresh one right away.","choices":[
+        {"text":"Thank you, that's very kind.","next":"n4","quality":"great","feedback":"Gracious and natural."}]},
+      "n4":{"speaker":"Waiter","line":"Can I get you anything else?","choices":[
+        {"text":"Could we have the bill, please?","next":"end","quality":"great","feedback":"In the UK 'the bill'; in the US 'the check'."},
+        {"text":"Can I pay by card?","next":"end","quality":"great","feedback":"Useful and polite."}]},
+      "end":{"speaker":"Waiter","line":"Of course. Thank you for coming — have a lovely evening!","choices":[]}
+    }},
+    {"id":"sc-interview","level":"B2","title":"Job interview","setting":"A video interview for a junior project coordinator role.","start":"n1","nodes":{
+      "n1":{"speaker":"Interviewer","line":"Thanks for joining us. Could you start by telling me a little about yourself?","choices":[
+        {"text":"Sure. I graduated in business last year, and since then I've been coordinating events for a small agency.","next":"n2","quality":"great","feedback":"Concise, relevant, and uses the present perfect correctly for experience up to now."},
+        {"text":"I was born in Izmir in 2001 and I have two brothers.","next":"n2","quality":"awkward","feedback":"Too personal. Interviewers want professional background, not your life story."},
+        {"text":"I am very hard-working and perfect for this job.","next":"n2","quality":"ok","feedback":"Confident, but unsupported claims sound weak. Give evidence instead."}]},
+      "n2":{"speaker":"Interviewer","line":"Tell me about a time you had to meet a tight deadline.","choices":[
+        {"text":"Last spring, a client moved an event forward by a week. I reorganised the schedule, delegated tasks, and we delivered on time.","next":"n3","quality":"great","feedback":"Great use of the STAR pattern: situation, action, result."},
+        {"text":"I always meet deadlines.","next":"n2b","quality":"awkward","feedback":"Too vague — the interviewer will ask for an example."}]},
+      "n2b":{"speaker":"Interviewer","line":"Could you give me a specific example?","choices":[
+        {"text":"Of course. Last spring, a client moved an event forward by a week, so I reorganised the schedule and we still delivered on time.","next":"n3","quality":"great","feedback":"Good recovery with a concrete example."}]},
+      "n3":{"speaker":"Interviewer","line":"What would you say is your biggest weakness?","choices":[
+        {"text":"I used to be reluctant to delegate, but I've learned that trusting the team leads to better outcomes.","next":"n4","quality":"great","feedback":"Honest, shows growth. Nice use of 'used to' and 'reluctant to'."},
+        {"text":"I don't have any weaknesses.","next":"n4","quality":"awkward","feedback":"Sounds unrealistic. Show self-awareness instead."},
+        {"text":"I'm a perfectionist.","next":"n4","quality":"ok","feedback":"A very common answer — interviewers hear it often. Add how you manage it."}]},
+      "n4":{"speaker":"Interviewer","line":"Do you have any questions for us?","choices":[
+        {"text":"Yes — what would success look like in the first three months?","next":"end","quality":"great","feedback":"An excellent, thoughtful question."},
+        {"text":"How much holiday do I get?","next":"end","quality":"ok","feedback":"A fair question, but better later in the process."},
+        {"text":"No.","next":"end","quality":"awkward","feedback":"Always prepare at least one question; it shows interest."}]},
+      "end":{"speaker":"Interviewer","line":"Thank you, that's all from us. We'll be in touch by the end of the week.","choices":[]}
+    }}
+  ]
+}

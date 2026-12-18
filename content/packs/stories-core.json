@@ -1,0 +1,27 @@
+{
+  "id": "core-stories",
+  "kind": "stories",
+  "title": "Short Stories",
+  "version": 1,
+  "license": "Original LEXORA content, CC BY 4.0",
+  "stories": [
+    {"id":"s-a2-borrowed-bike","level":"A2","title":"The Borrowed Bike","words":["borrow","journey","careful","arrive","forget","crowded","pleasant"],"paragraphs":[
+      "On Saturday morning, Deniz wanted to visit his grandmother, but his bike was broken. So he decided to borrow his sister's bike.",
+      "\"Be careful,\" she said. \"The brakes are not very good.\"",
+      "The journey was pleasant at first. The sun was out and the roads were quiet. But near the market, the streets were crowded and Deniz had to ride slowly.",
+      "When he arrived, his grandmother was waiting with tea and cake. They talked for hours. Deniz was so happy that he almost forgot about the bike.",
+      "In the evening, he rode home very slowly, and gave the bike back to his sister — with a new set of brakes."],
+     "questions":[
+      {"q":"Why did Deniz borrow his sister's bike?","options":["His own bike was broken","He wanted a faster bike","His sister asked him to"],"explanation":"'…his bike was broken. So he decided to borrow his sister's bike.'"},
+      {"q":"What did Deniz give back to his sister?","options":["The bike with new brakes","A cake","Some money"],"explanation":"He returned the bike 'with a new set of brakes'."}]},
+    {"id":"s-b2-the-offer","level":"B2","title":"The Offer","words":["reluctant","opportunity","consider","deadline","persuade","inevitable","outcome","thorough"],"paragraphs":[
+      "When the email arrived, Leyla read it twice. A company in Lisbon was offering her a job — a real opportunity, the kind she had dreamed about at university.",
+      "Yet she was reluctant to reply. Moving abroad meant leaving her parents, her friends, and the small apartment she had finally made her own.",
+      "Her friend Can tried to persuade her. \"Change is inevitable,\" he said. \"The question is whether you choose it or let it choose you.\"",
+      "Leyla spent the weekend considering every detail. She made a thorough list of pros and cons, and called two people who already worked for the company.",
+      "On Monday, a few hours before the deadline, she pressed 'send'. Whatever the outcome, she knew the decision was truly hers."],
+     "questions":[
+      {"q":"Why was Leyla hesitant at first?","options":["She didn't want to leave the people and home she loved","The salary was too low","She didn't like Lisbon"],"explanation":"'Moving abroad meant leaving her parents, her friends, and the small apartment…'"},
+      {"q":"How did Leyla make her decision?","options":["By analysing the details carefully","By asking Can to decide","By choosing at random"],"explanation":"She made 'a thorough list of pros and cons' and called employees."}]}
+  ]
+}

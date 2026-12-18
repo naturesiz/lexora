@@ -1,0 +1,32 @@
+import type { Category, Cefr, Word } from '../content/schema'
+import { CEFR_LEVELS } from '../content/schema'
+import type { WordState } from '../db/types'
+
+/**
+ * Choose which new words to introduce next.
+ * Prefers the learner's vocabulary level, then one level above (i+1), then below;
+ * prefers focus categories; skips words already introduced.
+ */
+export function selectNewWords(
+  words: Word[], states: Map<string, WordState>, level: Cefr | null, focus: Category[], n: number,
+): Word[] {
+  const target = CEFR_LEVELS.indexOf(level ?? 'A1')
+  const fresh = words.filter((w) => {
+    const s = states.get(w.id)
+    return !s || (s.status === 'new' && s.introducedAt == null)
+  })
+  const levelCost = (w: Word) => {
+    const d = CEFR_LEVELS.indexOf(w.level) - target
+    if (d === 0) return 0
+    if (d === 1) return 1
+    if (d === -1) return 1.5
+    return Math.abs(d) * 2 + (d > 0 ? 0.5 : 0)
+  }
+  const catBonus = (w: Word) => (focus.length && w.categories.some((c) => focus.includes(c)) ? -0.6 : 0)
+  const favBonus = (w: Word) => (states.get(w.id)?.favorite ? -1 : 0)
+  return fresh
+    .map((w, i) => ({ w, cost: levelCost(w) + catBonus(w) + favBonus(w) + i * 0.0001 }))
+    .sort((a, b) => a.cost - b.cost)
+    .slice(0, n)
+    .map((x) => x.w)
+}

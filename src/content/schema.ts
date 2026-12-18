@@ -1,0 +1,184 @@
+import { z } from 'zod'
+
+/**
+ * Content pack schemas.
+ * Authoring convention: in every `options` array the FIRST option is the correct one.
+ * The engine always shuffles options before display (see engine/random.ts).
+ * In vocabulary examples the target form is wrapped in braces: "She was {reluctant} to…".
+ */
+
+export const CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const
+export const cefrSchema = z.enum(CEFR_LEVELS)
+export type Cefr = z.infer<typeof cefrSchema>
+
+export const CATEGORIES = [
+  'general', 'daily', 'academic', 'business', 'travel',
+  'technology', 'science', 'ielts', 'toefl', 'grammar',
+] as const
+export const categorySchema = z.enum(CATEGORIES)
+export type Category = z.infer<typeof categorySchema>
+
+export const POS = ['noun', 'verb', 'adjective', 'adverb', 'phrase', 'preposition', 'conjunction', 'pronoun', 'other'] as const
+export const posSchema = z.enum(POS)
+export type PartOfSpeech = z.infer<typeof posSchema>
+
+const optionsSchema = z.array(z.string().min(1)).min(2).max(6)
+
+const exampleSchema = z.string().regex(/\{[^}]+\}/, 'example must mark the target word with {braces}')
+
+export const wordSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  word: z.string().min(1),
+  pos: posSchema,
+  level: cefrSchema,
+  categories: z.array(categorySchema).min(1),
+  ipa: z.string().optional(),
+  tr: z.string().min(1),
+  definition: z.string().min(1),
+  examples: z.array(exampleSchema).min(1),
+  hint: z.string().optional(),
+  synonyms: z.array(z.string()).default([]),
+  antonyms: z.array(z.string()).default([]),
+  family: z.array(z.string()).default([]),
+  collocations: z.array(z.string()).default([]),
+  check: z.object({ q: z.string(), options: optionsSchema }).optional(),
+})
+export type Word = z.infer<typeof wordSchema>
+
+export const vocabPackSchema = z.object({
+  id: z.string(),
+  kind: z.literal('vocabulary'),
+  title: z.string(),
+  version: z.number().int(),
+  license: z.string(),
+  items: z.array(wordSchema),
+})
+
+export const grammarTopicSchema = z.object({
+  id: z.string(),
+  level: cefrSchema,
+  title: z.string(),
+  titleTr: z.string(),
+  summary: z.string(),
+  rules: z.array(z.string()),
+  examples: z.array(z.string()),
+})
+export type GrammarTopic = z.infer<typeof grammarTopicSchema>
+
+export const grammarItemSchema = z.object({
+  id: z.string(),
+  level: cefrSchema,
+  topic: z.string(),
+  type: z.enum(['choice', 'error']),
+  prompt: z.string(),
+  options: optionsSchema,
+  explanation: z.string(),
+  why: z.array(z.string().nullable()).optional(),
+})
+export type GrammarItem = z.infer<typeof grammarItemSchema>
+
+export const grammarPackSchema = z.object({
+  id: z.string(),
+  kind: z.literal('grammar'),
+  title: z.string(),
+  version: z.number().int(),
+  license: z.string(),
+  topics: z.array(grammarTopicSchema),
+  items: z.array(grammarItemSchema),
+})
+
+const comprehensionQuestionSchema = z.object({
+  q: z.string(),
+  options: optionsSchema,
+  explanation: z.string(),
+})
+export type ComprehensionQuestion = z.infer<typeof comprehensionQuestionSchema>
+
+export const passageSchema = z.object({
+  id: z.string(),
+  level: cefrSchema,
+  title: z.string(),
+  text: z.string(),
+  questions: z.array(comprehensionQuestionSchema).min(1),
+})
+export type Passage = z.infer<typeof passageSchema>
+
+export const readingPackSchema = z.object({
+  id: z.string(),
+  kind: z.literal('reading'),
+  title: z.string(),
+  version: z.number().int(),
+  license: z.string(),
+  passages: z.array(passageSchema),
+})
+
+export const listeningItemSchema = comprehensionQuestionSchema.extend({
+  id: z.string(),
+  level: cefrSchema,
+  audio: z.string(),
+})
+export type ListeningItem = z.infer<typeof listeningItemSchema>
+
+export const listeningPackSchema = z.object({
+  id: z.string(),
+  kind: z.literal('listening'),
+  title: z.string(),
+  version: z.number().int(),
+  license: z.string(),
+  items: z.array(listeningItemSchema),
+})
+
+export const storySchema = z.object({
+  id: z.string(),
+  level: cefrSchema,
+  title: z.string(),
+  words: z.array(z.string()),
+  paragraphs: z.array(z.string()).min(1),
+  questions: z.array(comprehensionQuestionSchema),
+})
+export type Story = z.infer<typeof storySchema>
+
+export const storiesPackSchema = z.object({
+  id: z.string(),
+  kind: z.literal('stories'),
+  title: z.string(),
+  version: z.number().int(),
+  license: z.string(),
+  stories: z.array(storySchema),
+})
+
+export const scenarioChoiceSchema = z.object({
+  text: z.string(),
+  next: z.string(),
+  quality: z.enum(['great', 'ok', 'awkward']),
+  feedback: z.string(),
+})
+export const scenarioNodeSchema = z.object({
+  speaker: z.string(),
+  line: z.string(),
+  choices: z.array(scenarioChoiceSchema),
+})
+export const scenarioSchema = z.object({
+  id: z.string(),
+  level: cefrSchema,
+  title: z.string(),
+  setting: z.string(),
+  start: z.string(),
+  nodes: z.record(z.string(), scenarioNodeSchema),
+})
+export type Scenario = z.infer<typeof scenarioSchema>
+export type ScenarioChoice = z.infer<typeof scenarioChoiceSchema>
+
+export const scenariosPackSchema = z.object({
+  id: z.string(),
+  kind: z.literal('scenarios'),
+  title: z.string(),
+  version: z.number().int(),
+  license: z.string(),
+  scenarios: z.array(scenarioSchema),
+})
+
+export const packSchema = z.discriminatedUnion('kind', [
+  vocabPackSchema, grammarPackSchema, readingPackSchema, listeningPackSchema, storiesPackSchema, scenariosPackSchema,
+])
+export type ContentPack = z.infer<typeof packSchema>

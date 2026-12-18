@@ -1,0 +1,81 @@
+import { beforeEach, describe, expect, it } from 'vitest'
+import { __setDb, db, LexoraDB } from './db'
+import * as repo from './repo'
+import { exportBackup, importBackup, parseBackup } from './backup'
+import { content } from '../content'
+import { meaningChoice } from '../engine/questions/generate'
+
+let n = 0
+beforeEach(async () => {
+  __setDb(new LexoraDB(`test-${++n}`))
+  await db.open()
+})
+
+describe('multi-user isolation', () => {
+  it('keeps each profile’s progress separate and deletes only one profile’s data', async () => {
+    const a = await repo.createProfile('Ada', '#000')
+    const b = await repo.createProfile('Bora', '#111')
+    await repo.graduateWord(a.id, 'reluctant', 3)
+    await repo.graduateWord(b.id, 'family', 3)
+    const q = meaningChoice(content.wordById.get('family')!, { pool: content.words, lang: 'en' })
+    await repo.recordAnswer(b.id, q, { correct: true, chosen: q.answer, ms: 2000 }, 'review')
+
+    expect((await repo.getStates(a.id)).map((s) => s.wordId)).toEqual(['reluctant'])
+    expect((await repo.getStates(b.id)).map((s) => s.wordId)).toEqual(['family'])
+
+    await repo.deleteProfile(a.id)
+    expect(await db.profiles.get(a.id)).toBeUndefined()
+    expect(await repo.getStates(a.id)).toHaveLength(0)
+    expect(await repo.getStates(b.id)).toHaveLength(1)
+    expect(await db.attempts.where('profileId').equals(b.id).count()).toBe(1)
+  })
+})
+
+describe('reviews', () => {
+  it('graduates a word into FSRS and reviews it', async () => {
+    const p = await repo.createProfile('Ada', '#000')
+    await repo.graduateWord(p.id, 'reluctant', 3)
+    const s1 = await repo.getState(p.id, 'reluctant')
+    expect(s1.status).toBe('review')
+    expect(s1.card!.reps).toBe(1)
+    const due = await repo.dueStates(p.id, s1.due + 1)
+    expect(due.map((d) => d.wordId)).toContain('reluctant')
+    const s2 = await repo.reviewWord(p.id, 'reluctant', 3, 4000)
+    expect(s2.card!.reps).toBe(2)
+    expect(s2.due).toBeGreaterThan(s1.due)
+    const stats = await db.dailyStats.where('profileId').equals(p.id).toArray()
+    expect(stats[0]!.reviews).toBe(1)
+    expect(stats[0]!.newWords).toBe(1)
+  })
+  it('custom words get marked examples and join the word pool', async () => {
+    const p = await repo.createProfile('Ada', '#000')
+    await repo.addCustomWord(p.id, { word: 'serendipity', pos: 'noun', level: 'C1', categories: ['general'], tr: 'mutlu tesadüf', definition: 'a lucky accident', examples: ['Meeting her was pure serendipity.'], synonyms: [], antonyms: [] })
+    const words = await repo.allWordsFor(p.id)
+    const w = words.find((x) => x.word === 'serendipity')!
+    expect(w.examples[0]).toBe('Meeting her was pure {serendipity}.')
+  })
+})
+
+describe('backup', () => {
+  it('round-trips and merges by updatedAt', async () => {
+    const p = await repo.createProfile('Ada', '#000')
+    await repo.graduateWord(p.id, 'reluctant', 3)
+    const file = await exportBackup(p.id)
+    const parsed = parseBackup(JSON.stringify(file))
+    expect(parsed.ok).toBe(true)
+
+    await repo.deleteProfile(p.id)
+    expect(await db.profiles.count()).toBe(0)
+    const rep = await importBackup(parsed.ok ? parsed.data : (null as never))
+    expect(rep.written).toBeGreaterThan(0)
+    expect((await repo.getState(p.id, 'reluctant')).status).toBe('review')
+
+    // Importing the same file again changes nothing
+    const again = await importBackup(parsed.ok ? parsed.data : (null as never))
+    expect(again.written).toBe(0)
+  })
+  it('rejects malformed files', () => {
+    expect(parseBackup('nope').ok).toBe(false)
+    expect(parseBackup('{"app":"other"}').ok).toBe(false)
+  })
+})
