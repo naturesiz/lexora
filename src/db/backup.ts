@@ -29,7 +29,8 @@ export type BackupFile = z.infer<typeof backupSchema>
 const TABLES = ['wordStates', 'attempts', 'reviewLogs', 'dailyStats', 'placements', 'customWords'] as const
 
 export async function exportBackup(profileId?: string): Promise<BackupFile> {
-  const byProfile = <T extends { profileId: string }>(t: Table<T, unknown>) =>
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const byProfile = (t: Table<any, any>): Promise<unknown[]> =>
     profileId ? t.where('profileId').equals(profileId).toArray() : t.toArray()
   const [profiles, wordStates, attempts, reviewLogs, dailyStats, placements, customWords] = await Promise.all([
     profileId ? db.profiles.where('id').equals(profileId).toArray() : db.profiles.toArray(),
@@ -39,7 +40,7 @@ export async function exportBackup(profileId?: string): Promise<BackupFile> {
   return {
     app: 'lexora', format: BACKUP_FORMAT, schemaVersion: DB_SCHEMA_VERSION, exportedAt: Date.now(),
     profiles, wordStates, attempts, reviewLogs, dailyStats, placements, customWords,
-  } as BackupFile
+  } as unknown as BackupFile
 }
 
 export function parseBackup(text: string): { ok: true; data: BackupFile } | { ok: false; error: string } {

@@ -1,0 +1,66 @@
+import { NavLink, Outlet, useNavigate } from 'react-router-dom'
+import { BarChart3, BookOpen, Compass, Home, Library, Settings, Users } from 'lucide-react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { useProfile, useT } from '../state/hooks'
+import { Avatar } from '../components/ui'
+import { db } from '../db/db'
+import { useApp } from '../state/app'
+
+export function BrandMark({ size = 26 }: { size?: number }) {
+  return (
+    <svg className="brand-mark" width={size} height={size} viewBox="0 0 512 512" aria-hidden>
+      <rect width="512" height="512" rx="112" fill="var(--c-ink)" />
+      <path d="M168 128h56v200h128v56H168z" fill="var(--c-bg)" />
+      <circle cx="340" cy="168" r="40" fill="var(--c-accent)" />
+    </svg>
+  )
+}
+
+export function Shell() {
+  const t = useT()
+  const p = useProfile()
+  const navigate = useNavigate()
+  const setActive = useApp((s) => s.setActiveProfile)
+  const due = useLiveQuery(
+    () => db.wordStates.where('[profileId+due]').between([p.id, 0], [p.id, Date.now()], true, true).filter((s) => s.status === 'review' || s.status === 'learning').count(),
+    [p.id],
+  )
+  const items = [
+    { to: '/', icon: Home, label: t('nav.today'), end: true },
+    { to: '/learn', icon: BookOpen, label: t('nav.learn'), count: due || undefined },
+    { to: '/practice', icon: Compass, label: t('nav.practice') },
+    { to: '/progress', icon: BarChart3, label: t('nav.progress') },
+    { to: '/words', icon: Library, label: t('nav.words') },
+  ]
+  return (
+    <div className="shell">
+      <aside className="sidebar" aria-label="Sidebar">
+        <div className="brand"><BrandMark /> LEXORA</div>
+        <nav className="nav" aria-label="Main">
+          {items.map(({ to, icon: Icon, label, end, count }) => (
+            <NavLink key={to} to={to} end={end} className="nav-item">
+              <Icon /> {label} {count ? <span className="count">{count}</span> : null}
+            </NavLink>
+          ))}
+          <NavLink to="/settings" className="nav-item"><Settings /> {t('nav.settings')}</NavLink>
+        </nav>
+        <div className="sidebar-footer">
+          <button className="nav-item" style={{ width: '100%', border: 0, background: 'transparent' }}
+            onClick={() => { setActive(null); navigate('/profiles') }}>
+            <Avatar name={p.name} color={p.color} size={24} />
+            <span className="grow" style={{ textAlign: 'left', overflow: 'hidden', textOverflow: 'ellipsis' }}>{p.name}</span>
+            <Users />
+          </button>
+        </div>
+      </aside>
+      <main className="main" id="main">
+        <Outlet />
+      </main>
+      <nav className="tabbar" aria-label="Main">
+        {items.map(({ to, icon: Icon, label, end }) => (
+          <NavLink key={to} to={to} end={end} className="tab"><Icon />{label}</NavLink>
+        ))}
+      </nav>
+    </div>
+  )
+}

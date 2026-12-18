@@ -1,0 +1,95 @@
+import { useEffect, useRef, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
+import { content } from '../../content'
+import { db } from '../../db/db'
+import { allWordsFor, getStates, recordAnswer } from '../../db/repo'
+import type { AnswerResult, Question } from '../../engine/questions/types'
+import { DAY_MS } from '../../lib/date'
+import { EmptyState } from '../../components/ui'
+import { useLang, useProfile, useT } from '../../state/hooks'
+import { QuestionView } from '../session/QuestionView'
+import { SessionFrame, SessionSummary } from '../session/SessionFrame'
+import { buildQuiz, type BuiltQuiz } from './presets'
+import { GrammarLesson } from './GrammarLesson'
+
+/** Generic practice/exam runner for any list of questions built from URL presets. */
+export function QuizSession() {
+  const t = useT()
+  const lang = useLang()
+  const p = useProfile()
+  const [params] = useSearchParams()
+  const [quiz, setQuiz] = useState<BuiltQuiz | null>(null)
+  const [i, setI] = useState(0)
+  const [lessonSeen, setLessonSeen] = useState(false)
+  const [log, setLog] = useState<Array<{ q: Question; r: AnswerResult }>>([])
+  const [deadline, setDeadline] = useState<number | null>(null)
+  const [now, setNow] = useState(Date.now())
+  const ctx = params.get('preset') === 'exam' ? 'exam' : 'practice'
+  const finished = useRef(false)
+
+  useEffect(() => {
+    void (async () => {
+      const [words, states, attempts] = await Promise.all([
+        allWordsFor(p.id), getStates(p.id),
+        db.attempts.where('[profileId+at]').between([p.id, Date.now() - 90 * DAY_MS], [p.id, Infinity]).toArray(),
+      ])
+      const built = buildQuiz(params, { profile: p, words, states, attempts, lang })
+      setQuiz(built)
+      if (built.timeLimitMs) setDeadline(Date.now() + built.timeLimitMs)
+    })()
+  }, [p.id, params.toString()]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => {
+    if (!deadline) return
+    const id = setInterval(() => setNow(Date.now()), 1000)
+    return () => clearInterval(id)
+  }, [deadline])
+
+  if (!quiz) return <div className="session" />
+  if (!quiz.questions.length) return <SessionFrame progress={0} confirmExit={false}><EmptyState title={t('exam.empty')} /></SessionFrame>
+
+  const topic = quiz.lessonTopic ? content.grammarTopics.find((g) => g.id === quiz.lessonTopic) : undefined
+  if (topic && !lessonSeen) {
+    return (
+      <SessionFrame progress={0} confirmExit={false}>
+        <GrammarLesson topic={topic} />
+        <button className="btn btn-primary btn-lg btn-block" onClick={() => setLessonSeen(true)} autoFocus>{t('mistakes.practise')}</button>
+      </SessionFrame>
+    )
+  }
+
+  const timeUp = deadline != null && now >= deadline
+  const q = quiz.questions[i]
+  if (!q || timeUp) {
+    if (!finished.current) finished.current = true
+    const correct = log.filter((x) => x.r.correct).length
+    const wrong = log.filter((x) => !x.r.correct)
+    return (
+      <SessionSummary title={t('session.summary')} lines={[`${correct} / ${log.length}`, log.length ? t('session.summaryAccuracy', { n: Math.round((correct / log.length) * 100) }) : '']} to={ctx === 'exam' ? '/practice/exam' : '/'}>
+        {wrong.length > 0 && (
+          <div className="card list">
+            {wrong.map(({ q: wq, r }) => (
+              <div key={wq.uid} className="list-row" style={{ alignItems: 'flex-start', flexDirection: 'column', gap: 4 }}>
+                <strong>{wq.prompt || wq.audio}</strong>
+                {r.chosen && <span style={{ color: 'var(--c-danger)', fontSize: 'var(--text-sm)' }}>{t('common.yourAnswer')}: {r.chosen}</span>}
+                <span style={{ color: 'var(--c-success)', fontSize: 'var(--text-sm)' }}>{t('common.answer')}: {wq.answer}</span>
+                <span className="muted" style={{ fontSize: 'var(--text-sm)' }}>{(r.chosen && wq.whyWrong?.[r.chosen]) || wq.explanation}</span>
+              </div>
+            ))}
+          </div>
+        )}
+      </SessionSummary>
+    )
+  }
+
+  const left = deadline ? Math.max(0, deadline - now) : null
+  const count = left != null ? `${Math.floor(left / 60000)}:${String(Math.floor((left % 60000) / 1000)).padStart(2, '0')}` : `${i}/${quiz.questions.length}`
+  return (
+    <SessionFrame progress={i / quiz.questions.length} count={count}>
+      {q.level && <div className="row-between"><span className="stage-tag"><span className="dot" style={{ background: `var(--c-${q.skill})` }} />{t(`skill.${q.skill}`)}</span><span className="badge badge-level">{q.level}</span></div>}
+      <QuestionView q={q}
+        onAnswer={(r) => { setLog((l) => [...l, { q, r }]); void recordAnswer(p.id, q, r, ctx) }}
+        onContinue={() => setI((x) => x + 1)} />
+    </SessionFrame>
+  )
+}

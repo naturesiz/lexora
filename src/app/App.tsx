@@ -1,0 +1,91 @@
+import { lazy, Suspense, useEffect } from 'react'
+import { HashRouter, Navigate, Outlet, Route, Routes } from 'react-router-dom'
+import { ProfileContext, useActiveProfile } from '../state/hooks'
+import { useApp } from '../state/app'
+import { Shell } from './Shell'
+import { ErrorBoundary } from './ErrorBoundary'
+import { useAppearance } from './useAppearance'
+import { PwaPrompt } from './PwaPrompt'
+import { Toasts } from '../components/ui'
+import { requestPersistentStorage } from '../db/db'
+import { ProfilesScreen } from '../features/profiles/ProfilesScreen'
+import { OnboardingScreen } from '../features/profiles/OnboardingScreen'
+import { WelcomeScreen } from '../features/profiles/WelcomeScreen'
+import { TodayScreen } from '../features/today/TodayScreen'
+import { LearnScreen } from '../features/learn/LearnScreen'
+import { LearnSession } from '../features/learn/LearnSession'
+import { ReviewSession } from '../features/learn/ReviewSession'
+import { PlacementSession } from '../features/placement/PlacementSession'
+import { QuizSession } from '../features/practice/QuizSession'
+
+// Secondary screens are code-split to keep first load fast.
+const PracticeScreen = lazy(() => import('../features/practice/PracticeScreen'))
+const MistakeLab = lazy(() => import('../features/practice/MistakeLab'))
+const RadarScreen = lazy(() => import('../features/practice/RadarScreen'))
+const KnowledgeMapScreen = lazy(() => import('../features/practice/KnowledgeMapScreen'))
+const ExamScreen = lazy(() => import('../features/practice/ExamScreen'))
+const StoriesScreen = lazy(() => import('../features/practice/StoriesScreen'))
+const SimulatorScreen = lazy(() => import('../features/practice/SimulatorScreen'))
+const ProgressScreen = lazy(() => import('../features/progress/ProgressScreen'))
+const WordsScreen = lazy(() => import('../features/words/WordsScreen'))
+const WordScreen = lazy(() => import('../features/words/WordScreen'))
+const SettingsScreen = lazy(() => import('../features/settings/SettingsScreen'))
+
+/** Guards routes that need an active profile; waits for IndexedDB before deciding. */
+function RequireProfile() {
+  const p = useActiveProfile()
+  const setActive = useApp((s) => s.setActiveProfile)
+  useEffect(() => { if (p === null) setActive(null) }, [p, setActive])
+  if (p === undefined) return null
+  if (p === null) return <Navigate to="/profiles" replace />
+  return <ProfileContext.Provider value={p}><Outlet /></ProfileContext.Provider>
+}
+
+function Appearance() {
+  useAppearance(useActiveProfile())
+  return null
+}
+
+export function App() {
+  useEffect(() => { void requestPersistentStorage() }, [])
+  return (
+    <ErrorBoundary>
+      <HashRouter>
+        <Appearance />
+        <PwaPrompt />
+        <Suspense fallback={null}>
+          <Routes>
+            <Route path="/profiles" element={<ProfilesScreen />} />
+            <Route path="/onboarding" element={<OnboardingScreen />} />
+            <Route element={<RequireProfile />}>
+              <Route path="/welcome" element={<WelcomeScreen />} />
+              <Route path="/placement" element={<PlacementSession />} />
+              <Route path="/session/learn" element={<LearnSession />} />
+              <Route path="/session/review" element={<ReviewSession />} />
+              <Route path="/session/quiz" element={<QuizSession />} />
+              <Route element={<Shell />}>
+                <Route index element={<TodayScreen />} />
+                <Route path="/learn" element={<LearnScreen />} />
+                <Route path="/practice" element={<PracticeScreen />} />
+                <Route path="/practice/mistakes" element={<MistakeLab />} />
+                <Route path="/practice/radar" element={<RadarScreen />} />
+                <Route path="/practice/map" element={<KnowledgeMapScreen />} />
+                <Route path="/practice/exam" element={<ExamScreen />} />
+                <Route path="/practice/stories" element={<StoriesScreen />} />
+                <Route path="/practice/stories/:id" element={<StoriesScreen />} />
+                <Route path="/practice/sim" element={<SimulatorScreen />} />
+                <Route path="/practice/sim/:id" element={<SimulatorScreen />} />
+                <Route path="/progress" element={<ProgressScreen />} />
+                <Route path="/words" element={<WordsScreen />} />
+                <Route path="/words/:id" element={<WordScreen />} />
+                <Route path="/settings" element={<SettingsScreen />} />
+              </Route>
+            </Route>
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </Suspense>
+        <Toasts />
+      </HashRouter>
+    </ErrorBoundary>
+  )
+}

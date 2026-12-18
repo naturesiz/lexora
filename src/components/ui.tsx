@@ -1,0 +1,172 @@
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { Volume2 } from 'lucide-react'
+import type { Cefr } from '../content/schema'
+import { speak, stopSpeaking } from '../lib/speech'
+import { useActiveProfile, useT } from '../state/hooks'
+import { useApp } from '../state/app'
+
+export function Avatar({ name, color, size = 36 }: { name: string; color: string; size?: number }) {
+  const initials = name.trim().split(/\s+/).map((p) => p[0]).slice(0, 2).join('').toUpperCase() || '?'
+  return (
+    <span className="avatar" style={{ width: size, height: size, background: color, fontSize: size * 0.38 }} aria-hidden>
+      {initials}
+    </span>
+  )
+}
+
+export function LevelBadge({ level }: { level: Cefr | null | undefined }) {
+  return <span className="badge badge-level">{level ?? '—'}</span>
+}
+
+export function ProgressBar({ value, thin, color, label }: { value: number; thin?: boolean; color?: string; label?: string }) {
+  const pct = Math.max(0, Math.min(1, value)) * 100
+  return (
+    <div className={`progress${thin ? ' progress-thin' : ''}`} role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(pct)} aria-label={label}>
+      <span style={{ width: `${pct}%`, background: color }} />
+    </div>
+  )
+}
+
+export function Ring({ value, size = 64, stroke = 6, color = 'var(--c-ink)', children, label }: { value: number; size?: number; stroke?: number; color?: string; children?: ReactNode; label?: string }) {
+  const r = (size - stroke) / 2
+  const c = 2 * Math.PI * r
+  const v = Math.max(0, Math.min(1, value))
+  return (
+    <div style={{ position: 'relative', width: size, height: size }} role="img" aria-label={label ?? `${Math.round(v * 100)}%`}>
+      <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} style={{ transform: 'rotate(-90deg)' }}>
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="var(--c-surface-3)" strokeWidth={stroke} />
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke={color} strokeWidth={stroke} strokeLinecap="round"
+          strokeDasharray={c} strokeDashoffset={c * (1 - v)} style={{ transition: 'stroke-dashoffset var(--dur-slow) var(--ease-out)' }} />
+      </svg>
+      <div style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center' }} className="ring-label">{children}</div>
+    </div>
+  )
+}
+
+export function Stat({ value, label, help, small }: { value: ReactNode; label: string; help?: string; small?: boolean }) {
+  return (
+    <div className={small ? 'stat-sm' : undefined} title={help}>
+      <div className="stat-value">{value}</div>
+      <div className="stat-label">{label}</div>
+    </div>
+  )
+}
+
+export function EmptyState({ icon, title, children }: { icon?: ReactNode; title?: string; children?: ReactNode }) {
+  return (
+    <div className="empty">
+      {icon}
+      {title && <strong>{title}</strong>}
+      {children}
+    </div>
+  )
+}
+
+export function NoData({ children }: { children?: ReactNode }) {
+  const t = useT()
+  return <div className="no-data">{children ?? t('common.notEnoughData')}</div>
+}
+
+export function PageHeader({ title, subtitle, actions, eyebrow }: { title: ReactNode; subtitle?: ReactNode; actions?: ReactNode; eyebrow?: ReactNode }) {
+  return (
+    <header className="page-header">
+      <div>
+        {eyebrow && <div className="eyebrow" style={{ marginBottom: 8 }}>{eyebrow}</div>}
+        <h1 className="page-title">{title}</h1>
+        {subtitle && <p className="page-subtitle">{subtitle}</p>}
+      </div>
+      {actions && <div className="row wrap">{actions}</div>}
+    </header>
+  )
+}
+
+export function Segmented<T extends string | number>({ value, options, onChange, label }: { value: T; options: Array<{ value: T; label: string }>; onChange: (v: T) => void; label?: string }) {
+  return (
+    <div className="segmented" role="group" aria-label={label}>
+      {options.map((o) => (
+        <button key={String(o.value)} type="button" aria-pressed={o.value === value} onClick={() => onChange(o.value)}>{o.label}</button>
+      ))}
+    </div>
+  )
+}
+
+export function Switch({ checked, onChange, label }: { checked: boolean; onChange: (v: boolean) => void; label: string }) {
+  return <button type="button" role="switch" aria-checked={checked} aria-label={label} className="switch" onClick={() => onChange(!checked)} />
+}
+
+export function Dialog({ open, onClose, title, children }: { open: boolean; onClose: () => void; title: string; children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose() }
+    window.addEventListener('keydown', onKey)
+    ref.current?.querySelector<HTMLElement>('input, button, select, textarea')?.focus()
+    return () => window.removeEventListener('keydown', onKey)
+  }, [open, onClose])
+  if (!open) return null
+  return (
+    <div className="overlay" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose() }}>
+      <div className="dialog" role="dialog" aria-modal="true" aria-label={title} ref={ref}>
+        <h2 className="section-title" style={{ fontSize: 'var(--text-xl)', marginBottom: 'var(--space-4)' }}>{title}</h2>
+        {children}
+      </div>
+    </div>
+  )
+}
+
+export function ConfirmDialog({ open, title, body, confirmLabel, danger, onConfirm, onClose }: { open: boolean; title: string; body: string; confirmLabel: string; danger?: boolean; onConfirm: () => void; onClose: () => void }) {
+  const t = useT()
+  return (
+    <Dialog open={open} onClose={onClose} title={title}>
+      <p className="muted" style={{ marginBottom: 'var(--space-6)' }}>{body}</p>
+      <div className="row" style={{ justifyContent: 'flex-end' }}>
+        <button className="btn btn-ghost" onClick={onClose}>{t('common.cancel')}</button>
+        <button className={`btn ${danger ? 'btn-danger' : 'btn-primary'}`} onClick={() => { onConfirm(); onClose() }}>{confirmLabel}</button>
+      </div>
+    </Dialog>
+  )
+}
+
+export function useSpeaker() {
+  const p = useActiveProfile()
+  const [playing, setPlaying] = useState(false)
+  useEffect(() => () => stopSpeaking(), [])
+  const play = (text: string, rate?: number) => {
+    setPlaying(true)
+    speak(text, { accent: p?.settings.accent ?? 'en-GB', rate: rate ?? p?.settings.speechRate ?? 0.95, onEnd: () => setPlaying(false) })
+  }
+  return { play, playing }
+}
+
+export function SpeakButton({ text, label, big, autoPlay }: { text: string; label?: string; big?: boolean; autoPlay?: boolean }) {
+  const t = useT()
+  const { play, playing } = useSpeaker()
+  useEffect(() => { if (autoPlay) play(text) }, [text]) // eslint-disable-line react-hooks/exhaustive-deps
+  return (
+    <button type="button" className={big ? `audio-big${playing ? ' playing' : ''}` : `icon-btn${playing ? ' active' : ''}`}
+      onClick={(e) => { e.stopPropagation(); play(text) }} aria-label={label ?? t('common.listen')} title={label ?? t('common.listen')}>
+      <Volume2 />
+    </button>
+  )
+}
+
+export function Toasts() {
+  const toasts = useApp((s) => s.toasts)
+  const dismiss = useApp((s) => s.dismissToast)
+  return (
+    <div className="toast-wrap" aria-live="polite">
+      {toasts.map((x) => (
+        <div key={x.id} className="toast">
+          <span>{x.text}</span>
+          {x.action && <button onClick={() => { x.action?.run(); dismiss(x.id) }}>{x.action.label}</button>}
+        </div>
+      ))}
+    </div>
+  )
+}
+
+/** Renders "She was {reluctant} to…" with the target highlighted. */
+export function Highlighted({ text }: { text: string }) {
+  const parts = text.split(/(\{[^}]+\})/g)
+  return <>{parts.map((p, i) => (p.startsWith('{') ? <mark key={i}>{p.slice(1, -1)}</mark> : <span key={i}>{p}</span>))}</>
+}

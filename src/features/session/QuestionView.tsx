@@ -1,0 +1,221 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Check, X, Lightbulb } from 'lucide-react'
+import type { AnswerResult, Question } from '../../engine/questions/types'
+import { checkTyped } from '../../engine/text'
+import { shuffle } from '../../engine/random'
+import { SpeakButton } from '../../components/ui'
+import { useActiveProfile, useT } from '../../state/hooks'
+
+/**
+ * Renders any Question (choice / typed / match / order) and reports the answer once.
+ * `feedback=false` (placement) skips explanations and continues immediately.
+ */
+export function QuestionView({ q, onAnswer, onContinue, feedback = true, allowSkip = true }: {
+  q: Question
+  onAnswer: (r: AnswerResult) => void
+  onContinue: () => void
+  feedback?: boolean
+  allowSkip?: boolean
+}) {
+  const t = useT()
+  const p = useActiveProfile()
+  const started = useRef(performance.now())
+  const [result, setResult] = useState<AnswerResult | null>(null)
+  useEffect(() => { started.current = performance.now(); setResult(null) }, [q.uid])
+
+  const submit = (chosen: string, correct: boolean, typo = false) => {
+    if (result) return
+    const r: AnswerResult = { chosen, correct, typo, ms: performance.now() - started.current }
+    setResult(r)
+    onAnswer(r)
+    if (!feedback) onContinue()
+  }
+
+  // Enter continues after feedback
+  useEffect(() => {
+    if (!result || !feedback) return
+    const h = (e: KeyboardEvent) => { if (e.key === 'Enter') { e.preventDefault(); onContinue() } }
+    const id = setTimeout(() => window.addEventListener('keydown', h), 150)
+    return () => { clearTimeout(id); window.removeEventListener('keydown', h) }
+  }, [result, feedback, onContinue])
+
+  const autoPlay = !!q.audioOnly || (!!p?.settings.autoPlayAudio && q.kind === 'meaning-choice')
+  const sentenceLike = q.prompt.length > 40 || q.prompt.includes('_____')
+
+  return (
+    <div className="stack-lg fade-in" key={q.uid}>
+      <div className="stack">
+        <div className="q-instruction">{q.instruction}</div>
+        {q.audioOnly && q.audio && <SpeakButton text={q.audio} big autoPlay={autoPlay} />}
+        {q.context && (
+          <div className={`q-context${q.kind === 'reading' ? ' q-context-passage' : ''}`}>
+            {q.contextTitle && <div className="eyebrow" style={{ marginBottom: 8 }}>{q.contextTitle}</div>}
+            {q.kind === 'reading' ? q.context.split('\n').map((x, i) => <p key={i}>{x}</p>) : q.context}
+          </div>
+        )}
+        {q.prompt && (
+          <div className="row" style={{ alignItems: 'flex-start' }}>
+            <h2 className={`q-prompt${sentenceLike ? ' q-prompt-sentence' : ''} grow`}>{q.prompt}</h2>
+            {!q.audioOnly && q.audio && q.kind !== 'cloze' && q.kind !== 'cloze-context' && q.kind !== 'ordering' && <SpeakButton text={q.audio} autoPlay={autoPlay} />}
+          </div>
+        )}
+      </div>
+
+      {q.format === 'choice' && <ChoiceInput q={q} result={result} onSubmit={submit} />}
+      {q.format === 'typed' && <TypedInput q={q} result={result} onSubmit={submit} />}
+      {q.format === 'match' && <MatchInput q={q} result={result} onSubmit={submit} />}
+      {q.format === 'order' && <OrderInput q={q} result={result} onSubmit={submit} />}
+
+      {!result && allowSkip && (
+        <button className="btn btn-ghost btn-sm" style={{ alignSelf: 'center' }} onClick={() => submit('', false)}>{t('common.skip')}</button>
+      )}
+
+      {result && feedback && (
+        <div className="stack">
+          <Feedback q={q} r={result} />
+          <button className="btn btn-primary btn-lg btn-block" onClick={onContinue} autoFocus>{t('common.continue')}</button>
+        </div>
+      )}
+    </div>
+  )
+}
+
+function Feedback({ q, r }: { q: Question; r: AnswerResult }) {
+  const t = useT()
+  const why = !r.correct && r.chosen ? q.whyWrong?.[r.chosen] : undefined
+  return (
+    <div className={`feedback ${r.correct ? 'feedback-ok' : 'feedback-bad'}`} role="status">
+      <div className="feedback-title">
+        {r.correct ? <Check size={18} /> : <X size={18} />}
+        {r.correct ? (r.typo ? t('common.typo') : t('common.correct')) : t('common.wrong')}
+      </div>
+      {!r.correct && q.format !== 'match' && <div><span className="muted">{t('common.answer')}:</span> <strong>{q.answer}</strong></div>}
+      {r.typo && <div><span className="muted">{t('common.answer')}:</span> <strong>{q.answer}</strong></div>}
+      {why && <div>{why}</div>}
+      <div className="muted">{q.explanation}</div>
+    </div>
+  )
+}
+
+function ChoiceInput({ q, result, onSubmit }: { q: Question; result: AnswerResult | null; onSubmit: (c: string, ok: boolean) => void }) {
+  const options = q.options ?? []
+  useEffect(() => {
+    if (result) return
+    const h = (e: KeyboardEvent) => {
+      if ((e.target as HTMLElement)?.tagName === 'INPUT') return
+      const i = Number(e.key) - 1
+      const o = options[i]
+      if (o !== undefined) onSubmit(o, o === q.answer)
+    }
+    window.addEventListener('keydown', h)
+    return () => window.removeEventListener('keydown', h)
+  }, [q.uid, result]) // eslint-disable-line react-hooks/exhaustive-deps
+  return (
+    <div className="options" role="group">
+      {options.map((o, i) => {
+        let cls = 'option'
+        if (result) {
+          if (o === q.answer) cls += ' correct'
+          else if (o === result.chosen) cls += ' wrong'
+          else cls += ' dim'
+        }
+        return (
+          <button key={o} className={cls} disabled={!!result} onClick={() => onSubmit(o, o === q.answer)}>
+            <span className="key" aria-hidden>{i + 1}</span>
+            <span className="grow">{o}</span>
+          </button>
+        )
+      })}
+    </div>
+  )
+}
+
+function TypedInput({ q, result, onSubmit }: { q: Question; result: AnswerResult | null; onSubmit: (c: string, ok: boolean, typo?: boolean) => void }) {
+  const t = useT()
+  const [value, setValue] = useState('')
+  const [hint, setHint] = useState(false)
+  useEffect(() => { setValue(''); setHint(false) }, [q.uid])
+  const check = () => {
+    const v = checkTyped(value, q.accept ?? [q.answer])
+    onSubmit(value, v !== 'wrong', v === 'typo')
+  }
+  const state = result ? (result.correct ? ' correct' : ' wrong') : ''
+  return (
+    <div className="stack-sm">
+      <form className="typed" onSubmit={(e) => { e.preventDefault(); if (!result && value.trim()) check() }}>
+        <input className={`input${state}`} value={value} onChange={(e) => setValue(e.target.value)} disabled={!!result}
+          autoFocus autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} lang="en" aria-label={q.instruction} />
+        {!result && <button type="submit" className="btn btn-primary" style={{ height: 56 }} disabled={!value.trim()}>{t('common.check')}</button>}
+      </form>
+      {!result && q.hint && (
+        hint ? <div className="subtle num" style={{ letterSpacing: '0.12em' }}>{q.hint}</div>
+          : <button className="btn btn-ghost btn-sm" style={{ alignSelf: 'flex-start' }} onClick={() => setHint(true)}><Lightbulb /> {t('common.hint')}</button>
+      )}
+    </div>
+  )
+}
+
+function MatchInput({ q, result, onSubmit }: { q: Question; result: AnswerResult | null; onSubmit: (c: string, ok: boolean) => void }) {
+  const pairs = q.pairs ?? []
+  const left = useMemo(() => shuffle(pairs.map((p) => p[0])), [q.uid]) // eslint-disable-line react-hooks/exhaustive-deps
+  const right = useMemo(() => shuffle(pairs.map((p) => p[1])), [q.uid]) // eslint-disable-line react-hooks/exhaustive-deps
+  const [sel, setSel] = useState<string | null>(null)
+  const [done, setDone] = useState<Set<string>>(new Set())
+  const [errors, setErrors] = useState(0)
+  const [flash, setFlash] = useState<string | null>(null)
+  const pick = (r: string) => {
+    if (!sel || result) return
+    const ok = pairs.some(([a, b]) => a === sel && b === r)
+    if (ok) {
+      const next = new Set(done).add(sel)
+      setDone(next)
+      setSel(null)
+      if (next.size === pairs.length) onSubmit(errors ? `${errors} mistakes` : 'all', errors === 0)
+    } else {
+      setErrors((e) => e + 1)
+      setFlash(r)
+      setTimeout(() => setFlash(null), 400)
+    }
+  }
+  const matchedRight = new Set(pairs.filter(([a]) => done.has(a)).map(([, b]) => b))
+  return (
+    <div className="match-grid">
+      <div className="match-col">
+        {left.map((l) => (
+          <button key={l} className={`option${sel === l ? ' selected' : ''}${done.has(l) ? ' matched' : ''}`} disabled={done.has(l) || !!result} onClick={() => setSel(l)}>{l}</button>
+        ))}
+      </div>
+      <div className="match-col">
+        {right.map((r) => (
+          <button key={r} className={`option${matchedRight.has(r) ? ' matched' : ''}${flash === r ? ' wrong' : ''}`} disabled={matchedRight.has(r) || !!result} onClick={() => pick(r)}>{r}</button>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function OrderInput({ q, result, onSubmit }: { q: Question; result: AnswerResult | null; onSubmit: (c: string, ok: boolean) => void }) {
+  const t = useT()
+  const tokens = q.tokens ?? []
+  const [picked, setPicked] = useState<number[]>([])
+  useEffect(() => setPicked([]), [q.uid])
+  const sentence = picked.map((i) => tokens[i]).join(' ')
+  return (
+    <div className="stack">
+      <div className="tokens tokens-answer" aria-live="polite">
+        {picked.map((i, k) => (
+          <button key={`${i}-${k}`} className="token" disabled={!!result} onClick={() => setPicked((p) => p.filter((x) => x !== i))}>{tokens[i]}</button>
+        ))}
+      </div>
+      <div className="tokens">
+        {tokens.map((tok, i) => (picked.includes(i) ? null : (
+          <button key={i} className="token" disabled={!!result} onClick={() => setPicked((p) => [...p, i])}>{tok}</button>
+        )))}
+      </div>
+      {!result && (
+        <button className="btn btn-primary btn-block" disabled={picked.length !== tokens.length}
+          onClick={() => onSubmit(sentence, sentence.toLowerCase() === q.answer.toLowerCase())}>{t('common.check')}</button>
+      )}
+    </div>
+  )
+}

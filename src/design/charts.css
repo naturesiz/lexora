@@ -1,0 +1,14 @@
+.chart { width: 100%; height: auto; overflow: visible; }
+.chart text { font-family: var(--font-ui); font-size: 10.5px; fill: var(--c-text-3); }
+.chart .grid-line { stroke: var(--c-border); stroke-width: 1; }
+.chart .axis-line { stroke: var(--c-border-strong); }
+.chart-legend { display: flex; flex-wrap: wrap; gap: var(--space-3); font-size: var(--text-xs); color: var(--c-text-2); }
+.chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.heat { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, 1fr); gap: 3px; }
+.heat-cell { width: 100%; aspect-ratio: 1; border-radius: 3px; background: var(--c-surface-3); }
+.kmap { display: grid; gap: 4px; font-size: var(--text-xs); }
+.kmap-cell { border-radius: 6px; min-height: 34px; display: grid; place-items: center; font-variant-numeric: tabular-nums; font-weight: var(--weight-semibold); font-size: 11px; transition: transform var(--dur-fast); }
+.kmap-cell.empty-cell { background: transparent; border: 1px dashed var(--c-border-strong); color: var(--c-text-3); font-weight: var(--weight-regular); }
+.kmap-head { color: var(--c-text-3); font-weight: var(--weight-semibold); text-align: center; align-self: end; padding-bottom: 2px; }
+.kmap-row-label { color: var(--c-text-2); align-self: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-right: var(--space-2); }
+.no-data { display: grid; place-items: center; min-height: 140px; border: 1px dashed var(--c-border-strong); border-radius: var(--radius-md); color: var(--c-text-3); font-size: var(--text-sm); text-align: center; padding: var(--space-4); }

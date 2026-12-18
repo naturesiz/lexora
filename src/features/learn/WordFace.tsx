@@ -1,0 +1,50 @@
+import type { Word } from '../../content/schema'
+import { Highlighted, SpeakButton } from '../../components/ui'
+import { useT } from '../../state/hooks'
+
+/** Full word details (flashcard back, presentation step, word page). */
+export function WordDetails({ w, compact }: { w: Word; compact?: boolean }) {
+  const t = useT()
+  return (
+    <div className="stack">
+      <div className="stack-sm">
+        <div className="flash-meaning">{w.tr}</div>
+        <div className="flash-def">{w.definition}</div>
+      </div>
+      <div className="flash-section">
+        <div className="eyebrow">{t('flash.examples')}</div>
+        {w.examples.slice(0, compact ? 1 : 3).map((e) => (
+          <div key={e} className="row" style={{ alignItems: 'flex-start' }}>
+            <p className="flash-example grow"><Highlighted text={e} /></p>
+            <SpeakButton text={e.replace(/[{}]/g, '')} />
+          </div>
+        ))}
+      </div>
+      {!compact && (
+        <dl className="kv">
+          {w.synonyms.length > 0 && <><dt>{t('flash.synonyms')}</dt><dd>{w.synonyms.join(', ')}</dd></>}
+          {w.antonyms.length > 0 && <><dt>{t('flash.antonyms')}</dt><dd>{w.antonyms.join(', ')}</dd></>}
+          {w.family.length > 0 && <><dt>{t('flash.family')}</dt><dd>{w.family.join(' · ')}</dd></>}
+          {w.collocations.length > 0 && <><dt>{t('flash.collocations')}</dt><dd>{w.collocations.join(' · ')}</dd></>}
+        </dl>
+      )}
+    </div>
+  )
+}
+
+export function WordHeading({ w, autoPlay }: { w: Word; autoPlay?: boolean }) {
+  const t = useT()
+  return (
+    <div className="stack-sm">
+      <div className="row">
+        <h2 className="present-word">{w.word}</h2>
+        <SpeakButton text={w.word} autoPlay={autoPlay} />
+      </div>
+      <div className="flash-meta">
+        <span>{t(`pos.${w.pos}`)}</span>
+        {w.ipa && <span className="num">{w.ipa}</span>}
+        <span className="badge badge-level">{w.level}</span>
+      </div>
+    </div>
+  )
+}
