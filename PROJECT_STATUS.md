@@ -3,7 +3,7 @@
 ## v0.3.0 (Codex patches, reviewed)
 - Merged: Playwright E2E suite (8 checks, desktop + iPhone 13; deploy now waits for it), 48 grammar + 30 listening items, code-splitting (main chunk 738 kB → 447 kB, gzip 230 → 144 kB).
 - Fixed a race in the E2E restore test (waited for the profiles screen).
-- **Not merged**: Codex vocabulary expansion (180 words). Every new word was an adjective, sentences were templated ("Can drew a big garden…"), and 110 of 180 comprehension checks only asked for a person's name. Needs rewriting before it is merged.
+- Codex vocabulary expansion was rejected (all adjectives, templated sentences, 110/180 name-only checks) and rewritten from scratch on `claude/vocab-expansion`: 180 words, 30 per level (10 verbs, 10 nouns, 7 adjectives, 3 adverbs), 3 examples each with Turkish translations, checks that test meaning, cause or inference.
 
 ## v0.2.1 fixes
 - **Stuck "Continue"**: when the last remaining step was answered wrong, it was re-queued as the same object, so the screen never changed. Re-queued steps are now new objects; saving errors can no longer block a session.
