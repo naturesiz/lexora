@@ -1,0 +1,50 @@
+# Learning Engine
+
+All logic lives in `src/engine/` as pure functions (tested in `src/engine/engine.test.ts`).
+
+## Two separate numbers per word
+| | FSRS recall probability | Learning Score |
+|---|---|---|
+| Question | Would you remember it *right now*? | How well do you *know* it overall? |
+| Source | ts-fsrs stability/difficulty | Word DNA + FSRS stability |
+| Range | 0–100 % | 0–100 |
+| Used for | scheduling, Memory Radar | mastery, Knowledge Map, analytics |
+
+## Word DNA (`dna.ts`)
+Four channels, each an exponential moving average (α = 0.35) of correct answers plus counts:
+recognition (meaning choice, T/F, synonyms, antonyms, matching) · recall (typed TR→EN, reverse choice, word formation) · listening · usage (cloze, comprehension, ordering).
+Channel strength = EMA × min(1, n/3) — a single lucky answer does not count as mastery.
+
+## Learning Score (`learningScore.ts`)
+recognition 20 + recall 25 + listening 15 + usage 20 + retention 20 (log-scaled FSRS stability, 60 days ≈ full). Shown with its breakdown on every word page.
+
+## Learning loop for new words (`learningLoop.ts`)
+0 present · 1 recognise · 2 understand (question about the example) · 3 use (cloze) · 4 recall (typed TR→EN) · 5 hear (spoken sentence) · 6 transfer (typed cloze in a *different* sentence).
+Words in a batch are interleaved round-robin (spacing within the session). A wrong step is re-queued 3 positions later.
+Graduation enters FSRS with rating by errors: 0 → Good, 1 → Hard, ≥2 → Again. Unfinished words resume at their stage next session.
+
+## Reviews
+- Flashcards: learner self-rates; FSRS schedules. Self-ratings do **not** change Word DNA (not objective evidence).
+- Active recall: question kind chosen from the weakest DNA channel; rating = wrong → Again, slow (>15 s) or typo → Hard, else Good.
+
+## FSRS settings
+request_retention 0.9, fuzz on, short-term learning steps on, max interval 10 years. Per-user parameter optimisation: roadmap.
+
+## Placement (`placement.ts`)
+Rasch model with guessing: P = c + (1−c)·σ(1.6(θ−b)), b = CEFR index (A1=1…C2=6), c = 1/options.
+EAP on a θ grid (prior N(2.8, 1.4)). Next item = unused item nearest θ̂. Items per skill: vocab 6, grammar 6, reading 4, listening 4.
+Level = round(θ). Strengths/weaknesses = ±0.35 around the mean. Explicitly labelled as an estimate, not a certificate.
+
+## Daily plan (`dailyPlan.ts`)
+Order: placement (if missing) → due reviews (≤60 % of time) → new words (halved when >40 due, zero when >80) → Memory Radar rescue (≥3 fading) → weakness work (Mistake Lab topic, else weakest skill).
+
+## Memory Radar
+Zones by recall probability: safe ≥90 %, fading 75–90 %, critical <75 %. Priority = (1−R)·0.6 + fragility·0.25 + lapses·0.04.
+
+## Mistake Lab
+Grammar topics with ≥2 errors and <75 % accuracy, recency-weighted (half-life 21 days); words missed repeatedly; confusion pairs (same wrong choice ≥2×).
+
+## Question engine (`questions/generate.ts`)
+Kinds: meaning-choice, reverse-choice, recall-typed, cloze, cloze-context, comprehension, listening-word, listening-sentence, synonym, antonym, true-false, word-formation, matching, ordering, grammar, error-correction, reading.
+Distractors: same part of speech, nearest CEFR level. Options always shuffled and never in authored order. Wrong-option explanations (`whyWrong`) come from content (`why` arrays) or are generated ("you chose X, which means Y").
+Typed answers: normalised; one edit allowed on words ≥6 letters (flagged as typo, rated Hard).

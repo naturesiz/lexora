@@ -1,0 +1,28 @@
+# Database Schema (IndexedDB via Dexie) — version 1
+
+DB name `lexora`. Defined in `src/db/db.ts`, types in `src/db/types.ts`.
+
+| Table | Primary key | Indexes | Purpose |
+|---|---|---|---|
+| profiles | id | updatedAt | Profile, CEFR levels per skill, settings |
+| wordStates | [profileId+wordId] | profileId, [profileId+due], [profileId+status], updatedAt | FSRS card, Word DNA, loop stage, favourite, suspended |
+| attempts | id | profileId, [profileId+at], [profileId+skill], [profileId+topic], updatedAt | Every answered question (kind, skill, topic, correct, ms, chosen/expected when wrong) |
+| reviewLogs | id | profileId, [profileId+at], [profileId+wordId], updatedAt | FSRS review history (rating, state before, R before) |
+| dailyStats | [profileId+date] | profileId, updatedAt | Per-day active ms, reviews, new words, answers |
+| placements | id | profileId, [profileId+at], updatedAt | Placement results per skill (θ, SE, level) |
+| customWords | id (`u-<uuid>`) | profileId, updatedAt | User-added dictionary words |
+| meta | key | — | reserved |
+
+Content (built-in words, grammar…) is **not** stored in the DB; it is bundled JSON. Word states reference content by `wordId`.
+
+## Isolation
+Every user table carries `profileId`; all queries filter by it. `deleteProfile` / `clearProfileData` delete by `profileId` in one transaction. Covered by `src/db/db.test.ts`.
+
+## Migrations
+1. Never edit a released `.version(n)`. Add `.version(n+1).stores({...}).upgrade(tx => ...)`.
+2. Upgrades must be idempotent and must not drop user data.
+3. Bump `DB_SCHEMA_VERSION`; add a test that seeds version n data and opens version n+1.
+4. Backups carry `schemaVersion`; `parseBackup` must accept older formats.
+
+## Backup format
+`{ app:'lexora', format:1, schemaVersion, exportedAt, profiles[], wordStates[], attempts[], reviewLogs[], dailyStats[], placements[], customWords[] }`. Import merges by `updatedAt` (newer wins), validates with zod, rejects orphan records.

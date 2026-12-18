@@ -1,32 +1,41 @@
-# React + TypeScript + Vite
+# LEXORA — Adaptive English Learning PWA
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal, adaptive English learning system that runs entirely on your device. No account, no server, no paid API.
+Installable on iPhone, iPad, Mac, Windows and Android from the browser (no App Store, no Apple Developer membership).
 
-Currently, two official plugins are available:
+## Quick start
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev        # http://localhost:5173
+npm run check      # typecheck + tests + production build
+npm run build && npm run preview   # test the real PWA (service worker) at http://localhost:4173
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Requires Node 20+.
+
+## What works today (v0.1.0)
+
+- **Profiles** — several learners on one device, each with isolated data (words, reviews, attempts, stats, settings).
+- **Adaptive placement test** — 20 questions, IRT/EAP estimation, separate levels for Vocabulary, Grammar, Reading, Listening.
+- **Today screen** — auto-generated daily plan, continue button, level, new/due words, weekly activity, weakest skills, Memory Radar.
+- **7-step learning loop** for new words (present → recognise → understand → use → recall → hear → new context), interleaved.
+- **Flashcards** with 3D flip, Again/Hard/Good/Easy, **FSRS** scheduling (ts-fsrs), interval preview, keyboard shortcuts.
+- **Active-recall reviews** that target each word's weakest Word DNA channel.
+- **Question engine** — 15 question kinds, shuffled options, explanations of *why* a wrong answer is wrong.
+- **Word DNA + Learning Score (0–100)**, separate from FSRS recall probability.
+- **Practice** — Exam Yourself (5 presets), Mistake Lab (grammar patterns, missed words, confusion pairs + micro-lessons), Memory Radar, Knowledge Map, Story Mode, Real Life Simulator (branching dialogues), grammar/reading/listening drills.
+- **Progress** — real-data analytics with explicit "not enough data" states.
+- **Personal dictionary** — search, filters, favourites, custom words, CSV/JSON import & export.
+- **Settings** — TR/EN UI, British/American voice, theme, text size, reduce motion, backup/restore, reset, delete profile, install guide.
+- **Offline** — service worker precaches app + all content; data in IndexedDB survives updates.
+
+See [PROJECT_STATUS.md](PROJECT_STATUS.md) for honest status and known gaps, [ROADMAP.md](ROADMAP.md) for next phases.
+
+## Install on iPhone / iPad
+Deploy over HTTPS (see ROADMAP Phase 12 — any static host works: Netlify, Cloudflare Pages, GitHub Pages, Vercel), open in Safari → Share → **Add to Home Screen**.
+
+## Docs
+[ARCHITECTURE](ARCHITECTURE.md) · [DESIGN_SYSTEM](DESIGN_SYSTEM.md) · [LEARNING_ENGINE](LEARNING_ENGINE.md) · [DATABASE_SCHEMA](DATABASE_SCHEMA.md) · [ROADMAP](ROADMAP.md) · [PROJECT_STATUS](PROJECT_STATUS.md) · [DECISION_LOG](DECISION_LOG.md) · [HANDOFF](HANDOFF.md) · [AGENTS](AGENTS.md)
+
+Content: original, CC BY 4.0 (see `content/packs/*.json`).
