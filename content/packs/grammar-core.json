@@ -920,6 +920,870 @@
         "'which' refers to things, not this structure.",
         "'then' is an adverb, not a linker here."
       ]
+    },
+    {
+      "id": "g-a1-extra-1",
+      "level": "A1",
+      "topic": "present-simple",
+      "type": "choice",
+      "prompt": "My uncle ___ bread every morning.",
+      "options": [
+        "bakes",
+        "bake",
+        "baking"
+      ],
+      "explanation": "A singular third-person subject takes -s.",
+      "why": [
+        null,
+        "The base form lacks -s.",
+        "The -ing form needs an auxiliary."
+      ]
+    },
+    {
+      "id": "g-a1-extra-2",
+      "level": "A1",
+      "topic": "present-simple",
+      "type": "choice",
+      "prompt": "___ your parents live nearby?",
+      "options": [
+        "Do",
+        "Does",
+        "Is"
+      ],
+      "explanation": "Use do for a present simple question with a plural subject.",
+      "why": [
+        null,
+        "Does goes with a singular third person.",
+        "Is cannot introduce the base verb live."
+      ]
+    },
+    {
+      "id": "g-a1-extra-3",
+      "level": "A1",
+      "topic": "present-simple",
+      "type": "choice",
+      "prompt": "Mira does not ___ coffee.",
+      "options": [
+        "drink",
+        "drinks",
+        "drinking"
+      ],
+      "explanation": "Use the base verb after does not.",
+      "why": [
+        null,
+        "Does already carries the ending.",
+        "Does not takes no -ing form here."
+      ]
+    },
+    {
+      "id": "g-a1-extra-4",
+      "level": "A1",
+      "topic": "present-simple",
+      "type": "choice",
+      "prompt": "We ___ ready for school.",
+      "options": [
+        "are",
+        "am",
+        "is"
+      ],
+      "explanation": "We takes are.",
+      "why": [
+        null,
+        "Am goes with I.",
+        "Is takes a singular third person."
+      ]
+    },
+    {
+      "id": "g-a1-extra-5",
+      "level": "A1",
+      "topic": "articles",
+      "type": "choice",
+      "prompt": "I need ___ umbrella for the walk home.",
+      "options": [
+        "an",
+        "a",
+        "two"
+      ],
+      "explanation": "Umbrella starts with a vowel sound.",
+      "why": [
+        null,
+        "A precedes a consonant sound.",
+        "Two requires umbrellas."
+      ]
+    },
+    {
+      "id": "g-a1-extra-6",
+      "level": "A1",
+      "topic": "articles",
+      "type": "choice",
+      "prompt": "He has ___ red apple.",
+      "options": [
+        "a",
+        "an",
+        "three"
+      ],
+      "explanation": "Red starts with a consonant sound.",
+      "why": [
+        null,
+        "An requires a vowel sound.",
+        "Three requires a plural noun."
+      ]
+    },
+    {
+      "id": "g-a1-extra-7",
+      "level": "A1",
+      "topic": "articles",
+      "type": "choice",
+      "prompt": "She is ___ engineer.",
+      "options": [
+        "an",
+        "a",
+        "these"
+      ],
+      "explanation": "Use an before the vowel sound in engineer.",
+      "why": [
+        null,
+        "A precedes consonant sounds.",
+        "These requires a plural."
+      ]
+    },
+    {
+      "id": "g-a1-extra-8",
+      "level": "A1",
+      "topic": "articles",
+      "type": "choice",
+      "prompt": "We have ___ small dog.",
+      "options": [
+        "a",
+        "an",
+        "those"
+      ],
+      "explanation": "Small starts with a consonant sound.",
+      "why": [
+        null,
+        "An precedes a vowel sound.",
+        "Those cannot modify singular dog."
+      ]
+    },
+    {
+      "id": "g-a2-extra-1",
+      "level": "A2",
+      "topic": "past-simple",
+      "type": "choice",
+      "prompt": "We ___ the last train yesterday.",
+      "options": [
+        "caught",
+        "catch",
+        "catching"
+      ],
+      "explanation": "Yesterday places this action in the past.",
+      "why": [
+        null,
+        "Catch is present here.",
+        "Catching needs an auxiliary."
+      ]
+    },
+    {
+      "id": "g-a2-extra-2",
+      "level": "A2",
+      "topic": "past-simple",
+      "type": "choice",
+      "prompt": "Did you ___ both doors last night?",
+      "options": [
+        "lock",
+        "locked",
+        "locking"
+      ],
+      "explanation": "Did takes the base form.",
+      "why": [
+        null,
+        "Did already marks past tense.",
+        "Did cannot take an -ing complement here."
+      ]
+    },
+    {
+      "id": "g-a2-extra-3",
+      "level": "A2",
+      "topic": "past-simple",
+      "type": "choice",
+      "prompt": "The keys ___ on my desk yesterday.",
+      "options": [
+        "were",
+        "was",
+        "are"
+      ],
+      "explanation": "Plural keys requires past were.",
+      "why": [
+        null,
+        "Was is singular here.",
+        "Are is present."
+      ]
+    },
+    {
+      "id": "g-a2-extra-4",
+      "level": "A2",
+      "topic": "comparatives",
+      "type": "choice",
+      "prompt": "This shelf is ___ than mine.",
+      "options": [
+        "wider",
+        "widest",
+        "wide"
+      ],
+      "explanation": "Than signals comparison between two shelves.",
+      "why": [
+        null,
+        "Widest is superlative.",
+        "Wide lacks comparative marking."
+      ]
+    },
+    {
+      "id": "g-a2-extra-5",
+      "level": "A2",
+      "topic": "comparatives",
+      "type": "choice",
+      "prompt": "The return trip was ___ than the flight out.",
+      "options": [
+        "more expensive",
+        "most expensive",
+        "expensiver"
+      ],
+      "explanation": "Use more with expensive in comparisons.",
+      "why": [
+        null,
+        "Most marks the superlative.",
+        "Expensive does not take -er."
+      ]
+    },
+    {
+      "id": "g-a2-extra-6",
+      "level": "A2",
+      "topic": "comparatives",
+      "type": "choice",
+      "prompt": "Her score was ___ than mine.",
+      "options": [
+        "better",
+        "good",
+        "best"
+      ],
+      "explanation": "Good has the irregular comparative better.",
+      "why": [
+        null,
+        "Good is the base form.",
+        "Best is the superlative."
+      ]
+    },
+    {
+      "id": "g-a2-extra-7",
+      "level": "A2",
+      "topic": "countable-uncountable",
+      "type": "choice",
+      "prompt": "How ___ luggage did you bring?",
+      "options": [
+        "much",
+        "many",
+        "few"
+      ],
+      "explanation": "Luggage is uncountable.",
+      "why": [
+        null,
+        "Many needs a plural count noun.",
+        "Few also requires a plural count noun."
+      ]
+    },
+    {
+      "id": "g-a2-extra-8",
+      "level": "A2",
+      "topic": "countable-uncountable",
+      "type": "choice",
+      "prompt": "Only a ___ tickets remain.",
+      "options": [
+        "few",
+        "little",
+        "much"
+      ],
+      "explanation": "Tickets are countable and plural.",
+      "why": [
+        null,
+        "Little measures uncountable amounts.",
+        "Much cannot follow a here or quantify tickets."
+      ]
+    },
+    {
+      "id": "g-b1-extra-1",
+      "level": "B1",
+      "topic": "present-perfect-vs-past-simple",
+      "type": "choice",
+      "prompt": "We ___ this flat since March and still live here.",
+      "options": [
+        "have rented",
+        "has rented",
+        "have rent"
+      ],
+      "explanation": "The rental continues into the present.",
+      "why": [
+        null,
+        "Has does not agree with we.",
+        "Have needs the participle rented."
+      ]
+    },
+    {
+      "id": "g-b1-extra-2",
+      "level": "B1",
+      "topic": "present-perfect-vs-past-simple",
+      "type": "choice",
+      "prompt": "The library ___ in 1998.",
+      "options": [
+        "opened",
+        "has opened",
+        "opening"
+      ],
+      "explanation": "A finished date calls for past simple.",
+      "why": [
+        null,
+        "Present perfect conflicts with the finished date.",
+        "Opening lacks a finite verb."
+      ]
+    },
+    {
+      "id": "g-b1-extra-3",
+      "level": "B1",
+      "topic": "first-conditional",
+      "type": "choice",
+      "prompt": "If the alarm ___, we will leave immediately.",
+      "options": [
+        "rings",
+        "ringing",
+        "ring"
+      ],
+      "explanation": "Use present simple in this future condition.",
+      "why": [
+        null,
+        "Ringing needs an auxiliary.",
+        "Singular alarm requires -s."
+      ]
+    },
+    {
+      "id": "g-b1-extra-4",
+      "level": "B1",
+      "topic": "first-conditional",
+      "type": "choice",
+      "prompt": "If it rains, the guide will ___ the walk.",
+      "options": [
+        "cancel",
+        "cancels",
+        "cancelled"
+      ],
+      "explanation": "Will takes a bare infinitive.",
+      "why": [
+        null,
+        "A modal cannot take a third-person ending on its complement.",
+        "Cancelled is a past form."
+      ]
+    },
+    {
+      "id": "g-b1-extra-5",
+      "level": "B1",
+      "topic": "passive-voice",
+      "type": "choice",
+      "prompt": "These tiles were ___ by hand.",
+      "options": [
+        "made",
+        "make",
+        "making"
+      ],
+      "explanation": "Passive were takes a past participle.",
+      "why": [
+        null,
+        "Make is the base form.",
+        "Making would make the tiles the agents and leave make without an object."
+      ]
+    },
+    {
+      "id": "g-b1-extra-6",
+      "level": "B1",
+      "topic": "passive-voice",
+      "type": "choice",
+      "prompt": "The parcel was ___ to the wrong office.",
+      "options": [
+        "sent",
+        "send",
+        "sended"
+      ],
+      "explanation": "The past participle of send is sent.",
+      "why": [
+        null,
+        "Send is the base form.",
+        "Send is irregular."
+      ]
+    },
+    {
+      "id": "g-b1-extra-7",
+      "level": "B1",
+      "topic": "gerund-infinitive",
+      "type": "choice",
+      "prompt": "Maya avoids ___ during rush hour.",
+      "options": [
+        "driving",
+        "to drive",
+        "drive"
+      ],
+      "explanation": "Avoid takes a gerund.",
+      "why": [
+        null,
+        "Avoid does not take a to-infinitive.",
+        "A bare infinitive cannot follow avoids."
+      ]
+    },
+    {
+      "id": "g-b1-extra-8",
+      "level": "B1",
+      "topic": "gerund-infinitive",
+      "type": "choice",
+      "prompt": "They agreed ___ the cost equally.",
+      "options": [
+        "to share",
+        "sharing",
+        "share"
+      ],
+      "explanation": "Agree takes a to-infinitive for a planned action.",
+      "why": [
+        null,
+        "Sharing would require a preposition such as on.",
+        "The infinitive needs to."
+      ]
+    },
+    {
+      "id": "g-b2-extra-1",
+      "level": "B2",
+      "topic": "second-third-conditional",
+      "type": "choice",
+      "prompt": "If I had read the label, I would ___ the mistake yesterday.",
+      "options": [
+        "have avoided",
+        "have avoid",
+        "avoided"
+      ],
+      "explanation": "A past unreal result takes would have plus a participle.",
+      "why": [
+        null,
+        "Have needs avoided.",
+        "Would cannot directly take avoided."
+      ]
+    },
+    {
+      "id": "g-b2-extra-2",
+      "level": "B2",
+      "topic": "second-third-conditional",
+      "type": "choice",
+      "prompt": "Had the gate been open, we ___ have entered.",
+      "options": [
+        "would",
+        "had",
+        "did"
+      ],
+      "explanation": "Would have introduces an unreal past result.",
+      "why": [
+        null,
+        "Had cannot precede bare have here.",
+        "Did have would require a different complement."
+      ]
+    },
+    {
+      "id": "g-b2-extra-3",
+      "level": "B2",
+      "topic": "relative-clauses",
+      "type": "choice",
+      "prompt": "My laptop, ___ I bought in May, has stopped working.",
+      "options": [
+        "which",
+        "that",
+        "who"
+      ],
+      "explanation": "Use which for a thing in a non-defining clause.",
+      "why": [
+        null,
+        "That cannot introduce a non-defining relative.",
+        "Who refers to people."
+      ]
+    },
+    {
+      "id": "g-b2-extra-4",
+      "level": "B2",
+      "topic": "relative-clauses",
+      "type": "choice",
+      "prompt": "The cyclist ___ helmet was damaged called a taxi.",
+      "options": [
+        "whose",
+        "whom",
+        "which"
+      ],
+      "explanation": "Whose marks possession of the helmet.",
+      "why": [
+        null,
+        "Whom marks an object.",
+        "Which cannot mark possession here."
+      ]
+    },
+    {
+      "id": "g-b2-extra-5",
+      "level": "B2",
+      "topic": "reported-speech",
+      "type": "choice",
+      "prompt": "She asked where ___ parked the van.",
+      "options": [
+        "I had",
+        "had I",
+        "did I"
+      ],
+      "explanation": "Indirect questions use statement order.",
+      "why": [
+        null,
+        "Had I uses direct question order.",
+        "Did I inverts the subject and would need park."
+      ]
+    },
+    {
+      "id": "g-b2-extra-6",
+      "level": "B2",
+      "topic": "reported-speech",
+      "type": "choice",
+      "prompt": "The guard told us ___ touch the exhibits.",
+      "options": [
+        "not to",
+        "do not",
+        "to not to"
+      ],
+      "explanation": "Reported negative commands take not to and a verb.",
+      "why": [
+        null,
+        "Do not belongs in a direct command.",
+        "The infinitive marker is repeated."
+      ]
+    },
+    {
+      "id": "g-b2-extra-7",
+      "level": "B2",
+      "topic": "modals-deduction",
+      "type": "choice",
+      "prompt": "The footprints are fresh. Someone must ___ here recently.",
+      "options": [
+        "have been",
+        "has been",
+        "have be"
+      ],
+      "explanation": "Past deduction uses must have plus a participle.",
+      "why": [
+        null,
+        "Must requires bare have.",
+        "Be must become been after have."
+      ]
+    },
+    {
+      "id": "g-b2-extra-8",
+      "level": "B2",
+      "topic": "modals-deduction",
+      "type": "choice",
+      "prompt": "The safe is still sealed. They cannot have ___ it.",
+      "options": [
+        "opened",
+        "open",
+        "opening"
+      ],
+      "explanation": "A modal perfect requires a past participle.",
+      "why": [
+        null,
+        "Open is the base form.",
+        "Opening would require been."
+      ]
+    },
+    {
+      "id": "g-c1-extra-1",
+      "level": "C1",
+      "topic": "inversion",
+      "type": "choice",
+      "prompt": "Only after sunset ___ the stars appear.",
+      "options": [
+        "did",
+        "were",
+        "had"
+      ],
+      "explanation": "Fronted only after triggers inversion with did before a base verb.",
+      "why": [
+        null,
+        "Were needs a participle here.",
+        "Had requires appeared."
+      ]
+    },
+    {
+      "id": "g-c1-extra-2",
+      "level": "C1",
+      "topic": "inversion",
+      "type": "choice",
+      "prompt": "Never before ___ such a storm.",
+      "options": [
+        "have I seen",
+        "I have seen",
+        "have seen I"
+      ],
+      "explanation": "Fronted never requires auxiliary–subject inversion.",
+      "why": [
+        null,
+        "Statement order fails after fronted never.",
+        "The subject belongs before seen."
+      ]
+    },
+    {
+      "id": "g-c1-extra-3",
+      "level": "C1",
+      "topic": "inversion",
+      "type": "choice",
+      "prompt": "Hardly had we docked ___ the fog lifted.",
+      "options": [
+        "when",
+        "than",
+        "which"
+      ],
+      "explanation": "Hardly pairs with when in this construction.",
+      "why": [
+        null,
+        "Than pairs with no sooner.",
+        "Which cannot link these events."
+      ]
+    },
+    {
+      "id": "g-c1-extra-4",
+      "level": "C1",
+      "topic": "mixed-conditionals",
+      "type": "choice",
+      "prompt": "Had I saved the address, I would ___ where to go now.",
+      "options": [
+        "know",
+        "knew",
+        "have know"
+      ],
+      "explanation": "A past condition has a present result with would plus base form.",
+      "why": [
+        null,
+        "Would cannot govern a simple past verb.",
+        "Have requires known."
+      ]
+    },
+    {
+      "id": "g-c1-extra-5",
+      "level": "C1",
+      "topic": "mixed-conditionals",
+      "type": "choice",
+      "prompt": "If she had accepted the post, she would ___ in Rome now.",
+      "options": [
+        "be living",
+        "been living",
+        "being living"
+      ],
+      "explanation": "A continuing present result takes would be plus -ing.",
+      "why": [
+        null,
+        "Been requires have.",
+        "Would needs the base form be."
+      ]
+    },
+    {
+      "id": "g-c1-extra-6",
+      "level": "C1",
+      "topic": "participle-clauses",
+      "type": "choice",
+      "prompt": "Having ___ the figures, I signed the report.",
+      "options": [
+        "checked",
+        "check",
+        "checking"
+      ],
+      "explanation": "Perfect participle clauses require a past participle.",
+      "why": [
+        null,
+        "Check is a base form.",
+        "Checking cannot complete perfect having."
+      ]
+    },
+    {
+      "id": "g-c1-extra-7",
+      "level": "C1",
+      "topic": "participle-clauses",
+      "type": "choice",
+      "prompt": "___ from above, the fields resemble a chessboard.",
+      "options": [
+        "Seen",
+        "Saw",
+        "Seeing"
+      ],
+      "explanation": "The fields receive the action of seeing.",
+      "why": [
+        null,
+        "Saw is finite past.",
+        "Seeing would make the fields observers."
+      ]
+    },
+    {
+      "id": "g-c1-extra-8",
+      "level": "C1",
+      "topic": "participle-clauses",
+      "type": "choice",
+      "prompt": "Having been ___ twice, the draft finally passed.",
+      "options": [
+        "revised",
+        "revise",
+        "revising"
+      ],
+      "explanation": "A perfect passive participle ends in a past participle.",
+      "why": [
+        null,
+        "Revise is a base verb.",
+        "Revising would make the draft the editor."
+      ]
+    },
+    {
+      "id": "g-c2-extra-1",
+      "level": "C2",
+      "topic": "subjunctive",
+      "type": "choice",
+      "prompt": "The panel insists that each witness ___ heard privately.",
+      "options": [
+        "be",
+        "being",
+        "to be"
+      ],
+      "explanation": "A mandative subjunctive takes bare be.",
+      "why": [
+        null,
+        "Being cannot serve as the finite verb here.",
+        "A that-clause with an explicit subject cannot use this to-infinitive."
+      ]
+    },
+    {
+      "id": "g-c2-extra-2",
+      "level": "C2",
+      "topic": "subjunctive",
+      "type": "choice",
+      "prompt": "The charter requires that the chair ___ a written record.",
+      "options": [
+        "keep",
+        "keeping",
+        "to keep"
+      ],
+      "explanation": "Use the plain form in a mandative subjunctive.",
+      "why": [
+        null,
+        "Keeping lacks a finite auxiliary.",
+        "To keep would require removing that."
+      ]
+    },
+    {
+      "id": "g-c2-extra-3",
+      "level": "C2",
+      "topic": "subjunctive",
+      "type": "choice",
+      "prompt": "The judge ordered that the file ___ destroyed.",
+      "options": [
+        "not be",
+        "not being",
+        "not to be"
+      ],
+      "explanation": "Negate the passive subjunctive with not before be.",
+      "why": [
+        null,
+        "Being cannot head the finite predicate.",
+        "A to-infinitive cannot complete this that-clause."
+      ]
+    },
+    {
+      "id": "g-c2-extra-4",
+      "level": "C2",
+      "topic": "subjunctive",
+      "type": "choice",
+      "prompt": "It is imperative that every applicant ___ notified.",
+      "options": [
+        "be",
+        "been",
+        "being"
+      ],
+      "explanation": "Use subjunctive be before the passive participle.",
+      "why": [
+        null,
+        "Been requires have.",
+        "Being leaves the clause without a finite predicate."
+      ]
+    },
+    {
+      "id": "g-c2-extra-5",
+      "level": "C2",
+      "topic": "advanced-structures",
+      "type": "choice",
+      "prompt": "No sooner had the ink dried ___ objections surfaced.",
+      "options": [
+        "than",
+        "when",
+        "as"
+      ],
+      "explanation": "No sooner pairs with than.",
+      "why": [
+        null,
+        "When pairs with hardly.",
+        "As cannot complete this comparative construction."
+      ]
+    },
+    {
+      "id": "g-c2-extra-6",
+      "level": "C2",
+      "topic": "advanced-structures",
+      "type": "choice",
+      "prompt": "It was not until the appeal failed ___ the files were released.",
+      "options": [
+        "that",
+        "which",
+        "then"
+      ],
+      "explanation": "This time cleft requires that.",
+      "why": [
+        null,
+        "Which cannot introduce the remainder of this cleft.",
+        "Then cannot link the two clauses."
+      ]
+    },
+    {
+      "id": "g-c2-extra-7",
+      "level": "C2",
+      "topic": "advanced-structures",
+      "type": "choice",
+      "prompt": "So pervasive ___ the rumours that trading ceased.",
+      "options": [
+        "were",
+        "was",
+        "did"
+      ],
+      "explanation": "Fronting so plus an adjective inverts be and the plural subject.",
+      "why": [
+        null,
+        "Was fails to agree with rumours.",
+        "Did cannot link an adjective to its subject."
+      ]
+    },
+    {
+      "id": "g-c2-extra-8",
+      "level": "C2",
+      "topic": "advanced-structures",
+      "type": "choice",
+      "prompt": "Under no circumstances ___ disclosed to bidders.",
+      "options": [
+        "may the reserve price be",
+        "the reserve price may be",
+        "may be the reserve price"
+      ],
+      "explanation": "A fronted negative phrase requires modal inversion.",
+      "why": [
+        null,
+        "The modal must precede the subject.",
+        "Only the modal moves before the subject."
+      ]
     }
   ]
 }

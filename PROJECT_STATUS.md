@@ -13,13 +13,14 @@
 
 
 ## Verified
+- Added eight grammar and five listening items per level, bringing the totals to 80 and 48 respectively.
 - `npm run typecheck` clean (TS strict + noUncheckedIndexedAccess).
 - `npm test`: 38 unit/integration tests pass (engine, content validation, profile isolation, FSRS reviews, custom words, backup round-trip).
 - `npm run build`: production build + service worker (39 precached files).
 - Headless Chrome smoke run (390×844 and 1366×900): onboarding → Today → learning loop (40 steps) → all main screens, no console errors.
 
 ## Works, with limits (honest list)
-- **Content is a seed set**: 120 words (20/level), 32 grammar items, 6 passages, 18 listening items, 2 stories, 2 scenarios. Enough to use and test every feature, not enough for long-term study.
+- The content packs remain a starter collection. Reading, stories and scenarios still need more material.
 - **Placement**: item difficulties are author-assigned CEFR levels, not statistically calibrated. Treat results as a starting point.
 - **Listening** uses the device's speech synthesis; quality depends on installed voices (best on iOS/macOS). No recorded audio.
 - **Reminders**: setting stored and permission requested, but no scheduled notifications are sent (needs push server).
