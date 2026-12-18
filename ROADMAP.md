@@ -20,7 +20,7 @@
 1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level. Calibrate placement item difficulty with real answer data.
 2. **Deploy (Phase 12)** — static HTTPS host (Cloudflare Pages / Netlify / GitHub Pages). `npm run build` → `dist/`. Test Add to Home Screen on iPhone/iPad.
 3. **E2E tests** — Playwright flows: onboarding, learn loop, review, backup round-trip, offline reload.
-4. **Bundle size** — main chunk ~720 kB (content JSON + zod + React). Split content per level and lazy-load; consider `zod/mini`.
+4. **Bundle size** — entry now 446.97 kB. Monitor the study chunk as vocabulary grows.
 5. **FSRS personalisation** — optimise parameters per profile once ≥ 400 reviews exist.
 6. **Sync (Supabase)** — auth, `sync/` module, tombstones for deletes, conflict tests.
 7. **AI integration** — optional provider interface: generated examples, mistake explanations, open-ended writing feedback, conversational simulator. Validate all outputs with content schemas.

@@ -1,6 +1,7 @@
 import { Gauge } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
-import { CEFR_LEVELS, type Cefr } from '../../content/schema'
+import { CEFR_LEVELS } from '../../content/constants'
+import type { Cefr } from '../../content/schema'
 import { updateProfile } from '../../db/repo'
 import { useProfile, useT } from '../../state/hooks'
 

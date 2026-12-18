@@ -14,8 +14,8 @@
 
 ## Verified
 - `npm run typecheck` clean (TS strict + noUncheckedIndexedAccess).
-- `npm test`: 38 unit/integration tests pass (engine, content validation, profile isolation, FSRS reviews, custom words, backup round-trip).
-- `npm run build`: production build + service worker (39 precached files).
+- `npm test`: 41 unit/integration tests pass (engine, content validation, profile isolation, FSRS reviews, custom words, backup round-trip).
+- `npm run build`: production build + service worker (74 precached files).
 - Headless Chrome smoke run (390×844 and 1366×900): onboarding → Today → learning loop (40 steps) → all main screens, no console errors.
 
 ## Works, with limits (honest list)
@@ -27,7 +27,11 @@
 - **Sync** between devices: not implemented; use Backup/Restore (JSON) to move data.
 - Self-rated flashcards don't feed Word DNA (by design).
 
-## Known issues
+## Baseline before the loading changes
 - Main JS chunk ~720 kB (gzip ~223 kB). Fine offline, slower first load on mobile networks.
 - No E2E test suite in the repo yet (smoke script was run ad hoc).
 - Not yet tested on a physical iPhone/iPad.
+
+## Startup and offline loading
+
+The entry fell from 738.74 kB (230.74 gzip) to 446.97 kB (143.56 gzip). The service worker includes all 51 JavaScript assets. All eight Playwright journeys passed against the production preview.

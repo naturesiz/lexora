@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { BookText, ChevronRight, ClipboardCheck, Headphones, Map, MessagesSquare, Radar, Target, Wrench, Newspaper } from 'lucide-react'
-import { content } from '../../content'
+import { content } from '../../content/study'
 import { CEFR_LEVELS } from '../../content/schema'
 import { PageHeader, LevelBadge } from '../../components/ui'
 import { useProfile, useT } from '../../state/hooks'

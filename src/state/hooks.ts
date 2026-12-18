@@ -1,9 +1,8 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { createContext, useContext, useMemo } from 'react'
 import { db } from '../db/db'
-import { content } from '../content'
 import type { Word } from '../content/schema'
-import { customToWord } from '../db/repo'
+import { allWordsFor } from '../db/repo'
 import type { Profile, WordState } from '../db/types'
 import { makeT, type TFn } from '../i18n'
 import { useApp } from './app'
@@ -37,12 +36,8 @@ export function useLang(): 'tr' | 'en' {
 
 /** All words available to the profile (content packs + custom words). */
 export function useWords(profileId: string): { words: Word[]; byId: Map<string, Word> } | undefined {
-  const custom = useLiveQuery(() => db.customWords.where('profileId').equals(profileId).toArray(), [profileId])
-  return useMemo(() => {
-    if (!custom) return undefined
-    const words = [...content.words, ...custom.map(customToWord)]
-    return { words, byId: new Map(words.map((w) => [w.id, w])) }
-  }, [custom])
+  const words = useLiveQuery(() => allWordsFor(profileId), [profileId])
+  return useMemo(() => words ? { words, byId: new Map(words.map((w) => [w.id, w])) } : undefined, [words])
 }
 
 export function useWordStates(profileId: string): Map<string, WordState> | undefined {

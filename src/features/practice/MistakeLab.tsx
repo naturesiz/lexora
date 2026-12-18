@@ -1,7 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
 import { ChevronRight, Wrench } from 'lucide-react'
-import { content } from '../../content'
+import { content } from '../../content/study'
 import { db } from '../../db/db'
 import { confusions, topicWeaknesses, wordWeaknesses } from '../../engine/mistakes'
 import { EmptyState, PageHeader, ProgressBar } from '../../components/ui'

@@ -21,3 +21,4 @@
 | 17 | 2026-12-18 | Translations stored next to content (`examplesTr`, `paragraphsTr`), revealed on tap, never shown before answering | Helps comprehension without turning recall into reading Turkish |
 | 18 | 2026-12-18 | Comprehension checks name their example (`check.ex`) | Prevents question/sentence mismatches |
 | 19 | 2026-12-18 | SW update check on `visibilitychange` | iOS standalone PWAs resume rather than reload |
+| Loading | 2026-12-18 | Split study content from reading, listening and scenarios at route boundaries | Today uses vocabulary across levels for selection and progress. Workbox precaches every chunk for offline use. |
