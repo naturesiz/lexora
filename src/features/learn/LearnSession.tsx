@@ -65,20 +65,22 @@ export function LearnSession() {
   const advance = useCallback(async (ok: boolean) => {
     if (!step || busy.current) return
     busy.current = true
-    let next = queue.slice(1)
-    if (!ok) next = requeueFailed(next, step)
-    else {
-      setDoneSteps((d) => d + 1)
-      if (step.stage >= LAST_STAGE) {
-        await graduateWord(p.id, step.wordId, graduationRating(errors[step.wordId] ?? 0))
-        setGraduated((g) => [...g, step.wordId])
-      } else {
-        await markIntroduced(p.id, step.wordId, step.stage + 1)
+    try {
+      let next = queue.slice(1)
+      if (!ok) next = requeueFailed(next, step)
+      else {
+        setDoneSteps((d) => d + 1)
+        // Progress is saved in the background; a storage error must never block the session.
+        const save = step.stage >= LAST_STAGE
+          ? graduateWord(p.id, step.wordId, graduationRating(errors[step.wordId] ?? 0)).then(() => setGraduated((g) => [...g, step.wordId]))
+          : markIntroduced(p.id, step.wordId, step.stage + 1)
+        await save.catch((e: unknown) => console.error('save failed', e))
       }
+      setQueue(next)
+    } finally {
+      lastCorrect.current = false
+      busy.current = false
     }
-    setQueue(next)
-    lastCorrect.current = false
-    busy.current = false
   }, [queue, step, errors, p.id])
 
   if (!data) return <div className="session" />
@@ -118,6 +120,7 @@ export function LearnSession() {
         </div>
       ) : question ? (
         <QuestionView
+          key={question.uid}
           q={question}
           onAnswer={(r) => {
             lastCorrect.current = r.correct

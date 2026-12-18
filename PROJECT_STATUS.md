@@ -1,4 +1,9 @@
-# Project Status — v0.2.0 (2026-12-18)
+# Project Status — v0.2.1 (2026-12-18)
+
+## v0.2.1 fixes
+- **Stuck "Continue"**: when the last remaining step was answered wrong, it was re-queued as the same object, so the screen never changed. Re-queued steps are now new objects; saving errors can no longer block a session.
+- **9 more comprehension checks** pointed at the wrong sentence (friend, rarely, undermine, feasible, pervasive, alleviate, resilient, equivocal, cogent). A test now compares each question with every example sentence.
+
 
 ## v0.2.0 changes
 - **Voice**: speech now ranks installed voices (Premium/Enhanced/known natural voices first, novelty and compact voices last) and Settings has a voice picker. Quality still depends on the voices installed on the device.

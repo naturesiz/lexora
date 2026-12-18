@@ -338,7 +338,8 @@
           "Almost never",
           "Every winter",
           "Every day"
-        ]
+        ],
+        "ex": 1
       },
       "examplesTr": [
         "Bugünlerde nadiren et yiyorum.",

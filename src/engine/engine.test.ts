@@ -227,3 +227,14 @@ describe('distractors never share a meaning with the target', () => {
     }
   })
 })
+
+describe('requeueFailed', () => {
+  it('returns a new step object even when it is the only step left (no stuck "Continue")', async () => {
+    const { requeueFailed } = await import('./learningLoop')
+    const step = { wordId: 'decide', stage: 6 }
+    const next = requeueFailed([], step)
+    expect(next).toHaveLength(1)
+    expect(next[0]).not.toBe(step)
+    expect(next[0]).toMatchObject({ wordId: 'decide', stage: 6, attempt: 1 })
+  })
+})

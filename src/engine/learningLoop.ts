@@ -19,7 +19,8 @@ import { RATING, type ReviewRating } from './fsrs'
  * After the loop the word enters FSRS; later days continue with spaced reviews.
  */
 
-export type LoopStep = { wordId: string; stage: number }
+/** `attempt` makes every re-queued step a new object, so the UI always sees a new step. */
+export type LoopStep = { wordId: string; stage: number; attempt?: number }
 
 export const STAGES: Array<{ key: string; kinds: string[] }> = [
   { key: 'present', kinds: [] },
@@ -52,7 +53,7 @@ export function questionForStep(w: Word, stage: number, ctx: GenContext): Questi
 /** Re-insert a failed step a few positions later (but not immediately). */
 export function requeueFailed(queue: LoopStep[], step: LoopStep, gap = 3): LoopStep[] {
   const q = queue.slice()
-  q.splice(Math.min(q.length, gap), 0, step)
+  q.splice(Math.min(q.length, gap), 0, { ...step, attempt: (step.attempt ?? 0) + 1 })
   return q
 }
 

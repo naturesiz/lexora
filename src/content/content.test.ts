@@ -24,3 +24,19 @@ describe('content integrity', () => {
     expect(content.errors).toEqual([])
   })
 })
+
+describe('comprehension checks match their sentence', () => {
+  const stop = new Set('the a an is are was were be to of in on at for and or but it its they their them he she his her you your we our my me what why how when where who which does do did that this there here with from by as about not according sentence speaker can could would should will kind true'.split(' '))
+  const toks = (s: string) => new Set((s.toLowerCase().replace(/[{}]/g, '').match(/[a-z']+/g) ?? []).filter((x) => x.length > 2 && !stop.has(x)))
+  it('no other example overlaps the question more than the one it points at', () => {
+    for (const w of content.words) {
+      if (!w.check) continue
+      const q = toks(`${w.check.q} ${w.check.options[0]}`)
+      q.delete(w.word.toLowerCase())
+      const score = (e: string) => [...toks(e)].filter((x) => q.has(x)).length
+      const own = score(w.examples[w.check.ex ?? 0] ?? '')
+      const best = Math.max(...w.examples.map(score))
+      expect([w.id, own]).toEqual([w.id, best])
+    }
+  })
+})

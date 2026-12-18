@@ -222,7 +222,8 @@
           "It made people trust the government less",
           "It increased trust",
           "It had no effect"
-        ]
+        ],
+        "ex": 1
       },
       "examplesTr": [
         "Sürekli eleştiri bir çocuğun özgüvenini zedeleyebilir.",
@@ -580,7 +581,8 @@
           "It can be done, but it costs a lot",
           "It is impossible",
           "Nobody likes it"
-        ]
+        ],
+        "ex": 1
       },
       "examplesTr": [
         "Projeyi mayısa kadar bitirmek mümkün mü?",

@@ -73,7 +73,9 @@ export function ReviewSession() {
   const rate = useCallback(async (rating: ReviewRating) => {
     if (!cur || busy.current) return
     busy.current = true
-    await reviewWord(p.id, cur.s.wordId, rating, performance.now() - shownAt.current)
+    try {
+      await reviewWord(p.id, cur.s.wordId, rating, performance.now() - shownAt.current)
+    } catch (e) { console.error('review save failed', e) }
     setStats((s) => ({ ...s, n: s.n + 1, again: s.again + (rating === 1 ? 1 : 0) }))
     setI((x) => x + 1)
     busy.current = false
