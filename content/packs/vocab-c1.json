@@ -1,29 +1,891 @@
 {
-  "id": "core-vocab-c1",
-  "kind": "vocabulary",
-  "title": "Core Vocabulary C1",
-  "version": 1,
-  "license": "Original LEXORA content, CC BY 4.0",
-  "items": [
-    {"id":"meticulous","word":"meticulous","pos":"adjective","level":"C1","categories":["academic","business"],"ipa":"/məˈtɪkjələs/","tr":"titiz, ayrıntıya özen gösteren","definition":"very careful and giving great attention to every detail","examples":["She keeps {meticulous} records of every expense.","The restoration was carried out with {meticulous} care."],"synonyms":["painstaking","scrupulous"],"antonyms":["careless","sloppy"],"family":["meticulously (adv)"],"collocations":["meticulous attention to detail","meticulous planning"],"check":{"q":"How does she record her expenses?","options":["Extremely carefully, in detail","Roughly","She doesn't record them"]}},
-    {"id":"pervasive","word":"pervasive","pos":"adjective","level":"C1","categories":["academic","technology"],"ipa":"/pəˈveɪsɪv/","tr":"her yere yayılmış, yaygın","definition":"present or noticeable in every part of something","examples":["Smartphones have had a {pervasive} influence on daily life.","There was a {pervasive} smell of smoke in the building."],"synonyms":["widespread","ubiquitous"],"antonyms":["limited","rare"],"family":["pervade (v)","pervasiveness (n)"],"collocations":["pervasive influence","increasingly pervasive"],"check":{"q":"Where could you smell the smoke?","options":["Throughout the building","Only in the kitchen","Nowhere"]}},
-    {"id":"scrutiny","word":"scrutiny","pos":"noun","level":"C1","categories":["academic","business"],"ipa":"/ˈskruːtəni/","tr":"yakın inceleme, mercek altına alma","definition":"careful and detailed examination","examples":["The minister's decisions came under close {scrutiny}.","Your data won't survive careful {scrutiny}."],"synonyms":["examination","inspection"],"antonyms":["neglect"],"family":["scrutinise (v)"],"collocations":["under scrutiny","public scrutiny","close scrutiny"],"check":{"q":"What happened to the minister's decisions?","options":["People examined them very carefully","People ignored them","They were cancelled"]}},
-    {"id":"alleviate","word":"alleviate","pos":"verb","level":"C1","categories":["academic","science"],"ipa":"/əˈliːvieɪt/","tr":"hafifletmek","definition":"to make pain or a problem less severe","examples":["This medicine should {alleviate} the pain.","New bus lanes were built to {alleviate} traffic congestion."],"synonyms":["ease","relieve"],"antonyms":["aggravate","worsen"],"family":["alleviation (n)"],"collocations":["alleviate poverty","alleviate symptoms"],"check":{"q":"Why were the bus lanes built?","options":["To reduce heavy traffic","To make buses cheaper","To close the road"]}},
-    {"id":"unprecedented","word":"unprecedented","pos":"adjective","level":"C1","categories":["academic","ielts"],"ipa":"/ʌnˈpresɪdentɪd/","tr":"emsalsiz, benzeri görülmemiş","definition":"never having happened or existed before","examples":["The city saw {unprecedented} levels of rainfall last year.","The company grew at an {unprecedented} rate."],"synonyms":["unparalleled","unheard-of"],"antonyms":["common","familiar"],"family":["precedent (n)"],"collocations":["unprecedented scale","unprecedented level"],"check":{"q":"What was special about last year's rainfall?","options":["There had never been so much before","It was very low","It was normal"]}},
-    {"id":"resilient","word":"resilient","pos":"adjective","level":"C1","categories":["general","science","business"],"ipa":"/rɪˈzɪliənt/","tr":"dayanıklı, çabuk toparlanan","definition":"able to recover quickly from difficult conditions","examples":["Children are often more {resilient} than adults think.","The economy proved surprisingly {resilient}."],"synonyms":["tough","hardy"],"antonyms":["fragile","vulnerable"],"family":["resilience (n)"],"collocations":["remarkably resilient","resilient to"],"check":{"q":"What surprised people about the economy?","options":["It recovered well from problems","It collapsed","It grew too fast"]}},
-    {"id":"nuance","word":"nuance","pos":"noun","level":"C1","categories":["academic"],"ipa":"/ˈnjuːɑːns/","tr":"nüans, ince fark","definition":"a very slight difference in meaning, sound, colour or feeling","examples":["Translators must capture every {nuance} of the original text.","He missed the {nuance} in her voice."],"synonyms":["subtlety","shade"],"antonyms":[],"family":["nuanced (adj)"],"collocations":["subtle nuance","nuances of meaning"],"check":{"q":"What must translators do?","options":["Keep even the small differences in meaning","Translate as fast as possible","Shorten the text"]}},
-    {"id":"contentious","word":"contentious","pos":"adjective","level":"C1","categories":["academic","business"],"ipa":"/kənˈtenʃəs/","tr":"tartışmalı","definition":"likely to cause disagreement or argument","examples":["Immigration remains a {contentious} issue.","The decision was highly {contentious}."],"synonyms":["controversial","disputed"],"antonyms":["uncontroversial"],"family":["contention (n)"],"collocations":["contentious issue","highly contentious"],"check":{"q":"How do people react to the issue?","options":["They disagree strongly about it","They all agree","They don't care"]}},
-    {"id":"discrepancy","word":"discrepancy","pos":"noun","level":"C1","categories":["business","academic"],"ipa":"/dɪˈskrepənsi/","tr":"tutarsızlık, uyuşmazlık","definition":"a difference between two things that should be the same","examples":["There is a {discrepancy} between the two reports.","The auditor found a {discrepancy} in the accounts."],"synonyms":["inconsistency","mismatch"],"antonyms":["agreement","consistency"],"family":["discrepancies (n, plural)"],"collocations":["discrepancy between","significant discrepancy"],"check":{"q":"What is wrong with the two reports?","options":["They don't match","They are too long","They are both lost"]}},
-    {"id":"mitigate","word":"mitigate","pos":"verb","level":"C1","categories":["academic","business","science"],"ipa":"/ˈmɪtɪɡeɪt/","tr":"azaltmak, hafifletmek","definition":"to make something harmful less serious","examples":["Planting trees can help {mitigate} the effects of heat.","We took steps to {mitigate} the risk."],"synonyms":["reduce","lessen","alleviate"],"antonyms":["intensify"],"family":["mitigation (n)","mitigating (adj)"],"collocations":["mitigate the risk","mitigate the impact"],"check":{"q":"What can trees do according to the sentence?","options":["Reduce the harmful effects of heat","Increase the temperature","Stop all rain"]}},
-    {"id":"tentative","word":"tentative","pos":"adjective","level":"C1","categories":["business","academic"],"ipa":"/ˈtentətɪv/","tr":"geçici, kesinleşmemiş; çekingen","definition":"not certain or confident; not yet final","examples":["We made {tentative} plans to meet in June.","She took a few {tentative} steps on the ice."],"synonyms":["provisional","hesitant"],"antonyms":["definite","confident"],"family":["tentatively (adv)"],"collocations":["tentative agreement","tentative conclusion"],"check":{"q":"Are the June plans final?","options":["No, they may change","Yes, completely","They were cancelled"]}},
-    {"id":"inherent","word":"inherent","pos":"adjective","level":"C1","categories":["academic","science"],"ipa":"/ɪnˈhɪərənt/","tr":"doğasında olan, içkin","definition":"existing as a natural and permanent part of something","examples":["There are risks {inherent} in any investment.","Curiosity is {inherent} in children."],"synonyms":["intrinsic","built-in"],"antonyms":["external","acquired"],"family":["inherently (adv)"],"collocations":["inherent risk","inherent in"],"check":{"q":"What does the sentence say about investments?","options":["Risk is always a natural part of them","They are completely safe","They are illegal"]}},
-    {"id":"pragmatic","word":"pragmatic","pos":"adjective","level":"C1","categories":["business","academic"],"ipa":"/præɡˈmætɪk/","tr":"pragmatik, gerçekçi","definition":"dealing with problems in a practical way rather than following theory","examples":["We need a {pragmatic} solution, not a perfect one.","She takes a {pragmatic} approach to management."],"synonyms":["practical","realistic"],"antonyms":["idealistic","impractical"],"family":["pragmatism (n)","pragmatically (adv)"],"collocations":["pragmatic approach","pragmatic solution"],"check":{"q":"What kind of solution do they want?","options":["A practical one that works","A perfect theoretical one","No solution"]}},
-    {"id":"advocate","word":"advocate","pos":"verb","level":"C1","categories":["academic","business"],"ipa":"/ˈædvəkeɪt/","tr":"savunmak, desteklemek","definition":"to publicly support a particular idea or policy","examples":["Doctors {advocate} regular exercise for all ages.","The group {advocates} cheaper public transport."],"synonyms":["support","champion","promote"],"antonyms":["oppose"],"family":["advocate (n)","advocacy (n)"],"collocations":["strongly advocate","advocate for"],"check":{"q":"What do the doctors recommend?","options":["Regular exercise","More sleep only","Expensive medicine"]}},
-    {"id":"profound","word":"profound","pos":"adjective","level":"C1","categories":["academic","general"],"ipa":"/prəˈfaʊnd/","tr":"derin, köklü","definition":"very great or intense; showing deep understanding","examples":["The internet has had a {profound} effect on education.","It was a {profound} remark for someone so young."],"synonyms":["deep","far-reaching"],"antonyms":["superficial","slight"],"family":["profoundly (adv)","profundity (n)"],"collocations":["profound effect","profound impact"],"check":{"q":"How big was the internet's effect on education?","options":["Very great","Very small","None"]}},
-    {"id":"deteriorate","word":"deteriorate","pos":"verb","level":"C1","categories":["academic","science"],"ipa":"/dɪˈtɪəriəreɪt/","tr":"kötüleşmek","definition":"to become worse","examples":["His health {deteriorated} rapidly last winter.","Relations between the two countries have {deteriorated}."],"synonyms":["worsen","decline"],"antonyms":["improve"],"family":["deterioration (n)"],"collocations":["deteriorate rapidly","continue to deteriorate"],"check":{"q":"What happened to his health?","options":["It quickly got worse","It improved","It stayed the same"]}},
-    {"id":"elaborate","word":"elaborate","pos":"verb","level":"C1","categories":["academic","ielts"],"ipa":"/ɪˈlæbəreɪt/","tr":"ayrıntılandırmak, açmak","definition":"to add more information or explain something in more detail","examples":["Could you {elaborate} on that point?","He refused to {elaborate} further."],"synonyms":["expand on","explain"],"antonyms":["summarise","condense"],"family":["elaborate (adj)","elaboration (n)"],"collocations":["elaborate on","elaborate further"],"check":{"q":"What does the speaker want?","options":["More details about the point","Less information","To change the topic"]}},
-    {"id":"convey","word":"convey","pos":"verb","level":"C1","categories":["academic","business"],"ipa":"/kənˈveɪ/","tr":"iletmek, aktarmak","definition":"to communicate information, feelings or ideas","examples":["Photos can {convey} emotion better than words.","Please {convey} my thanks to your team."],"synonyms":["communicate","express"],"antonyms":["conceal"],"family":["conveyance (n)","conveyor (n)"],"collocations":["convey a message","convey meaning"],"check":{"q":"What can photos do, according to the sentence?","options":["Express feelings well","Replace all books","Tell the time"]}},
-    {"id":"plausible","word":"plausible","pos":"adjective","level":"C1","categories":["academic","toefl"],"ipa":"/ˈplɔːzəbl/","tr":"akla yatkın, makul","definition":"seeming likely to be true or reasonable","examples":["Her excuse sounded {plausible}, so we believed her.","There are several {plausible} explanations for the results."],"synonyms":["believable","credible"],"antonyms":["implausible","unlikely"],"family":["plausibility (n)","plausibly (adv)"],"collocations":["plausible explanation","perfectly plausible"],"check":{"q":"Why did they believe her?","options":["Her excuse seemed reasonable","She showed proof","She was their boss"]}},
-    {"id":"endorse","word":"endorse","pos":"verb","level":"C1","categories":["business"],"ipa":"/ɪnˈdɔːs/","tr":"onaylamak, desteklemek","definition":"to say publicly that you support or approve of someone or something","examples":["The plan was {endorsed} by the board.","Several athletes {endorse} this brand."],"synonyms":["approve","back"],"antonyms":["reject","oppose"],"family":["endorsement (n)"],"collocations":["officially endorse","endorse a candidate"],"check":{"q":"What did the board do?","options":["They approved the plan","They rejected the plan","They ignored the plan"]}}
-  ]
+ "id": "core-vocab-c1",
+ "kind": "vocabulary",
+ "title": "Core Vocabulary C1",
+ "version": 1,
+ "license": "Original LEXORA content, CC BY 4.0",
+ "items": [
+  {
+   "id": "meticulous",
+   "word": "meticulous",
+   "pos": "adjective",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "business"
+   ],
+   "ipa": "/məˈtɪkjələs/",
+   "tr": "titiz, ayrıntıya özen gösteren",
+   "definition": "very careful and giving great attention to every detail",
+   "examples": [
+    "She keeps {meticulous} records of every expense.",
+    "The restoration was carried out with {meticulous} care."
+   ],
+   "synonyms": [
+    "painstaking",
+    "scrupulous"
+   ],
+   "antonyms": [
+    "careless",
+    "sloppy"
+   ],
+   "family": [
+    "meticulously (adv)"
+   ],
+   "collocations": [
+    "meticulous attention to detail",
+    "meticulous planning"
+   ],
+   "check": {
+    "q": "How does she record her expenses?",
+    "options": [
+     "Extremely carefully, in detail",
+     "Roughly",
+     "She doesn't record them"
+    ]
+   },
+   "examplesTr": [
+    "Her harcamasının titiz kayıtlarını tutar.",
+    "Restorasyon büyük bir titizlikle yapıldı."
+   ]
+  },
+  {
+   "id": "pervasive",
+   "word": "pervasive",
+   "pos": "adjective",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "technology"
+   ],
+   "ipa": "/pəˈveɪsɪv/",
+   "tr": "her yere yayılmış, yaygın",
+   "definition": "present or noticeable in every part of something",
+   "examples": [
+    "Smartphones have had a {pervasive} influence on daily life.",
+    "There was a {pervasive} smell of smoke in the building."
+   ],
+   "synonyms": [
+    "widespread",
+    "ubiquitous"
+   ],
+   "antonyms": [
+    "limited",
+    "rare"
+   ],
+   "family": [
+    "pervade (v)",
+    "pervasiveness (n)"
+   ],
+   "collocations": [
+    "pervasive influence",
+    "increasingly pervasive"
+   ],
+   "check": {
+    "q": "Where could you smell the smoke?",
+    "options": [
+     "Throughout the building",
+     "Only in the kitchen",
+     "Nowhere"
+    ]
+   },
+   "examplesTr": [
+    "Akıllı telefonların günlük yaşam üzerinde her yere yayılmış bir etkisi oldu.",
+    "Binada her yere sinmiş bir duman kokusu vardı."
+   ]
+  },
+  {
+   "id": "scrutiny",
+   "word": "scrutiny",
+   "pos": "noun",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "business"
+   ],
+   "ipa": "/ˈskruːtəni/",
+   "tr": "yakın inceleme, mercek altına alma",
+   "definition": "careful and detailed examination",
+   "examples": [
+    "The minister's decisions came under close {scrutiny}.",
+    "Your data won't survive careful {scrutiny}."
+   ],
+   "synonyms": [
+    "examination",
+    "inspection"
+   ],
+   "antonyms": [
+    "neglect"
+   ],
+   "family": [
+    "scrutinise (v)"
+   ],
+   "collocations": [
+    "under scrutiny",
+    "public scrutiny",
+    "close scrutiny"
+   ],
+   "check": {
+    "q": "What happened to the minister's decisions?",
+    "options": [
+     "People examined them very carefully",
+     "People ignored them",
+     "They were cancelled"
+    ]
+   },
+   "examplesTr": [
+    "Bakanın kararları yakından incelemeye alındı.",
+    "Verilerin dikkatli bir incelemeye dayanamaz."
+   ]
+  },
+  {
+   "id": "alleviate",
+   "word": "alleviate",
+   "pos": "verb",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "science"
+   ],
+   "ipa": "/əˈliːvieɪt/",
+   "tr": "hafifletmek",
+   "definition": "to make pain or a problem less severe",
+   "examples": [
+    "This medicine should {alleviate} the pain.",
+    "New bus lanes were built to {alleviate} traffic congestion."
+   ],
+   "synonyms": [
+    "ease",
+    "relieve"
+   ],
+   "antonyms": [
+    "aggravate",
+    "worsen"
+   ],
+   "family": [
+    "alleviation (n)"
+   ],
+   "collocations": [
+    "alleviate poverty",
+    "alleviate symptoms"
+   ],
+   "check": {
+    "q": "Why were the bus lanes built?",
+    "options": [
+     "To reduce heavy traffic",
+     "To make buses cheaper",
+     "To close the road"
+    ]
+   },
+   "examplesTr": [
+    "Bu ilaç ağrıyı hafifletmeli.",
+    "Trafik sıkışıklığını hafifletmek için yeni otobüs şeritleri yapıldı."
+   ]
+  },
+  {
+   "id": "unprecedented",
+   "word": "unprecedented",
+   "pos": "adjective",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "ielts"
+   ],
+   "ipa": "/ʌnˈpresɪdentɪd/",
+   "tr": "emsalsiz, benzeri görülmemiş",
+   "definition": "never having happened or existed before",
+   "examples": [
+    "The city saw {unprecedented} levels of rainfall last year.",
+    "The company grew at an {unprecedented} rate."
+   ],
+   "synonyms": [
+    "unparalleled",
+    "unheard-of"
+   ],
+   "antonyms": [
+    "common",
+    "familiar"
+   ],
+   "family": [
+    "precedent (n)"
+   ],
+   "collocations": [
+    "unprecedented scale",
+    "unprecedented level"
+   ],
+   "check": {
+    "q": "What was special about last year's rainfall?",
+    "options": [
+     "There had never been so much before",
+     "It was very low",
+     "It was normal"
+    ]
+   },
+   "examplesTr": [
+    "Şehir geçen yıl benzeri görülmemiş miktarda yağış aldı.",
+    "Şirket emsalsiz bir hızla büyüdü."
+   ]
+  },
+  {
+   "id": "resilient",
+   "word": "resilient",
+   "pos": "adjective",
+   "level": "C1",
+   "categories": [
+    "general",
+    "science",
+    "business"
+   ],
+   "ipa": "/rɪˈzɪliənt/",
+   "tr": "dayanıklı, çabuk toparlanan",
+   "definition": "able to recover quickly from difficult conditions",
+   "examples": [
+    "Children are often more {resilient} than adults think.",
+    "The economy proved surprisingly {resilient}."
+   ],
+   "synonyms": [
+    "tough",
+    "hardy"
+   ],
+   "antonyms": [
+    "fragile",
+    "vulnerable"
+   ],
+   "family": [
+    "resilience (n)"
+   ],
+   "collocations": [
+    "remarkably resilient",
+    "resilient to"
+   ],
+   "check": {
+    "q": "What surprised people about the economy?",
+    "options": [
+     "It recovered well from problems",
+     "It collapsed",
+     "It grew too fast"
+    ]
+   },
+   "examplesTr": [
+    "Çocuklar çoğu zaman yetişkinlerin sandığından daha dayanıklıdır.",
+    "Ekonomi şaşırtıcı derecede dayanıklı çıktı."
+   ]
+  },
+  {
+   "id": "nuance",
+   "word": "nuance",
+   "pos": "noun",
+   "level": "C1",
+   "categories": [
+    "academic"
+   ],
+   "ipa": "/ˈnjuːɑːns/",
+   "tr": "nüans, ince fark",
+   "definition": "a very slight difference in meaning, sound, colour or feeling",
+   "examples": [
+    "Translators must capture every {nuance} of the original text.",
+    "He missed the {nuance} in her voice."
+   ],
+   "synonyms": [
+    "subtlety",
+    "shade"
+   ],
+   "antonyms": [],
+   "family": [
+    "nuanced (adj)"
+   ],
+   "collocations": [
+    "subtle nuance",
+    "nuances of meaning"
+   ],
+   "check": {
+    "q": "What must translators do?",
+    "options": [
+     "Keep even the small differences in meaning",
+     "Translate as fast as possible",
+     "Shorten the text"
+    ]
+   },
+   "examplesTr": [
+    "Çevirmenler orijinal metnin her nüansını yakalamalıdır.",
+    "Onun sesindeki ince farkı kaçırdı."
+   ]
+  },
+  {
+   "id": "contentious",
+   "word": "contentious",
+   "pos": "adjective",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "business"
+   ],
+   "ipa": "/kənˈtenʃəs/",
+   "tr": "tartışmalı",
+   "definition": "likely to cause disagreement or argument",
+   "examples": [
+    "Immigration remains a {contentious} issue.",
+    "The decision was highly {contentious}."
+   ],
+   "synonyms": [
+    "controversial",
+    "disputed"
+   ],
+   "antonyms": [
+    "uncontroversial"
+   ],
+   "family": [
+    "contention (n)"
+   ],
+   "collocations": [
+    "contentious issue",
+    "highly contentious"
+   ],
+   "check": {
+    "q": "How do people react to the issue?",
+    "options": [
+     "They disagree strongly about it",
+     "They all agree",
+     "They don't care"
+    ]
+   },
+   "examplesTr": [
+    "Göç tartışmalı bir konu olmaya devam ediyor.",
+    "Karar son derece tartışmalıydı."
+   ]
+  },
+  {
+   "id": "discrepancy",
+   "word": "discrepancy",
+   "pos": "noun",
+   "level": "C1",
+   "categories": [
+    "business",
+    "academic"
+   ],
+   "ipa": "/dɪˈskrepənsi/",
+   "tr": "tutarsızlık, uyuşmazlık",
+   "definition": "a difference between two things that should be the same",
+   "examples": [
+    "There is a {discrepancy} between the two reports.",
+    "The auditor found a {discrepancy} in the accounts."
+   ],
+   "synonyms": [
+    "inconsistency",
+    "mismatch"
+   ],
+   "antonyms": [
+    "agreement",
+    "consistency"
+   ],
+   "family": [
+    "discrepancies (n, plural)"
+   ],
+   "collocations": [
+    "discrepancy between",
+    "significant discrepancy"
+   ],
+   "check": {
+    "q": "What is wrong with the two reports?",
+    "options": [
+     "They don't match",
+     "They are too long",
+     "They are both lost"
+    ]
+   },
+   "examplesTr": [
+    "İki rapor arasında bir tutarsızlık var.",
+    "Denetçi hesaplarda bir uyuşmazlık buldu."
+   ]
+  },
+  {
+   "id": "mitigate",
+   "word": "mitigate",
+   "pos": "verb",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "business",
+    "science"
+   ],
+   "ipa": "/ˈmɪtɪɡeɪt/",
+   "tr": "azaltmak, hafifletmek",
+   "definition": "to make something harmful less serious",
+   "examples": [
+    "Planting trees can help {mitigate} the effects of heat.",
+    "We took steps to {mitigate} the risk."
+   ],
+   "synonyms": [
+    "reduce",
+    "lessen",
+    "alleviate"
+   ],
+   "antonyms": [
+    "intensify"
+   ],
+   "family": [
+    "mitigation (n)",
+    "mitigating (adj)"
+   ],
+   "collocations": [
+    "mitigate the risk",
+    "mitigate the impact"
+   ],
+   "check": {
+    "q": "What can trees do according to the sentence?",
+    "options": [
+     "Reduce the harmful effects of heat",
+     "Increase the temperature",
+     "Stop all rain"
+    ]
+   },
+   "examplesTr": [
+    "Ağaç dikmek sıcağın etkilerini azaltmaya yardımcı olabilir.",
+    "Riski azaltmak için önlemler aldık."
+   ]
+  },
+  {
+   "id": "tentative",
+   "word": "tentative",
+   "pos": "adjective",
+   "level": "C1",
+   "categories": [
+    "business",
+    "academic"
+   ],
+   "ipa": "/ˈtentətɪv/",
+   "tr": "geçici, kesinleşmemiş; çekingen",
+   "definition": "not certain or confident; not yet final",
+   "examples": [
+    "We made {tentative} plans to meet in June.",
+    "She took a few {tentative} steps on the ice."
+   ],
+   "synonyms": [
+    "provisional",
+    "hesitant"
+   ],
+   "antonyms": [
+    "definite",
+    "confident"
+   ],
+   "family": [
+    "tentatively (adv)"
+   ],
+   "collocations": [
+    "tentative agreement",
+    "tentative conclusion"
+   ],
+   "check": {
+    "q": "Are the June plans final?",
+    "options": [
+     "No, they may change",
+     "Yes, completely",
+     "They were cancelled"
+    ]
+   },
+   "examplesTr": [
+    "Haziranda buluşmak için kesinleşmemiş planlar yaptık.",
+    "Buzun üzerinde birkaç çekingen adım attı."
+   ]
+  },
+  {
+   "id": "inherent",
+   "word": "inherent",
+   "pos": "adjective",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "science"
+   ],
+   "ipa": "/ɪnˈhɪərənt/",
+   "tr": "doğasında olan, içkin",
+   "definition": "existing as a natural and permanent part of something",
+   "examples": [
+    "There are risks {inherent} in any investment.",
+    "Curiosity is {inherent} in children."
+   ],
+   "synonyms": [
+    "intrinsic",
+    "built-in"
+   ],
+   "antonyms": [
+    "external",
+    "acquired"
+   ],
+   "family": [
+    "inherently (adv)"
+   ],
+   "collocations": [
+    "inherent risk",
+    "inherent in"
+   ],
+   "check": {
+    "q": "What does the sentence say about investments?",
+    "options": [
+     "Risk is always a natural part of them",
+     "They are completely safe",
+     "They are illegal"
+    ]
+   },
+   "examplesTr": [
+    "Her yatırımın doğasında riskler vardır.",
+    "Merak, çocukların doğasında vardır."
+   ]
+  },
+  {
+   "id": "pragmatic",
+   "word": "pragmatic",
+   "pos": "adjective",
+   "level": "C1",
+   "categories": [
+    "business",
+    "academic"
+   ],
+   "ipa": "/præɡˈmætɪk/",
+   "tr": "pragmatik, gerçekçi",
+   "definition": "dealing with problems in a practical way rather than following theory",
+   "examples": [
+    "We need a {pragmatic} solution, not a perfect one.",
+    "She takes a {pragmatic} approach to management."
+   ],
+   "synonyms": [
+    "practical",
+    "realistic"
+   ],
+   "antonyms": [
+    "idealistic",
+    "impractical"
+   ],
+   "family": [
+    "pragmatism (n)",
+    "pragmatically (adv)"
+   ],
+   "collocations": [
+    "pragmatic approach",
+    "pragmatic solution"
+   ],
+   "check": {
+    "q": "What kind of solution do they want?",
+    "options": [
+     "A practical one that works",
+     "A perfect theoretical one",
+     "No solution"
+    ]
+   },
+   "examplesTr": [
+    "Mükemmel değil, gerçekçi bir çözüme ihtiyacımız var.",
+    "Yönetime pragmatik bir yaklaşımla bakıyor."
+   ]
+  },
+  {
+   "id": "advocate",
+   "word": "advocate",
+   "pos": "verb",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "business"
+   ],
+   "ipa": "/ˈædvəkeɪt/",
+   "tr": "savunmak, desteklemek",
+   "definition": "to publicly support a particular idea or policy",
+   "examples": [
+    "Doctors {advocate} regular exercise for all ages.",
+    "The group {advocates} cheaper public transport."
+   ],
+   "synonyms": [
+    "support",
+    "champion",
+    "promote"
+   ],
+   "antonyms": [
+    "oppose"
+   ],
+   "family": [
+    "advocate (n)",
+    "advocacy (n)"
+   ],
+   "collocations": [
+    "strongly advocate",
+    "advocate for"
+   ],
+   "check": {
+    "q": "What do the doctors recommend?",
+    "options": [
+     "Regular exercise",
+     "More sleep only",
+     "Expensive medicine"
+    ]
+   },
+   "examplesTr": [
+    "Doktorlar her yaş için düzenli egzersizi savunur.",
+    "Grup daha ucuz toplu taşımayı savunuyor."
+   ]
+  },
+  {
+   "id": "profound",
+   "word": "profound",
+   "pos": "adjective",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "general"
+   ],
+   "ipa": "/prəˈfaʊnd/",
+   "tr": "derin, köklü",
+   "definition": "very great or intense; showing deep understanding",
+   "examples": [
+    "The internet has had a {profound} effect on education.",
+    "It was a {profound} remark for someone so young."
+   ],
+   "synonyms": [
+    "deep",
+    "far-reaching"
+   ],
+   "antonyms": [
+    "superficial",
+    "slight"
+   ],
+   "family": [
+    "profoundly (adv)",
+    "profundity (n)"
+   ],
+   "collocations": [
+    "profound effect",
+    "profound impact"
+   ],
+   "check": {
+    "q": "How big was the internet's effect on education?",
+    "options": [
+     "Very great",
+     "Very small",
+     "None"
+    ]
+   },
+   "examplesTr": [
+    "İnternetin eğitim üzerinde derin bir etkisi oldu.",
+    "Bu kadar genç biri için derin bir sözdü."
+   ]
+  },
+  {
+   "id": "deteriorate",
+   "word": "deteriorate",
+   "pos": "verb",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "science"
+   ],
+   "ipa": "/dɪˈtɪəriəreɪt/",
+   "tr": "kötüleşmek",
+   "definition": "to become worse",
+   "examples": [
+    "His health {deteriorated} rapidly last winter.",
+    "Relations between the two countries have {deteriorated}."
+   ],
+   "synonyms": [
+    "worsen",
+    "decline"
+   ],
+   "antonyms": [
+    "improve"
+   ],
+   "family": [
+    "deterioration (n)"
+   ],
+   "collocations": [
+    "deteriorate rapidly",
+    "continue to deteriorate"
+   ],
+   "check": {
+    "q": "What happened to his health?",
+    "options": [
+     "It quickly got worse",
+     "It improved",
+     "It stayed the same"
+    ]
+   },
+   "examplesTr": [
+    "Geçen kış sağlığı hızla kötüleşti.",
+    "İki ülke arasındaki ilişkiler kötüleşti."
+   ]
+  },
+  {
+   "id": "elaborate",
+   "word": "elaborate",
+   "pos": "verb",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "ielts"
+   ],
+   "ipa": "/ɪˈlæbəreɪt/",
+   "tr": "ayrıntılandırmak, açmak",
+   "definition": "to add more information or explain something in more detail",
+   "examples": [
+    "Could you {elaborate} on that point?",
+    "He refused to {elaborate} further."
+   ],
+   "synonyms": [
+    "expand on",
+    "explain"
+   ],
+   "antonyms": [
+    "summarise",
+    "condense"
+   ],
+   "family": [
+    "elaborate (adj)",
+    "elaboration (n)"
+   ],
+   "collocations": [
+    "elaborate on",
+    "elaborate further"
+   ],
+   "check": {
+    "q": "What does the speaker want?",
+    "options": [
+     "More details about the point",
+     "Less information",
+     "To change the topic"
+    ]
+   },
+   "examplesTr": [
+    "Bu konuyu biraz açabilir misiniz?",
+    "Daha fazla ayrıntı vermeyi reddetti."
+   ]
+  },
+  {
+   "id": "convey",
+   "word": "convey",
+   "pos": "verb",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "business"
+   ],
+   "ipa": "/kənˈveɪ/",
+   "tr": "iletmek, aktarmak",
+   "definition": "to communicate information, feelings or ideas",
+   "examples": [
+    "Photos can {convey} emotion better than words.",
+    "Please {convey} my thanks to your team."
+   ],
+   "synonyms": [
+    "communicate",
+    "express"
+   ],
+   "antonyms": [
+    "conceal"
+   ],
+   "family": [
+    "conveyance (n)",
+    "conveyor (n)"
+   ],
+   "collocations": [
+    "convey a message",
+    "convey meaning"
+   ],
+   "check": {
+    "q": "What can photos do, according to the sentence?",
+    "options": [
+     "Express feelings well",
+     "Replace all books",
+     "Tell the time"
+    ]
+   },
+   "examplesTr": [
+    "Fotoğraflar duyguyu kelimelerden daha iyi aktarabilir.",
+    "Lütfen teşekkürlerimi ekibinize iletin."
+   ]
+  },
+  {
+   "id": "plausible",
+   "word": "plausible",
+   "pos": "adjective",
+   "level": "C1",
+   "categories": [
+    "academic",
+    "toefl"
+   ],
+   "ipa": "/ˈplɔːzəbl/",
+   "tr": "akla yatkın, makul",
+   "definition": "seeming likely to be true or reasonable",
+   "examples": [
+    "Her excuse sounded {plausible}, so we believed her.",
+    "There are several {plausible} explanations for the results."
+   ],
+   "synonyms": [
+    "believable",
+    "credible"
+   ],
+   "antonyms": [
+    "implausible",
+    "unlikely"
+   ],
+   "family": [
+    "plausibility (n)",
+    "plausibly (adv)"
+   ],
+   "collocations": [
+    "plausible explanation",
+    "perfectly plausible"
+   ],
+   "check": {
+    "q": "Why did they believe her?",
+    "options": [
+     "Her excuse seemed reasonable",
+     "She showed proof",
+     "She was their boss"
+    ]
+   },
+   "examplesTr": [
+    "Bahanesi akla yatkın geldi, bu yüzden ona inandık.",
+    "Sonuçlar için birkaç makul açıklama var."
+   ]
+  },
+  {
+   "id": "endorse",
+   "word": "endorse",
+   "pos": "verb",
+   "level": "C1",
+   "categories": [
+    "business"
+   ],
+   "ipa": "/ɪnˈdɔːs/",
+   "tr": "onaylamak, desteklemek",
+   "definition": "to say publicly that you support or approve of someone or something",
+   "examples": [
+    "The plan was {endorsed} by the board.",
+    "Several athletes {endorse} this brand."
+   ],
+   "synonyms": [
+    "approve",
+    "back"
+   ],
+   "antonyms": [
+    "reject",
+    "oppose"
+   ],
+   "family": [
+    "endorsement (n)"
+   ],
+   "collocations": [
+    "officially endorse",
+    "endorse a candidate"
+   ],
+   "check": {
+    "q": "What did the board do?",
+    "options": [
+     "They approved the plan",
+     "They rejected the plan",
+     "They ignored the plan"
+    ]
+   },
+   "examplesTr": [
+    "Plan yönetim kurulu tarafından onaylandı.",
+    "Birkaç sporcu bu markayı destekliyor."
+   ]
+  }
+ ]
 }

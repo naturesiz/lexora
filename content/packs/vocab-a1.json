@@ -5,25 +5,851 @@
   "version": 1,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
-    {"id":"family","word":"family","pos":"noun","level":"A1","categories":["general","daily"],"ipa":"/ˈfæməli/","tr":"aile","definition":"a group of people who are related to each other, especially parents and their children","examples":["My {family} lives in a small town near the sea.","We have a big {family} dinner every Sunday."],"hint":"parents, brothers, sisters…","synonyms":["relatives"],"antonyms":[],"family":["familiar (adj)","families (n, plural)"],"collocations":["big family","family dinner","family member"],"check":{"q":"Where do the speaker's parents and relatives live?","options":["In a small town near the sea","In a big city","Abroad"]}},
-    {"id":"morning","word":"morning","pos":"noun","level":"A1","categories":["general","daily"],"ipa":"/ˈmɔːnɪŋ/","tr":"sabah","definition":"the early part of the day, from when the sun rises until midday","examples":["I drink coffee every {morning} before work.","The shop opens at nine in the {morning}."],"synonyms":[],"antonyms":["evening"],"family":["mornings (n, plural)"],"collocations":["good morning","in the morning","early morning"],"check":{"q":"When does the speaker drink coffee?","options":["Before work, early in the day","After dinner","Only at weekends"]}},
-    {"id":"hungry","word":"hungry","pos":"adjective","level":"A1","categories":["general","daily"],"ipa":"/ˈhʌŋɡri/","tr":"aç","definition":"wanting or needing food","examples":["I'm {hungry}. Let's have lunch.","The children were {hungry} after the long walk."],"synonyms":["starving"],"antonyms":["full"],"family":["hunger (n)","hungrily (adv)"],"collocations":["feel hungry","get hungry","very hungry"],"check":{"q":"Why does the speaker want to have lunch?","options":["Because they want food","Because they are tired","Because it is cold"]}},
-    {"id":"cheap","word":"cheap","pos":"adjective","level":"A1","categories":["general","daily","travel"],"ipa":"/tʃiːp/","tr":"ucuz","definition":"costing little money","examples":["This hotel is {cheap}, but it's very clean.","Fruit is {cheap} at the market."],"synonyms":["inexpensive"],"antonyms":["expensive"],"family":["cheaply (adv)","cheaper (adj, comparative)"],"collocations":["cheap ticket","cheap flight","really cheap"],"check":{"q":"What is true about the hotel?","options":["It doesn't cost much and it is clean","It is expensive and dirty","It is closed"]}},
-    {"id":"expensive","word":"expensive","pos":"adjective","level":"A1","categories":["general","daily"],"ipa":"/ɪkˈspensɪv/","tr":"pahalı","definition":"costing a lot of money","examples":["Taxis are very {expensive} in this city.","She bought an {expensive} watch for her father."],"synonyms":["costly"],"antonyms":["cheap"],"family":["expense (n)","expensively (adv)"],"collocations":["too expensive","expensive restaurant"],"check":{"q":"What is the problem with taxis in this city?","options":["They cost a lot of money","They are slow","There are no taxis"]}},
-    {"id":"ticket","word":"ticket","pos":"noun","level":"A1","categories":["travel","daily"],"ipa":"/ˈtɪkɪt/","tr":"bilet","definition":"a piece of paper or electronic document that shows you have paid to travel or enter a place","examples":["I bought a train {ticket} online.","Can I see your {ticket}, please?"],"synonyms":["pass"],"antonyms":[],"family":["ticketing (n)"],"collocations":["buy a ticket","return ticket","ticket office"],"check":{"q":"How did the speaker buy the train ticket?","options":["On the internet","At the station","From a friend"]}},
-    {"id":"always","word":"always","pos":"adverb","level":"A1","categories":["general"],"ipa":"/ˈɔːlweɪz/","tr":"her zaman","definition":"at all times; every time","examples":["He {always} walks to school.","The museum is {always} busy on Saturdays."],"synonyms":["constantly"],"antonyms":["never"],"family":[],"collocations":["almost always","as always"],"check":{"q":"How often does he walk to school?","options":["Every time","Sometimes","Never"]}},
-    {"id":"busy","word":"busy","pos":"adjective","level":"A1","categories":["general","daily","business"],"ipa":"/ˈbɪzi/","tr":"meşgul; kalabalık","definition":"having a lot to do; (of a place) full of people or activity","examples":["I'm {busy} today. Can we meet tomorrow?","This is a very {busy} street."],"synonyms":["occupied"],"antonyms":["free"],"family":["business (n)","busily (adv)"],"collocations":["busy day","busy street","keep busy"],"check":{"q":"Why does the speaker want to meet tomorrow?","options":["They have a lot to do today","They are ill","They forgot the meeting"]}},
-    {"id":"weather","word":"weather","pos":"noun","level":"A1","categories":["general","daily","travel"],"ipa":"/ˈweðə(r)/","tr":"hava (durumu)","definition":"the conditions in the air, such as sun, rain or wind, at a particular time","examples":["The {weather} is lovely today.","We stayed inside because of the bad {weather}."],"synonyms":["climate"],"antonyms":[],"family":[],"collocations":["bad weather","weather forecast","nice weather"],"check":{"q":"Why did they stay inside?","options":["It was raining or stormy","They were tired","The door was locked"]}},
-    {"id":"kitchen","word":"kitchen","pos":"noun","level":"A1","categories":["daily"],"ipa":"/ˈkɪtʃɪn/","tr":"mutfak","definition":"the room where you prepare and cook food","examples":["My mother is cooking in the {kitchen}.","The {kitchen} is next to the living room."],"synonyms":[],"antonyms":[],"family":["kitchens (n, plural)"],"collocations":["kitchen table","kitchen sink"],"check":{"q":"What is the mother doing?","options":["Preparing food","Sleeping","Watching TV"]}},
-    {"id":"quiet","word":"quiet","pos":"adjective","level":"A1","categories":["general","daily"],"ipa":"/ˈkwaɪət/","tr":"sessiz, sakin","definition":"making very little noise; calm","examples":["The library is {quiet}, so I study there.","Please be {quiet}. The baby is sleeping."],"synonyms":["silent","calm"],"antonyms":["noisy","loud"],"family":["quietly (adv)","quietness (n)"],"collocations":["keep quiet","quiet place","quiet voice"],"check":{"q":"Why does the speaker study in the library?","options":["Because there is little noise","Because it is near home","Because it has coffee"]}},
-    {"id":"early","word":"early","pos":"adjective","level":"A1","categories":["general","daily"],"ipa":"/ˈɜːli/","tr":"erken","definition":"happening before the usual or expected time","examples":["I get up {early} on weekdays.","We arrived {early}, so we waited outside."],"synonyms":[],"antonyms":["late"],"family":["earlier (adj, comparative)"],"collocations":["early morning","get up early","too early"],"check":{"q":"Why did they wait outside?","options":["They came before the expected time","They lost the key","It was raining"]}},
-    {"id":"buy","word":"buy","pos":"verb","level":"A1","categories":["general","daily"],"ipa":"/baɪ/","tr":"satın almak","definition":"to get something by paying money for it","examples":["I need to {buy} some bread.","Where did you {buy} that jacket?"],"synonyms":["purchase"],"antonyms":["sell"],"family":["buyer (n)","bought (past)"],"collocations":["buy a ticket","buy online"],"check":{"q":"What does the speaker need to do?","options":["Pay money to get bread","Bake bread","Eat bread"]}},
-    {"id":"open","word":"open","pos":"verb","level":"A1","categories":["general","daily"],"ipa":"/ˈəʊpən/","tr":"açmak","definition":"to move something so that it is no longer closed","examples":["Can you {open} the window? It's hot.","The bank doesn't {open} on Sundays."],"synonyms":[],"antonyms":["close","shut"],"family":["opening (n)","openly (adv)"],"collocations":["open a door","open an account"],"check":{"q":"Why does the speaker want the window opened?","options":["The room is too warm","It is too dark","They want to leave"]}},
-    {"id":"easy","word":"easy","pos":"adjective","level":"A1","categories":["general"],"ipa":"/ˈiːzi/","tr":"kolay","definition":"not difficult; needing little effort","examples":["The first lesson was {easy}.","It's {easy} to find the station from here."],"synonyms":["simple"],"antonyms":["difficult","hard"],"family":["easily (adv)","ease (n)"],"collocations":["easy question","quite easy","take it easy"],"check":{"q":"How was the first lesson?","options":["Not difficult","Very hard","Boring"]}},
-    {"id":"tired","word":"tired","pos":"adjective","level":"A1","categories":["general","daily"],"ipa":"/ˈtaɪəd/","tr":"yorgun","definition":"feeling that you need to rest or sleep","examples":["I'm {tired} after a long day at work.","She was too {tired} to go out."],"synonyms":["exhausted"],"antonyms":["energetic"],"family":["tiring (adj)","tiredness (n)"],"collocations":["feel tired","very tired","tired of"],"check":{"q":"Why didn't she go out?","options":["She needed rest","She had no money","It was raining"]}},
-    {"id":"friend","word":"friend","pos":"noun","level":"A1","categories":["general","daily"],"ipa":"/frend/","tr":"arkadaş","definition":"a person you know well and like","examples":["My best {friend} lives in London.","I'm meeting a {friend} for coffee."],"synonyms":["mate"],"antonyms":["enemy"],"family":["friendly (adj)","friendship (n)"],"collocations":["best friend","old friend","make friends"],"check":{"q":"Who is the speaker meeting?","options":["Someone they know and like","Their boss","A stranger"]}},
-    {"id":"often","word":"often","pos":"adverb","level":"A1","categories":["general"],"ipa":"/ˈɒfn/","tr":"sık sık","definition":"many times","examples":["We {often} go to the beach in summer.","How {often} do you play tennis?"],"synonyms":["frequently"],"antonyms":["rarely","seldom"],"family":[],"collocations":["very often","how often"],"check":{"q":"How many times do they go to the beach in summer?","options":["Many times","Never","Once"]}},
-    {"id":"slow","word":"slow","pos":"adjective","level":"A1","categories":["general"],"ipa":"/sləʊ/","tr":"yavaş","definition":"not moving or happening quickly","examples":["The bus is very {slow} in the morning.","My computer is {slow} today."],"synonyms":[],"antonyms":["fast","quick"],"family":["slowly (adv)","slow down (phr v)"],"collocations":["slow down","slow internet"],"check":{"q":"What is the problem with the bus?","options":["It doesn't go quickly","It is full","It is expensive"]}},
-    {"id":"wash","word":"wash","pos":"verb","level":"A1","categories":["daily"],"ipa":"/wɒʃ/","tr":"yıkamak","definition":"to clean something using water","examples":["{Wash} your hands before dinner.","I {wash} my car every weekend."],"synonyms":["clean"],"antonyms":[],"family":["washing (n)","washable (adj)"],"collocations":["wash your hands","wash the dishes"],"check":{"q":"What should you do before dinner?","options":["Clean your hands with water","Cook the food","Set the table"]}}
+    {
+      "id": "family",
+      "word": "family",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ˈfæməli/",
+      "tr": "aile",
+      "definition": "a group of people who are related to each other, especially parents and their children",
+      "examples": [
+        "My {family} lives in a small town near the sea.",
+        "We have a big {family} dinner every Sunday."
+      ],
+      "hint": "parents, brothers, sisters…",
+      "synonyms": [
+        "relatives"
+      ],
+      "antonyms": [],
+      "family": [
+        "familiar (adj)",
+        "families (n, plural)"
+      ],
+      "collocations": [
+        "big family",
+        "family dinner",
+        "family member"
+      ],
+      "check": {
+        "q": "Where do the speaker's parents and relatives live?",
+        "options": [
+          "In a small town near the sea",
+          "In a big city",
+          "Abroad"
+        ]
+      },
+      "examplesTr": [
+        "Ailem denize yakın küçük bir kasabada yaşıyor.",
+        "Her pazar büyük bir aile yemeği yeriz."
+      ]
+    },
+    {
+      "id": "morning",
+      "word": "morning",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ˈmɔːnɪŋ/",
+      "tr": "sabah",
+      "definition": "the early part of the day, from when the sun rises until midday",
+      "examples": [
+        "I drink coffee every {morning} before work.",
+        "The shop opens at nine in the {morning}."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "evening"
+      ],
+      "family": [
+        "mornings (n, plural)"
+      ],
+      "collocations": [
+        "good morning",
+        "in the morning",
+        "early morning"
+      ],
+      "check": {
+        "q": "When does the speaker drink coffee?",
+        "options": [
+          "Before work, early in the day",
+          "After dinner",
+          "Only at weekends"
+        ]
+      },
+      "examplesTr": [
+        "Her sabah işe gitmeden önce kahve içerim.",
+        "Dükkân sabah dokuzda açılır."
+      ]
+    },
+    {
+      "id": "hungry",
+      "word": "hungry",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ˈhʌŋɡri/",
+      "tr": "aç",
+      "definition": "wanting or needing food",
+      "examples": [
+        "I'm {hungry}. Let's have lunch.",
+        "The children were {hungry} after the long walk."
+      ],
+      "synonyms": [
+        "starving"
+      ],
+      "antonyms": [
+        "full"
+      ],
+      "family": [
+        "hunger (n)",
+        "hungrily (adv)"
+      ],
+      "collocations": [
+        "feel hungry",
+        "get hungry",
+        "very hungry"
+      ],
+      "check": {
+        "q": "Why does the speaker want to have lunch?",
+        "options": [
+          "Because they want food",
+          "Because they are tired",
+          "Because it is cold"
+        ]
+      },
+      "examplesTr": [
+        "Açım. Hadi öğle yemeği yiyelim.",
+        "Çocuklar uzun yürüyüşten sonra acıkmıştı."
+      ]
+    },
+    {
+      "id": "cheap",
+      "word": "cheap",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily",
+        "travel"
+      ],
+      "ipa": "/tʃiːp/",
+      "tr": "ucuz",
+      "definition": "costing little money",
+      "examples": [
+        "This hotel is {cheap}, but it's very clean.",
+        "Fruit is {cheap} at the market."
+      ],
+      "synonyms": [
+        "inexpensive"
+      ],
+      "antonyms": [
+        "expensive"
+      ],
+      "family": [
+        "cheaply (adv)",
+        "cheaper (adj, comparative)"
+      ],
+      "collocations": [
+        "cheap ticket",
+        "cheap flight",
+        "really cheap"
+      ],
+      "check": {
+        "q": "What is true about the hotel?",
+        "options": [
+          "It doesn't cost much and it is clean",
+          "It is expensive and dirty",
+          "It is closed"
+        ]
+      },
+      "examplesTr": [
+        "Bu otel ucuz ama çok temiz.",
+        "Pazarda meyve ucuz."
+      ]
+    },
+    {
+      "id": "expensive",
+      "word": "expensive",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ɪkˈspensɪv/",
+      "tr": "pahalı",
+      "definition": "costing a lot of money",
+      "examples": [
+        "Taxis are very {expensive} in this city.",
+        "She bought an {expensive} watch for her father."
+      ],
+      "synonyms": [
+        "costly"
+      ],
+      "antonyms": [
+        "cheap"
+      ],
+      "family": [
+        "expense (n)",
+        "expensively (adv)"
+      ],
+      "collocations": [
+        "too expensive",
+        "expensive restaurant"
+      ],
+      "check": {
+        "q": "What is the problem with taxis in this city?",
+        "options": [
+          "They cost a lot of money",
+          "They are slow",
+          "There are no taxis"
+        ]
+      },
+      "examplesTr": [
+        "Bu şehirde taksiler çok pahalı.",
+        "Babası için pahalı bir saat aldı."
+      ]
+    },
+    {
+      "id": "ticket",
+      "word": "ticket",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "travel",
+        "daily"
+      ],
+      "ipa": "/ˈtɪkɪt/",
+      "tr": "bilet",
+      "definition": "a piece of paper or electronic document that shows you have paid to travel or enter a place",
+      "examples": [
+        "I bought a train {ticket} online.",
+        "Can I see your {ticket}, please?"
+      ],
+      "synonyms": [
+        "pass"
+      ],
+      "antonyms": [],
+      "family": [
+        "ticketing (n)"
+      ],
+      "collocations": [
+        "buy a ticket",
+        "return ticket",
+        "ticket office"
+      ],
+      "check": {
+        "q": "How did the speaker buy the train ticket?",
+        "options": [
+          "On the internet",
+          "At the station",
+          "From a friend"
+        ]
+      },
+      "examplesTr": [
+        "İnternetten bir tren bileti aldım.",
+        "Biletinizi görebilir miyim, lütfen?"
+      ]
+    },
+    {
+      "id": "always",
+      "word": "always",
+      "pos": "adverb",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈɔːlweɪz/",
+      "tr": "her zaman",
+      "definition": "at all times; every time",
+      "examples": [
+        "He {always} walks to school.",
+        "The museum is {always} busy on Saturdays."
+      ],
+      "synonyms": [
+        "constantly"
+      ],
+      "antonyms": [
+        "never"
+      ],
+      "family": [],
+      "collocations": [
+        "almost always",
+        "as always"
+      ],
+      "check": {
+        "q": "How often does he walk to school?",
+        "options": [
+          "Every time",
+          "Sometimes",
+          "Never"
+        ]
+      },
+      "examplesTr": [
+        "O her zaman okula yürüyerek gider.",
+        "Müze cumartesileri her zaman kalabalıktır."
+      ]
+    },
+    {
+      "id": "busy",
+      "word": "busy",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily",
+        "business"
+      ],
+      "ipa": "/ˈbɪzi/",
+      "tr": "meşgul; kalabalık",
+      "definition": "having a lot to do; (of a place) full of people or activity",
+      "examples": [
+        "I'm {busy} today. Can we meet tomorrow?",
+        "This is a very {busy} street."
+      ],
+      "synonyms": [
+        "occupied"
+      ],
+      "antonyms": [
+        "free"
+      ],
+      "family": [
+        "business (n)",
+        "busily (adv)"
+      ],
+      "collocations": [
+        "busy day",
+        "busy street",
+        "keep busy"
+      ],
+      "check": {
+        "q": "Why does the speaker want to meet tomorrow?",
+        "options": [
+          "They have a lot to do today",
+          "They are ill",
+          "They forgot the meeting"
+        ]
+      },
+      "examplesTr": [
+        "Bugün meşgulüm. Yarın buluşabilir miyiz?",
+        "Burası çok kalabalık bir cadde."
+      ]
+    },
+    {
+      "id": "weather",
+      "word": "weather",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily",
+        "travel"
+      ],
+      "ipa": "/ˈweðə(r)/",
+      "tr": "hava (durumu)",
+      "definition": "the conditions in the air, such as sun, rain or wind, at a particular time",
+      "examples": [
+        "The {weather} is lovely today.",
+        "We stayed inside because of the bad {weather}."
+      ],
+      "synonyms": [
+        "climate"
+      ],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "bad weather",
+        "weather forecast",
+        "nice weather"
+      ],
+      "check": {
+        "q": "Why did they stay inside?",
+        "options": [
+          "It was raining or stormy",
+          "They were tired",
+          "The door was locked"
+        ],
+        "ex": 1
+      },
+      "examplesTr": [
+        "Bugün hava çok güzel.",
+        "Kötü hava yüzünden içeride kaldık."
+      ]
+    },
+    {
+      "id": "kitchen",
+      "word": "kitchen",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈkɪtʃɪn/",
+      "tr": "mutfak",
+      "definition": "the room where you prepare and cook food",
+      "examples": [
+        "My mother is cooking in the {kitchen}.",
+        "The {kitchen} is next to the living room."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "kitchens (n, plural)"
+      ],
+      "collocations": [
+        "kitchen table",
+        "kitchen sink"
+      ],
+      "check": {
+        "q": "What is the mother doing?",
+        "options": [
+          "Preparing food",
+          "Sleeping",
+          "Watching TV"
+        ]
+      },
+      "examplesTr": [
+        "Annem mutfakta yemek yapıyor.",
+        "Mutfak oturma odasının yanında."
+      ]
+    },
+    {
+      "id": "quiet",
+      "word": "quiet",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ˈkwaɪət/",
+      "tr": "sessiz, sakin",
+      "definition": "making very little noise; calm",
+      "examples": [
+        "The library is {quiet}, so I study there.",
+        "Please be {quiet}. The baby is sleeping."
+      ],
+      "synonyms": [
+        "silent",
+        "calm"
+      ],
+      "antonyms": [
+        "noisy",
+        "loud"
+      ],
+      "family": [
+        "quietly (adv)",
+        "quietness (n)"
+      ],
+      "collocations": [
+        "keep quiet",
+        "quiet place",
+        "quiet voice"
+      ],
+      "check": {
+        "q": "Why does the speaker study in the library?",
+        "options": [
+          "Because there is little noise",
+          "Because it is near home",
+          "Because it has coffee"
+        ]
+      },
+      "examplesTr": [
+        "Kütüphane sessiz, o yüzden orada çalışıyorum.",
+        "Lütfen sessiz ol. Bebek uyuyor."
+      ]
+    },
+    {
+      "id": "early",
+      "word": "early",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ˈɜːli/",
+      "tr": "erken",
+      "definition": "happening before the usual or expected time",
+      "examples": [
+        "I get up {early} on weekdays.",
+        "We arrived {early}, so we waited outside."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "late"
+      ],
+      "family": [
+        "earlier (adj, comparative)"
+      ],
+      "collocations": [
+        "early morning",
+        "get up early",
+        "too early"
+      ],
+      "check": {
+        "q": "Why did they wait outside?",
+        "options": [
+          "They came before the expected time",
+          "They lost the key",
+          "It was raining"
+        ],
+        "ex": 1
+      },
+      "examplesTr": [
+        "Hafta içi erken kalkarım.",
+        "Erken vardık, bu yüzden dışarıda bekledik."
+      ]
+    },
+    {
+      "id": "buy",
+      "word": "buy",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/baɪ/",
+      "tr": "satın almak",
+      "definition": "to get something by paying money for it",
+      "examples": [
+        "I need to {buy} some bread.",
+        "Where did you {buy} that jacket?"
+      ],
+      "synonyms": [
+        "purchase"
+      ],
+      "antonyms": [
+        "sell"
+      ],
+      "family": [
+        "buyer (n)",
+        "bought (past)"
+      ],
+      "collocations": [
+        "buy a ticket",
+        "buy online"
+      ],
+      "check": {
+        "q": "What does the speaker need to do?",
+        "options": [
+          "Pay money to get bread",
+          "Bake bread",
+          "Eat bread"
+        ]
+      },
+      "examplesTr": [
+        "Biraz ekmek almam gerekiyor.",
+        "O ceketi nereden aldın?"
+      ]
+    },
+    {
+      "id": "open",
+      "word": "open",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ˈəʊpən/",
+      "tr": "açmak",
+      "definition": "to move something so that it is no longer closed",
+      "examples": [
+        "Can you {open} the window? It's hot.",
+        "The bank doesn't {open} on Sundays."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "close",
+        "shut"
+      ],
+      "family": [
+        "opening (n)",
+        "openly (adv)"
+      ],
+      "collocations": [
+        "open a door",
+        "open an account"
+      ],
+      "check": {
+        "q": "Why does the speaker want the window opened?",
+        "options": [
+          "The room is too warm",
+          "It is too dark",
+          "They want to leave"
+        ]
+      },
+      "examplesTr": [
+        "Pencereyi açabilir misin? Hava sıcak.",
+        "Banka pazar günleri açılmaz."
+      ]
+    },
+    {
+      "id": "easy",
+      "word": "easy",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈiːzi/",
+      "tr": "kolay",
+      "definition": "not difficult; needing little effort",
+      "examples": [
+        "The first lesson was {easy}.",
+        "It's {easy} to find the station from here."
+      ],
+      "synonyms": [
+        "simple"
+      ],
+      "antonyms": [
+        "difficult",
+        "hard"
+      ],
+      "family": [
+        "easily (adv)",
+        "ease (n)"
+      ],
+      "collocations": [
+        "easy question",
+        "quite easy",
+        "take it easy"
+      ],
+      "check": {
+        "q": "How was the first lesson?",
+        "options": [
+          "Not difficult",
+          "Very hard",
+          "Boring"
+        ]
+      },
+      "examplesTr": [
+        "İlk ders kolaydı.",
+        "Buradan istasyonu bulmak kolay."
+      ]
+    },
+    {
+      "id": "tired",
+      "word": "tired",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ˈtaɪəd/",
+      "tr": "yorgun",
+      "definition": "feeling that you need to rest or sleep",
+      "examples": [
+        "I'm {tired} after a long day at work.",
+        "She was too {tired} to go out."
+      ],
+      "synonyms": [
+        "exhausted"
+      ],
+      "antonyms": [
+        "energetic"
+      ],
+      "family": [
+        "tiring (adj)",
+        "tiredness (n)"
+      ],
+      "collocations": [
+        "feel tired",
+        "very tired",
+        "tired of"
+      ],
+      "check": {
+        "q": "Why didn't she go out?",
+        "options": [
+          "She needed rest",
+          "She had no money",
+          "It was raining"
+        ],
+        "ex": 1
+      },
+      "examplesTr": [
+        "Uzun bir iş gününden sonra yorgunum.",
+        "Dışarı çıkamayacak kadar yorgundu."
+      ]
+    },
+    {
+      "id": "friend",
+      "word": "friend",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/frend/",
+      "tr": "arkadaş",
+      "definition": "a person you know well and like",
+      "examples": [
+        "My best {friend} lives in London.",
+        "I'm meeting a {friend} for coffee."
+      ],
+      "synonyms": [
+        "mate"
+      ],
+      "antonyms": [
+        "enemy"
+      ],
+      "family": [
+        "friendly (adj)",
+        "friendship (n)"
+      ],
+      "collocations": [
+        "best friend",
+        "old friend",
+        "make friends"
+      ],
+      "check": {
+        "q": "Who is the speaker meeting?",
+        "options": [
+          "Someone they know and like",
+          "Their boss",
+          "A stranger"
+        ]
+      },
+      "examplesTr": [
+        "En yakın arkadaşım Londra'da yaşıyor.",
+        "Kahve için bir arkadaşımla buluşuyorum."
+      ]
+    },
+    {
+      "id": "often",
+      "word": "often",
+      "pos": "adverb",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈɒfn/",
+      "tr": "sık sık",
+      "definition": "many times",
+      "examples": [
+        "We {often} go to the beach in summer.",
+        "How {often} do you play tennis?"
+      ],
+      "synonyms": [
+        "frequently"
+      ],
+      "antonyms": [
+        "rarely",
+        "seldom"
+      ],
+      "family": [],
+      "collocations": [
+        "very often",
+        "how often"
+      ],
+      "check": {
+        "q": "How many times do they go to the beach in summer?",
+        "options": [
+          "Many times",
+          "Never",
+          "Once"
+        ]
+      },
+      "examplesTr": [
+        "Yazın sık sık plaja gideriz.",
+        "Ne sıklıkla tenis oynarsın?"
+      ]
+    },
+    {
+      "id": "slow",
+      "word": "slow",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/sləʊ/",
+      "tr": "yavaş",
+      "definition": "not moving or happening quickly",
+      "examples": [
+        "The bus is very {slow} in the morning.",
+        "My computer is {slow} today."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "fast",
+        "quick"
+      ],
+      "family": [
+        "slowly (adv)",
+        "slow down (phr v)"
+      ],
+      "collocations": [
+        "slow down",
+        "slow internet"
+      ],
+      "check": {
+        "q": "What is the problem with the bus?",
+        "options": [
+          "It doesn't go quickly",
+          "It is full",
+          "It is expensive"
+        ]
+      },
+      "examplesTr": [
+        "Otobüs sabahları çok yavaş.",
+        "Bilgisayarım bugün yavaş."
+      ]
+    },
+    {
+      "id": "wash",
+      "word": "wash",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/wɒʃ/",
+      "tr": "yıkamak",
+      "definition": "to clean something using water",
+      "examples": [
+        "{Wash} your hands before dinner.",
+        "I {wash} my car every weekend."
+      ],
+      "synonyms": [
+        "clean"
+      ],
+      "antonyms": [],
+      "family": [
+        "washing (n)",
+        "washable (adj)"
+      ],
+      "collocations": [
+        "wash your hands",
+        "wash the dishes"
+      ],
+      "check": {
+        "q": "What should you do before dinner?",
+        "options": [
+          "Clean your hands with water",
+          "Cook the food",
+          "Set the table"
+        ]
+      },
+      "examplesTr": [
+        "Akşam yemeğinden önce ellerini yıka.",
+        "Her hafta sonu arabamı yıkarım."
+      ]
+    }
   ]
 }

@@ -17,3 +17,7 @@
 | 13 | 2026-12-18 | Self-rated flashcards don't update Word DNA | DNA should hold objective evidence only |
 | 14 | 2026-12-18 | Fonts bundled (@fontsource Inter + Newsreader) | Offline + consistent typography on all devices |
 | 15 | 2026-12-18 | Turkish default UI for Turkish devices, switchable per profile | Target audience; each profile chooses |
+| 16 | 2026-12-18 | Rank on-device voices instead of paid neural TTS | Free and offline; paid cloud TTS would send text to a third party and needs owner approval |
+| 17 | 2026-12-18 | Translations stored next to content (`examplesTr`, `paragraphsTr`), revealed on tap, never shown before answering | Helps comprehension without turning recall into reading Turkish |
+| 18 | 2026-12-18 | Comprehension checks name their example (`check.ex`) | Prevents question/sentence mismatches |
+| 19 | 2026-12-18 | SW update check on `visibilitychange` | iOS standalone PWAs resume rather than reload |

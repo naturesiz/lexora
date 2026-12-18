@@ -14,6 +14,8 @@ export function defaultSettings(uiLang: 'tr' | 'en' = 'tr'): ProfileSettings {
     theme: 'system',
     fontScale: 1,
     speechRate: 0.95,
+    voiceURI: '',
+    showTranslations: true,
     autoPlayAudio: true,
     reminders: false,
     focusCategories: [],

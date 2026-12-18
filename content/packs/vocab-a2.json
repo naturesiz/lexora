@@ -5,25 +5,866 @@
   "version": 1,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
-    {"id":"borrow","word":"borrow","pos":"verb","level":"A2","categories":["general","daily"],"ipa":"/ˈbɒrəʊ/","tr":"ödünç almak","definition":"to take something from someone, with their permission, and give it back later","examples":["Can I {borrow} your pen for a minute?","She {borrowed} money from her brother to buy a car."],"hint":"Not 'lend' — you are the one who receives.","synonyms":[],"antonyms":["lend"],"family":["borrower (n)","borrowing (n)"],"collocations":["borrow money","borrow a book"],"check":{"q":"How did she get the money for the car?","options":["Her brother gave it to her for a while","She won it","She sold her house"]}},
-    {"id":"dangerous","word":"dangerous","pos":"adjective","level":"A2","categories":["general","travel"],"ipa":"/ˈdeɪndʒərəs/","tr":"tehlikeli","definition":"likely to hurt or harm someone","examples":["It's {dangerous} to swim here because of the rocks.","Driving fast in the rain is {dangerous}."],"synonyms":["risky","unsafe"],"antonyms":["safe"],"family":["danger (n)","dangerously (adv)","endanger (v)"],"collocations":["extremely dangerous","dangerous situation"],"check":{"q":"Why shouldn't you swim there?","options":["The rocks could hurt you","The water is cold","It is not allowed on Sundays"]}},
-    {"id":"invite","word":"invite","pos":"verb","level":"A2","categories":["general","daily"],"ipa":"/ɪnˈvaɪt/","tr":"davet etmek","definition":"to ask someone to come to an event, such as a party or a meal","examples":["They {invited} us to their wedding.","Let's {invite} our neighbours for dinner."],"synonyms":["ask"],"antonyms":[],"family":["invitation (n)","inviting (adj)"],"collocations":["invite someone to","invite for dinner"],"check":{"q":"What did they do?","options":["They asked us to come to their wedding","They cancelled their wedding","They came to our wedding"]}},
-    {"id":"improve","word":"improve","pos":"verb","level":"A2","categories":["general","academic"],"ipa":"/ɪmˈpruːv/","tr":"geliştirmek, iyileştirmek","definition":"to become better or to make something better","examples":["I want to {improve} my English.","Her health {improved} after the operation."],"synonyms":["get better","enhance"],"antonyms":["worsen"],"family":["improvement (n)","improved (adj)"],"collocations":["improve skills","greatly improve"],"check":{"q":"What does the speaker want?","options":["To make their English better","To stop learning English","To teach English"]}},
-    {"id":"journey","word":"journey","pos":"noun","level":"A2","categories":["travel"],"ipa":"/ˈdʒɜːni/","tr":"yolculuk","definition":"the act of travelling from one place to another, especially over a long distance","examples":["The {journey} to Ankara takes four hours by train.","Have a safe {journey}!"],"synonyms":["trip"],"antonyms":[],"family":["journeys (n, plural)"],"collocations":["long journey","train journey","safe journey"],"check":{"q":"How long does it take to travel to Ankara?","options":["Four hours","Four days","Forty minutes"]}},
-    {"id":"decide","word":"decide","pos":"verb","level":"A2","categories":["general"],"ipa":"/dɪˈsaɪd/","tr":"karar vermek","definition":"to choose something after thinking about the possibilities","examples":["We {decided} to stay at home.","I can't {decide} which dress to buy."],"synonyms":["choose"],"antonyms":["hesitate"],"family":["decision (n)","decisive (adj)"],"collocations":["decide to do","finally decide"],"check":{"q":"What was the result of their thinking?","options":["They chose to stay home","They went on holiday","They argued"]}},
-    {"id":"careful","word":"careful","pos":"adjective","level":"A2","categories":["general"],"ipa":"/ˈkeəfl/","tr":"dikkatli","definition":"giving a lot of attention to what you are doing so that you avoid mistakes or harm","examples":["Be {careful}! The floor is wet.","He is a very {careful} driver."],"synonyms":["cautious"],"antonyms":["careless"],"family":["care (n, v)","carefully (adv)","careless (adj)"],"collocations":["be careful","careful with"],"check":{"q":"Why should you pay attention?","options":["You could slip on the wet floor","The floor is dirty","Someone is sleeping"]}},
-    {"id":"rarely","word":"rarely","pos":"adverb","level":"A2","categories":["general"],"ipa":"/ˈreəli/","tr":"nadiren","definition":"not often","examples":["I {rarely} eat meat these days.","It {rarely} snows in this part of the country."],"synonyms":["seldom"],"antonyms":["often","frequently"],"family":["rare (adj)"],"collocations":["very rarely","only rarely"],"check":{"q":"How often does it snow there?","options":["Almost never","Every winter","Every day"]}},
-    {"id":"appointment","word":"appointment","pos":"noun","level":"A2","categories":["daily","business"],"ipa":"/əˈpɔɪntmənt/","tr":"randevu","definition":"an arrangement to meet someone at a particular time","examples":["I have a doctor's {appointment} at ten.","Please call to make an {appointment}."],"synonyms":["meeting"],"antonyms":[],"family":["appoint (v)"],"collocations":["make an appointment","cancel an appointment","dentist appointment"],"check":{"q":"What is happening at ten?","options":["The speaker is seeing a doctor","The speaker is starting work","The shop is closing"]}},
-    {"id":"receipt","word":"receipt","pos":"noun","level":"A2","categories":["daily","business","travel"],"ipa":"/rɪˈsiːt/","tr":"fiş, makbuz","definition":"a piece of paper that shows you have paid for something","examples":["Keep the {receipt} in case you want to return it.","Could I have a {receipt}, please?"],"hint":"The 'p' is silent.","synonyms":[],"antonyms":[],"family":["receive (v)","reception (n)"],"collocations":["keep the receipt","ask for a receipt"],"check":{"q":"Why should you keep the paper?","options":["You might want to bring the item back","It has a discount code","It is a gift"]}},
-    {"id":"crowded","word":"crowded","pos":"adjective","level":"A2","categories":["travel","daily"],"ipa":"/ˈkraʊdɪd/","tr":"kalabalık","definition":"full of people","examples":["The metro is always {crowded} at 8 a.m.","We left because the beach was too {crowded}."],"synonyms":["packed","busy"],"antonyms":["empty","deserted"],"family":["crowd (n)"],"collocations":["crowded place","overcrowded"],"check":{"q":"Why did they leave the beach?","options":["There were too many people","The water was dirty","It started raining"]}},
-    {"id":"enjoy","word":"enjoy","pos":"verb","level":"A2","categories":["general","daily"],"ipa":"/ɪnˈdʒɔɪ/","tr":"keyif almak, tadını çıkarmak","definition":"to get pleasure from something","examples":["Did you {enjoy} the film?","I really {enjoy} cooking for my friends."],"synonyms":["like","love"],"antonyms":["dislike"],"family":["enjoyable (adj)","enjoyment (n)"],"collocations":["enjoy yourself","really enjoy","enjoy doing"],"check":{"q":"How does the speaker feel about cooking for friends?","options":["They like it a lot","They hate it","They never do it"]}},
-    {"id":"forget","word":"forget","pos":"verb","level":"A2","categories":["general"],"ipa":"/fəˈɡet/","tr":"unutmak","definition":"to not remember something","examples":["Don't {forget} your umbrella.","I {forgot} her name again."],"synonyms":[],"antonyms":["remember"],"family":["forgetful (adj)","forgot / forgotten (past)"],"collocations":["forget to do","completely forget"],"check":{"q":"What is the speaker's problem with her name?","options":["They can't remember it","They don't like it","They can't spell it"]}},
-    {"id":"prefer","word":"prefer","pos":"verb","level":"A2","categories":["general"],"ipa":"/prɪˈfɜː(r)/","tr":"tercih etmek","definition":"to like one thing or person more than another","examples":["I {prefer} tea to coffee.","Would you {prefer} to sit inside?"],"synonyms":["favour"],"antonyms":[],"family":["preference (n)","preferable (adj)"],"collocations":["prefer A to B","would prefer"],"check":{"q":"Which drink does the speaker like more?","options":["Tea","Coffee","Neither"]}},
-    {"id":"ordinary","word":"ordinary","pos":"adjective","level":"A2","categories":["general"],"ipa":"/ˈɔːdnri/","tr":"sıradan, olağan","definition":"normal; not special or different","examples":["It was just an {ordinary} day at work.","They live in an {ordinary} house on a quiet street."],"synonyms":["normal","usual"],"antonyms":["extraordinary","unusual"],"family":["ordinarily (adv)","extraordinary (adj)"],"collocations":["ordinary people","out of the ordinary"],"check":{"q":"What kind of day was it?","options":["A normal day with nothing special","An exciting day","A holiday"]}},
-    {"id":"healthy","word":"healthy","pos":"adjective","level":"A2","categories":["general","daily","science"],"ipa":"/ˈhelθi/","tr":"sağlıklı","definition":"good for your health, or physically strong and well","examples":["Vegetables are part of a {healthy} diet.","My grandmother is ninety and still very {healthy}."],"synonyms":["fit","well"],"antonyms":["unhealthy","ill"],"family":["health (n)","healthily (adv)"],"collocations":["healthy diet","healthy lifestyle"],"check":{"q":"What is surprising about the grandmother?","options":["She is old but strong and well","She is young","She is often ill"]}},
-    {"id":"arrive","word":"arrive","pos":"verb","level":"A2","categories":["travel","general"],"ipa":"/əˈraɪv/","tr":"varmak, ulaşmak","definition":"to reach a place, especially at the end of a journey","examples":["Our flight {arrives} at 6 p.m.","What time did you {arrive} at the hotel?"],"synonyms":["reach","get to"],"antonyms":["leave","depart"],"family":["arrival (n)"],"collocations":["arrive at (a place)","arrive in (a city)","arrive late"],"check":{"q":"What happens at 6 p.m.?","options":["The plane lands","The plane leaves","The ticket office opens"]}},
-    {"id":"advice","word":"advice","pos":"noun","level":"A2","categories":["general","daily"],"ipa":"/ədˈvaɪs/","tr":"tavsiye, öğüt","definition":"an opinion that someone gives you about what you should do","examples":["Can you give me some {advice} about learning English?","My teacher's {advice} was very useful."],"hint":"Uncountable: 'some advice', not 'an advice'.","synonyms":["guidance","tip"],"antonyms":[],"family":["advise (v)","adviser (n)"],"collocations":["give advice","take someone's advice","a piece of advice"],"check":{"q":"What does the speaker want?","options":["Suggestions about learning English","A new English book","An English teacher"]}},
-    {"id":"pleasant","word":"pleasant","pos":"adjective","level":"A2","categories":["general"],"ipa":"/ˈpleznt/","tr":"hoş, keyifli","definition":"enjoyable, attractive or friendly","examples":["We had a {pleasant} evening by the river.","The receptionist was very {pleasant}."],"synonyms":["nice","enjoyable"],"antonyms":["unpleasant"],"family":["pleasure (n)","pleasantly (adv)","please (v)"],"collocations":["pleasant surprise","pleasant evening"],"check":{"q":"How was their evening?","options":["Enjoyable","Boring","Dangerous"]}},
-    {"id":"describe","word":"describe","pos":"verb","level":"A2","categories":["general","academic"],"ipa":"/dɪˈskraɪb/","tr":"tarif etmek, betimlemek","definition":"to say or write what someone or something is like","examples":["Can you {describe} the man you saw?","She {described} her new flat in detail."],"synonyms":["explain","portray"],"antonyms":[],"family":["description (n)","descriptive (adj)"],"collocations":["describe in detail","difficult to describe"],"check":{"q":"What did she do?","options":["She told us what her new flat is like","She sold her flat","She cleaned her flat"]}}
+    {
+      "id": "borrow",
+      "word": "borrow",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ˈbɒrəʊ/",
+      "tr": "ödünç almak",
+      "definition": "to take something from someone, with their permission, and give it back later",
+      "examples": [
+        "Can I {borrow} your pen for a minute?",
+        "She {borrowed} money from her brother to buy a car."
+      ],
+      "hint": "Not 'lend' — you are the one who receives.",
+      "synonyms": [],
+      "antonyms": [
+        "lend"
+      ],
+      "family": [
+        "borrower (n)",
+        "borrowing (n)"
+      ],
+      "collocations": [
+        "borrow money",
+        "borrow a book"
+      ],
+      "check": {
+        "q": "How did she get the money for the car?",
+        "options": [
+          "Her brother gave it to her for a while",
+          "She won it",
+          "She sold her house"
+        ],
+        "ex": 1
+      },
+      "examplesTr": [
+        "Kalemini bir dakikalığına ödünç alabilir miyim?",
+        "Araba almak için kardeşinden borç para aldı."
+      ]
+    },
+    {
+      "id": "dangerous",
+      "word": "dangerous",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "general",
+        "travel"
+      ],
+      "ipa": "/ˈdeɪndʒərəs/",
+      "tr": "tehlikeli",
+      "definition": "likely to hurt or harm someone",
+      "examples": [
+        "It's {dangerous} to swim here because of the rocks.",
+        "Driving fast in the rain is {dangerous}."
+      ],
+      "synonyms": [
+        "risky",
+        "unsafe"
+      ],
+      "antonyms": [
+        "safe"
+      ],
+      "family": [
+        "danger (n)",
+        "dangerously (adv)",
+        "endanger (v)"
+      ],
+      "collocations": [
+        "extremely dangerous",
+        "dangerous situation"
+      ],
+      "check": {
+        "q": "Why shouldn't you swim here?",
+        "options": [
+          "The rocks could hurt you",
+          "The water is cold",
+          "It is not allowed on Sundays"
+        ]
+      },
+      "examplesTr": [
+        "Kayalar yüzünden burada yüzmek tehlikeli.",
+        "Yağmurda hızlı araba kullanmak tehlikelidir."
+      ]
+    },
+    {
+      "id": "invite",
+      "word": "invite",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ɪnˈvaɪt/",
+      "tr": "davet etmek",
+      "definition": "to ask someone to come to an event, such as a party or a meal",
+      "examples": [
+        "They {invited} us to their wedding.",
+        "Let's {invite} our neighbours for dinner."
+      ],
+      "synonyms": [
+        "ask"
+      ],
+      "antonyms": [],
+      "family": [
+        "invitation (n)",
+        "inviting (adj)"
+      ],
+      "collocations": [
+        "invite someone to",
+        "invite for dinner"
+      ],
+      "check": {
+        "q": "What did they do?",
+        "options": [
+          "They asked us to come to their wedding",
+          "They cancelled their wedding",
+          "They came to our wedding"
+        ]
+      },
+      "examplesTr": [
+        "Bizi düğünlerine davet ettiler.",
+        "Komşularımızı akşam yemeğine davet edelim."
+      ]
+    },
+    {
+      "id": "improve",
+      "word": "improve",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "general",
+        "academic"
+      ],
+      "ipa": "/ɪmˈpruːv/",
+      "tr": "geliştirmek, iyileştirmek",
+      "definition": "to become better or to make something better",
+      "examples": [
+        "I want to {improve} my English.",
+        "Her health {improved} after the operation."
+      ],
+      "synonyms": [
+        "get better",
+        "enhance"
+      ],
+      "antonyms": [
+        "worsen"
+      ],
+      "family": [
+        "improvement (n)",
+        "improved (adj)"
+      ],
+      "collocations": [
+        "improve skills",
+        "greatly improve"
+      ],
+      "check": {
+        "q": "What does the speaker want?",
+        "options": [
+          "To make their English better",
+          "To stop learning English",
+          "To teach English"
+        ]
+      },
+      "examplesTr": [
+        "İngilizcemi geliştirmek istiyorum.",
+        "Ameliyattan sonra sağlığı düzeldi."
+      ]
+    },
+    {
+      "id": "journey",
+      "word": "journey",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "travel"
+      ],
+      "ipa": "/ˈdʒɜːni/",
+      "tr": "yolculuk",
+      "definition": "the act of travelling from one place to another, especially over a long distance",
+      "examples": [
+        "The {journey} to Ankara takes four hours by train.",
+        "Have a safe {journey}!"
+      ],
+      "synonyms": [
+        "trip"
+      ],
+      "antonyms": [],
+      "family": [
+        "journeys (n, plural)"
+      ],
+      "collocations": [
+        "long journey",
+        "train journey",
+        "safe journey"
+      ],
+      "check": {
+        "q": "How long does it take to travel to Ankara?",
+        "options": [
+          "Four hours",
+          "Four days",
+          "Forty minutes"
+        ]
+      },
+      "examplesTr": [
+        "Ankara'ya tren yolculuğu dört saat sürüyor.",
+        "İyi yolculuklar!"
+      ]
+    },
+    {
+      "id": "decide",
+      "word": "decide",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/dɪˈsaɪd/",
+      "tr": "karar vermek",
+      "definition": "to choose something after thinking about the possibilities",
+      "examples": [
+        "We {decided} to stay at home.",
+        "I can't {decide} which dress to buy."
+      ],
+      "synonyms": [
+        "choose"
+      ],
+      "antonyms": [
+        "hesitate"
+      ],
+      "family": [
+        "decision (n)",
+        "decisive (adj)"
+      ],
+      "collocations": [
+        "decide to do",
+        "finally decide"
+      ],
+      "check": {
+        "q": "What was the result of their thinking?",
+        "options": [
+          "They chose to stay home",
+          "They went on holiday",
+          "They argued"
+        ]
+      },
+      "examplesTr": [
+        "Evde kalmaya karar verdik.",
+        "Hangi elbiseyi alacağıma karar veremiyorum."
+      ]
+    },
+    {
+      "id": "careful",
+      "word": "careful",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈkeəfl/",
+      "tr": "dikkatli",
+      "definition": "giving a lot of attention to what you are doing so that you avoid mistakes or harm",
+      "examples": [
+        "Be {careful}! The floor is wet.",
+        "He is a very {careful} driver."
+      ],
+      "synonyms": [
+        "cautious"
+      ],
+      "antonyms": [
+        "careless"
+      ],
+      "family": [
+        "care (n, v)",
+        "carefully (adv)",
+        "careless (adj)"
+      ],
+      "collocations": [
+        "be careful",
+        "careful with"
+      ],
+      "check": {
+        "q": "Why should you pay attention?",
+        "options": [
+          "You could slip on the wet floor",
+          "The floor is dirty",
+          "Someone is sleeping"
+        ]
+      },
+      "examplesTr": [
+        "Dikkat et! Yer ıslak.",
+        "O çok dikkatli bir sürücü."
+      ]
+    },
+    {
+      "id": "rarely",
+      "word": "rarely",
+      "pos": "adverb",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈreəli/",
+      "tr": "nadiren",
+      "definition": "not often",
+      "examples": [
+        "I {rarely} eat meat these days.",
+        "It {rarely} snows in this part of the country."
+      ],
+      "synonyms": [
+        "seldom"
+      ],
+      "antonyms": [
+        "often",
+        "frequently"
+      ],
+      "family": [
+        "rare (adj)"
+      ],
+      "collocations": [
+        "very rarely",
+        "only rarely"
+      ],
+      "check": {
+        "q": "How often does it snow there?",
+        "options": [
+          "Almost never",
+          "Every winter",
+          "Every day"
+        ]
+      },
+      "examplesTr": [
+        "Bugünlerde nadiren et yiyorum.",
+        "Ülkenin bu bölgesinde nadiren kar yağar."
+      ]
+    },
+    {
+      "id": "appointment",
+      "word": "appointment",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "daily",
+        "business"
+      ],
+      "ipa": "/əˈpɔɪntmənt/",
+      "tr": "randevu",
+      "definition": "an arrangement to meet someone at a particular time",
+      "examples": [
+        "I have a doctor's {appointment} at ten.",
+        "Please call to make an {appointment}."
+      ],
+      "synonyms": [
+        "meeting"
+      ],
+      "antonyms": [],
+      "family": [
+        "appoint (v)"
+      ],
+      "collocations": [
+        "make an appointment",
+        "cancel an appointment",
+        "dentist appointment"
+      ],
+      "check": {
+        "q": "What is happening at ten?",
+        "options": [
+          "The speaker is seeing a doctor",
+          "The speaker is starting work",
+          "The shop is closing"
+        ]
+      },
+      "examplesTr": [
+        "Saat onda doktor randevum var.",
+        "Randevu almak için lütfen arayın."
+      ]
+    },
+    {
+      "id": "receipt",
+      "word": "receipt",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "daily",
+        "business",
+        "travel"
+      ],
+      "ipa": "/rɪˈsiːt/",
+      "tr": "fiş, makbuz",
+      "definition": "a piece of paper that shows you have paid for something",
+      "examples": [
+        "Keep the {receipt} in case you want to return it.",
+        "Could I have a {receipt}, please?"
+      ],
+      "hint": "The 'p' is silent.",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "receive (v)",
+        "reception (n)"
+      ],
+      "collocations": [
+        "keep the receipt",
+        "ask for a receipt"
+      ],
+      "check": {
+        "q": "Why should you keep the paper?",
+        "options": [
+          "You might want to bring the item back",
+          "It has a discount code",
+          "It is a gift"
+        ]
+      },
+      "examplesTr": [
+        "İade etmek istersen diye fişi sakla.",
+        "Fiş alabilir miyim, lütfen?"
+      ]
+    },
+    {
+      "id": "crowded",
+      "word": "crowded",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "travel",
+        "daily"
+      ],
+      "ipa": "/ˈkraʊdɪd/",
+      "tr": "kalabalık",
+      "definition": "full of people",
+      "examples": [
+        "The metro is always {crowded} at 8 a.m.",
+        "We left because the beach was too {crowded}."
+      ],
+      "synonyms": [
+        "packed",
+        "busy"
+      ],
+      "antonyms": [
+        "empty",
+        "deserted"
+      ],
+      "family": [
+        "crowd (n)"
+      ],
+      "collocations": [
+        "crowded place",
+        "overcrowded"
+      ],
+      "check": {
+        "q": "Why did they leave the beach?",
+        "options": [
+          "There were too many people",
+          "The water was dirty",
+          "It started raining"
+        ],
+        "ex": 1
+      },
+      "examplesTr": [
+        "Metro sabah 8'de her zaman kalabalıktır.",
+        "Plaj çok kalabalık olduğu için ayrıldık."
+      ]
+    },
+    {
+      "id": "enjoy",
+      "word": "enjoy",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "tr": "keyif almak, tadını çıkarmak",
+      "definition": "to get pleasure from something",
+      "examples": [
+        "Did you {enjoy} the film?",
+        "I really {enjoy} cooking for my friends."
+      ],
+      "synonyms": [
+        "like",
+        "love"
+      ],
+      "antonyms": [
+        "dislike"
+      ],
+      "family": [
+        "enjoyable (adj)",
+        "enjoyment (n)"
+      ],
+      "collocations": [
+        "enjoy yourself",
+        "really enjoy",
+        "enjoy doing"
+      ],
+      "check": {
+        "q": "How does the speaker feel about cooking for friends?",
+        "options": [
+          "They like it a lot",
+          "They hate it",
+          "They never do it"
+        ],
+        "ex": 1
+      },
+      "examplesTr": [
+        "Filmi beğendin mi?",
+        "Arkadaşlarım için yemek yapmaktan gerçekten keyif alıyorum."
+      ]
+    },
+    {
+      "id": "forget",
+      "word": "forget",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/fəˈɡet/",
+      "tr": "unutmak",
+      "definition": "to not remember something",
+      "examples": [
+        "Don't {forget} your umbrella.",
+        "I {forgot} her name again."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "remember"
+      ],
+      "family": [
+        "forgetful (adj)",
+        "forgot / forgotten (past)"
+      ],
+      "collocations": [
+        "forget to do",
+        "completely forget"
+      ],
+      "check": {
+        "q": "What is the speaker's problem with her name?",
+        "options": [
+          "They can't remember it",
+          "They don't like it",
+          "They can't spell it"
+        ],
+        "ex": 1
+      },
+      "examplesTr": [
+        "Şemsiyeni unutma.",
+        "Adını yine unuttum."
+      ]
+    },
+    {
+      "id": "prefer",
+      "word": "prefer",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/prɪˈfɜː(r)/",
+      "tr": "tercih etmek",
+      "definition": "to like one thing or person more than another",
+      "examples": [
+        "I {prefer} tea to coffee.",
+        "Would you {prefer} to sit inside?"
+      ],
+      "synonyms": [
+        "favour"
+      ],
+      "antonyms": [],
+      "family": [
+        "preference (n)",
+        "preferable (adj)"
+      ],
+      "collocations": [
+        "prefer A to B",
+        "would prefer"
+      ],
+      "check": {
+        "q": "Which drink does the speaker like more?",
+        "options": [
+          "Tea",
+          "Coffee",
+          "Neither"
+        ]
+      },
+      "examplesTr": [
+        "Çayı kahveye tercih ederim.",
+        "İçeride oturmayı tercih eder misiniz?"
+      ]
+    },
+    {
+      "id": "ordinary",
+      "word": "ordinary",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈɔːdnri/",
+      "tr": "sıradan, olağan",
+      "definition": "normal; not special or different",
+      "examples": [
+        "It was just an {ordinary} day at work.",
+        "They live in an {ordinary} house on a quiet street."
+      ],
+      "synonyms": [
+        "normal",
+        "usual"
+      ],
+      "antonyms": [
+        "extraordinary",
+        "unusual"
+      ],
+      "family": [
+        "ordinarily (adv)",
+        "extraordinary (adj)"
+      ],
+      "collocations": [
+        "ordinary people",
+        "out of the ordinary"
+      ],
+      "check": {
+        "q": "What kind of day was it?",
+        "options": [
+          "A normal day with nothing special",
+          "An exciting day",
+          "A holiday"
+        ]
+      },
+      "examplesTr": [
+        "İşte sıradan bir gündü.",
+        "Sakin bir sokakta sıradan bir evde yaşıyorlar."
+      ]
+    },
+    {
+      "id": "healthy",
+      "word": "healthy",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "general",
+        "daily",
+        "science"
+      ],
+      "ipa": "/ˈhelθi/",
+      "tr": "sağlıklı",
+      "definition": "good for your health, or physically strong and well",
+      "examples": [
+        "Vegetables are part of a {healthy} diet.",
+        "My grandmother is ninety and still very {healthy}."
+      ],
+      "synonyms": [
+        "fit",
+        "well"
+      ],
+      "antonyms": [
+        "unhealthy",
+        "ill"
+      ],
+      "family": [
+        "health (n)",
+        "healthily (adv)"
+      ],
+      "collocations": [
+        "healthy diet",
+        "healthy lifestyle"
+      ],
+      "check": {
+        "q": "What is surprising about the grandmother?",
+        "options": [
+          "She is old but strong and well",
+          "She is young",
+          "She is often ill"
+        ],
+        "ex": 1
+      },
+      "examplesTr": [
+        "Sebzeler sağlıklı bir beslenmenin parçasıdır.",
+        "Büyükannem doksan yaşında ve hâlâ çok sağlıklı."
+      ]
+    },
+    {
+      "id": "arrive",
+      "word": "arrive",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "travel",
+        "general"
+      ],
+      "ipa": "/əˈraɪv/",
+      "tr": "varmak, ulaşmak",
+      "definition": "to reach a place, especially at the end of a journey",
+      "examples": [
+        "Our flight {arrives} at 6 p.m.",
+        "What time did you {arrive} at the hotel?"
+      ],
+      "synonyms": [
+        "reach",
+        "get to"
+      ],
+      "antonyms": [
+        "leave",
+        "depart"
+      ],
+      "family": [
+        "arrival (n)"
+      ],
+      "collocations": [
+        "arrive at (a place)",
+        "arrive in (a city)",
+        "arrive late"
+      ],
+      "check": {
+        "q": "What happens at 6 p.m.?",
+        "options": [
+          "The plane lands",
+          "The plane leaves",
+          "The ticket office opens"
+        ]
+      },
+      "examplesTr": [
+        "Uçağımız akşam 6'da varıyor.",
+        "Otele saat kaçta vardın?"
+      ]
+    },
+    {
+      "id": "advice",
+      "word": "advice",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ədˈvaɪs/",
+      "tr": "tavsiye, öğüt",
+      "definition": "an opinion that someone gives you about what you should do",
+      "examples": [
+        "Can you give me some {advice} about learning English?",
+        "My teacher's {advice} was very useful."
+      ],
+      "hint": "Uncountable: 'some advice', not 'an advice'.",
+      "synonyms": [
+        "guidance",
+        "tip"
+      ],
+      "antonyms": [],
+      "family": [
+        "advise (v)",
+        "adviser (n)"
+      ],
+      "collocations": [
+        "give advice",
+        "take someone's advice",
+        "a piece of advice"
+      ],
+      "check": {
+        "q": "What does the speaker want?",
+        "options": [
+          "Suggestions about learning English",
+          "A new English book",
+          "An English teacher"
+        ]
+      },
+      "examplesTr": [
+        "İngilizce öğrenmek hakkında bana biraz tavsiye verebilir misin?",
+        "Öğretmenimin tavsiyesi çok faydalıydı."
+      ]
+    },
+    {
+      "id": "pleasant",
+      "word": "pleasant",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈpleznt/",
+      "tr": "hoş, keyifli",
+      "definition": "enjoyable, attractive or friendly",
+      "examples": [
+        "We had a {pleasant} evening by the river.",
+        "The receptionist was very {pleasant}."
+      ],
+      "synonyms": [
+        "nice",
+        "enjoyable"
+      ],
+      "antonyms": [
+        "unpleasant"
+      ],
+      "family": [
+        "pleasure (n)",
+        "pleasantly (adv)",
+        "please (v)"
+      ],
+      "collocations": [
+        "pleasant surprise",
+        "pleasant evening"
+      ],
+      "check": {
+        "q": "How was their evening?",
+        "options": [
+          "Enjoyable",
+          "Boring",
+          "Dangerous"
+        ]
+      },
+      "examplesTr": [
+        "Nehir kenarında keyifli bir akşam geçirdik.",
+        "Resepsiyon görevlisi çok hoş biriydi."
+      ]
+    },
+    {
+      "id": "describe",
+      "word": "describe",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "general",
+        "academic"
+      ],
+      "ipa": "/dɪˈskraɪb/",
+      "tr": "tarif etmek, betimlemek",
+      "definition": "to say or write what someone or something is like",
+      "examples": [
+        "Can you {describe} the man you saw?",
+        "She {described} her new flat in detail."
+      ],
+      "synonyms": [
+        "explain",
+        "portray"
+      ],
+      "antonyms": [],
+      "family": [
+        "description (n)",
+        "descriptive (adj)"
+      ],
+      "collocations": [
+        "describe in detail",
+        "difficult to describe"
+      ],
+      "check": {
+        "q": "What did she do?",
+        "options": [
+          "She told us what her new flat is like",
+          "She sold her flat",
+          "She cleaned her flat"
+        ],
+        "ex": 1
+      },
+      "examplesTr": [
+        "Gördüğün adamı tarif edebilir misin?",
+        "Yeni dairesini ayrıntılı olarak anlattı."
+      ]
+    }
   ]
 }

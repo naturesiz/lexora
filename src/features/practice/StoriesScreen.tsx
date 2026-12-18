@@ -5,7 +5,7 @@ import { content } from '../../content'
 import type { Story } from '../../content/schema'
 import { recordAnswer } from '../../db/repo'
 import { readingQuestion } from '../../engine/questions/generate'
-import { LevelBadge, PageHeader, SpeakButton } from '../../components/ui'
+import { LevelBadge, PageHeader, SpeakButton, TrReveal } from '../../components/ui'
 import { useLang, useProfile, useT, useWordStates, useWords } from '../../state/hooks'
 import { QuestionView } from '../session/QuestionView'
 
@@ -61,7 +61,10 @@ function StoryReader({ story }: { story: Story }) {
       <article className="stack" style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-xl)', lineHeight: 1.6 }}>
         {story.paragraphs.map((para, i) => (
           <div key={i} className="row" style={{ alignItems: 'flex-start' }}>
-            <p className="grow">{renderPara(para)}</p>
+            <div className="grow">
+              <p>{renderPara(para)}</p>
+              <TrReveal text={story.paragraphsTr?.[i]} />
+            </div>
             <SpeakButton text={para} />
           </div>
         ))}

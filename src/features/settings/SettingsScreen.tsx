@@ -9,7 +9,7 @@ import { clearProfileData, deleteProfile, updateProfile } from '../../db/repo'
 import type { ProfileSettings } from '../../db/types'
 import { ConfirmDialog, PageHeader, Segmented, Switch } from '../../components/ui'
 import { downloadText } from '../../lib/download'
-import { hasEnglishVoice, speak, speechSupported } from '../../lib/speech'
+import { hasEnglishVoice, rankedVoices, speak, speechSupported } from '../../lib/speech'
 import { useApp } from '../../state/app'
 import { useProfile, useT } from '../../state/hooks'
 
@@ -53,14 +53,18 @@ export default function SettingsScreen() {
   const [persisted, setPersisted] = useState<boolean | null>(null)
   const [swActive, setSwActive] = useState(false)
   const [voice, setVoice] = useState(true)
+  const [voiceList, setVoiceList] = useState<SpeechSynthesisVoice[]>([])
   const fileRef = useRef<HTMLInputElement>(null)
   const standalone = typeof window !== 'undefined' && (window.matchMedia?.('(display-mode: standalone)').matches || (navigator as unknown as { standalone?: boolean }).standalone === true)
 
   useEffect(() => {
     void navigator.storage?.persisted?.().then(setPersisted).catch(() => setPersisted(false))
     setSwActive(!!navigator.serviceWorker?.controller)
-    setTimeout(() => setVoice(speechSupported() && hasEnglishVoice()), 400)
-  }, [])
+    const load = () => { setVoice(speechSupported() && hasEnglishVoice()); setVoiceList(rankedVoices(p.settings.accent)) }
+    setTimeout(load, 400)
+    if (speechSupported()) speechSynthesis.addEventListener?.('voiceschanged', load)
+    return () => { if (speechSupported()) speechSynthesis.removeEventListener?.('voiceschanged', load) }
+  }, [p.settings.accent])
 
   const restore = async (file: File) => {
     const parsed = parseBackup(await file.text())
@@ -109,12 +113,19 @@ export default function SettingsScreen() {
 
       <Section title={t('settings.audio')}>
         <Row label={t('settings.accent')}><Segmented value={s.accent} onChange={(v) => set({ accent: v })} options={[{ value: 'en-GB', label: 'British' }, { value: 'en-US', label: 'American' }]} /></Row>
+        <Row label={t('settings.voice')} hint={t('settings.voiceHelp')}>
+          <select className="select" style={{ maxWidth: 260 }} value={s.voiceURI ?? ''} onChange={(e) => { set({ voiceURI: e.target.value }); const v = voiceList.find((x) => x.voiceURI === e.target.value); speak('She was reluctant to accept the offer.', { accent: s.accent, rate: s.speechRate, voiceURI: v?.voiceURI }) }} aria-label={t('settings.voice')}>
+            <option value="">{t('settings.voiceAuto')}</option>
+            {voiceList.map((v) => <option key={v.voiceURI} value={v.voiceURI}>{v.name} · {v.lang}</option>)}
+          </select>
+        </Row>
+        <Row label={t('settings.translations')} hint={t('settings.translationsHint')}><Switch checked={s.showTranslations !== false} onChange={(v) => set({ showTranslations: v })} label={t('settings.translations')} /></Row>
         <Row label={t('settings.speechRate')}>
           <input className="range" style={{ maxWidth: 200 }} type="range" min={0.6} max={1.2} step={0.05} value={s.speechRate} onChange={(e) => set({ speechRate: Number(e.target.value) })} aria-label={t('settings.speechRate')} />
         </Row>
         <Row label={t('settings.autoplay')}><Switch checked={s.autoPlayAudio} onChange={(v) => set({ autoPlayAudio: v })} label={t('settings.autoplay')} /></Row>
         <Row label={t('settings.testVoice')} hint={voice ? undefined : t('settings.noVoice')}>
-          <button className="btn btn-secondary btn-sm" onClick={() => speak('She was reluctant to accept the offer.', { accent: s.accent, rate: s.speechRate })}><Volume2 /> {t('common.listen')}</button>
+          <button className="btn btn-secondary btn-sm" onClick={() => speak('She was reluctant to accept the offer.', { accent: s.accent, rate: s.speechRate, voiceURI: s.voiceURI })}><Volume2 /> {t('common.listen')}</button>
         </Row>
       </Section>
 

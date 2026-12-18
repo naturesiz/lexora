@@ -12,7 +12,11 @@ export function PwaPrompt() {
   const toast = useApp((s) => s.toast)
   const { needRefresh: [needRefresh], offlineReady: [offlineReady], updateServiceWorker } = useRegisterSW({
     onRegisteredSW(_url, reg) {
-      if (reg) setInterval(() => { reg.update().catch(() => undefined) }, 60 * 60 * 1000)
+      if (!reg) return
+      const check = () => { if (navigator.onLine) reg.update().catch(() => undefined) }
+      // Installed iOS apps are usually resumed rather than reloaded, so also check when the app comes back to the foreground.
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check() })
+      setInterval(check, 60 * 60 * 1000)
     },
   })
   useEffect(() => {

@@ -81,10 +81,19 @@ export interface GenContext {
 
 const levelIdx = (l: Cefr) => CEFR_LEVELS.indexOf(l)
 
+/** Normalised Turkish senses: "meşgul; kalabalık" → {meşgul, kalabalık}. Used so two options never share a meaning. */
+function trSenses(tr: string): Set<string> {
+  return new Set(tr.toLocaleLowerCase('tr').replace(/\([^)]*\)/g, '').split(/[;,/]/).map((x) => x.trim()).filter(Boolean))
+}
+
 /** Distractor words: same part of speech, closest level first, never the target or its synonyms. */
 export function distractorWords(target: Word, pool: Word[], n: number, rng: Rng = Math.random): Word[] {
   const banned = new Set([target.word.toLowerCase(), ...target.synonyms.map((s) => s.toLowerCase())])
-  const candidates = pool.filter((w) => w.id !== target.id && !banned.has(w.word.toLowerCase()) && w.tr !== target.tr)
+  const senses = trSenses(target.tr)
+  const candidates = pool.filter((w) =>
+    w.id !== target.id && !banned.has(w.word.toLowerCase()) &&
+    !w.synonyms.some((s) => s.toLowerCase() === target.word.toLowerCase()) &&
+    ![...trSenses(w.tr)].some((x) => senses.has(x)))
   const samePos = candidates.filter((w) => w.pos === target.pos)
   const ranked = shuffle(samePos.length >= n ? samePos : candidates, rng).sort(
     (a, b) => Math.abs(levelIdx(a.level) - levelIdx(target.level)) - Math.abs(levelIdx(b.level) - levelIdx(target.level)),
@@ -153,6 +162,7 @@ export function cloze(w: Word, ctx: GenContext, exampleIndex = 0): Question | nu
     format: 'choice', instruction: t.fillBlank, prompt: blankOut(ex),
     options: shuffleOptions(options, ctx.rng), answer: parts.target,
     explanation: `${t.correctForm(parts.target)} ${t.means(w.word, w.tr)}`, whyWrong, audio: stripBraces(ex),
+    translation: w.examplesTr?.[exampleIndex],
   })
 }
 
@@ -168,17 +178,21 @@ export function clozeContext(w: Word, ctx: GenContext): Question | null {
     answer: parts.target, accept: [parts.target],
     hint: `${parts.target[0]}${'·'.repeat(Math.max(0, parts.target.length - 1))}`,
     explanation: `${t.correctForm(parts.target)} ${t.means(w.word, w.tr)}`, audio: stripBraces(ex),
+    translation: w.examplesTr?.[idx],
   })
 }
 
 export function comprehension(w: Word, ctx: GenContext): Question | null {
-  if (!w.check || !w.examples[0]) return null
+  const exIdx = w.check?.ex ?? 0
+  const ex = w.examples[exIdx]
+  if (!w.check || !ex) return null
   const t = L[ctx.lang]
   const correct = w.check.options[0] as string
   return base(w, 'comprehension', {
-    format: 'choice', instruction: t.comprehension, context: stripBraces(w.examples[0]), prompt: w.check.q,
+    format: 'choice', instruction: t.comprehension, context: stripBraces(ex), prompt: w.check.q,
     options: shuffleOptions(w.check.options, ctx.rng), answer: correct,
-    explanation: `${t.means(w.word, w.tr)} ${w.definition}.`, audio: stripBraces(w.examples[0]),
+    explanation: `${t.means(w.word, w.tr)} ${w.definition}.`, audio: stripBraces(ex),
+    translation: w.examplesTr?.[exIdx],
   })
 }
 
@@ -203,6 +217,7 @@ export function listeningSentence(w: Word, ctx: GenContext): Question | null {
     context: blankOut(ex),
     options: shuffleOptions([...new Set([parts.target, ...ds.map((d) => d.form)])], ctx.rng), answer: parts.target,
     explanation: `“${stripBraces(ex)}” — ${t.means(w.word, w.tr)}`,
+    translation: w.examplesTr?.[0],
   })
 }
 
@@ -291,6 +306,7 @@ export function ordering(w: Word, ctx: GenContext): Question | null {
   return base(w, 'ordering', {
     format: 'order', instruction: t.order, prompt: w.tr, tokens: shuffleOptions(tokens, ctx.rng),
     answer: tokens.join(' '), explanation: stripBraces(ex), audio: stripBraces(ex),
+    translation: w.examplesTr?.[w.examples.indexOf(ex)],
   })
 }
 

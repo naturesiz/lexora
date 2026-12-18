@@ -1,8 +1,15 @@
-# Project Status — v0.1.0 (2026-12-18)
+# Project Status — v0.2.0 (2026-12-18)
+
+## v0.2.0 changes
+- **Voice**: speech now ranks installed voices (Premium/Enhanced/known natural voices first, novelty and compact voices last) and Settings has a voice picker. Quality still depends on the voices installed on the device.
+- **Tap-to-translate**: every vocabulary example and story paragraph has a Turkish translation behind a small "Türkçesi" chip. In questions it appears only in the feedback, after answering. Can be turned off in Settings.
+- **Question fixes**: 14 comprehension checks were asked about the wrong example sentence (e.g. "borrow"); checks now carry an `ex` index. A C2 error-correction item with a debatable answer was replaced. Distractors can no longer share a Turkish meaning with the answer (e.g. busy/crowded). "Bilmiyorum" no longer shows "Tam değil".
+- **Updates**: installed apps check for a new version whenever they return to the foreground (iOS resumes instead of reloading), plus hourly.
+
 
 ## Verified
 - `npm run typecheck` clean (TS strict + noUncheckedIndexedAccess).
-- `npm test`: 33 unit/integration tests pass (engine, content validation, profile isolation, FSRS reviews, custom words, backup round-trip).
+- `npm test`: 38 unit/integration tests pass (engine, content validation, profile isolation, FSRS reviews, custom words, backup round-trip).
 - `npm run build`: production build + service worker (39 precached files).
 - Headless Chrome smoke run (390×844 and 1366×900): onboarding → Today → learning loop (40 steps) → all main screens, no console errors.
 

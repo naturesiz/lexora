@@ -133,7 +133,7 @@ export function useSpeaker() {
   useEffect(() => () => stopSpeaking(), [])
   const play = (text: string, rate?: number) => {
     setPlaying(true)
-    speak(text, { accent: p?.settings.accent ?? 'en-GB', rate: rate ?? p?.settings.speechRate ?? 0.95, onEnd: () => setPlaying(false) })
+    speak(text, { accent: p?.settings.accent ?? 'en-GB', voiceURI: p?.settings.voiceURI, rate: rate ?? p?.settings.speechRate ?? 0.95, onEnd: () => setPlaying(false) })
   }
   return { play, playing }
 }
@@ -169,4 +169,24 @@ export function Toasts() {
 export function Highlighted({ text }: { text: string }) {
   const parts = text.split(/(\{[^}]+\})/g)
   return <>{parts.map((p, i) => (p.startsWith('{') ? <mark key={i}>{p.slice(1, -1)}</mark> : <span key={i}>{p}</span>))}</>
+}
+
+/**
+ * Small "Turkish" chip under an English sentence; tapping reveals the translation.
+ * Hidden entirely when the profile turned translations off or no translation exists.
+ */
+export function TrReveal({ text, initiallyOpen }: { text?: string; initiallyOpen?: boolean }) {
+  const t = useT()
+  const p = useActiveProfile()
+  const [open, setOpen] = useState(!!initiallyOpen)
+  if (!text || p?.settings.showTranslations === false) return null
+  return (
+    <div className="tr-reveal">
+      <button type="button" className="tr-chip" aria-expanded={open}
+        onClick={(e) => { e.stopPropagation(); setOpen((o) => !o) }}>
+        {open ? t('common.hideTr') : t('common.showTr')}
+      </button>
+      {open && <p className="tr-text" lang="tr">{text}</p>}
+    </div>
+  )
 }

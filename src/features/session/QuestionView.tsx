@@ -3,7 +3,7 @@ import { Check, X, Lightbulb } from 'lucide-react'
 import type { AnswerResult, Question } from '../../engine/questions/types'
 import { checkTyped } from '../../engine/text'
 import { shuffle } from '../../engine/random'
-import { SpeakButton } from '../../components/ui'
+import { SpeakButton, TrReveal } from '../../components/ui'
 import { useActiveProfile, useT } from '../../state/hooks'
 
 /**
@@ -87,12 +87,13 @@ function Feedback({ q, r }: { q: Question; r: AnswerResult }) {
     <div className={`feedback ${r.correct ? 'feedback-ok' : 'feedback-bad'}`} role="status">
       <div className="feedback-title">
         {r.correct ? <Check size={18} /> : <X size={18} />}
-        {r.correct ? (r.typo ? t('common.typo') : t('common.correct')) : t('common.wrong')}
+        {r.correct ? (r.typo ? t('common.typo') : t('common.correct')) : r.chosen === '' ? t('common.skipped') : t('common.wrong')}
       </div>
       {!r.correct && q.format !== 'match' && <div><span className="muted">{t('common.answer')}:</span> <strong>{q.answer}</strong></div>}
       {r.typo && <div><span className="muted">{t('common.answer')}:</span> <strong>{q.answer}</strong></div>}
       {why && <div>{why}</div>}
       <div className="muted">{q.explanation}</div>
+      <TrReveal text={q.translation} />
     </div>
   )
 }

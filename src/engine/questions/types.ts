@@ -36,6 +36,8 @@ export interface Question {
   hint?: string
   /** Always shown after answering */
   explanation: string
+  /** Turkish translation of the sentence; shown only after answering */
+  translation?: string
   /** Extra explanation keyed by the wrong option the learner chose */
   whyWrong?: Record<string, string>
 }

@@ -211,3 +211,19 @@ describe('new word selection', () => {
     expect(picked[20]!.level).toBe('B2')
   })
 })
+
+describe('distractors never share a meaning with the target', () => {
+  it('meaning-choice options have distinct Turkish senses', async () => {
+    const { content } = await import('../content')
+    const { meaningChoice } = await import('./questions/generate')
+    const { mulberry32 } = await import('./random')
+    const rng = mulberry32(7)
+    for (const w of content.words) {
+      const q = meaningChoice(w, { pool: content.words, lang: 'tr', rng })
+      const norm = (o: string) => o.toLocaleLowerCase('tr').replace(/\([^)]*\)/g, '').split(/[;,/]/).map((x) => x.trim()).filter(Boolean)
+      const target = new Set(norm(w.tr))
+      const clash = (q.options ?? []).filter((o) => o !== w.tr).flatMap(norm).filter((x) => target.has(x))
+      expect([w.id, clash]).toEqual([w.id, []])
+    }
+  })
+})

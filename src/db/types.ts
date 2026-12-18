@@ -17,6 +17,10 @@ export interface ProfileSettings {
   theme: ThemeMode
   fontScale: number
   speechRate: number
+  /** Chosen speech voice (voiceURI); empty = best available voice for the accent */
+  voiceURI?: string
+  /** Show the Turkish translation under example sentences on tap */
+  showTranslations?: boolean
   autoPlayAudio: boolean
   reminders: boolean
   focusCategories: Category[]

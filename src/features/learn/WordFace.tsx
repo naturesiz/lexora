@@ -1,5 +1,5 @@
 import type { Word } from '../../content/schema'
-import { Highlighted, SpeakButton } from '../../components/ui'
+import { Highlighted, SpeakButton, TrReveal } from '../../components/ui'
 import { useT } from '../../state/hooks'
 
 /** Full word details (flashcard back, presentation step, word page). */
@@ -13,9 +13,12 @@ export function WordDetails({ w, compact }: { w: Word; compact?: boolean }) {
       </div>
       <div className="flash-section">
         <div className="eyebrow">{t('flash.examples')}</div>
-        {w.examples.slice(0, compact ? 1 : 3).map((e) => (
+        {w.examples.slice(0, compact ? 1 : 3).map((e, i) => (
           <div key={e} className="row" style={{ alignItems: 'flex-start' }}>
-            <p className="flash-example grow"><Highlighted text={e} /></p>
+            <div className="grow">
+              <p className="flash-example"><Highlighted text={e} /></p>
+              <TrReveal text={w.examplesTr?.[i]} />
+            </div>
             <SpeakButton text={e.replace(/[{}]/g, '')} />
           </div>
         ))}

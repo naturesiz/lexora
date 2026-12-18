@@ -36,12 +36,15 @@ export const wordSchema = z.object({
   tr: z.string().min(1),
   definition: z.string().min(1),
   examples: z.array(exampleSchema).min(1),
+  /** Turkish translation of each example, same order (optional, revealed on tap) */
+  examplesTr: z.array(z.string()).optional(),
   hint: z.string().optional(),
   synonyms: z.array(z.string()).default([]),
   antonyms: z.array(z.string()).default([]),
   family: z.array(z.string()).default([]),
   collocations: z.array(z.string()).default([]),
-  check: z.object({ q: z.string(), options: optionsSchema }).optional(),
+  /** Comprehension check; `ex` = index of the example sentence it is about (default 0) */
+  check: z.object({ q: z.string(), options: optionsSchema, ex: z.number().int().min(0).optional() }).optional(),
 })
 export type Word = z.infer<typeof wordSchema>
 
@@ -134,6 +137,8 @@ export const storySchema = z.object({
   title: z.string(),
   words: z.array(z.string()),
   paragraphs: z.array(z.string()).min(1),
+  /** Turkish translation of each paragraph, same order (optional, revealed on tap) */
+  paragraphsTr: z.array(z.string()).optional(),
   questions: z.array(comprehensionQuestionSchema),
 })
 export type Story = z.infer<typeof storySchema>

@@ -1,925 +1,925 @@
 {
- "id": "core-grammar",
- "kind": "grammar",
- "title": "Core Grammar A1–C2",
- "version": 1,
- "license": "Original LEXORA content, CC BY 4.0",
- "topics": [
-  {
-   "id": "present-simple",
-   "level": "A1",
-   "title": "Present Simple",
-   "titleTr": "Geniş Zaman",
-   "summary": "Use the present simple for habits, routines and facts. Add -s/-es for he/she/it.",
-   "rules": [
-    "I/you/we/they work · he/she/it works",
-    "Negative: don't / doesn't + base verb",
-    "Question: Do/Does + subject + base verb?"
-   ],
-   "examples": [
-    "She works in a bank.",
-    "They don't eat meat.",
-    "Does he play tennis?"
-   ]
-  },
-  {
-   "id": "articles",
-   "level": "A1",
-   "title": "Articles: a / an / the",
-   "titleTr": "Tanımlıklar",
-   "summary": "Use a/an for one thing mentioned for the first time; the when both speakers know which one.",
-   "rules": [
-    "a + consonant sound: a book, a university",
-    "an + vowel sound: an apple, an hour",
-    "the = specific / already known"
-   ],
-   "examples": [
-    "I saw a dog. The dog was huge.",
-    "She's an engineer."
-   ]
-  },
-  {
-   "id": "past-simple",
-   "level": "A2",
-   "title": "Past Simple",
-   "titleTr": "Geçmiş Zaman",
-   "summary": "Use the past simple for finished actions at a specific time in the past (yesterday, in 2019, last week).",
-   "rules": [
-    "Regular: work → worked",
-    "Irregular: go → went, see → saw",
-    "Negative/question: did + base verb"
-   ],
-   "examples": [
-    "I visited Rome last year.",
-    "Did you see the match?",
-    "She didn't go out."
-   ]
-  },
-  {
-   "id": "comparatives",
-   "level": "A2",
-   "title": "Comparatives and Superlatives",
-   "titleTr": "Karşılaştırma",
-   "summary": "Short adjectives take -er/-est; long adjectives take more/most.",
-   "rules": [
-    "cheap → cheaper → the cheapest",
-    "expensive → more expensive → the most expensive",
-    "good → better → best · bad → worse → worst"
-   ],
-   "examples": [
-    "This phone is cheaper than that one.",
-    "It's the best film I've ever seen."
-   ]
-  },
-  {
-   "id": "countable-uncountable",
-   "level": "A2",
-   "title": "Much / Many / A lot of",
-   "titleTr": "Sayılabilen ve sayılamayan isimler",
-   "summary": "Many for countable nouns, much for uncountable nouns (mostly in questions and negatives).",
-   "rules": [
-    "many books, many people",
-    "much water, much advice, much information",
-    "a lot of works with both"
-   ],
-   "examples": [
-    "How much money do you have?",
-    "There aren't many chairs."
-   ]
-  },
-  {
-   "id": "present-perfect-vs-past-simple",
-   "level": "B1",
-   "title": "Present Perfect vs Past Simple",
-   "titleTr": "Present Perfect ve Past Simple",
-   "summary": "Past simple = finished time (yesterday, in 2010). Present perfect = connection to now (ever, never, already, yet, since, for) with no finished time.",
-   "rules": [
-    "Finished time word → past simple: I saw him yesterday.",
-    "Life experience / unfinished time → present perfect: I've seen that film.",
-    "since + point in time, for + period, with present perfect"
-   ],
-   "examples": [
-    "I have lived here since 2015.",
-    "I lived in Paris in 2015.",
-    "Have you ever been to Japan?"
-   ]
-  },
-  {
-   "id": "first-conditional",
-   "level": "B1",
-   "title": "First Conditional",
-   "titleTr": "Birinci tip koşul",
-   "summary": "Real future possibility: if + present simple, will + base verb.",
-   "rules": [
-    "If it rains, we will stay inside.",
-    "Don't use will after if."
-   ],
-   "examples": [
-    "If you study, you'll pass.",
-    "I'll call you if I have time."
-   ]
-  },
-  {
-   "id": "passive-voice",
-   "level": "B1",
-   "title": "Passive Voice",
-   "titleTr": "Edilgen çatı",
-   "summary": "Use be + past participle when the action is more important than who does it.",
-   "rules": [
-    "Present: is made · Past: was made · Perfect: has been made",
-    "by + agent only if important"
-   ],
-   "examples": [
-    "This bridge was built in 1890.",
-    "English is spoken here."
-   ]
-  },
-  {
-   "id": "gerund-infinitive",
-   "level": "B1",
-   "title": "Gerund or Infinitive",
-   "titleTr": "-ing mi to mu?",
-   "summary": "Some verbs take -ing (enjoy, avoid, suggest), others take to + verb (want, decide, hope).",
-   "rules": [
-    "enjoy/avoid/suggest/finish + -ing",
-    "want/decide/plan/hope/refuse + to + verb",
-    "after prepositions always -ing: interested in learning"
-   ],
-   "examples": [
-    "I enjoy cooking.",
-    "She decided to leave.",
-    "He suggested taking a taxi."
-   ]
-  },
-  {
-   "id": "second-third-conditional",
-   "level": "B2",
-   "title": "Second and Third Conditionals",
-   "titleTr": "İkinci ve üçüncü tip koşul",
-   "summary": "Second: unreal present (if + past, would + verb). Third: unreal past (if + had + V3, would have + V3).",
-   "rules": [
-    "If I had more time, I would travel.",
-    "If I had known, I would have helped."
-   ],
-   "examples": [
-    "If I were you, I'd apologise.",
-    "If we had left earlier, we wouldn't have missed the train."
-   ]
-  },
-  {
-   "id": "relative-clauses",
-   "level": "B2",
-   "title": "Relative Clauses",
-   "titleTr": "İlgi cümlecikleri",
-   "summary": "who for people, which for things, whose for possession, where for places. Non-defining clauses use commas and never 'that'.",
-   "rules": [
-    "The man who called…",
-    "The book, which I loved, …",
-    "The woman whose car was stolen…"
-   ],
-   "examples": [
-    "This is the town where I grew up.",
-    "My brother, who lives in Berlin, is a doctor."
-   ]
-  },
-  {
-   "id": "reported-speech",
-   "level": "B2",
-   "title": "Reported Speech",
-   "titleTr": "Dolaylı anlatım",
-   "summary": "When the reporting verb is in the past, tenses usually move one step back.",
-   "rules": [
-    "'I am tired' → She said she was tired.",
-    "'I will help' → He said he would help.",
-    "say (no object) vs tell + person"
-   ],
-   "examples": [
-    "He told me he had finished.",
-    "She said she would call."
-   ]
-  },
-  {
-   "id": "modals-deduction",
-   "level": "B2",
-   "title": "Modals of Deduction",
-   "titleTr": "Çıkarım kipleri",
-   "summary": "must = almost certain, might/could = possible, can't = almost certainly not. Past: must have + V3.",
-   "rules": [
-    "She must be at home — the lights are on.",
-    "He can't be hungry — he just ate.",
-    "They might have missed the bus."
-   ],
-   "examples": [
-    "You must be exhausted.",
-    "It can't have been easy."
-   ]
-  },
-  {
-   "id": "inversion",
-   "level": "C1",
-   "title": "Negative Inversion",
-   "titleTr": "Devrik yapı",
-   "summary": "After negative or limiting adverbials at the start (Never, Rarely, Not only, Hardly), use question word order.",
-   "rules": [
-    "Never have I seen…",
-    "Not only did she win, but…",
-    "Hardly had we arrived when…"
-   ],
-   "examples": [
-    "Rarely do we see such talent.",
-    "Under no circumstances should you open this door."
-   ]
-  },
-  {
-   "id": "mixed-conditionals",
-   "level": "C1",
-   "title": "Mixed Conditionals",
-   "titleTr": "Karışık koşul cümleleri",
-   "summary": "Mix past condition with present result (If I had taken the job, I would be rich now) or present condition with past result.",
-   "rules": [
-    "Past → present: If + had + V3, would + verb",
-    "Present → past: If + past simple, would have + V3"
-   ],
-   "examples": [
-    "If I had studied medicine, I would be a doctor now.",
-    "If she weren't so shy, she would have spoken up."
-   ]
-  },
-  {
-   "id": "participle-clauses",
-   "level": "C1",
-   "title": "Participle Clauses",
-   "titleTr": "Ortaç yapıları",
-   "summary": "Use -ing (active) or -ed (passive) clauses to make writing more concise; the subject must be the same.",
-   "rules": [
-    "Feeling tired, she went to bed.",
-    "Built in 1900, the house needs repairs.",
-    "Having finished, he left."
-   ],
-   "examples": [
-    "Not knowing what to say, I stayed silent."
-   ]
-  },
-  {
-   "id": "subjunctive",
-   "level": "C2",
-   "title": "The Subjunctive",
-   "titleTr": "Dilek kipi",
-   "summary": "After verbs like insist, recommend, demand + that, use the base form for all subjects (formal English).",
-   "rules": [
-    "I insist that he be present.",
-    "It is essential that she arrive on time.",
-    "If I were…, Were it not for…"
-   ],
-   "examples": [
-    "The committee recommended that the plan be rejected."
-   ]
-  },
-  {
-   "id": "advanced-structures",
-   "level": "C2",
-   "title": "Advanced Emphasis and Ellipsis",
-   "titleTr": "İleri vurgu yapıları",
-   "summary": "Cleft sentences, fronting and ellipsis add emphasis and avoid repetition.",
-   "rules": [
-    "What I need is time. (cleft)",
-    "Try as he might, he couldn't open it. (fronting)",
-    "Should you need help, call me. (inverted conditional)"
-   ],
-   "examples": [
-    "It was Maria who found the solution.",
-    "Had I known, I would have come."
-   ]
-  }
- ],
- "items": [
-  {
-   "id": "g-a1-1",
-   "level": "A1",
-   "topic": "present-simple",
-   "type": "choice",
-   "prompt": "My sister ___ in a hospital.",
-   "options": [
-    "works",
-    "work",
-    "working",
-    "is work"
-   ],
-   "explanation": "With he/she/it in the present simple, add -s: she works.",
-   "why": [
-    null,
-    "'work' is for I/you/we/they.",
-    "'working' needs 'is' before it (present continuous).",
-    "'is work' mixes two tenses."
-   ]
-  },
-  {
-   "id": "g-a1-2",
-   "level": "A1",
-   "topic": "present-simple",
-   "type": "choice",
-   "prompt": "___ you like coffee?",
-   "options": [
-    "Do",
-    "Does",
-    "Are",
-    "Is"
-   ],
-   "explanation": "Questions with 'you' in the present simple use 'Do'.",
-   "why": [
-    null,
-    "'Does' is for he/she/it.",
-    "'Are' is used with adjectives or -ing, not 'like'.",
-    "'Is' is for he/she/it with adjectives."
-   ]
-  },
-  {
-   "id": "g-a1-3",
-   "level": "A1",
-   "topic": "articles",
-   "type": "choice",
-   "prompt": "She is ___ honest person.",
-   "options": [
-    "an",
-    "a",
-    "the",
-    "—"
-   ],
-   "explanation": "'honest' starts with a vowel sound (the h is silent), so use 'an'.",
-   "why": [
-    null,
-    "'a' is used before consonant sounds; 'honest' begins with /ɒ/.",
-    "'the' would mean a specific, known person.",
-    "A singular countable noun needs an article here."
-   ]
-  },
-  {
-   "id": "g-a1-4",
-   "level": "A1",
-   "topic": "present-simple",
-   "type": "error",
-   "prompt": "He don't like football.",
-   "options": [
-    "don't → doesn't",
-    "like → likes",
-    "football → the football"
-   ],
-   "explanation": "With he/she/it, the negative is 'doesn't' + base verb: He doesn't like football.",
-   "why": [
-    null,
-    "After doesn't/don't the verb stays in the base form.",
-    "We don't use 'the' with sports."
-   ]
-  },
-  {
-   "id": "g-a2-1",
-   "level": "A2",
-   "topic": "past-simple",
-   "type": "choice",
-   "prompt": "We ___ to the cinema last night.",
-   "options": [
-    "went",
-    "go",
-    "have gone",
-    "were go"
-   ],
-   "explanation": "'last night' is a finished time, so use the past simple: went.",
-   "why": [
-    null,
-    "'go' is present.",
-    "Present perfect can't be used with a finished time like 'last night'.",
-    "'were go' is not a correct form."
-   ]
-  },
-  {
-   "id": "g-a2-2",
-   "level": "A2",
-   "topic": "comparatives",
-   "type": "choice",
-   "prompt": "This test is ___ than the last one.",
-   "options": [
-    "easier",
-    "more easy",
-    "easiest",
-    "the easier"
-   ],
-   "explanation": "Two-syllable adjectives ending in -y take -ier: easy → easier.",
-   "why": [
-    null,
-    "We don't use 'more' with easy.",
-    "'easiest' is the superlative.",
-    "We don't use 'the' with a comparative + than."
-   ]
-  },
-  {
-   "id": "g-a2-3",
-   "level": "A2",
-   "topic": "countable-uncountable",
-   "type": "choice",
-   "prompt": "How ___ information do you need?",
-   "options": [
-    "much",
-    "many",
-    "a few",
-    "several"
-   ],
-   "explanation": "'Information' is uncountable, so use 'much'.",
-   "why": [
-    null,
-    "'many' is for countable nouns (many books).",
-    "'a few' is for countable nouns.",
-    "'several' is for countable nouns."
-   ]
-  },
-  {
-   "id": "g-a2-4",
-   "level": "A2",
-   "topic": "past-simple",
-   "type": "error",
-   "prompt": "Did you saw my keys?",
-   "options": [
-    "saw → see",
-    "Did → Do",
-    "my → mine"
-   ],
-   "explanation": "After 'did', use the base form: Did you see my keys?",
-   "why": [
-    null,
-    "'Do' would change it to present; the past question is fine with 'did'.",
-    "'my' is correct before a noun."
-   ]
-  },
-  {
-   "id": "g-b1-1",
-   "level": "B1",
-   "topic": "present-perfect-vs-past-simple",
-   "type": "choice",
-   "prompt": "I ___ in this city since 2018.",
-   "options": [
-    "have lived",
-    "lived",
-    "live",
-    "am living"
-   ],
-   "explanation": "'since 2018' shows a situation that started in the past and continues now → present perfect.",
-   "why": [
-    null,
-    "Past simple would mean you no longer live there, and doesn't go with 'since'.",
-    "Present simple can't express duration with 'since'.",
-    "Present continuous doesn't work with 'since'."
-   ]
-  },
-  {
-   "id": "g-b1-2",
-   "level": "B1",
-   "topic": "present-perfect-vs-past-simple",
-   "type": "choice",
-   "prompt": "She ___ her keys yesterday.",
-   "options": [
-    "lost",
-    "has lost",
-    "loses",
-    "has been losing"
-   ],
-   "explanation": "'yesterday' is a finished time, so use the past simple.",
-   "why": [
-    null,
-    "Present perfect is not used with finished time expressions like 'yesterday'.",
-    "Present simple is for habits.",
-    "This form describes an ongoing activity, not a single event."
-   ]
-  },
-  {
-   "id": "g-b1-3",
-   "level": "B1",
-   "topic": "present-perfect-vs-past-simple",
-   "type": "choice",
-   "prompt": "___ you ever ___ sushi?",
-   "options": [
-    "Have / eaten",
-    "Did / eat",
-    "Do / eat",
-    "Have / ate"
-   ],
-   "explanation": "'ever' asks about life experience up to now → present perfect: Have you ever eaten…?",
-   "why": [
-    null,
-    "Past simple needs a finished time; 'ever' refers to your whole life.",
-    "Present simple asks about habits.",
-    "After 'have' use the past participle 'eaten', not 'ate'."
-   ]
-  },
-  {
-   "id": "g-b1-4",
-   "level": "B1",
-   "topic": "first-conditional",
-   "type": "choice",
-   "prompt": "If it ___ tomorrow, we'll cancel the picnic.",
-   "options": [
-    "rains",
-    "will rain",
-    "rained",
-    "would rain"
-   ],
-   "explanation": "In the first conditional, use present simple after 'if', not 'will'.",
-   "why": [
-    null,
-    "We don't use 'will' in the if-clause.",
-    "Past simple would make it a second (unreal) conditional.",
-    "'would' belongs to the result clause of unreal conditionals."
-   ]
-  },
-  {
-   "id": "g-b1-5",
-   "level": "B1",
-   "topic": "passive-voice",
-   "type": "choice",
-   "prompt": "The museum ___ in 1902.",
-   "options": [
-    "was built",
-    "built",
-    "has built",
-    "is building"
-   ],
-   "explanation": "The museum didn't build anything; it received the action → passive: was built.",
-   "why": [
-    null,
-    "Active 'built' means the museum built something.",
-    "Active present perfect, wrong meaning and wrong with a past date.",
-    "Present continuous active — wrong meaning."
-   ]
-  },
-  {
-   "id": "g-b1-6",
-   "level": "B1",
-   "topic": "gerund-infinitive",
-   "type": "choice",
-   "prompt": "He suggested ___ a taxi.",
-   "options": [
-    "taking",
-    "to take",
-    "take",
-    "took"
-   ],
-   "explanation": "'suggest' is followed by -ing (or 'that' + clause), never by 'to' + verb.",
-   "why": [
-    null,
-    "A common mistake: 'suggest to do' is incorrect.",
-    "The base form cannot follow 'suggest' directly.",
-    "Past simple cannot follow another verb like this."
-   ]
-  },
-  {
-   "id": "g-b1-7",
-   "level": "B1",
-   "topic": "present-perfect-vs-past-simple",
-   "type": "error",
-   "prompt": "I have seen him two days ago.",
-   "options": [
-    "have seen → saw",
-    "seen → saw",
-    "ago → before"
-   ],
-   "explanation": "'ago' marks a finished time, so the past simple is required: I saw him two days ago.",
-   "why": [
-    null,
-    "'have saw' is not a correct form.",
-    "'two days before' changes the meaning and the tense is still wrong."
-   ]
-  },
-  {
-   "id": "g-b1-8",
-   "level": "B1",
-   "topic": "gerund-infinitive",
-   "type": "choice",
-   "prompt": "We decided ___ at home.",
-   "options": [
-    "to stay",
-    "staying",
-    "stay",
-    "stayed"
-   ],
-   "explanation": "'decide' is followed by to + verb.",
-   "why": [
-    null,
-    "'decide' doesn't take -ing.",
-    "The base form needs 'to' here.",
-    "Two past verbs can't follow each other like this."
-   ]
-  },
-  {
-   "id": "g-b2-1",
-   "level": "B2",
-   "topic": "second-third-conditional",
-   "type": "choice",
-   "prompt": "If I ___ you, I would talk to her.",
-   "options": [
-    "were",
-    "am",
-    "had been",
-    "will be"
-   ],
-   "explanation": "Unreal present advice uses the second conditional: If I were you…",
-   "why": [
-    null,
-    "Present tense makes it a real condition — but you can't be the other person.",
-    "Past perfect is for unreal past (third conditional).",
-    "'will' is not used in the if-clause."
-   ]
-  },
-  {
-   "id": "g-b2-2",
-   "level": "B2",
-   "topic": "second-third-conditional",
-   "type": "choice",
-   "prompt": "If we had left earlier, we ___ the train.",
-   "options": [
-    "wouldn't have missed",
-    "wouldn't miss",
-    "didn't miss",
-    "won't miss"
-   ],
-   "explanation": "Unreal past → third conditional: would have + past participle.",
-   "why": [
-    null,
-    "'wouldn't miss' is second conditional (present/future).",
-    "Past simple can't be the result of an unreal condition.",
-    "'won't' is for real future conditions."
-   ]
-  },
-  {
-   "id": "g-b2-3",
-   "level": "B2",
-   "topic": "relative-clauses",
-   "type": "choice",
-   "prompt": "My neighbour, ___ son is a pilot, travels a lot.",
-   "options": [
-    "whose",
-    "who",
-    "which",
-    "that"
-   ],
-   "explanation": "'whose' shows possession: the neighbour's son.",
-   "why": [
-    null,
-    "'who' would need a verb right after it: who is…",
-    "'which' is for things.",
-    "'that' can't be used in non-defining clauses (with commas)."
-   ]
-  },
-  {
-   "id": "g-b2-4",
-   "level": "B2",
-   "topic": "reported-speech",
-   "type": "choice",
-   "prompt": "She said she ___ tired.",
-   "options": [
-    "was",
-    "is being",
-    "will be",
-    "be"
-   ],
-   "explanation": "After a past reporting verb, present 'am' usually shifts back to 'was'.",
-   "why": [
-    null,
-    "'is being' describes temporary behaviour and isn't backshifted.",
-    "'will be' changes the meaning to the future.",
-    "The base form 'be' is not used here."
-   ]
-  },
-  {
-   "id": "g-b2-5",
-   "level": "B2",
-   "topic": "modals-deduction",
-   "type": "choice",
-   "prompt": "The lights are off. They ___ be at home.",
-   "options": [
-    "can't",
-    "mustn't",
-    "don't have to",
-    "shouldn't"
-   ],
-   "explanation": "For a logical conclusion that something is impossible, use 'can't'.",
-   "why": [
-    null,
-    "'mustn't' means prohibition, not deduction.",
-    "'don't have to' means no obligation.",
-    "'shouldn't' gives advice or expectation."
-   ]
-  },
-  {
-   "id": "g-b2-6",
-   "level": "B2",
-   "topic": "reported-speech",
-   "type": "error",
-   "prompt": "He said me that he was busy.",
-   "options": [
-    "said → told",
-    "was → is",
-    "that → what"
-   ],
-   "explanation": "'say' doesn't take a person object; use 'tell someone' or 'say (to someone)'.",
-   "why": [
-    null,
-    "Backshift 'was' is correct here.",
-    "'that' correctly introduces the reported clause."
-   ]
-  },
-  {
-   "id": "g-c1-1",
-   "level": "C1",
-   "topic": "inversion",
-   "type": "choice",
-   "prompt": "Never ___ such a beautiful sunset.",
-   "options": [
-    "have I seen",
-    "I have seen",
-    "I saw",
-    "did I saw"
-   ],
-   "explanation": "After a negative adverbial at the start, invert subject and auxiliary: Never have I seen…",
-   "why": [
-    null,
-    "Without inversion this is ungrammatical after 'Never' at the start.",
-    "Also missing inversion.",
-    "After 'did' use the base form 'see'."
-   ]
-  },
-  {
-   "id": "g-c1-2",
-   "level": "C1",
-   "topic": "mixed-conditionals",
-   "type": "choice",
-   "prompt": "If she had accepted the job in London, she ___ there now.",
-   "options": [
-    "would be living",
-    "would have lived",
-    "will live",
-    "lived"
-   ],
-   "explanation": "Past condition with a present result → mixed conditional: would + verb (here continuous).",
-   "why": [
-    null,
-    "This puts the result in the past, but 'now' shows a present result.",
-    "'will' is for real future conditions.",
-    "Past simple can't express a hypothetical result."
-   ]
-  },
-  {
-   "id": "g-c1-3",
-   "level": "C1",
-   "topic": "participle-clauses",
-   "type": "choice",
-   "prompt": "___ the report, she sent it to her manager.",
-   "options": [
-    "Having finished",
-    "Finished",
-    "To finish",
-    "Being finished"
-   ],
-   "explanation": "A perfect participle shows that one action was completed before the next.",
-   "why": [
-    null,
-    "'Finished' is passive: the report didn't finish itself.",
-    "'To finish' expresses purpose, not sequence.",
-    "'Being finished' is passive and wrong in meaning."
-   ]
-  },
-  {
-   "id": "g-c1-4",
-   "level": "C1",
-   "topic": "inversion",
-   "type": "choice",
-   "prompt": "Not only ___ late, but he also forgot the tickets.",
-   "options": [
-    "was he",
-    "he was",
-    "he is",
-    "did he was"
-   ],
-   "explanation": "'Not only' at the start requires inversion: Not only was he late…",
-   "why": [
-    null,
-    "Missing inversion.",
-    "Wrong tense and missing inversion.",
-    "'did' can't be combined with 'was'."
-   ]
-  },
-  {
-   "id": "g-c1-5",
-   "level": "C1",
-   "topic": "participle-clauses",
-   "type": "error",
-   "prompt": "Walking down the street, the rain started.",
-   "options": [
-    "Walking … the rain started → While I was walking …, the rain started",
-    "Walking → Walked",
-    "started → starts"
-   ],
-   "explanation": "Dangling participle: the subject of 'walking' must be the same as the main clause. The rain wasn't walking.",
-   "why": [
-    null,
-    "'Walked' doesn't fix the missing subject.",
-    "Changing the tense doesn't fix the logic error."
-   ]
-  },
-  {
-   "id": "g-c2-1",
-   "level": "C2",
-   "topic": "subjunctive",
-   "type": "choice",
-   "prompt": "The board insisted that the CEO ___ immediately.",
-   "options": [
-    "resign",
-    "resigns",
-    "resigned",
-    "will resign"
-   ],
-   "explanation": "After 'insist that' in formal English, use the subjunctive (base form) for all persons.",
-   "why": [
-    null,
-    "Indicative -s is used in informal British English, but not the formal subjunctive.",
-    "Past tense isn't used for the subjunctive here.",
-    "'will' doesn't follow mandative verbs like insist."
-   ]
-  },
-  {
-   "id": "g-c2-2",
-   "level": "C2",
-   "topic": "advanced-structures",
-   "type": "choice",
-   "prompt": "___ you need any further assistance, please contact us.",
-   "options": [
-    "Should",
-    "Would",
-    "Had",
-    "Were"
-   ],
-   "explanation": "'Should you need…' is a formal inverted conditional meaning 'If you need…'.",
-   "why": [
-    null,
-    "'Would you need' is a question form, not a condition.",
-    "'Had you needed' would need a past participle and refers to the past.",
-    "'Were you to need' would need 'to'."
-   ]
-  },
-  {
-   "id": "g-c2-3",
-   "level": "C2",
-   "topic": "advanced-structures",
-   "type": "choice",
-   "prompt": "___ as he might, he couldn't solve the problem.",
-   "options": [
-    "Try",
-    "Trying",
-    "Tried",
-    "To try"
-   ],
-   "explanation": "Fronted concessive structure: Try as he might = Although he tried very hard.",
-   "why": [
-    null,
-    "The structure needs the base verb.",
-    "Participles don't work in this fixed pattern.",
-    "'To try' isn't used in this pattern."
-   ]
-  },
-  {
-   "id": "g-c2-4",
-   "level": "C2",
-   "topic": "subjunctive",
-   "type": "error",
-   "prompt": "It is vital that every student completes the form by Friday.",
-   "options": [
-    "completes → complete",
-    "vital → vitally",
-    "by → until"
-   ],
-   "explanation": "In formal English, 'It is vital that…' takes the subjunctive: every student complete.",
-   "why": [
-    null,
-    "'vital' is the correct adjective.",
-    "'by' means 'not later than', which is correct for deadlines."
-   ]
-  },
-  {
-   "id": "g-c2-5",
-   "level": "C2",
-   "topic": "advanced-structures",
-   "type": "choice",
-   "prompt": "It was not until she read the letter ___ she understood.",
-   "options": [
-    "that",
-    "when",
-    "which",
-    "then"
-   ],
-   "explanation": "Cleft structure: It was not until X that Y.",
-   "why": [
-    null,
-    "'when' doesn't complete the fixed cleft pattern.",
-    "'which' refers to things, not this structure.",
-    "'then' is an adverb, not a linker here."
-   ]
-  }
- ]
+  "id": "core-grammar",
+  "kind": "grammar",
+  "title": "Core Grammar A1–C2",
+  "version": 1,
+  "license": "Original LEXORA content, CC BY 4.0",
+  "topics": [
+    {
+      "id": "present-simple",
+      "level": "A1",
+      "title": "Present Simple",
+      "titleTr": "Geniş Zaman",
+      "summary": "Use the present simple for habits, routines and facts. Add -s/-es for he/she/it.",
+      "rules": [
+        "I/you/we/they work · he/she/it works",
+        "Negative: don't / doesn't + base verb",
+        "Question: Do/Does + subject + base verb?"
+      ],
+      "examples": [
+        "She works in a bank.",
+        "They don't eat meat.",
+        "Does he play tennis?"
+      ]
+    },
+    {
+      "id": "articles",
+      "level": "A1",
+      "title": "Articles: a / an / the",
+      "titleTr": "Tanımlıklar",
+      "summary": "Use a/an for one thing mentioned for the first time; the when both speakers know which one.",
+      "rules": [
+        "a + consonant sound: a book, a university",
+        "an + vowel sound: an apple, an hour",
+        "the = specific / already known"
+      ],
+      "examples": [
+        "I saw a dog. The dog was huge.",
+        "She's an engineer."
+      ]
+    },
+    {
+      "id": "past-simple",
+      "level": "A2",
+      "title": "Past Simple",
+      "titleTr": "Geçmiş Zaman",
+      "summary": "Use the past simple for finished actions at a specific time in the past (yesterday, in 2019, last week).",
+      "rules": [
+        "Regular: work → worked",
+        "Irregular: go → went, see → saw",
+        "Negative/question: did + base verb"
+      ],
+      "examples": [
+        "I visited Rome last year.",
+        "Did you see the match?",
+        "She didn't go out."
+      ]
+    },
+    {
+      "id": "comparatives",
+      "level": "A2",
+      "title": "Comparatives and Superlatives",
+      "titleTr": "Karşılaştırma",
+      "summary": "Short adjectives take -er/-est; long adjectives take more/most.",
+      "rules": [
+        "cheap → cheaper → the cheapest",
+        "expensive → more expensive → the most expensive",
+        "good → better → best · bad → worse → worst"
+      ],
+      "examples": [
+        "This phone is cheaper than that one.",
+        "It's the best film I've ever seen."
+      ]
+    },
+    {
+      "id": "countable-uncountable",
+      "level": "A2",
+      "title": "Much / Many / A lot of",
+      "titleTr": "Sayılabilen ve sayılamayan isimler",
+      "summary": "Many for countable nouns, much for uncountable nouns (mostly in questions and negatives).",
+      "rules": [
+        "many books, many people",
+        "much water, much advice, much information",
+        "a lot of works with both"
+      ],
+      "examples": [
+        "How much money do you have?",
+        "There aren't many chairs."
+      ]
+    },
+    {
+      "id": "present-perfect-vs-past-simple",
+      "level": "B1",
+      "title": "Present Perfect vs Past Simple",
+      "titleTr": "Present Perfect ve Past Simple",
+      "summary": "Past simple = finished time (yesterday, in 2010). Present perfect = connection to now (ever, never, already, yet, since, for) with no finished time.",
+      "rules": [
+        "Finished time word → past simple: I saw him yesterday.",
+        "Life experience / unfinished time → present perfect: I've seen that film.",
+        "since + point in time, for + period, with present perfect"
+      ],
+      "examples": [
+        "I have lived here since 2015.",
+        "I lived in Paris in 2015.",
+        "Have you ever been to Japan?"
+      ]
+    },
+    {
+      "id": "first-conditional",
+      "level": "B1",
+      "title": "First Conditional",
+      "titleTr": "Birinci tip koşul",
+      "summary": "Real future possibility: if + present simple, will + base verb.",
+      "rules": [
+        "If it rains, we will stay inside.",
+        "Don't use will after if."
+      ],
+      "examples": [
+        "If you study, you'll pass.",
+        "I'll call you if I have time."
+      ]
+    },
+    {
+      "id": "passive-voice",
+      "level": "B1",
+      "title": "Passive Voice",
+      "titleTr": "Edilgen çatı",
+      "summary": "Use be + past participle when the action is more important than who does it.",
+      "rules": [
+        "Present: is made · Past: was made · Perfect: has been made",
+        "by + agent only if important"
+      ],
+      "examples": [
+        "This bridge was built in 1890.",
+        "English is spoken here."
+      ]
+    },
+    {
+      "id": "gerund-infinitive",
+      "level": "B1",
+      "title": "Gerund or Infinitive",
+      "titleTr": "-ing mi to mu?",
+      "summary": "Some verbs take -ing (enjoy, avoid, suggest), others take to + verb (want, decide, hope).",
+      "rules": [
+        "enjoy/avoid/suggest/finish + -ing",
+        "want/decide/plan/hope/refuse + to + verb",
+        "after prepositions always -ing: interested in learning"
+      ],
+      "examples": [
+        "I enjoy cooking.",
+        "She decided to leave.",
+        "He suggested taking a taxi."
+      ]
+    },
+    {
+      "id": "second-third-conditional",
+      "level": "B2",
+      "title": "Second and Third Conditionals",
+      "titleTr": "İkinci ve üçüncü tip koşul",
+      "summary": "Second: unreal present (if + past, would + verb). Third: unreal past (if + had + V3, would have + V3).",
+      "rules": [
+        "If I had more time, I would travel.",
+        "If I had known, I would have helped."
+      ],
+      "examples": [
+        "If I were you, I'd apologise.",
+        "If we had left earlier, we wouldn't have missed the train."
+      ]
+    },
+    {
+      "id": "relative-clauses",
+      "level": "B2",
+      "title": "Relative Clauses",
+      "titleTr": "İlgi cümlecikleri",
+      "summary": "who for people, which for things, whose for possession, where for places. Non-defining clauses use commas and never 'that'.",
+      "rules": [
+        "The man who called…",
+        "The book, which I loved, …",
+        "The woman whose car was stolen…"
+      ],
+      "examples": [
+        "This is the town where I grew up.",
+        "My brother, who lives in Berlin, is a doctor."
+      ]
+    },
+    {
+      "id": "reported-speech",
+      "level": "B2",
+      "title": "Reported Speech",
+      "titleTr": "Dolaylı anlatım",
+      "summary": "When the reporting verb is in the past, tenses usually move one step back.",
+      "rules": [
+        "'I am tired' → She said she was tired.",
+        "'I will help' → He said he would help.",
+        "say (no object) vs tell + person"
+      ],
+      "examples": [
+        "He told me he had finished.",
+        "She said she would call."
+      ]
+    },
+    {
+      "id": "modals-deduction",
+      "level": "B2",
+      "title": "Modals of Deduction",
+      "titleTr": "Çıkarım kipleri",
+      "summary": "must = almost certain, might/could = possible, can't = almost certainly not. Past: must have + V3.",
+      "rules": [
+        "She must be at home — the lights are on.",
+        "He can't be hungry — he just ate.",
+        "They might have missed the bus."
+      ],
+      "examples": [
+        "You must be exhausted.",
+        "It can't have been easy."
+      ]
+    },
+    {
+      "id": "inversion",
+      "level": "C1",
+      "title": "Negative Inversion",
+      "titleTr": "Devrik yapı",
+      "summary": "After negative or limiting adverbials at the start (Never, Rarely, Not only, Hardly), use question word order.",
+      "rules": [
+        "Never have I seen…",
+        "Not only did she win, but…",
+        "Hardly had we arrived when…"
+      ],
+      "examples": [
+        "Rarely do we see such talent.",
+        "Under no circumstances should you open this door."
+      ]
+    },
+    {
+      "id": "mixed-conditionals",
+      "level": "C1",
+      "title": "Mixed Conditionals",
+      "titleTr": "Karışık koşul cümleleri",
+      "summary": "Mix past condition with present result (If I had taken the job, I would be rich now) or present condition with past result.",
+      "rules": [
+        "Past → present: If + had + V3, would + verb",
+        "Present → past: If + past simple, would have + V3"
+      ],
+      "examples": [
+        "If I had studied medicine, I would be a doctor now.",
+        "If she weren't so shy, she would have spoken up."
+      ]
+    },
+    {
+      "id": "participle-clauses",
+      "level": "C1",
+      "title": "Participle Clauses",
+      "titleTr": "Ortaç yapıları",
+      "summary": "Use -ing (active) or -ed (passive) clauses to make writing more concise; the subject must be the same.",
+      "rules": [
+        "Feeling tired, she went to bed.",
+        "Built in 1900, the house needs repairs.",
+        "Having finished, he left."
+      ],
+      "examples": [
+        "Not knowing what to say, I stayed silent."
+      ]
+    },
+    {
+      "id": "subjunctive",
+      "level": "C2",
+      "title": "The Subjunctive",
+      "titleTr": "Dilek kipi",
+      "summary": "After verbs like insist, recommend, demand + that, use the base form for all subjects (formal English).",
+      "rules": [
+        "I insist that he be present.",
+        "It is essential that she arrive on time.",
+        "If I were…, Were it not for…"
+      ],
+      "examples": [
+        "The committee recommended that the plan be rejected."
+      ]
+    },
+    {
+      "id": "advanced-structures",
+      "level": "C2",
+      "title": "Advanced Emphasis and Ellipsis",
+      "titleTr": "İleri vurgu yapıları",
+      "summary": "Cleft sentences, fronting and ellipsis add emphasis and avoid repetition.",
+      "rules": [
+        "What I need is time. (cleft)",
+        "Try as he might, he couldn't open it. (fronting)",
+        "Should you need help, call me. (inverted conditional)"
+      ],
+      "examples": [
+        "It was Maria who found the solution.",
+        "Had I known, I would have come."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "g-a1-1",
+      "level": "A1",
+      "topic": "present-simple",
+      "type": "choice",
+      "prompt": "My sister ___ in a hospital.",
+      "options": [
+        "works",
+        "work",
+        "working",
+        "is work"
+      ],
+      "explanation": "With he/she/it in the present simple, add -s: she works.",
+      "why": [
+        null,
+        "'work' is for I/you/we/they.",
+        "'working' needs 'is' before it (present continuous).",
+        "'is work' mixes two tenses."
+      ]
+    },
+    {
+      "id": "g-a1-2",
+      "level": "A1",
+      "topic": "present-simple",
+      "type": "choice",
+      "prompt": "___ you like coffee?",
+      "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "explanation": "Questions with 'you' in the present simple use 'Do'.",
+      "why": [
+        null,
+        "'Does' is for he/she/it.",
+        "'Are' is used with adjectives or -ing, not 'like'.",
+        "'Is' is for he/she/it with adjectives."
+      ]
+    },
+    {
+      "id": "g-a1-3",
+      "level": "A1",
+      "topic": "articles",
+      "type": "choice",
+      "prompt": "She is ___ honest person.",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "—"
+      ],
+      "explanation": "'honest' starts with a vowel sound (the h is silent), so use 'an'.",
+      "why": [
+        null,
+        "'a' is used before consonant sounds; 'honest' begins with /ɒ/.",
+        "'the' would mean a specific, known person.",
+        "A singular countable noun needs an article here."
+      ]
+    },
+    {
+      "id": "g-a1-4",
+      "level": "A1",
+      "topic": "present-simple",
+      "type": "error",
+      "prompt": "He don't like football.",
+      "options": [
+        "don't → doesn't",
+        "like → likes",
+        "football → the football"
+      ],
+      "explanation": "With he/she/it, the negative is 'doesn't' + base verb: He doesn't like football.",
+      "why": [
+        null,
+        "After doesn't/don't the verb stays in the base form.",
+        "We don't use 'the' with sports."
+      ]
+    },
+    {
+      "id": "g-a2-1",
+      "level": "A2",
+      "topic": "past-simple",
+      "type": "choice",
+      "prompt": "We ___ to the cinema last night.",
+      "options": [
+        "went",
+        "go",
+        "have gone",
+        "were go"
+      ],
+      "explanation": "'last night' is a finished time, so use the past simple: went.",
+      "why": [
+        null,
+        "'go' is present.",
+        "Present perfect can't be used with a finished time like 'last night'.",
+        "'were go' is not a correct form."
+      ]
+    },
+    {
+      "id": "g-a2-2",
+      "level": "A2",
+      "topic": "comparatives",
+      "type": "choice",
+      "prompt": "This test is ___ than the last one.",
+      "options": [
+        "easier",
+        "more easy",
+        "easiest",
+        "the easier"
+      ],
+      "explanation": "Two-syllable adjectives ending in -y take -ier: easy → easier.",
+      "why": [
+        null,
+        "We don't use 'more' with easy.",
+        "'easiest' is the superlative.",
+        "We don't use 'the' with a comparative + than."
+      ]
+    },
+    {
+      "id": "g-a2-3",
+      "level": "A2",
+      "topic": "countable-uncountable",
+      "type": "choice",
+      "prompt": "How ___ information do you need?",
+      "options": [
+        "much",
+        "many",
+        "a few",
+        "several"
+      ],
+      "explanation": "'Information' is uncountable, so use 'much'.",
+      "why": [
+        null,
+        "'many' is for countable nouns (many books).",
+        "'a few' is for countable nouns.",
+        "'several' is for countable nouns."
+      ]
+    },
+    {
+      "id": "g-a2-4",
+      "level": "A2",
+      "topic": "past-simple",
+      "type": "error",
+      "prompt": "Did you saw my keys?",
+      "options": [
+        "saw → see",
+        "Did → Do",
+        "my → mine"
+      ],
+      "explanation": "After 'did', use the base form: Did you see my keys?",
+      "why": [
+        null,
+        "'Do' would change it to present; the past question is fine with 'did'.",
+        "'my' is correct before a noun."
+      ]
+    },
+    {
+      "id": "g-b1-1",
+      "level": "B1",
+      "topic": "present-perfect-vs-past-simple",
+      "type": "choice",
+      "prompt": "I ___ in this city since 2018.",
+      "options": [
+        "have lived",
+        "lived",
+        "live",
+        "am living"
+      ],
+      "explanation": "'since 2018' shows a situation that started in the past and continues now → present perfect.",
+      "why": [
+        null,
+        "Past simple would mean you no longer live there, and doesn't go with 'since'.",
+        "Present simple can't express duration with 'since'.",
+        "Present continuous doesn't work with 'since'."
+      ]
+    },
+    {
+      "id": "g-b1-2",
+      "level": "B1",
+      "topic": "present-perfect-vs-past-simple",
+      "type": "choice",
+      "prompt": "She ___ her keys yesterday.",
+      "options": [
+        "lost",
+        "has lost",
+        "loses",
+        "has been losing"
+      ],
+      "explanation": "'yesterday' is a finished time, so use the past simple.",
+      "why": [
+        null,
+        "Present perfect is not used with finished time expressions like 'yesterday'.",
+        "Present simple is for habits.",
+        "This form describes an ongoing activity, not a single event."
+      ]
+    },
+    {
+      "id": "g-b1-3",
+      "level": "B1",
+      "topic": "present-perfect-vs-past-simple",
+      "type": "choice",
+      "prompt": "___ you ever ___ sushi?",
+      "options": [
+        "Have / eaten",
+        "Did / eat",
+        "Do / eat",
+        "Have / ate"
+      ],
+      "explanation": "'ever' asks about life experience up to now → present perfect: Have you ever eaten…?",
+      "why": [
+        null,
+        "Past simple needs a finished time; 'ever' refers to your whole life.",
+        "Present simple asks about habits.",
+        "After 'have' use the past participle 'eaten', not 'ate'."
+      ]
+    },
+    {
+      "id": "g-b1-4",
+      "level": "B1",
+      "topic": "first-conditional",
+      "type": "choice",
+      "prompt": "If it ___ tomorrow, we'll cancel the picnic.",
+      "options": [
+        "rains",
+        "will rain",
+        "rained",
+        "would rain"
+      ],
+      "explanation": "In the first conditional, use present simple after 'if', not 'will'.",
+      "why": [
+        null,
+        "We don't use 'will' in the if-clause.",
+        "Past simple would make it a second (unreal) conditional.",
+        "'would' belongs to the result clause of unreal conditionals."
+      ]
+    },
+    {
+      "id": "g-b1-5",
+      "level": "B1",
+      "topic": "passive-voice",
+      "type": "choice",
+      "prompt": "The museum ___ in 1902.",
+      "options": [
+        "was built",
+        "built",
+        "has built",
+        "is building"
+      ],
+      "explanation": "The museum didn't build anything; it received the action → passive: was built.",
+      "why": [
+        null,
+        "Active 'built' means the museum built something.",
+        "Active present perfect, wrong meaning and wrong with a past date.",
+        "Present continuous active — wrong meaning."
+      ]
+    },
+    {
+      "id": "g-b1-6",
+      "level": "B1",
+      "topic": "gerund-infinitive",
+      "type": "choice",
+      "prompt": "He suggested ___ a taxi.",
+      "options": [
+        "taking",
+        "to take",
+        "take",
+        "took"
+      ],
+      "explanation": "'suggest' is followed by -ing (or 'that' + clause), never by 'to' + verb.",
+      "why": [
+        null,
+        "A common mistake: 'suggest to do' is incorrect.",
+        "The base form cannot follow 'suggest' directly.",
+        "Past simple cannot follow another verb like this."
+      ]
+    },
+    {
+      "id": "g-b1-7",
+      "level": "B1",
+      "topic": "present-perfect-vs-past-simple",
+      "type": "error",
+      "prompt": "I have seen him two days ago.",
+      "options": [
+        "have seen → saw",
+        "seen → saw",
+        "ago → before"
+      ],
+      "explanation": "'ago' marks a finished time, so the past simple is required: I saw him two days ago.",
+      "why": [
+        null,
+        "'have saw' is not a correct form.",
+        "'two days before' changes the meaning and the tense is still wrong."
+      ]
+    },
+    {
+      "id": "g-b1-8",
+      "level": "B1",
+      "topic": "gerund-infinitive",
+      "type": "choice",
+      "prompt": "We decided ___ at home.",
+      "options": [
+        "to stay",
+        "staying",
+        "stay",
+        "stayed"
+      ],
+      "explanation": "'decide' is followed by to + verb.",
+      "why": [
+        null,
+        "'decide' doesn't take -ing.",
+        "The base form needs 'to' here.",
+        "Two past verbs can't follow each other like this."
+      ]
+    },
+    {
+      "id": "g-b2-1",
+      "level": "B2",
+      "topic": "second-third-conditional",
+      "type": "choice",
+      "prompt": "If I ___ you, I would talk to her.",
+      "options": [
+        "were",
+        "am",
+        "had been",
+        "will be"
+      ],
+      "explanation": "Unreal present advice uses the second conditional: If I were you…",
+      "why": [
+        null,
+        "Present tense makes it a real condition — but you can't be the other person.",
+        "Past perfect is for unreal past (third conditional).",
+        "'will' is not used in the if-clause."
+      ]
+    },
+    {
+      "id": "g-b2-2",
+      "level": "B2",
+      "topic": "second-third-conditional",
+      "type": "choice",
+      "prompt": "If we had left earlier, we ___ the train.",
+      "options": [
+        "wouldn't have missed",
+        "wouldn't miss",
+        "didn't miss",
+        "won't miss"
+      ],
+      "explanation": "Unreal past → third conditional: would have + past participle.",
+      "why": [
+        null,
+        "'wouldn't miss' is second conditional (present/future).",
+        "Past simple can't be the result of an unreal condition.",
+        "'won't' is for real future conditions."
+      ]
+    },
+    {
+      "id": "g-b2-3",
+      "level": "B2",
+      "topic": "relative-clauses",
+      "type": "choice",
+      "prompt": "My neighbour, ___ son is a pilot, travels a lot.",
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "'whose' shows possession: the neighbour's son.",
+      "why": [
+        null,
+        "'who' would need a verb right after it: who is…",
+        "'which' is for things.",
+        "'that' can't be used in non-defining clauses (with commas)."
+      ]
+    },
+    {
+      "id": "g-b2-4",
+      "level": "B2",
+      "topic": "reported-speech",
+      "type": "choice",
+      "prompt": "She said she ___ tired.",
+      "options": [
+        "was",
+        "is being",
+        "will be",
+        "be"
+      ],
+      "explanation": "After a past reporting verb, present 'am' usually shifts back to 'was'.",
+      "why": [
+        null,
+        "'is being' describes temporary behaviour and isn't backshifted.",
+        "'will be' changes the meaning to the future.",
+        "The base form 'be' is not used here."
+      ]
+    },
+    {
+      "id": "g-b2-5",
+      "level": "B2",
+      "topic": "modals-deduction",
+      "type": "choice",
+      "prompt": "The lights are off. They ___ be at home.",
+      "options": [
+        "can't",
+        "mustn't",
+        "don't have to",
+        "shouldn't"
+      ],
+      "explanation": "For a logical conclusion that something is impossible, use 'can't'.",
+      "why": [
+        null,
+        "'mustn't' means prohibition, not deduction.",
+        "'don't have to' means no obligation.",
+        "'shouldn't' gives advice or expectation."
+      ]
+    },
+    {
+      "id": "g-b2-6",
+      "level": "B2",
+      "topic": "reported-speech",
+      "type": "error",
+      "prompt": "He said me that he was busy.",
+      "options": [
+        "said → told",
+        "was → is",
+        "that → what"
+      ],
+      "explanation": "'say' doesn't take a person object; use 'tell someone' or 'say (to someone)'.",
+      "why": [
+        null,
+        "Backshift 'was' is correct here.",
+        "'that' correctly introduces the reported clause."
+      ]
+    },
+    {
+      "id": "g-c1-1",
+      "level": "C1",
+      "topic": "inversion",
+      "type": "choice",
+      "prompt": "Never ___ such a beautiful sunset.",
+      "options": [
+        "have I seen",
+        "I have seen",
+        "I saw",
+        "did I saw"
+      ],
+      "explanation": "After a negative adverbial at the start, invert subject and auxiliary: Never have I seen…",
+      "why": [
+        null,
+        "Without inversion this is ungrammatical after 'Never' at the start.",
+        "Also missing inversion.",
+        "After 'did' use the base form 'see'."
+      ]
+    },
+    {
+      "id": "g-c1-2",
+      "level": "C1",
+      "topic": "mixed-conditionals",
+      "type": "choice",
+      "prompt": "If she had accepted the job in London, she ___ there now.",
+      "options": [
+        "would be living",
+        "would have lived",
+        "will live",
+        "lived"
+      ],
+      "explanation": "Past condition with a present result → mixed conditional: would + verb (here continuous).",
+      "why": [
+        null,
+        "This puts the result in the past, but 'now' shows a present result.",
+        "'will' is for real future conditions.",
+        "Past simple can't express a hypothetical result."
+      ]
+    },
+    {
+      "id": "g-c1-3",
+      "level": "C1",
+      "topic": "participle-clauses",
+      "type": "choice",
+      "prompt": "___ the report, she sent it to her manager.",
+      "options": [
+        "Having finished",
+        "Finished",
+        "To finish",
+        "Being finished"
+      ],
+      "explanation": "A perfect participle shows that one action was completed before the next.",
+      "why": [
+        null,
+        "'Finished' is passive: the report didn't finish itself.",
+        "'To finish' expresses purpose, not sequence.",
+        "'Being finished' is passive and wrong in meaning."
+      ]
+    },
+    {
+      "id": "g-c1-4",
+      "level": "C1",
+      "topic": "inversion",
+      "type": "choice",
+      "prompt": "Not only ___ late, but he also forgot the tickets.",
+      "options": [
+        "was he",
+        "he was",
+        "he is",
+        "did he was"
+      ],
+      "explanation": "'Not only' at the start requires inversion: Not only was he late…",
+      "why": [
+        null,
+        "Missing inversion.",
+        "Wrong tense and missing inversion.",
+        "'did' can't be combined with 'was'."
+      ]
+    },
+    {
+      "id": "g-c1-5",
+      "level": "C1",
+      "topic": "participle-clauses",
+      "type": "error",
+      "prompt": "Walking down the street, the rain started.",
+      "options": [
+        "Walking … the rain started → While I was walking …, the rain started",
+        "Walking → Walked",
+        "started → starts"
+      ],
+      "explanation": "Dangling participle: the subject of 'walking' must be the same as the main clause. The rain wasn't walking.",
+      "why": [
+        null,
+        "'Walked' doesn't fix the missing subject.",
+        "Changing the tense doesn't fix the logic error."
+      ]
+    },
+    {
+      "id": "g-c2-1",
+      "level": "C2",
+      "topic": "subjunctive",
+      "type": "choice",
+      "prompt": "The board insisted that the CEO ___ immediately.",
+      "options": [
+        "resign",
+        "resigns",
+        "resigned",
+        "will resign"
+      ],
+      "explanation": "After 'insist that' in formal English, use the subjunctive (base form) for all persons.",
+      "why": [
+        null,
+        "Indicative -s is used in informal British English, but not the formal subjunctive.",
+        "Past tense isn't used for the subjunctive here.",
+        "'will' doesn't follow mandative verbs like insist."
+      ]
+    },
+    {
+      "id": "g-c2-2",
+      "level": "C2",
+      "topic": "advanced-structures",
+      "type": "choice",
+      "prompt": "___ you need any further assistance, please contact us.",
+      "options": [
+        "Should",
+        "Would",
+        "Had",
+        "Were"
+      ],
+      "explanation": "'Should you need…' is a formal inverted conditional meaning 'If you need…'.",
+      "why": [
+        null,
+        "'Would you need' is a question form, not a condition.",
+        "'Had you needed' would need a past participle and refers to the past.",
+        "'Were you to need' would need 'to'."
+      ]
+    },
+    {
+      "id": "g-c2-3",
+      "level": "C2",
+      "topic": "advanced-structures",
+      "type": "choice",
+      "prompt": "___ as he might, he couldn't solve the problem.",
+      "options": [
+        "Try",
+        "Trying",
+        "Tried",
+        "To try"
+      ],
+      "explanation": "Fronted concessive structure: Try as he might = Although he tried very hard.",
+      "why": [
+        null,
+        "The structure needs the base verb.",
+        "Participles don't work in this fixed pattern.",
+        "'To try' isn't used in this pattern."
+      ]
+    },
+    {
+      "id": "g-c2-4",
+      "level": "C2",
+      "topic": "subjunctive",
+      "type": "error",
+      "prompt": "Hardly had I arrived home than the phone rang.",
+      "options": [
+        "than → when",
+        "had I arrived → I had arrived",
+        "rang → had rung"
+      ],
+      "explanation": "'Hardly/Scarcely … when' and 'No sooner … than' are fixed pairs. After 'Hardly had I…' use 'when': Hardly had I arrived home when the phone rang.",
+      "why": [
+        null,
+        "After 'Hardly' at the start, inversion (had I) is correct.",
+        "The past simple 'rang' is correct for the second, later action."
+      ]
+    },
+    {
+      "id": "g-c2-5",
+      "level": "C2",
+      "topic": "advanced-structures",
+      "type": "choice",
+      "prompt": "It was not until she read the letter ___ she understood.",
+      "options": [
+        "that",
+        "when",
+        "which",
+        "then"
+      ],
+      "explanation": "Cleft structure: It was not until X that Y.",
+      "why": [
+        null,
+        "'when' doesn't complete the fixed cleft pattern.",
+        "'which' refers to things, not this structure.",
+        "'then' is an adverb, not a linker here."
+      ]
+    }
+  ]
 }
