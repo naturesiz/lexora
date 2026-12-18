@@ -1,0 +1,114 @@
+import { expect, test as base, type Page } from '@playwright/test'
+
+const test = base.extend({
+  page: async ({ page }, use) => {
+    const errors: string[] = []
+    page.context().on('console', msg => {
+      if (msg.type() === 'error') errors.push(msg.text())
+    })
+    page.context().on('weberror', event => errors.push(event.error().message))
+    await use(page)
+    expect(errors).toEqual([])
+  },
+})
+
+const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
+
+async function createProfile(page: Page, name: string) {
+  await page.goto('/')
+  await page.getByText('Add profile').click()
+  await page.getByRole('textbox').fill(name)
+  await button(page, 'Create profile').click()
+  await button(page, 'Skip for now').click()
+  await expect(page.getByRole('heading', { name: new RegExp(', ' + name + '$') })).toBeVisible()
+  await expect(page.getByText("Today's plan").first()).toBeVisible()
+}
+
+test.beforeEach(async ({ page }) => createProfile(page, 'Mira'))
+
+test('retry the last step, graduate and review the due flashcard', async ({ page }) => {
+  await page.goto('/#/session/learn?word=family&n=1')
+  await button(page, 'Got it').click()
+  async function advance(feedback = 'Correct') {
+    await expect(page.getByText(feedback, { exact: true })).toBeVisible()
+    await button(page, 'Continue').click()
+  }
+  async function choose(answer: string) {
+    await page.getByRole('group').getByText(answer, { exact: true }).click()
+    await advance()
+  }
+  async function typeAnswer(answer: string) {
+    await page.getByRole('textbox').fill(answer)
+    await button(page, 'Check').click()
+  }
+  await choose('aile')
+  await choose('In a small town near the sea')
+  await choose('family')
+  await typeAnswer('family')
+  await advance()
+  await choose('family')
+  await expect(page.getByText(/· 6\/6/)).toBeVisible()
+  await typeAnswer('garden')
+  await advance('Not quite')
+  await expect(page.getByRole('textbox')).toHaveValue('')
+  await typeAnswer('family')
+  await advance()
+  await expect(page.getByText('Session complete')).toBeVisible()
+  await expect(page.getByText('1 words entered spaced repetition')).toBeVisible()
+
+  await page.clock.setFixedTime(new Date(Date.now() + 7 * 86400000))
+  await page.goto('/#/learn')
+  await button(page, 'Flashcards').click()
+  await button(page, 'Show answer').click()
+  for (const name of ['Again', 'Hard', 'Good', 'Easy']) {
+    await expect(page.getByRole('button', { name: new RegExp('^' + name) })).toBeEnabled()
+  }
+  await page.getByRole('button', { name: /^Good/ }).click()
+  await expect(page.getByText('1 reviews')).toBeVisible()
+})
+
+test('change interface language and control Turkish examples', async ({ page }) => {
+  await page.goto('/#/settings')
+  await page.getByText('Türkçe', { exact: true }).click()
+  await expect(page.getByRole('heading', { name: 'Ayarlar' })).toBeVisible()
+  await page.goto('/#/words/family')
+  const translation = page.getByText('Ailem denize yakın küçük bir kasabada yaşıyor.')
+  await expect(translation).toBeHidden()
+  await button(page, 'Türkçesi').first().click()
+  await expect(translation).toBeVisible()
+  await page.goto('/#/settings')
+  await page.getByText('English', { exact: true }).click()
+  const toggle = page.getByRole('switch', { name: 'Turkish translation under sentences' })
+  await toggle.click()
+  await expect(toggle).not.toBeChecked()
+  await page.goto('/#/words/family')
+  await expect(page.getByText('aile', { exact: true }).first()).toBeVisible()
+  await expect(button(page, 'Turkish')).toHaveCount(0)
+})
+
+test('restore a downloaded profile alongside a new profile', async ({ page }) => {
+  await page.goto('/#/settings')
+  const download = page.waitForEvent('download')
+  await page.getByRole('main').getByRole('button', { name: 'Mira', exact: true }).click()
+  const path = await (await download).path()
+  // Simulate a new device. Backup restore merges records by their original IDs.
+  await page.goto('about:blank')
+  await page.context().setStorageState({ cookies: [], origins: [] })
+  await createProfile(page, 'Leo')
+  await page.goto('/#/settings')
+  await page.locator('input[type=file]').setInputFiles(path)
+  await expect(page.getByText(/^Restored: [1-9]/)).toBeVisible()
+  await button(page, 'Switch profile').click()
+  await expect(page.getByText('Leo', { exact: true })).toBeVisible()
+  await page.getByText('Mira', { exact: true }).click()
+  await expect(page.getByRole('heading', { name: /, Mira$/ })).toBeVisible()
+})
+
+test('reload offline and open a previously unvisited word', async ({ page, context }) => {
+  await page.evaluate(async () => { await navigator.serviceWorker.ready })
+  await context.setOffline(true)
+  await page.reload()
+  await expect(page.getByRole('heading', { name: /, Mira$/ })).toBeVisible()
+  await page.goto('/#/words/family')
+  await expect(page.getByText('aile', { exact: true }).first()).toBeVisible()
+})

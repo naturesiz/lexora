@@ -17,6 +17,7 @@
 - `npm test`: 38 unit/integration tests pass (engine, content validation, profile isolation, FSRS reviews, custom words, backup round-trip).
 - `npm run build`: production build + service worker (39 precached files).
 - Headless Chrome smoke run (390×844 and 1366×900): onboarding → Today → learning loop (40 steps) → all main screens, no console errors.
+- Run `npx playwright install chromium` then `npm run e2e` for the production preview suite. All eight checks passed on Chromium with desktop and iPhone 13 viewports.
 
 ## Works, with limits (honest list)
 - **Content is a seed set**: 120 words (20/level), 32 grammar items, 6 passages, 18 listening items, 2 stories, 2 scenarios. Enough to use and test every feature, not enough for long-term study.
@@ -29,5 +30,4 @@
 
 ## Known issues
 - Main JS chunk ~720 kB (gzip ~223 kB). Fine offline, slower first load on mobile networks.
-- No E2E test suite in the repo yet (smoke script was run ad hoc).
 - Not yet tested on a physical iPhone/iPad.
