@@ -26,6 +26,58 @@ async function createProfile(page: Page, name: string) {
 
 test.beforeEach(async ({ page }) => createProfile(page, 'Mira'))
 
+test('hold the current step after a failed storage write and retry it once', async ({ page }) => {
+  await page.goto('/#/session/learn?word=family&n=1')
+  await button(page, 'Got it').click()
+  const correct = page.getByRole('group').getByText('aile', { exact: true })
+  await expect(correct).toBeVisible()
+  // Fail the daily counter after the answer and stage writes. The transaction must abort.
+  await page.evaluate(() => {
+    const put = IDBObjectStore.prototype.put
+    IDBObjectStore.prototype.put = function (...args) {
+      if (this.name === 'dailyStats') {
+        IDBObjectStore.prototype.put = put
+        throw new DOMException('Full', 'QuotaExceededError')
+      }
+      return put.apply(this, args)
+    }
+  })
+  await correct.click()
+  await expect(page.getByRole('alert')).toContainText('Progress could not be saved')
+  await expect(button(page, 'Continue')).toBeDisabled()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/· 1\/6/)).toBeVisible()
+  await button(page, 'Retry saving').click()
+  await button(page, 'Continue').click()
+  await expect(page.getByText(/· 2\/6/)).toBeVisible()
+  await page.reload()
+  await expect(page.getByText(/· 2\/6/)).toBeVisible()
+})
+
+test('show placement results only after a failed final save is retried', async ({ page }) => {
+  await page.goto('/#/placement')
+  await button(page, 'Start').click()
+  await page.evaluate(() => {
+    const add = IDBObjectStore.prototype.add
+    IDBObjectStore.prototype.add = function (...args) {
+      if (this.name === 'placements') {
+        IDBObjectStore.prototype.add = add
+        throw new DOMException('Full', 'QuotaExceededError')
+      }
+      return add.apply(this, args)
+    }
+  })
+  for (let i = 0; i < 20; i++) {
+    await expect(page.getByText(i + '/20', { exact: true })).toBeVisible()
+    await button(page, "I don't know").click()
+  }
+  const result = page.getByText('Your estimated level', { exact: true })
+  await expect(page.getByRole('alert')).toBeVisible()
+  await expect(result).toHaveCount(0)
+  await button(page, 'Retry saving').click()
+  await expect(result).toBeVisible()
+})
+
 test('retry the last step, graduate and review the due flashcard', async ({ page }) => {
   await page.goto('/#/session/learn?word=family&n=1')
   await button(page, 'Got it').click()

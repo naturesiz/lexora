@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import type { Word } from '../../content/schema'
 import { allWordsFor, getStates, graduateWord, markIntroduced, recordAnswer } from '../../db/repo'
@@ -6,6 +6,7 @@ import { buildLoopQueue, graduationRating, LAST_STAGE, questionForStep, requeueF
 import type { Question } from '../../engine/questions/types'
 import { selectNewWords } from '../../engine/wordSelection'
 import { useLang, useProfile, useT } from '../../state/hooks'
+import { useSessionSave } from '../session/useSessionSave'
 import { QuestionView } from '../session/QuestionView'
 import { SessionFrame, SessionSummary } from '../session/SessionFrame'
 import { WordDetails, WordHeading } from './WordFace'
@@ -29,7 +30,7 @@ export function LearnSession() {
   const [answered, setAnswered] = useState({ n: 0, ok: 0 })
   const [graduated, setGraduated] = useState<string[]>([])
   const lastCorrect = useRef(false)
-  const busy = useRef(false)
+  const save = useSessionSave()
 
   // Load: resume unfinished words first, then pick new ones
   useEffect(() => {
@@ -62,26 +63,13 @@ export function LearnSession() {
 
   const total = useMemo(() => (data ? data.queue.length : 1), [data])
 
-  const advance = useCallback(async (ok: boolean) => {
-    if (!step || busy.current) return
-    busy.current = true
-    try {
-      let next = queue.slice(1)
-      if (!ok) next = requeueFailed(next, step)
-      else {
-        setDoneSteps((d) => d + 1)
-        // Progress is saved in the background; a storage error must never block the session.
-        const save = step.stage >= LAST_STAGE
-          ? graduateWord(p.id, step.wordId, graduationRating(errors[step.wordId] ?? 0)).then(() => setGraduated((g) => [...g, step.wordId]))
-          : markIntroduced(p.id, step.wordId, step.stage + 1)
-        await save.catch((e: unknown) => console.error('save failed', e))
-      }
-      setQueue(next)
-    } finally {
-      lastCorrect.current = false
-      busy.current = false
-    }
-  }, [queue, step, errors, p.id])
+  function advance(ok: boolean) {
+    if (!step) return
+    if (ok) setDoneSteps(d => d + 1)
+    const remaining = queue.slice(1)
+    setQueue(ok ? remaining : requeueFailed(remaining, step))
+    lastCorrect.current = false
+  }
 
   if (!data) return <div className="session" />
   if (data.queue.length === 0) {
@@ -108,6 +96,7 @@ export function LearnSession() {
   const stageKey = `stage.${STAGES[step.stage]?.key ?? 'present'}` as StringKey
   return (
     <SessionFrame progress={doneSteps / total} count={`${doneSteps}/${total}`}>
+      {save.notice}
       <div className="row-between">
         <span className="stage-tag">{t(stageKey)} · {step.stage}/{LAST_STAGE}</span>
         <span className="badge badge-level">{word.level}</span>
@@ -116,20 +105,29 @@ export function LearnSession() {
         <div className="present fade-in" key={`p-${word.id}`}>
           <WordHeading w={word} autoPlay={p.settings.autoPlayAudio} />
           <div className="card card-pad-lg"><WordDetails w={word} /></div>
-          <button className="btn btn-primary btn-lg btn-block" autoFocus onClick={() => void advance(true)}>{t('session.gotIt')}</button>
+          <button className="btn btn-primary btn-lg btn-block" autoFocus disabled={save.blocked} onClick={() => void save.run(async () => {
+            await markIntroduced(p.id, step.wordId, 1)
+            advance(true)
+          })}>{t('session.gotIt')}</button>
         </div>
       ) : question ? (
         <QuestionView
           key={question.uid}
           q={question}
-          onAnswer={(r) => {
+          blocked={save.blocked}
+          onAnswer={r => void save.run(async () => {
+            const last = step.stage >= LAST_STAGE
+            await recordAnswer(p.id, question, r, 'learn', async () => {
+              if (!r.correct) return
+              if (last) await graduateWord(p.id, step.wordId, graduationRating(errors[step.wordId] ?? 0))
+              else await markIntroduced(p.id, step.wordId, step.stage + 1)
+            })
             lastCorrect.current = r.correct
-            setAnswered((a) => ({ n: a.n + 1, ok: a.ok + (r.correct ? 1 : 0) }))
-            if (!r.correct) setErrors((e) => ({ ...e, [step.wordId]: (e[step.wordId] ?? 0) + 1 }))
-            void recordAnswer(p.id, question, r, 'learn')
-          }}
-          onContinue={() => void advance(lastCorrect.current)}
-        />
+            setAnswered(a => ({ n: a.n + 1, ok: a.ok + (r.correct ? 1 : 0) }))
+            if (!r.correct) setErrors(e => ({ ...e, [step.wordId]: (e[step.wordId] ?? 0) + 1 }))
+            else if (last) setGraduated(g => [...g, step.wordId])
+          })}
+          onContinue={() => advance(lastCorrect.current)} />
       ) : null}
     </SessionFrame>
   )

@@ -6,6 +6,9 @@
 - `npm run check`: 43 tests passed; typecheck and production build passed.
 - `npm run e2e`: the standard browser could not be installed (download HTTP 403). All eight tests passed using Chromium 158 with a temporary local Playwright executable-path override; no repository configuration or dependency changes.
 
+## Session write failures (unreleased)
+- Reuse the question ID for duplicate deliveries. Save the answer and dependent progress together. A failed write keeps the session open for manual retry. Quiz reviews commit on Continue. Leaving the screen discards a pending retry.
+
 ## v0.3.0 (Codex patches, reviewed)
 - Merged: Playwright E2E suite (8 checks, desktop + iPhone 13; deploy now waits for it), 48 grammar + 30 listening items, code-splitting (main chunk 738 kB → 447 kB, gzip 230 → 144 kB).
 - Fixed a race in the E2E restore test (waited for the profiles screen).

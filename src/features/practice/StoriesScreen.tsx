@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ChevronRight } from 'lucide-react'
 import { content } from '../../content/study'
@@ -7,6 +7,7 @@ import { recordAnswer } from '../../db/repo'
 import { readingQuestion } from '../../engine/questions/generate'
 import { LevelBadge, PageHeader, SpeakButton, TrReveal } from '../../components/ui'
 import { useLang, useProfile, useT, useWordStates, useWords } from '../../state/hooks'
+import { useSessionSave } from '../session/useSessionSave'
 import { QuestionView } from '../session/QuestionView'
 
 /** Story Mode: graded stories that reuse the learner’s words, followed by comprehension questions. */
@@ -46,9 +47,12 @@ function StoryReader({ story }: { story: Story }) {
   const lang = useLang()
   const p = useProfile()
   const words = useWords(p.id)
+  const save = useSessionSave()
   const [qi, setQi] = useState<number | null>(null)
-  const passage = { id: story.id, level: story.level, title: story.title, text: story.paragraphs.join('\n'), questions: story.questions }
-  const q = qi != null ? readingQuestion(passage, qi, lang) : null
+  const q = useMemo(() => {
+    const passage = { id: story.id, level: story.level, title: story.title, text: story.paragraphs.join('\n'), questions: story.questions }
+    return qi != null ? readingQuestion(passage, qi, lang) : null
+  }, [story, qi, lang])
   const wordSet = new Map(story.words.map((id) => [words?.byId.get(id)?.word.toLowerCase() ?? id, id]))
   const renderPara = (text: string) => text.split(/(\b[\w']+\b)/g).map((tok, i) => {
     const id = [...wordSet.entries()].find(([w]) => tok.toLowerCase().startsWith(w) && tok.length - w.length <= 3)?.[1]
@@ -70,11 +74,12 @@ function StoryReader({ story }: { story: Story }) {
         ))}
       </article>
       <hr className="divider" />
+      {save.notice}
       {qi == null ? (
         <button className="btn btn-primary btn-lg btn-block" onClick={() => setQi(0)}>{t('stories.questions')}</button>
       ) : q ? (
-        <QuestionView key={q.uid} q={{ ...q, context: undefined }}
-          onAnswer={(r) => void recordAnswer(p.id, q, r, 'practice')}
+        <QuestionView key={q.uid} blocked={save.blocked} q={{ ...q, context: undefined }}
+          onAnswer={(r) => void save.run(() => recordAnswer(p.id, q, r, 'practice'))}
           onContinue={() => setQi((x) => (x ?? 0) + 1)} />
       ) : (
         <Link to="/practice/stories" className="btn btn-secondary btn-block">{t('common.done')}</Link>

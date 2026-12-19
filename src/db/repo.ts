@@ -136,15 +136,22 @@ async function bumpDaily(profileId: string, patch: Partial<Pick<DailyStat, 'acti
 const MAX_ACTIVE_MS = 60_000
 
 /** Record one answered question: attempt log, Word DNA, daily stats. */
-export async function recordAnswer(profileId: string, q: Question, r: AnswerResult, context: Attempt['context']): Promise<void> {
+export async function recordAnswer(
+  profileId: string, q: Question, r: AnswerResult, context: Attempt['context'],
+  saveProgress?: () => Promise<unknown>,
+): Promise<void> {
   const now = Date.now()
-  await db.transaction('rw', db.attempts, db.wordStates, db.dailyStats, async () => {
+  await db.transaction('rw', db.attempts, db.wordStates, db.dailyStats, db.reviewLogs, async () => {
+    // One generated question instance is one attempt. A fresh retry question has its own uid.
+    if (await db.attempts.get({ id: q.uid, profileId })) return
     const attempt: Attempt = {
-      id: uid(), profileId, at: now, kind: q.kind, skill: q.skill, itemId: q.itemId, wordId: q.wordId, topic: q.topic,
+      id: q.uid, profileId, at: now, kind: q.kind, skill: q.skill, itemId: q.itemId, wordId: q.wordId, topic: q.topic,
       level: q.level, correct: r.correct, ms: Math.round(r.ms), context, updatedAt: now,
       chosen: r.correct ? undefined : r.chosen.slice(0, 120), expected: r.correct ? undefined : q.answer.slice(0, 120),
     }
     await db.attempts.add(attempt)
+    // Nested Dexie transactions share this write. A failed stage or rating also rolls back the answer.
+    await saveProgress?.()
     if (q.wordId && context !== 'placement') {
       const s = await getState(profileId, q.wordId)
       await db.wordStates.put({ ...s, dna: updateDna(s.dna, q.kind as QuestionKind, r.correct, now), updatedAt: now })

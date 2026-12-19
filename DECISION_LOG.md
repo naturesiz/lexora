@@ -7,6 +7,7 @@
 | 3 | 2026-12-18 | IndexedDB via Dexie 4 + dexie-react-hooks live queries | Offline, large quota, reactive UI without a custom cache layer |
 | 4 | 2026-12-18 | zustand only for UI state | Learning data already reactive via live queries; avoids duplicated state |
 | 5 | 2026-12-18 | ts-fsrs for scheduling | Maintained reference implementation of FSRS |
+| K2 | 2026-12-20 | Commit dependent answer and card changes together, using the generated question UID as the attempt ID | Prevent duplicate deliveries and make failures recoverable while the session remains open |
 | 6 | 2026-12-18 | Content as validated JSON packs (zod) under `/content/packs` | Content independent from code; new packs need no code changes; same schema can validate AI output later |
 | 7 | 2026-12-18 | Authoring convention: first option is correct; engine shuffles | Simple, reviewable authoring; answers are independent of display order |
 | 8 | 2026-12-18 | HashRouter | Works on any static host and in iOS standalone mode without rewrite rules |
