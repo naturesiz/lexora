@@ -6,7 +6,7 @@
 | 1 | PWA infrastructure, design system | ✅ done |
 | 2 | Multi-user profiles | ✅ done |
 | 3 | Flashcards, word bank (120 words) | ✅ done — content needs to grow |
-| 4 | FSRS + learning algorithm (DNA, score) | ✅ done |
+| 4 | FSRS + learning algorithm (DNA, score) | ✅ done — retries respect prerequisites and resume includes prior mistakes |
 | 5 | Adaptive placement test | ✅ done — item bank small (see below) |
 | 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates |
 | 7 | Daily personalised plan | ✅ done |

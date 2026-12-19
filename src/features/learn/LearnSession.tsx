@@ -12,6 +12,7 @@ import { WordDetails, WordHeading } from './WordFace'
 import { EmptyState } from '../../components/ui'
 import { dateKey } from '../../lib/date'
 import { db } from '../../db/db'
+import { learningErrors } from '../../db/learningErrors'
 import type { StringKey } from '../../i18n'
 
 interface Loaded { words: Map<string, Word>; pool: Word[]; queue: LoopStep[] }
@@ -47,7 +48,12 @@ export function LearnSession() {
       if (focusId && byId.has(focusId)) ids = [focusId, ...ids.filter((x) => x !== focusId)].slice(0, batch)
       const fromStage = Object.fromEntries(resume.map((s) => [s.wordId, s.stage]))
       const q = buildLoopQueue(ids, fromStage)
-      if (!cancelled) { setData({ words: byId, pool, queue: q }); setQueue(q) }
+      const priorErrors = await learningErrors(p.id, resume)
+      if (!cancelled) {
+        setErrors(priorErrors)
+        setData({ words: byId, pool, queue: q })
+        setQueue(q)
+      }
     })()
     return () => { cancelled = true }
   }, [p.id]) // eslint-disable-line react-hooks/exhaustive-deps

@@ -15,6 +15,7 @@
 | 10 | 2026-12-18 | Web Speech API for pronunciation/listening | Free, on-device, offline on Apple platforms |
 | 11 | 2026-12-18 | String UUID ids + `updatedAt` on every record | Ready for last-write-wins sync (Supabase) |
 | 12 | 2026-12-18 | Learning Score separate from FSRS recall probability | Requirement §8; they answer different questions |
+| L1 | 2026-12-20 | Recover graduation errors from the existing attempt history for unfinished words | Keep the initial FSRS rating consistent after resuming without adding a second counter to storage |
 | 13 | 2026-12-18 | Self-rated flashcards don't update Word DNA | DNA should hold objective evidence only |
 | 14 | 2026-12-18 | Fonts bundled (@fontsource Inter + Newsreader) | Offline + consistent typography on all devices |
 | 15 | 2026-12-18 | Turkish default UI for Turkish devices, switchable per profile | Target audience; each profile chooses |

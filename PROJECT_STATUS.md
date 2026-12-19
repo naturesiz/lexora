@@ -11,6 +11,9 @@
 - Fixed a race in the E2E restore test (waited for the profiles screen).
 - **Not merged**: Codex vocabulary expansion (180 words). Every new word was an adjective, sentences were templated ("Can drew a big garden…"), and 110 of 180 comprehension checks only asked for a person's name. Needs rewriting before it is merged.
 
+## Learning order (unreleased)
+- A failed stage now precedes all later stages of that word. Resumed sessions recover earlier mistakes from the active learner’s history. Both mobile and desktop tests cover a failed listening stage followed by the final retry.
+
 ## v0.2.1 fixes
 - **Stuck "Continue"**: when the last remaining step was answered wrong, it was re-queued as the same object, so the screen never changed. Re-queued steps are now new objects; saving errors can no longer block a session.
 - **9 more comprehension checks** pointed at the wrong sentence (friend, rarely, undermine, feasible, pervasive, alleviate, resilient, equivocal, cogent). A test now compares each question with every example sentence.
