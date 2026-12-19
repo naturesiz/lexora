@@ -1,5 +1,11 @@
 # Project Status — v0.3.0 (2026-12-18)
 
+## Option shuffle fix (2026-12-19)
+- Removed the retry/fallback that excluded the authored first option from the first displayed position. All positions are now possible with the existing Fisher–Yates shuffle; content and answer keys are unchanged.
+- Fixed-seed tests cover every correct-answer position for 2, 3 and 4 options, preserving the option set and authored order in storage. All three cases fail against the previous implementation.
+- `npm run check`: 43 tests passed; typecheck and production build passed.
+- `npm run e2e`: the standard browser could not be installed (download HTTP 403). All eight tests passed using Chromium 158 with a temporary local Playwright executable-path override; no repository configuration or dependency changes.
+
 ## v0.3.0 (Codex patches, reviewed)
 - Merged: Playwright E2E suite (8 checks, desktop + iPhone 13; deploy now waits for it), 48 grammar + 30 listening items, code-splitting (main chunk 738 kB → 447 kB, gzip 230 → 144 kB).
 - Fixed a race in the E2E restore test (waited for the profiles screen).

@@ -24,16 +24,9 @@ export function shuffle<T>(items: readonly T[], rng: Rng = Math.random): T[] {
   return a
 }
 
-/** Shuffle options but never return them in the authored order when avoidable (authored order puts the answer first). */
+/** Shuffle options uniformly, allowing the authored first option in every position. */
 export function shuffleOptions<T>(items: readonly T[], rng: Rng = Math.random): T[] {
-  if (items.length < 2) return items.slice()
-  for (let i = 0; i < 5; i++) {
-    const s = shuffle(items, rng)
-    if (s[0] !== items[0]) return s
-  }
-  const s = items.slice(1)
-  s.push(items[0] as T)
-  return s
+  return shuffle(items, rng)
 }
 
 export function sample<T>(items: readonly T[], n: number, rng: Rng = Math.random): T[] {

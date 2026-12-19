@@ -8,7 +8,7 @@
 | 4 | 2026-12-18 | zustand only for UI state | Learning data already reactive via live queries; avoids duplicated state |
 | 5 | 2026-12-18 | ts-fsrs for scheduling | Maintained reference implementation of FSRS |
 | 6 | 2026-12-18 | Content as validated JSON packs (zod) under `/content/packs` | Content independent from code; new packs need no code changes; same schema can validate AI output later |
-| 7 | 2026-12-18 | Authoring convention: first option is correct; engine shuffles | Simple, reviewable authoring; guarantees no fixed answer position |
+| 7 | 2026-12-18 | Authoring convention: first option is correct; engine shuffles | Simple, reviewable authoring; answers are independent of display order |
 | 8 | 2026-12-18 | HashRouter | Works on any static host and in iOS standalone mode without rewrite rules |
 | E2E | 2026-12-18 | Run Playwright against Vite preview after the build job | Tests the production service worker and blocks Pages deployment on browser failures |
 | 9 | 2026-12-18 | Hand-written SVG charts instead of a chart library | Smaller bundle, full token control, consistent look |
@@ -23,3 +23,4 @@
 | 18 | 2026-12-18 | Comprehension checks name their example (`check.ex`) | Prevents question/sentence mismatches |
 | 19 | 2026-12-18 | SW update check on `visibilitychange` | iOS standalone PWAs resume rather than reload |
 | Loading | 2026-12-18 | Split study content from reading, listening and scenarios at route boundaries | Today uses vocabulary across levels for selection and progress. Workbox precaches every chunk for offline use. |
+| 20 | 2026-12-19 | Use unmodified Fisher–Yates for option display | Every answer position, including the first, must be possible; authored options and answer keys remain unchanged |

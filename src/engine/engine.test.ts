@@ -118,8 +118,18 @@ describe('question engine', () => {
     expect(new Set(q.options).size).toBe(q.options!.length)
     expect(q.options!.filter((o) => o === q.answer)).toHaveLength(1)
   })
-  it('never keeps the authored order (answer first)', () => {
-    for (let i = 0; i < 30; i++) expect(shuffleOptions(['a', 'b', 'c', 'd'], mulberry32(i))[0]).not.toBe('a')
+  it.each([2, 3, 4])('can place the correct answer in every position with %i options', (count) => {
+    const authored = ['answer', 'b', 'c', 'd'].slice(0, count)
+    const rng = mulberry32(7)
+    const positions = new Set<number>()
+    for (let i = 0; i < 64; i++) {
+      const options = shuffleOptions(authored, rng)
+      expect(options).toHaveLength(count)
+      expect(new Set(options)).toEqual(new Set(authored))
+      positions.add(options.indexOf('answer'))
+    }
+    expect(positions).toEqual(new Set(authored.map((_, i) => i)))
+    expect(authored).toEqual(['answer', 'b', 'c', 'd'].slice(0, count))
   })
   it('builds cloze from braces', () => {
     expect(splitCloze('She was {reluctant} to go.')!.target).toBe('reluctant')
