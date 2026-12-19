@@ -9,7 +9,7 @@ import { useApp } from '../../state/app'
 import { useProfile, useT, useWordStates, useWords } from '../../state/hooks'
 import { downloadText } from '../../lib/download'
 import { normalizeAnswer } from '../../engine/text'
-import { readWordRows, wordsToCsv } from './wordImport'
+import { type ImportIssue, readWordRows, wordsToCsv } from './wordImport'
 
 type Filter = 'all' | 'favorites' | 'mine' | 'learning'
 
@@ -22,6 +22,7 @@ export default function WordsScreen() {
   const [params, setParams] = useSearchParams()
   const [q, setQ] = useState('')
   const [filter, setFilter] = useState<Filter>('all')
+  const [issues, setIssues] = useState<ImportIssue[]>([])
   const [importing, setImporting] = useState(false)
   const [adding, setAdding] = useState(false)
   const fileRef = useRef<HTMLInputElement>(null)
@@ -48,8 +49,10 @@ export default function WordsScreen() {
 
   const onImport = async (file: File) => {
     setImporting(true)
+    setIssues([])
     try {
-      const { words: batch, rejected } = readWordRows(await file.text())
+      const { words: batch, rejected, issues } = readWordRows(await file.text())
+      setIssues(issues)
       if (!batch.length) { toast(t('words.noValidRows')); return }
       await addCustomWords(p.id, batch)
       toast(t('words.imported', { n: batch.length, rejected }))
@@ -69,6 +72,15 @@ export default function WordsScreen() {
         <button className="btn btn-primary btn-sm" onClick={() => setAdding(true)}><Plus /> {t('words.add')}</button>
       </>} />
       <input ref={fileRef} type="file" accept=".csv,.json,text/csv,application/json" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) void onImport(f); e.target.value = '' }} />
+
+      {issues.length > 0 && (
+        <details>
+          <summary>{t('words.rejections', { n: issues.length })}</summary>
+          <p style={{ whiteSpace: 'pre-line' }}>
+            {issues.map(({ record, reason }) => t(`words.reject.${reason}`, { record })).join('\n')}
+          </p>
+        </details>
+      )}
 
       <div className="stack-sm">
         <div className="row" style={{ position: 'relative' }}>

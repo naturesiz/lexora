@@ -37,3 +37,12 @@ it('distinguishes unusable rows from valid JSON objects and malformed files', ()
   expect(() => readWordRows('[broken')).toThrow()
   expect(() => readWordRows('{"app":"lexora"}')).toThrow()
 })
+
+it('explains each rejected data record with its one-based index, excluding the CSV header', () => {
+  expect(readWordRows('word,tr\ncat,kedi\ndog,\n,balık\n' + 'a'.repeat(61) + ',x').issues).toEqual([
+    { record: 2, reason: 'meaning' }, { record: 3, reason: 'word' }, { record: 4, reason: 'length' },
+  ])
+  expect(readWordRows('[null,{"word":"dog","tr":{}}]').issues).toEqual([
+    { record: 1, reason: 'format' }, { record: 2, reason: 'meaning' },
+  ])
+})

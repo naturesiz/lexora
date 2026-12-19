@@ -45,7 +45,7 @@
 - Not yet tested on a physical iPhone/iPad.
 
 ## Word imports (unreleased)
-- Import valid rows in a single transaction and report the rejected row count. A duplicate primary key in the final row was tested to roll back prior inserts.
+- Import valid rows in a single transaction and report the rejected record numbers and reasons (nonempty records, excluding the CSV header). A duplicate primary key in the final row was tested to roll back prior inserts.
 
 ## Startup and offline loading
 

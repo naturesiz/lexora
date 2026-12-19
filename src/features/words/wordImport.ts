@@ -32,18 +32,26 @@ function readRows(text: string): unknown[] {
   return body.map(r => Object.fromEntries(cols.map((c, i) => [c, r[i] ?? ''])))
 }
 
+export type ImportIssue = { record: number, reason: 'format' | 'word' | 'meaning' | 'length' }
+
 /** Parse completely before opening the write transaction. */
 export function readWordRows(text: string) {
   const rows = readRows(text)
   const words: NewCustomWord[] = []
-  for (const row of rows) {
-    if (!row || typeof row !== 'object' || Array.isArray(row)) continue
+  const issues: ImportIssue[] = []
+  for (const [index, row] of rows.entries()) {
+    const reject = (reason: ImportIssue['reason']) => issues.push({ record: index + 1, reason })
+    if (!row || typeof row !== 'object' || Array.isArray(row)) { reject('format'); continue }
     const fields = row as Record<string, unknown>
-    if (typeof fields.word !== 'string' || typeof (fields.tr ?? fields.turkish ?? fields.meaning) !== 'string') continue
+    const tr = fields.tr ?? fields.turkish ?? fields.meaning
+    if (typeof fields.word !== 'string' || !fields.word.trim()) { reject('word'); continue }
+    if (fields.word.trim().length > 60) { reject('length'); continue }
+    if (typeof tr !== 'string' || !tr.trim()) { reject('meaning'); continue }
     const word = normalise(fields)
     if (word) words.push(word)
+    else reject('format')
   }
-  return { words, rejected: rows.length - words.length }
+  return { words, rejected: issues.length, issues }
 }
 
 export function wordsToCsv(words: Word[]): string {
