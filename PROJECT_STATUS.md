@@ -40,6 +40,9 @@
 - **Sync** between devices: not implemented; use Backup/Restore (JSON) to move data.
 - Self-rated flashcards don't feed Word DNA (by design).
 
+## Suspended words (unreleased)
+- Practice and exam pools exclude paused targets. A cardless word with a prior introduction resumes at its saved stage even in older restores. The current word page only exposes the pause button for scheduled cards.
+
 ## Baseline before the loading changes
 - Main JS chunk ~720 kB (gzip ~223 kB). Fine offline, slower first load on mobile networks.
 - Not yet tested on a physical iPhone/iPad.

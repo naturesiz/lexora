@@ -106,7 +106,7 @@ export async function toggleFavorite(profileId: string, wordId: string) {
 
 export async function setSuspended(profileId: string, wordId: string, suspended: boolean) {
   const s = await getState(profileId, wordId)
-  const status = suspended ? 'suspended' : s.card ? 'review' : 'new'
+  const status = suspended ? 'suspended' : s.card ? 'review' : s.introducedAt != null ? 'learning' : 'new'
   await db.wordStates.put({ ...s, status, updatedAt: Date.now() })
 }
 

@@ -8,7 +8,7 @@
 | 3 | Flashcards, word bank (120 words) | ✅ done — content needs to grow |
 | 4 | FSRS + learning algorithm (DNA, score) | ✅ done |
 | 5 | Adaptive placement test | ✅ done — item bank small (see below) |
-| 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates |
+| 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates. Practice and exam targets exclude suspended words |
 | 7 | Daily personalised plan | ✅ done |
 | 8 | Progress & analytics | ✅ done |
 | 9 | Innovative modules | ✅ first versions (Radar, DNA, Mistake Lab, Stories, Map, Exam, Simulator) |

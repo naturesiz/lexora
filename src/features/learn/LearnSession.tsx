@@ -4,7 +4,7 @@ import type { Word } from '../../content/schema'
 import { allWordsFor, getStates, graduateWord, markIntroduced, recordAnswer } from '../../db/repo'
 import { buildLoopQueue, graduationRating, LAST_STAGE, questionForStep, requeueFailed, STAGES, type LoopStep } from '../../engine/learningLoop'
 import type { Question } from '../../engine/questions/types'
-import { selectNewWords } from '../../engine/wordSelection'
+import { isUnfinished, selectNewWords } from '../../engine/wordSelection'
 import { useLang, useProfile, useT } from '../../state/hooks'
 import { QuestionView } from '../session/QuestionView'
 import { SessionFrame, SessionSummary } from '../session/SessionFrame'
@@ -39,12 +39,12 @@ export function LearnSession() {
       const stateMap = new Map(states.map((s) => [s.wordId, s]))
       const byId = new Map(pool.map((w) => [w.id, w]))
       const focusId = params.get('word')
-      const resume = states.filter((s) => s.status === 'learning' && !s.card && byId.has(s.wordId)).slice(0, 5)
+      const resume = states.filter((s) => isUnfinished(s) && byId.has(s.wordId)).slice(0, 5)
       const requested = Number(params.get('n')) || Math.max(3, p.settings.newWordsPerDay - (today?.newWords ?? 0))
       const batch = Math.min(6, Math.max(1, requested))
       const fresh = selectNewWords(pool, stateMap, p.level.vocabulary, p.settings.focusCategories, Math.max(0, batch - resume.length))
       let ids = [...resume.map((s) => s.wordId), ...fresh.map((w) => w.id)]
-      if (focusId && byId.has(focusId)) ids = [focusId, ...ids.filter((x) => x !== focusId)].slice(0, batch)
+      if (focusId && byId.has(focusId) && stateMap.get(focusId)?.status !== 'suspended') ids = [focusId, ...ids.filter((x) => x !== focusId)].slice(0, batch)
       const fromStage = Object.fromEntries(resume.map((s) => [s.wordId, s.stage]))
       const q = buildLoopQueue(ids, fromStage)
       if (!cancelled) { setData({ words: byId, pool, queue: q }); setQueue(q) }

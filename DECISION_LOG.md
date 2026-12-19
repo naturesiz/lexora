@@ -10,6 +10,7 @@
 | 6 | 2026-12-18 | Content as validated JSON packs (zod) under `/content/packs` | Content independent from code; new packs need no code changes; same schema can validate AI output later |
 | 7 | 2026-12-18 | Authoring convention: first option is correct; engine shuffles | Simple, reviewable authoring; answers are independent of display order |
 | 8 | 2026-12-18 | HashRouter | Works on any static host and in iOS standalone mode without rewrite rules |
+| L2 | 2026-12-20 | Use introduction time to recognise partially studied words without cards | Restore the existing stage even for legacy new-labelled rows, without rewriting history |
 | E2E | 2026-12-18 | Run Playwright against Vite preview after the build job | Tests the production service worker and blocks Pages deployment on browser failures |
 | 9 | 2026-12-18 | Hand-written SVG charts instead of a chart library | Smaller bundle, full token control, consistent look |
 | 10 | 2026-12-18 | Web Speech API for pronunciation/listening | Free, on-device, offline on Apple platforms |
