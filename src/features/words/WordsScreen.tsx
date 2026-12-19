@@ -7,6 +7,7 @@ import { learningScore } from '../../engine/learningScore'
 import { Dialog, LevelBadge, PageHeader, EmptyState } from '../../components/ui'
 import { useApp } from '../../state/app'
 import { useProfile, useT, useWordStates, useWords } from '../../state/hooks'
+import { wordsToJson } from './wordExport'
 import { downloadText } from '../../lib/download'
 import { normalizeAnswer } from '../../engine/text'
 import { parseWordFile, wordsToCsv } from './wordImport'
@@ -56,7 +57,10 @@ export default function WordsScreen() {
       <PageHeader title={t('words.title')} subtitle={t('words.subtitle')} actions={<>
         <button className="btn btn-secondary btn-sm" onClick={() => fileRef.current?.click()} title={t('words.importHelp')}><Upload /> {t('words.import')}</button>
         <button className="btn btn-secondary btn-sm" onClick={() => downloadText('lexora-words.csv', wordsToCsv(list), 'text/csv')}><Download /> CSV</button>
-        <button className="btn btn-secondary btn-sm" onClick={() => downloadText('lexora-words.json', JSON.stringify(list, null, 2))}><Download /> JSON</button>
+        <button className="btn btn-secondary btn-sm" onClick={async () => {
+          try { downloadText('lexora-words.json', await wordsToJson(p.id, list)) }
+          catch { toast(t('error.title')) }
+        }}><Download /> JSON</button>
         <button className="btn btn-primary btn-sm" onClick={() => setAdding(true)}><Plus /> {t('words.add')}</button>
       </>} />
       <input ref={fileRef} type="file" accept=".csv,.json,text/csv,application/json" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) void onImport(f); e.target.value = '' }} />

@@ -1,5 +1,7 @@
 # Roadmap
 
+Personal vocabulary uses contextual examples for study. Further work includes feedback for unsupported forms at import.
+
 | Phase | Scope | Status |
 |---|---|---|
 | 0 | Architecture, tooling, git | ✅ done |

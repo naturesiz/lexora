@@ -48,19 +48,33 @@ export async function clearProfileData(id: string) {
 
 /* ------------------------------------------------------------------ words */
 
-/** Ensure a custom example marks the target word; if not, mark its first occurrence. */
-export function markExample(example: string, word: string): string {
-  if (/\{[^}]+\}/.test(example)) return example
-  const re = new RegExp(`\\b(${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\w*)`, 'i')
-  return re.test(example) ? example.replace(re, '{$1}') : `${example} {${word}}`
+/** Study only whole targets in context. Never alter the stored personal example. */
+export function markExample(example: string, word: string): string | null {
+  const stem = word.trim().toLowerCase()
+  if (!stem || stem.length > 60 || /[{}]/.test(stem)) return null
+  const forms = [stem, stem + 's', stem + 'ed', stem + 'ing']
+  if (/(s|x|z|ch|sh)$/.test(stem)) forms.push(stem + 'es')
+  if (/e$/.test(stem)) forms.push(stem + 'd', stem.slice(0, -1) + 'ing')
+  if (/[^aeiou]y$/.test(stem)) forms.push(stem.slice(0, -1) + 'ies', stem.slice(0, -1) + 'ied')
+  const alternatives = forms.map(f => f.replace(/[.*+?^$()|[\]\\]/g, '\\$&')).join('|')
+  const target = new RegExp('(^|[^\\p{L}\\p{N}_])(' + alternatives + ')(?![\\p{L}\\p{N}_])', 'iu')
+  const marked = /[{}]/.test(example) ? example : example.replace(target, '$1{$2}')
+  const parts = /^([^{}]*)\{([^{}]+)\}([^{}]*)$/.exec(marked)
+  if (!parts || !forms.includes(parts[2]!.toLowerCase())) return null
+  const before = parts[1]!, after = parts[3]!
+  if (/[\p{L}\p{N}_]$/u.test(before) || /^[\p{L}\p{N}_]/u.test(after)) return null
+  return /\p{L}/u.test(before + after) ? marked : null
 }
 
-export function customToWord(c: CustomWord): Word {
+export function customToWord(c: CustomWord, authored?: Word): Word {
   const pos = (['noun', 'verb', 'adjective', 'adverb', 'phrase'] as const).find((p) => p === c.pos) ?? 'other'
   return {
     id: c.id, word: c.word, pos, level: c.level, categories: c.categories.length ? c.categories : ['general'],
     ipa: c.ipa, tr: c.tr, definition: c.definition || c.tr,
-    examples: (c.examples.length ? c.examples : [`{${c.word}}`]).map((e) => markExample(e, c.word)),
+    examples: c.examples.flatMap(e => {
+      if (authored?.word.toLowerCase() === c.word.toLowerCase() && authored.examples.includes(e)) return e
+      return markExample(e, c.word) ?? []
+    }),
     synonyms: c.synonyms, antonyms: c.antonyms, family: [], collocations: [],
   }
 }
@@ -70,7 +84,9 @@ export async function allWordsFor(profileId: string): Promise<Word[]> {
     import('../content/study'),
     db.customWords.where('profileId').equals(profileId).toArray(),
   ])
-  return [...content.words, ...custom.map(customToWord)]
+  if (!custom.length) return [...content.words]
+  const authored = new Map(content.words.map(w => [w.word.toLowerCase(), w]))
+  return [...content.words, ...custom.map(c => customToWord(c, authored.get(c.word.toLowerCase())))]
 }
 
 export async function addCustomWord(profileId: string, w: Omit<CustomWord, 'id' | 'profileId' | 'createdAt' | 'updatedAt'>) {

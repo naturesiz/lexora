@@ -27,7 +27,7 @@ export function parseCsv(text: string): string[][] {
 
 export function toCsv(rows: Array<Array<string | number>>): string {
   return rows.map((r) => r.map((v) => {
-    const s = String(v)
-    return /[",\n;]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s
+    const s = typeof v === 'string' && /^\s*[=+@-]/.test(v) ? "'" + v : String(v)
+    return /[",\n\r;\t]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s
   }).join(',')).join('\n')
 }
