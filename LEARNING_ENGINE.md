@@ -46,5 +46,5 @@ Grammar topics with ≥2 errors and <75 % accuracy, recency-weighted (half-life 
 
 ## Question engine (`questions/generate.ts`)
 Kinds: meaning-choice, reverse-choice, recall-typed, cloze, cloze-context, comprehension, listening-word, listening-sentence, synonym, antonym, true-false, word-formation, matching, ordering, grammar, error-correction, reading.
-Distractors: same part of speech, nearest CEFR level. Options always shuffled and never in authored order. Wrong-option explanations (`whyWrong`) come from content (`why` arrays) or are generated ("you chose X, which means Y").
+Distractors: same part of speech, nearest CEFR level. Options use Fisher–Yates without excluding any answer position (including the authored order). Wrong-option explanations (`whyWrong`) come from content (`why` arrays) or are generated ("you chose X, which means Y").
 Typed answers: normalised; one edit allowed on words ≥6 letters (flagged as typo, rated Hard).

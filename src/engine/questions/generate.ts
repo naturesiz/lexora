@@ -9,7 +9,7 @@ import type { Question } from './types'
 /**
  * Question engine. Pure functions: (content, rng) → Question.
  * Every generator returns null when the word lacks the data it needs, so callers can fall back.
- * Options are always shuffled; the order is never the authored order.
+ * Options are shuffled with Fisher–Yates; the authored order can occur by chance.
  */
 
 export type Lang = 'tr' | 'en'
