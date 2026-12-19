@@ -8,7 +8,7 @@ import { CEFR_LEVELS } from '../../content/schema'
 import { memoryRadar, radarSummary } from '../../engine/memoryRadar'
 import { buildDailyPlan, type PlanItem } from '../../engine/dailyPlan'
 import { topicWeaknesses } from '../../engine/mistakes'
-import { selectNewWords } from '../../engine/wordSelection'
+import { isUnfinished, selectNewWords } from '../../engine/wordSelection'
 import { DAY_MS, dateKey, lastNDays } from '../../lib/date'
 import { useWords } from '../../state/hooks'
 
@@ -57,7 +57,7 @@ export function useDashboard(p: Profile) {
     const weakTopics = topicWeaknesses(attempts, now)
     const nextNew = selectNewWords(words.words, stateMap, p.level.vocabulary, p.settings.focusCategories, 5)
     const freshAvailable = selectNewWords(words.words, stateMap, p.level.vocabulary, [], 999).length
-    const inProgress = states.filter((s) => s.status === 'learning' && !s.card).length
+    const inProgress = states.filter(isUnfinished).length
     const todayAttempts = attempts.filter((a) => dateKey(a.at) === dateKey(now) && a.context !== 'placement')
     const skillMinutesToday = todayAttempts.filter((a) => a.skill !== 'vocabulary').length
 

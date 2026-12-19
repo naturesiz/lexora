@@ -1,13 +1,13 @@
 import { expect, test as base, type Page } from '@playwright/test'
 
 const test = base.extend({
-  page: async ({ page }, use) => {
+  page: async ({ page }, runTest) => {
     const errors: string[] = []
     page.context().on('console', msg => {
       if (msg.type() === 'error') errors.push(msg.text())
     })
     page.context().on('weberror', event => errors.push(event.error().message))
-    await use(page)
+    await runTest(page)
     expect(errors).toEqual([])
   },
 })
@@ -25,6 +25,58 @@ async function createProfile(page: Page, name: string) {
 }
 
 test.beforeEach(async ({ page }) => createProfile(page, 'Mira'))
+
+test('hold the current step after a failed storage write and retry it once', async ({ page }) => {
+  await page.goto('/#/session/learn?word=family&n=1')
+  await button(page, 'Got it').click()
+  const correct = page.getByRole('group').getByText('aile', { exact: true })
+  await expect(correct).toBeVisible()
+  // Fail the daily counter after the answer and stage writes. The transaction must abort.
+  await page.evaluate(() => {
+    const put = IDBObjectStore.prototype.put
+    IDBObjectStore.prototype.put = function (...args) {
+      if (this.name === 'dailyStats') {
+        IDBObjectStore.prototype.put = put
+        throw new DOMException('Full', 'QuotaExceededError')
+      }
+      return put.apply(this, args)
+    }
+  })
+  await correct.click()
+  await expect(page.getByRole('alert')).toContainText('Progress could not be saved')
+  await expect(button(page, 'Continue')).toBeDisabled()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/· 1\/6/)).toBeVisible()
+  await button(page, 'Retry saving').click()
+  await button(page, 'Continue').click()
+  await expect(page.getByText(/· 2\/6/)).toBeVisible()
+  await page.reload()
+  await expect(page.getByText(/· 2\/6/)).toBeVisible()
+})
+
+test('show placement results only after a failed final save is retried', async ({ page }) => {
+  await page.goto('/#/placement')
+  await button(page, 'Start').click()
+  await page.evaluate(() => {
+    const add = IDBObjectStore.prototype.add
+    IDBObjectStore.prototype.add = function (...args) {
+      if (this.name === 'placements') {
+        IDBObjectStore.prototype.add = add
+        throw new DOMException('Full', 'QuotaExceededError')
+      }
+      return add.apply(this, args)
+    }
+  })
+  for (let i = 0; i < 20; i++) {
+    await expect(page.getByText(i + '/20', { exact: true })).toBeVisible()
+    await button(page, "I don't know").click()
+  }
+  const result = page.getByText('Your estimated level', { exact: true })
+  await expect(page.getByRole('alert')).toBeVisible()
+  await expect(result).toHaveCount(0)
+  await button(page, 'Retry saving').click()
+  await expect(result).toBeVisible()
+})
 
 test('retry the last step, graduate and review the due flashcard', async ({ page }) => {
   await page.goto('/#/session/learn?word=family&n=1')
@@ -46,6 +98,10 @@ test('retry the last step, graduate and review the due flashcard', async ({ page
   await choose('family')
   await typeAnswer('family')
   await advance()
+  await expect(page.getByText(/· 5\/6/)).toBeVisible()
+  await button(page, "I don't know").click()
+  await advance('No problem — here it is')
+  await expect(page.getByText(/· 5\/6/)).toBeVisible()
   await choose('family')
   await expect(page.getByText(/· 6\/6/)).toBeVisible()
   await typeAnswer('garden')
@@ -97,6 +153,13 @@ test('restore a downloaded profile alongside a new profile', async ({ page }) =>
   await createProfile(page, 'Leo')
   await page.goto('/#/settings')
   await page.locator('input[type=file]').setInputFiles(path)
+  const dialog = page.getByRole('dialog')
+  await expect(dialog).toContainText('Mira')
+  await button(page, 'Cancel').click()
+  await expect(dialog).toHaveCount(0)
+  await page.locator('input[type=file]').setInputFiles(path)
+  await expect(dialog).toContainText('Records to add or update — 1')
+  await dialog.getByRole('button', { name: 'Restore from backup' }).click()
   await expect(page.getByText(/^Restored: [1-9]/)).toBeVisible()
   await button(page, 'Switch profile').click()
   await expect(page.getByRole('heading', { name: "Who's learning?" })).toBeVisible()
@@ -112,4 +175,15 @@ test('reload offline and open a previously unvisited word', async ({ page, conte
   await expect(page.getByRole('heading', { name: /, Mira$/ })).toBeVisible()
   await page.goto('/#/words/family')
   await expect(page.getByText('aile', { exact: true }).first()).toBeVisible()
+})
+
+test('refuse a newer backup version without offering to merge', async ({ page }) => {
+  await page.goto('/#/settings')
+  await page.locator('input[type=file]').setInputFiles({
+    name: 'future.json', mimeType: 'application/json',
+    buffer: Buffer.from(JSON.stringify({ app: 'lexora', format: 1, schemaVersion: 999 })),
+  })
+  await expect(page.getByText(/This backup version is unsupported/)).toBeVisible()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page.getByRole('textbox')).toHaveValue('Mira')
 })

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { content } from '../../content'
 import { db } from '../../db/db'
@@ -7,6 +7,7 @@ import type { AnswerResult, Question } from '../../engine/questions/types'
 import { DAY_MS } from '../../lib/date'
 import { EmptyState } from '../../components/ui'
 import { useLang, useProfile, useT } from '../../state/hooks'
+import { useSessionSave } from '../session/useSessionSave'
 import { QuestionView } from '../session/QuestionView'
 import { SessionFrame, SessionSummary } from '../session/SessionFrame'
 import { buildQuiz, type BuiltQuiz } from './presets'
@@ -25,7 +26,7 @@ export function QuizSession() {
   const [deadline, setDeadline] = useState<number | null>(null)
   const [now, setNow] = useState(Date.now())
   const ctx = params.get('preset') === 'exam' ? 'exam' : 'practice'
-  const finished = useRef(false)
+  const save = useSessionSave()
 
   useEffect(() => {
     void (async () => {
@@ -60,8 +61,7 @@ export function QuizSession() {
 
   const timeUp = deadline != null && now >= deadline
   const q = quiz.questions[i]
-  if (!q || timeUp) {
-    if (!finished.current) finished.current = true
+  if (!q || (timeUp && !save.blocked)) {
     const correct = log.filter((x) => x.r.correct).length
     const wrong = log.filter((x) => !x.r.correct)
     return (
@@ -87,8 +87,12 @@ export function QuizSession() {
   return (
     <SessionFrame progress={i / quiz.questions.length} count={count}>
       {q.level && <div className="row-between"><span className="stage-tag"><span className="dot" style={{ background: `var(--c-${q.skill})` }} />{t(`skill.${q.skill}`)}</span><span className="badge badge-level">{q.level}</span></div>}
-      <QuestionView q={q}
-        onAnswer={(r) => { setLog((l) => [...l, { q, r }]); void recordAnswer(p.id, q, r, ctx) }}
+      {save.notice}
+      <QuestionView key={q.uid} q={q} blocked={save.blocked}
+        onAnswer={r => void save.run(async () => {
+          await recordAnswer(p.id, q, r, ctx)
+          setLog(l => [...l, { q, r }])
+        })}
         onContinue={() => setI((x) => x + 1)} />
     </SessionFrame>
   )

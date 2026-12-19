@@ -5,34 +5,68 @@ import { parseCsv, toCsv } from '../../lib/csv'
 export type NewCustomWord = Omit<CustomWord, 'id' | 'profileId' | 'createdAt' | 'updatedAt'>
 
 const asLevel = (v: unknown): Cefr => (CEFR_LEVELS.includes(String(v).toUpperCase() as Cefr) ? (String(v).toUpperCase() as Cefr) : 'B1')
-const asCats = (v: unknown): Category[] => String(v ?? '').split(/[|/]/).map((x) => x.trim().toLowerCase()).filter((x): x is Category => (CATEGORIES as readonly string[]).includes(x))
+const isTextList = (v: unknown): v is string[] => Array.isArray(v) && v.every(x => typeof x === 'string')
 
-function normalise(r: Record<string, unknown>): NewCustomWord | null {
-  const word = String(r.word ?? '').trim()
-  const tr = String(r.tr ?? r.turkish ?? r.meaning ?? '').trim()
+function categories(value: unknown): Category[] | null {
+  if (value == null) return []
+  const values = typeof value === 'string' ? value.split(/[|/]/) : value
+  if (!isTextList(values)) return null
+  return values.map(x => x.trim().toLowerCase()).filter((x): x is Category => (CATEGORIES as readonly string[]).includes(x))
+}
+
+export function normalise(r: Record<string, unknown>): NewCustomWord | null {
+  const meaning = r.tr ?? r.turkish ?? r.meaning
+  if (typeof r.word !== 'string' || typeof meaning !== 'string') return null
+  const word = r.word.trim()
+  const tr = meaning.trim()
   if (!word || !tr || word.length > 60) return null
-  const example = String(r.example ?? '').trim()
+
+  const cats = categories(r.category ?? r.categories)
+  const single = typeof r.example === 'string' ? r.example.trim() : ''
+  const examples = r.examples ?? (single ? [single.slice(0, 300)] : [])
+  const synonyms = r.synonyms ?? []
+  const antonyms = r.antonyms ?? []
+  if (!cats || !isTextList(examples) || !isTextList(synonyms) || !isTextList(antonyms)) return null
   return {
     word, tr: tr.slice(0, 200), definition: String(r.definition ?? '').trim().slice(0, 300), pos: String(r.pos ?? 'other').trim().toLowerCase(),
-    level: asLevel(r.level), categories: asCats(r.category ?? r.categories), examples: example ? [example.slice(0, 300)] : [],
-    ipa: r.ipa ? String(r.ipa) : undefined, synonyms: [], antonyms: [],
+    level: asLevel(r.level), categories: cats, examples,
+    ipa: typeof r.ipa === 'string' ? r.ipa : undefined, synonyms, antonyms,
   }
 }
 
-/** Parses CSV (header row required) or JSON array. Invalid rows are skipped. */
-export function parseWordFile(text: string): NewCustomWord[] {
+function readRows(text: string): unknown[] {
   const trimmed = text.trim()
-  if (trimmed.startsWith('[')) {
-    try {
-      const arr = JSON.parse(trimmed) as unknown[]
-      return arr.map((x) => (x && typeof x === 'object' ? normalise(x as Record<string, unknown>) : null)).filter((x): x is NewCustomWord => !!x)
-    } catch { return [] }
+  if (trimmed.startsWith('[') || trimmed.startsWith('{')) {
+    const rows: unknown = JSON.parse(trimmed)
+    if (!Array.isArray(rows)) throw new Error('Expected a word list')
+    return rows
   }
-  const rows = parseCsv(trimmed)
-  const [head, ...body] = rows
-  if (!head) return []
-  const cols = head.map((h) => h.trim().toLowerCase())
-  return body.map((r) => normalise(Object.fromEntries(cols.map((c, i) => [c, r[i] ?? ''])))).filter((x): x is NewCustomWord => !!x)
+  const [header, ...body] = parseCsv(trimmed)
+  if (!header) return []
+  const cols = header.map(h => h.trim().toLowerCase())
+  return body.map(r => Object.fromEntries(cols.map((c, i) => [c, r[i] ?? ''])))
+}
+
+export type ImportIssue = { record: number, reason: 'format' | 'word' | 'meaning' | 'length' }
+
+/** Parse completely before opening the write transaction. */
+export function readWordRows(text: string) {
+  const rows = readRows(text)
+  const words: NewCustomWord[] = []
+  const issues: ImportIssue[] = []
+  for (const [index, row] of rows.entries()) {
+    const reject = (reason: ImportIssue['reason']) => issues.push({ record: index + 1, reason })
+    if (!row || typeof row !== 'object' || Array.isArray(row)) { reject('format'); continue }
+    const fields = row as Record<string, unknown>
+    const tr = fields.tr ?? fields.turkish ?? fields.meaning
+    if (typeof fields.word !== 'string' || !fields.word.trim()) { reject('word'); continue }
+    if (fields.word.trim().length > 60) { reject('length'); continue }
+    if (typeof tr !== 'string' || !tr.trim()) { reject('meaning'); continue }
+    const word = normalise(fields)
+    if (word) words.push(word)
+    else reject('format')
+  }
+  return { words, rejected: issues.length, issues }
 }
 
 export function wordsToCsv(words: Word[]): string {

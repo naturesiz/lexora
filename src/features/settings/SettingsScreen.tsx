@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { Download, Upload, Smartphone, Volume2 } from 'lucide-react'
+import { Download, Smartphone, Volume2 } from 'lucide-react'
 import { content } from '../../content'
 import { CATEGORIES, type Category } from '../../content/schema'
-import { backupFileName, exportBackup, importBackup, parseBackup } from '../../db/backup'
+import { backupFileName, exportBackup } from '../../db/backup'
+import { RestoreBackup } from './RestoreBackup'
 import { PROFILE_COLORS } from '../../db/defaults'
 import { clearProfileData, deleteProfile, updateProfile } from '../../db/repo'
 import type { ProfileSettings } from '../../db/types'
@@ -44,7 +45,6 @@ export default function SettingsScreen() {
   const t = useT()
   const p = useProfile()
   const navigate = useNavigate()
-  const toast = useApp((s) => s.toast)
   const setActive = useApp((s) => s.setActiveProfile)
   const s = p.settings
   const set = (patch: Partial<ProfileSettings>) => void updateProfile(p.id, { settings: patch })
@@ -54,7 +54,6 @@ export default function SettingsScreen() {
   const [swActive, setSwActive] = useState(false)
   const [voice, setVoice] = useState(true)
   const [voiceList, setVoiceList] = useState<SpeechSynthesisVoice[]>([])
-  const fileRef = useRef<HTMLInputElement>(null)
   const standalone = typeof window !== 'undefined' && (window.matchMedia?.('(display-mode: standalone)').matches || (navigator as unknown as { standalone?: boolean }).standalone === true)
 
   useEffect(() => {
@@ -65,13 +64,6 @@ export default function SettingsScreen() {
     if (speechSupported()) speechSynthesis.addEventListener?.('voiceschanged', load)
     return () => { if (speechSupported()) speechSynthesis.removeEventListener?.('voiceschanged', load) }
   }, [p.settings.accent])
-
-  const restore = async (file: File) => {
-    const parsed = parseBackup(await file.text())
-    if (!parsed.ok) { toast(t('settings.restoreError')); return }
-    const rep = await importBackup(parsed.data)
-    toast(t('settings.restored', { n: rep.written, m: rep.skipped }))
-  }
 
   return (
     <div className="page page-narrow rise-in">
@@ -148,8 +140,7 @@ export default function SettingsScreen() {
           </div>
         </Row>
         <Row label={t('settings.restore')}>
-          <button className="btn btn-secondary btn-sm" onClick={() => fileRef.current?.click()}><Upload /> JSON</button>
-          <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) void restore(f); e.target.value = '' }} />
+          <RestoreBackup key={p.id} />
         </Row>
         <Row label={t('settings.privacy')} hint={t('settings.privacyText')}><span /></Row>
         <Row label={t('settings.reset')} hint={t('settings.resetText')}><button className="btn btn-danger btn-sm" onClick={() => setConfirm('reset')}>{t('settings.reset')}</button></Row>
@@ -176,7 +167,7 @@ export default function SettingsScreen() {
       </Section>
 
       <ConfirmDialog open={confirm === 'reset'} onClose={() => setConfirm(null)} danger title={t('settings.reset')} body={t('settings.resetText')} confirmLabel={t('settings.reset')}
-        onConfirm={() => void clearProfileData(p.id).then(() => updateProfile(p.id, { placementAt: null, level: { overall: null, vocabulary: null, grammar: null, reading: null, listening: null } }))} />
+        onConfirm={() => void clearProfileData(p.id).catch(() => useApp.getState().toast(t('settings.resetFailed')))} />
       <ConfirmDialog open={confirm === 'delete'} onClose={() => setConfirm(null)} danger title={t('settings.deleteProfile')} body={t('settings.deleteText')} confirmLabel={t('common.delete')}
         onConfirm={() => { const id = p.id; setActive(null); navigate('/profiles'); void deleteProfile(id) }} />
     </div>

@@ -29,13 +29,24 @@ export async function updateProfile(id: string, patch: Partial<Omit<Profile, 'id
 /** Deletes a profile and ALL of its data. Other profiles are untouched. */
 export async function deleteProfile(id: string) {
   await db.transaction('rw', [db.profiles, db.wordStates, db.attempts, db.reviewLogs, db.dailyStats, db.placements, db.customWords], async () => {
-    await clearProfileData(id)
+    await removeLearningRows(id)
     await db.profiles.delete(id)
   })
 }
 
 /** Removes learning data but keeps the profile and settings. */
 export async function clearProfileData(id: string) {
+  await db.transaction('rw', [db.profiles, db.wordStates, db.attempts, db.reviewLogs, db.dailyStats, db.placements, db.customWords], async () => {
+    await removeLearningRows(id)
+    await updateProfile(id, {
+      placementAt: null,
+      level: { overall: null, vocabulary: null, grammar: null, reading: null, listening: null },
+    })
+  })
+}
+
+// Both callers include the profile mutation in the same transaction as these deletes.
+async function removeLearningRows(id: string) {
   await Promise.all([
     db.wordStates.where('profileId').equals(id).delete(),
     db.attempts.where('profileId').equals(id).delete(),
@@ -48,19 +59,33 @@ export async function clearProfileData(id: string) {
 
 /* ------------------------------------------------------------------ words */
 
-/** Ensure a custom example marks the target word; if not, mark its first occurrence. */
-export function markExample(example: string, word: string): string {
-  if (/\{[^}]+\}/.test(example)) return example
-  const re = new RegExp(`\\b(${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\w*)`, 'i')
-  return re.test(example) ? example.replace(re, '{$1}') : `${example} {${word}}`
+/** Study only whole targets in context. Never alter the stored personal example. */
+export function markExample(example: string, word: string): string | null {
+  const stem = word.trim().toLowerCase()
+  if (!stem || stem.length > 60 || /[{}]/.test(stem)) return null
+  const forms = [stem, stem + 's', stem + 'ed', stem + 'ing']
+  if (/(s|x|z|ch|sh)$/.test(stem)) forms.push(stem + 'es')
+  if (/e$/.test(stem)) forms.push(stem + 'd', stem.slice(0, -1) + 'ing')
+  if (/[^aeiou]y$/.test(stem)) forms.push(stem.slice(0, -1) + 'ies', stem.slice(0, -1) + 'ied')
+  const alternatives = forms.map(f => f.replace(/[.*+?^$()|[\]\\]/g, '\\$&')).join('|')
+  const target = new RegExp('(^|[^\\p{L}\\p{N}_])(' + alternatives + ')(?![\\p{L}\\p{N}_])', 'iu')
+  const marked = /[{}]/.test(example) ? example : example.replace(target, '$1{$2}')
+  const parts = /^([^{}]*)\{([^{}]+)\}([^{}]*)$/.exec(marked)
+  if (!parts || !forms.includes(parts[2]!.toLowerCase())) return null
+  const before = parts[1]!, after = parts[3]!
+  if (/[\p{L}\p{N}_]$/u.test(before) || /^[\p{L}\p{N}_]/u.test(after)) return null
+  return /\p{L}/u.test(before + after) ? marked : null
 }
 
-export function customToWord(c: CustomWord): Word {
+export function customToWord(c: CustomWord, authored?: Word): Word {
   const pos = (['noun', 'verb', 'adjective', 'adverb', 'phrase'] as const).find((p) => p === c.pos) ?? 'other'
   return {
     id: c.id, word: c.word, pos, level: c.level, categories: c.categories.length ? c.categories : ['general'],
     ipa: c.ipa, tr: c.tr, definition: c.definition || c.tr,
-    examples: (c.examples.length ? c.examples : [`{${c.word}}`]).map((e) => markExample(e, c.word)),
+    examples: c.examples.flatMap(e => {
+      if (authored?.word.toLowerCase() === c.word.toLowerCase() && authored.examples.includes(e)) return e
+      return markExample(e, c.word) ?? []
+    }),
     synonyms: c.synonyms, antonyms: c.antonyms, family: [], collocations: [],
   }
 }
@@ -70,14 +95,30 @@ export async function allWordsFor(profileId: string): Promise<Word[]> {
     import('../content/study'),
     db.customWords.where('profileId').equals(profileId).toArray(),
   ])
-  return [...content.words, ...custom.map(customToWord)]
+  if (!custom.length) return [...content.words]
+  const authored = new Map(content.words.map(w => [w.word.toLowerCase(), w]))
+  return [...content.words, ...custom.map(c => customToWord(c, authored.get(c.word.toLowerCase())))]
 }
 
-export async function addCustomWord(profileId: string, w: Omit<CustomWord, 'id' | 'profileId' | 'createdAt' | 'updatedAt'>) {
+type WordInput = Omit<CustomWord, 'id' | 'profileId' | 'createdAt' | 'updatedAt'>
+
+function makeCustomWord(profileId: string, w: WordInput): CustomWord {
   const now = Date.now()
-  const cw: CustomWord = { ...w, id: `u-${uid()}`, profileId, createdAt: now, updatedAt: now }
+  return { ...w, id: `u-${uid()}`, profileId, createdAt: now, updatedAt: now }
+}
+
+export async function addCustomWord(profileId: string, w: WordInput) {
+  const cw = makeCustomWord(profileId, w)
   await db.customWords.add(cw)
   return cw
+}
+
+export async function addCustomWords(profileId: string, words: WordInput[]) {
+  await db.transaction('rw', db.profiles, db.customWords, async () => {
+    if (!await db.profiles.get(profileId)) throw new Error('Profile not found')
+    // Let bulk errors escape the transaction so successful inserts roll back too.
+    await db.customWords.bulkAdd(words.map(w => makeCustomWord(profileId, w)))
+  })
 }
 
 export async function deleteCustomWord(profileId: string, id: string) {
@@ -106,7 +147,7 @@ export async function toggleFavorite(profileId: string, wordId: string) {
 
 export async function setSuspended(profileId: string, wordId: string, suspended: boolean) {
   const s = await getState(profileId, wordId)
-  const status = suspended ? 'suspended' : s.card ? 'review' : 'new'
+  const status = suspended ? 'suspended' : s.card ? 'review' : s.introducedAt != null ? 'learning' : 'new'
   await db.wordStates.put({ ...s, status, updatedAt: Date.now() })
 }
 
@@ -136,20 +177,30 @@ async function bumpDaily(profileId: string, patch: Partial<Pick<DailyStat, 'acti
 const MAX_ACTIVE_MS = 60_000
 
 /** Record one answered question: attempt log, Word DNA, daily stats. */
-export async function recordAnswer(profileId: string, q: Question, r: AnswerResult, context: Attempt['context']): Promise<void> {
+export async function recordAnswer(
+  profileId: string, q: Question, r: AnswerResult, context: Attempt['context'],
+  saveProgress?: () => Promise<unknown>,
+): Promise<void> {
   const now = Date.now()
-  await db.transaction('rw', db.attempts, db.wordStates, db.dailyStats, async () => {
+  await db.transaction('rw', db.attempts, db.wordStates, db.dailyStats, db.reviewLogs, async () => {
+    // One generated question instance is one attempt. A fresh retry question has its own uid.
+    if (await db.attempts.get({ id: q.uid, profileId })) return
     const attempt: Attempt = {
-      id: uid(), profileId, at: now, kind: q.kind, skill: q.skill, itemId: q.itemId, wordId: q.wordId, topic: q.topic,
+      id: q.uid, profileId, at: now, kind: q.kind, skill: q.skill, itemId: q.itemId, wordId: q.wordId, topic: q.topic,
       level: q.level, correct: r.correct, ms: Math.round(r.ms), context, updatedAt: now,
       chosen: r.correct ? undefined : r.chosen.slice(0, 120), expected: r.correct ? undefined : q.answer.slice(0, 120),
     }
     await db.attempts.add(attempt)
+    // Nested Dexie transactions share this write. A failed stage or rating also rolls back the answer.
+    await saveProgress?.()
     if (q.wordId && context !== 'placement') {
       const s = await getState(profileId, q.wordId)
       await db.wordStates.put({ ...s, dna: updateDna(s.dna, q.kind as QuestionKind, r.correct, now), updatedAt: now })
     }
-    await bumpDaily(profileId, { answered: 1, correct: r.correct ? 1 : 0, activeMs: Math.min(r.ms, MAX_ACTIVE_MS) }, now)
+    // Quiz and Radar reviews also call reviewWord with the entire interval
+    // from showing the card until Continue. Keep the response latency on the attempt only.
+    const activeMs = context === 'review' ? 0 : Math.min(r.ms, MAX_ACTIVE_MS)
+    await bumpDaily(profileId, { answered: 1, correct: r.correct ? 1 : 0, activeMs }, now)
   })
 }
 

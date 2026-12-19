@@ -8,6 +8,7 @@ import { difficultyOf, estimate, ITEMS_PER_SKILL, nextItemIndex, overallLevel, s
 import { grammarQuestion, listeningQuestion, meaningChoice, readingQuestion } from '../../engine/questions/generate'
 import type { Question } from '../../engine/questions/types'
 import { useLang, useProfile, useT } from '../../state/hooks'
+import { useSessionSave } from '../session/useSessionSave'
 import { QuestionView } from '../session/QuestionView'
 import { SessionFrame } from '../session/SessionFrame'
 import { LevelBadge } from '../../components/ui'
@@ -31,6 +32,7 @@ export function PlacementSession() {
   const p = useProfile()
   const navigate = useNavigate()
   const banks = useMemo(() => buildBanks(lang), [lang])
+  const save = useSessionSave()
   const [started, setStarted] = useState(false)
   const [skillIdx, setSkillIdx] = useState(0)
   const [responses, setResponses] = useState<Record<Skill, Response[]>>({ vocabulary: [], grammar: [], reading: [], listening: [] })
@@ -71,8 +73,10 @@ export function PlacementSession() {
       return [s, { level: thetaToLevel(e.theta), theta: e.theta, se: e.se, answered: responses[s].length, correct: responses[s].filter((r) => r.correct).length }]
     })) as Record<Skill, PlacementSkillResult>
     const overall = overallLevel(SKILLS.map((s) => ({ skill: s, level: res[s].level, theta: res[s].theta })))
-    void savePlacement(p.id, { overall, skills: res })
-    setResult(res)
+    void save.run(async () => {
+      await savePlacement(p.id, { overall, skills: res })
+      setResult(res)
+    })
   }
 
   if (!started) {
@@ -108,12 +112,13 @@ export function PlacementSession() {
         <span className="stage-tag"><span className="dot" style={{ background: `var(--c-${skill})` }} /> {skill && t(`skill.${skill}`)}</span>
         <span className="subtle" style={{ fontSize: 'var(--text-xs)' }}>{t('placement.section', { n: skillIdx + 1 })}</span>
       </div>
+      {save.notice}
       {current && skill && (
         <QuestionView key={current.q.uid} q={current.q} feedback={false}
-          onAnswer={(r) => {
-            void recordAnswer(p.id, current.q, r, 'placement')
+          onAnswer={r => void save.run(async () => {
+            await recordAnswer(p.id, current.q, r, 'placement')
             setResponses((prev) => ({ ...prev, [skill]: [...prev[skill], { b: current.item.b, correct: r.correct, guess: current.item.guess }] }))
-          }}
+          })}
           onContinue={() => setCurrent(null)} />
       )}
     </SessionFrame>

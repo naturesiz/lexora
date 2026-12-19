@@ -3,7 +3,7 @@ import { BookOpen, Layers, Zap } from 'lucide-react'
 import { CATEGORIES, CEFR_LEVELS } from '../../content/schema'
 import { useProfile, useT, useWordStates, useWords } from '../../state/hooks'
 import { PageHeader } from '../../components/ui'
-import { selectNewWords } from '../../engine/wordSelection'
+import { isUnfinished, selectNewWords } from '../../engine/wordSelection'
 import { STAGES } from '../../engine/learningLoop'
 
 export function LearnScreen() {
@@ -16,7 +16,7 @@ export function LearnScreen() {
   const now = Date.now()
   const due = [...states.values()].filter((s) => s.card && s.due <= now && s.status !== 'suspended').length
   const next = selectNewWords(words.words, states, p.level.vocabulary, p.settings.focusCategories, p.settings.newWordsPerDay)
-  const inLoop = [...states.values()].filter((s) => s.status === 'learning' && !s.card)
+  const inLoop = [...states.values()].filter(isUnfinished)
 
   return (
     <div className="page rise-in">

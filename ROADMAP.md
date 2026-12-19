@@ -1,29 +1,35 @@
 # Roadmap
 
+The v0.3.1 release candidate consolidates the first four audit priorities and PR checks. Next: ambiguous questions (E1/E2), then the PWA update lifecycle (W1).
+
+Personal vocabulary uses contextual examples for study. Further work includes feedback for unsupported forms at import.
+
 | Phase | Scope | Status |
 |---|---|---|
 | 0 | Architecture, tooling, git | ✅ done |
 | 1 | PWA infrastructure, design system | ✅ done |
-| 2 | Multi-user profiles | ✅ done |
+| 2 | Multi-user profiles | ✅ done — profile reset includes levels and progress in one transaction |
 | 3 | Flashcards, word bank (120 words) | ✅ done — content needs to grow |
-| 4 | FSRS + learning algorithm (DNA, score) | ✅ done |
+| 4 | FSRS + learning algorithm (DNA, score) | ✅ done — retries respect prerequisites and resume includes prior mistakes |
 | 5 | Adaptive placement test | ✅ done — item bank small (see below) |
-| 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates |
+| 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates. Practice and exam targets exclude suspended words |
 | 7 | Daily personalised plan | ✅ done |
-| 8 | Progress & analytics | ✅ done |
+| 8 | Progress & analytics | ✅ done — one active interval per completed review |
 | 9 | Innovative modules | ✅ first versions (Radar, DNA, Mistake Lab, Stories, Map, Exam, Simulator) |
-| 10 | Settings, backup, offline | ✅ done (reminders limited, see status) |
+| 10 | Settings, backup, offline | Backup validation and restore preview added. Verify large files on physical iOS. Reminders remain limited. |
 | 11 | Security, tests, optimisation | 🟡 partial — Playwright flows in step 3 run before deployment on Chromium. Physical iOS testing remains open. |
 | 12 | Production deployment | ⬜ not started |
 
+Pull requests targeting main have a dedicated verification workflow without deployment permissions.
+
 ## Next steps (priority order)
-1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (currently 8). Calibrate placement item difficulty with real answer data.
+1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (currently 8). Calibrate placement item difficulty with real answer data. Before expanding the bank, keep JSON compatibility for multiple examples per word.
 2. **Deploy (Phase 12)** — static HTTPS host (Cloudflare Pages / Netlify / GitHub Pages). `npm run build` → `dist/`. Test Add to Home Screen on iPhone/iPad.
-3. **E2E tests** — Playwright flows: onboarding, learn loop, review, backup round-trip, offline reload.
+3. **E2E tests** — Playwright flows: onboarding, learn loop, review, backup round-trip, offline reload. Quota-failure tests now cover learning and placement retry.
 4. **Bundle size** — entry now 446.97 kB. Monitor the study chunk as vocabulary grows.
 5. **FSRS personalisation** — optimise parameters per profile once ≥ 400 reviews exist.
-6. **Sync (Supabase)** — auth, `sync/` module, tombstones for deletes, conflict tests.
+6. **Sync (Supabase)** — auth, `sync/` module, tombstones for deletes, conflict tests. Keep the local restore ownership check when adding remote merges.
 7. **AI integration** — optional provider interface: generated examples, mistake explanations, open-ended writing feedback, conversational simulator. Validate all outputs with content schemas.
 8. **Speaking** — pronunciation practice with Web Speech recognition (where supported).
 9. **Reminders** — real push needs a server (Web Push; iOS 16.4+ for installed PWAs).
-10. **Content tooling** — pack validator CLI, CSV→pack converter, pack import from Settings.
+10. **Content tooling** — pack validator CLI, CSV→pack converter, pack import from Settings. Custom word files now report skipped rows and commit valid rows atomically.

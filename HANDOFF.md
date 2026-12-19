@@ -1,12 +1,12 @@
 # Handoff
 
 ## State
-v0.1.0, all phases 0–10 have a first working implementation. See PROJECT_STATUS.md for limits.
+v0.3.1 candidate, all phases 0–10 have a first working implementation. See PROJECT_STATUS.md for limits.
 
 ## Start here
 1. `npm install && npm run check`
 2. Read ARCHITECTURE.md, then LEARNING_ENGINE.md.
-3. Highest-value next task: expand content packs (ROADMAP item 1) — no code needed, just JSON validated by `src/content/schema.ts`; run `npm test` (content tests check every pack).
+3. Next audit priorities: resolve ambiguous questions and verify PWA updates on iOS. See ROADMAP.md.
 
 ## Where things are
 - Change a learning rule → `src/engine/*` + tests in `src/engine/engine.test.ts`.
