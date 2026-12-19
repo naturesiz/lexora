@@ -79,7 +79,9 @@ export const tr: Record<StringKey, string> = {
   'words.dnaRecognition': 'Tanıma', 'words.dnaRecall': 'Aktif hatırlama', 'words.dnaListening': 'Dinleyerek tanıma', 'words.dnaUsage': 'Cümlede kullanma', 'words.retention': 'Hafıza kalıcılığı',
   'words.notStudied': 'Henüz çalışılmadı', 'words.due': 'Tekrar: {when}', 'words.addToday': 'Sıradaki derse ekle', 'words.suspend': 'Askıya al', 'words.unsuspend': 'Devam ettir',
   'words.form.word': 'İngilizce kelime', 'words.form.tr': 'Türkçe anlamı', 'words.form.definition': 'İngilizce tanımı', 'words.form.example': 'Örnek cümle', 'words.form.pos': 'Kelime türü',
-  'words.importHelp': 'CSV sütunları: word, tr, definition, example, pos, level, category. Ya da aynı alanlara sahip bir JSON dizisi.', 'words.imported': '{n} kelime içe aktarıldı',
+  'words.importHelp': 'CSV sütunları: word, tr, definition, example, pos, level, category. Ya da aynı alanlara sahip bir JSON dizisi.', 'words.imported': '{n} kelime içe aktarıldı, {rejected} satır atlandı',
+  'words.noValidRows': 'Geçerli kelime bulunamadı. Her satırda kelime ve Türkçe anlamı olmalı.',
+  'words.importFailed': 'Dosya içe aktarılamadı. Hiçbir kelime eklenmedi.',
   'words.scoreExplain': 'Öğrenme puanı (0–100) tanıma, hatırlama, dinleme, kullanım ve hafıza kalıcılığını birleştirir. Hatırlama olasılığı ise FSRS’in kelimeyi şu an hatırlayacağına dair tahminidir — ikisi farklı şeylerdir.',
 
   'settings.title': 'Ayarlar', 'settings.profile': 'Profil', 'settings.learning': 'Öğrenme', 'settings.appearance': 'Görünüm', 'settings.audio': 'Ses ve telaffuz', 'settings.data': 'Veri ve gizlilik', 'settings.about': 'Hakkında',

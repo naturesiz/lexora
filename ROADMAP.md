@@ -26,4 +26,4 @@
 7. **AI integration** — optional provider interface: generated examples, mistake explanations, open-ended writing feedback, conversational simulator. Validate all outputs with content schemas.
 8. **Speaking** — pronunciation practice with Web Speech recognition (where supported).
 9. **Reminders** — real push needs a server (Web Push; iOS 16.4+ for installed PWAs).
-10. **Content tooling** — pack validator CLI, CSV→pack converter, pack import from Settings.
+10. **Content tooling** — pack validator CLI, CSV→pack converter, pack import from Settings. Custom word files now report skipped rows and commit valid rows atomically.

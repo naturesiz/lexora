@@ -77,7 +77,9 @@ export const en = {
   'words.dnaRecognition': 'Recognition', 'words.dnaRecall': 'Active recall', 'words.dnaListening': 'Listening', 'words.dnaUsage': 'Use in context', 'words.retention': 'Memory stability',
   'words.notStudied': 'Not studied yet', 'words.due': 'Due {when}', 'words.addToday': 'Learn this word next', 'words.suspend': 'Suspend', 'words.unsuspend': 'Resume',
   'words.form.word': 'English word', 'words.form.tr': 'Turkish meaning', 'words.form.definition': 'English definition', 'words.form.example': 'Example sentence', 'words.form.pos': 'Part of speech',
-  'words.importHelp': 'CSV columns: word, tr, definition, example, pos, level, category. Or a JSON array with the same fields.', 'words.imported': '{n} words imported',
+  'words.importHelp': 'CSV columns: word, tr, definition, example, pos, level, category. Or a JSON array with the same fields.', 'words.imported': '{n} words imported, {rejected} rows skipped',
+  'words.noValidRows': 'No valid words found. Each row needs a word and a Turkish meaning.',
+  'words.importFailed': 'Could not import the file. No words were added.',
   'words.scoreExplain': 'Learning score (0–100) combines recognition, recall, listening, usage and memory stability. Recall probability is FSRS’s estimate that you would remember it right now — they are different things.',
 
   'settings.title': 'Settings', 'settings.profile': 'Profile', 'settings.learning': 'Learning', 'settings.appearance': 'Appearance', 'settings.audio': 'Audio & pronunciation', 'settings.data': 'Data & privacy', 'settings.about': 'About',

@@ -73,11 +73,25 @@ export async function allWordsFor(profileId: string): Promise<Word[]> {
   return [...content.words, ...custom.map(customToWord)]
 }
 
-export async function addCustomWord(profileId: string, w: Omit<CustomWord, 'id' | 'profileId' | 'createdAt' | 'updatedAt'>) {
+type WordInput = Omit<CustomWord, 'id' | 'profileId' | 'createdAt' | 'updatedAt'>
+
+function makeCustomWord(profileId: string, w: WordInput): CustomWord {
   const now = Date.now()
-  const cw: CustomWord = { ...w, id: `u-${uid()}`, profileId, createdAt: now, updatedAt: now }
+  return { ...w, id: `u-${uid()}`, profileId, createdAt: now, updatedAt: now }
+}
+
+export async function addCustomWord(profileId: string, w: WordInput) {
+  const cw = makeCustomWord(profileId, w)
   await db.customWords.add(cw)
   return cw
+}
+
+export async function addCustomWords(profileId: string, words: WordInput[]) {
+  await db.transaction('rw', db.profiles, db.customWords, async () => {
+    if (!await db.profiles.get(profileId)) throw new Error('Profile not found')
+    // Let bulk errors escape the transaction so successful inserts roll back too.
+    await db.customWords.bulkAdd(words.map(w => makeCustomWord(profileId, w)))
+  })
 }
 
 export async function deleteCustomWord(profileId: string, id: string) {

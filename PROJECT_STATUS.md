@@ -44,6 +44,9 @@
 - Main JS chunk ~720 kB (gzip ~223 kB). Fine offline, slower first load on mobile networks.
 - Not yet tested on a physical iPhone/iPad.
 
+## Word imports (unreleased)
+- Import valid rows in a single transaction and report the rejected row count. A duplicate primary key in the final row was tested to roll back prior inserts.
+
 ## Startup and offline loading
 
 The entry fell from 738.74 kB (230.74 gzip) to 446.97 kB (143.56 gzip). The service worker includes all 51 JavaScript assets. All eight Playwright journeys passed against the production preview.

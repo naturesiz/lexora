@@ -2,14 +2,14 @@ import { useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Download, Plus, Search, Star, Upload } from 'lucide-react'
 import { CATEGORIES, CEFR_LEVELS, POS, type Category, type Cefr } from '../../content/schema'
-import { addCustomWord } from '../../db/repo'
+import { addCustomWord, addCustomWords } from '../../db/repo'
 import { learningScore } from '../../engine/learningScore'
 import { Dialog, LevelBadge, PageHeader, EmptyState } from '../../components/ui'
 import { useApp } from '../../state/app'
 import { useProfile, useT, useWordStates, useWords } from '../../state/hooks'
 import { downloadText } from '../../lib/download'
 import { normalizeAnswer } from '../../engine/text'
-import { parseWordFile, wordsToCsv } from './wordImport'
+import { readWordRows, wordsToCsv } from './wordImport'
 
 type Filter = 'all' | 'favorites' | 'mine' | 'learning'
 
@@ -22,6 +22,7 @@ export default function WordsScreen() {
   const [params, setParams] = useSearchParams()
   const [q, setQ] = useState('')
   const [filter, setFilter] = useState<Filter>('all')
+  const [importing, setImporting] = useState(false)
   const [adding, setAdding] = useState(false)
   const fileRef = useRef<HTMLInputElement>(null)
   const level = (params.get('level') as Cefr | null) ?? null
@@ -46,15 +47,23 @@ export default function WordsScreen() {
   if (!words || !states) return null
 
   const onImport = async (file: File) => {
-    const parsed = parseWordFile(await file.text())
-    for (const w of parsed) await addCustomWord(p.id, w)
-    toast(t('words.imported', { n: parsed.length }))
+    setImporting(true)
+    try {
+      const { words: batch, rejected } = readWordRows(await file.text())
+      if (!batch.length) { toast(t('words.noValidRows')); return }
+      await addCustomWords(p.id, batch)
+      toast(t('words.imported', { n: batch.length, rejected }))
+    } catch {
+      toast(t('words.importFailed'))
+    } finally {
+      setImporting(false)
+    }
   }
 
   return (
     <div className="page rise-in">
       <PageHeader title={t('words.title')} subtitle={t('words.subtitle')} actions={<>
-        <button className="btn btn-secondary btn-sm" onClick={() => fileRef.current?.click()} title={t('words.importHelp')}><Upload /> {t('words.import')}</button>
+        <button className="btn btn-secondary btn-sm" disabled={importing} onClick={() => fileRef.current?.click()} title={t('words.importHelp')}><Upload /> {t('words.import')}</button>
         <button className="btn btn-secondary btn-sm" onClick={() => downloadText('lexora-words.csv', wordsToCsv(list), 'text/csv')}><Download /> CSV</button>
         <button className="btn btn-secondary btn-sm" onClick={() => downloadText('lexora-words.json', JSON.stringify(list, null, 2))}><Download /> JSON</button>
         <button className="btn btn-primary btn-sm" onClick={() => setAdding(true)}><Plus /> {t('words.add')}</button>

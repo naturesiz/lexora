@@ -19,20 +19,31 @@ function normalise(r: Record<string, unknown>): NewCustomWord | null {
   }
 }
 
-/** Parses CSV (header row required) or JSON array. Invalid rows are skipped. */
-export function parseWordFile(text: string): NewCustomWord[] {
+function readRows(text: string): unknown[] {
   const trimmed = text.trim()
-  if (trimmed.startsWith('[')) {
-    try {
-      const arr = JSON.parse(trimmed) as unknown[]
-      return arr.map((x) => (x && typeof x === 'object' ? normalise(x as Record<string, unknown>) : null)).filter((x): x is NewCustomWord => !!x)
-    } catch { return [] }
+  if (trimmed.startsWith('[') || trimmed.startsWith('{')) {
+    const rows: unknown = JSON.parse(trimmed)
+    if (!Array.isArray(rows)) throw new Error('Expected a word list')
+    return rows
   }
-  const rows = parseCsv(trimmed)
-  const [head, ...body] = rows
-  if (!head) return []
-  const cols = head.map((h) => h.trim().toLowerCase())
-  return body.map((r) => normalise(Object.fromEntries(cols.map((c, i) => [c, r[i] ?? ''])))).filter((x): x is NewCustomWord => !!x)
+  const [header, ...body] = parseCsv(trimmed)
+  if (!header) return []
+  const cols = header.map(h => h.trim().toLowerCase())
+  return body.map(r => Object.fromEntries(cols.map((c, i) => [c, r[i] ?? ''])))
+}
+
+/** Parse completely before opening the write transaction. */
+export function readWordRows(text: string) {
+  const rows = readRows(text)
+  const words: NewCustomWord[] = []
+  for (const row of rows) {
+    if (!row || typeof row !== 'object' || Array.isArray(row)) continue
+    const fields = row as Record<string, unknown>
+    if (typeof fields.word !== 'string' || typeof (fields.tr ?? fields.turkish ?? fields.meaning) !== 'string') continue
+    const word = normalise(fields)
+    if (word) words.push(word)
+  }
+  return { words, rejected: rows.length - words.length }
 }
 
 export function wordsToCsv(words: Word[]): string {
