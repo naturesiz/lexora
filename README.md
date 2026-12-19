@@ -14,7 +14,7 @@ npm run build && npm run preview   # test the real PWA (service worker) at http:
 
 Requires Node 20+.
 
-## What works today (v0.1.0)
+## What works today (v0.3.1 candidate)
 
 - **Profiles** — several learners on one device, each with isolated data (words, reviews, attempts, stats, settings).
 - **Adaptive placement test** — 20 questions, IRT/EAP estimation, separate levels for Vocabulary, Grammar, Reading, Listening.

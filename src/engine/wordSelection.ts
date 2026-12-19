@@ -2,6 +2,11 @@ import type { Category, Cefr, Word } from '../content/schema'
 import { CEFR_LEVELS } from '../content/schema'
 import type { WordState } from '../db/types'
 
+// Older restores can have a started word labelled 'new'. Resume without rewriting stored data.
+export function isUnfinished(s: WordState) {
+  return !s.card && (s.status === 'learning' || (s.status === 'new' && s.introducedAt != null))
+}
+
 /**
  * Choose which new words to introduce next.
  * Prefers the learner's vocabulary level, then one level above (i+1), then below;

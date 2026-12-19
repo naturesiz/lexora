@@ -10,10 +10,11 @@ import { useActiveProfile, useT } from '../../state/hooks'
  * Renders any Question (choice / typed / match / order) and reports the answer once.
  * `feedback=false` (placement) skips explanations and continues immediately.
  */
-export function QuestionView({ q, onAnswer, onContinue, feedback = true, allowSkip = true }: {
+export function QuestionView({ q, onAnswer, onContinue, blocked = false, feedback = true, allowSkip = true }: {
   q: Question
   onAnswer: (r: AnswerResult) => void
   onContinue: () => void
+  blocked?: boolean
   feedback?: boolean
   allowSkip?: boolean
 }) {
@@ -33,11 +34,11 @@ export function QuestionView({ q, onAnswer, onContinue, feedback = true, allowSk
 
   // Enter continues after feedback
   useEffect(() => {
-    if (!result || !feedback) return
+    if (!result || !feedback || blocked) return
     const h = (e: KeyboardEvent) => { if (e.key === 'Enter') { e.preventDefault(); onContinue() } }
     const id = setTimeout(() => window.addEventListener('keydown', h), 150)
     return () => { clearTimeout(id); window.removeEventListener('keydown', h) }
-  }, [result, feedback, onContinue])
+  }, [result, feedback, blocked, onContinue])
 
   const autoPlay = !!q.audioOnly || (!!p?.settings.autoPlayAudio && q.kind === 'meaning-choice')
   const sentenceLike = q.prompt.length > 40 || q.prompt.includes('_____')
@@ -73,7 +74,7 @@ export function QuestionView({ q, onAnswer, onContinue, feedback = true, allowSk
       {result && feedback && (
         <div className="stack">
           <Feedback q={q} r={result} />
-          <button className="btn btn-primary btn-lg btn-block" onClick={onContinue} autoFocus>{t('common.continue')}</button>
+          <button className="btn btn-primary btn-lg btn-block" disabled={blocked} onClick={onContinue} autoFocus>{t('common.continue')}</button>
         </div>
       )}
     </div>

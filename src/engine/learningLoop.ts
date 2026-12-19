@@ -50,10 +50,12 @@ export function questionForStep(w: Word, stage: number, ctx: GenContext): Questi
   return firstAvailable(w, def.kinds, ctx)
 }
 
-/** Re-insert a failed step a few positions later (but not immediately). */
+/** Space retries with other words only. Never pass the next stage of this word. */
 export function requeueFailed(queue: LoopStep[], step: LoopStep, gap = 3): LoopStep[] {
   const q = queue.slice()
-  q.splice(Math.min(q.length, gap), 0, { ...step, attempt: (step.attempt ?? 0) + 1 })
+  const next = q.findIndex(s => s.wordId === step.wordId)
+  const index = Math.min(next < 0 ? q.length : next, Math.max(0, gap))
+  q.splice(index, 0, { ...step, attempt: (step.attempt ?? 0) + 1 })
   return q
 }
 

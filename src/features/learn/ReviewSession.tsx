@@ -3,14 +3,15 @@ import { useSearchParams } from 'react-router-dom'
 import type { Word } from '../../content/schema'
 import { allWordsFor, dueStates, getStates, recordAnswer, reviewWord } from '../../db/repo'
 import type { WordState } from '../../db/types'
-import { formatInterval, previewIntervals, RATING, type ReviewRating } from '../../engine/fsrs'
+import { formatInterval, previewIntervals, type ReviewRating } from '../../engine/fsrs'
 import { adaptiveReviewKinds, ratingFromAnswer } from '../../engine/learningLoop'
 import { memoryRadar } from '../../engine/memoryRadar'
 import { firstAvailable } from '../../engine/questions/generate'
-import type { Question } from '../../engine/questions/types'
+import type { AnswerResult, Question } from '../../engine/questions/types'
 import { shuffle } from '../../engine/random'
 import { EmptyState } from '../../components/ui'
 import { useLang, useProfile, useT } from '../../state/hooks'
+import { useSessionSave } from '../session/useSessionSave'
 import { QuestionView } from '../session/QuestionView'
 import { SessionFrame, SessionSummary } from '../session/SessionFrame'
 import { Flashcard } from './Flashcard'
@@ -38,8 +39,8 @@ export function ReviewSession() {
   const [question, setQuestion] = useState<Question | null>(null)
   const [stats, setStats] = useState({ n: 0, again: 0, correct: 0 })
   const shownAt = useRef(performance.now())
-  const lastRating = useRef<ReviewRating>(RATING.good)
-  const busy = useRef(false)
+  const answer = useRef<AnswerResult | null>(null)
+  const { run, blocked, notice } = useSessionSave()
 
   useEffect(() => {
     void (async () => {
@@ -70,16 +71,18 @@ export function ReviewSession() {
     else setQuestion(null)
   }, [cur?.s.wordId, i, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  const rate = useCallback(async (rating: ReviewRating) => {
-    if (!cur || busy.current) return
-    busy.current = true
-    try {
-      await reviewWord(p.id, cur.s.wordId, rating, performance.now() - shownAt.current)
-    } catch (e) { console.error('review save failed', e) }
-    setStats((s) => ({ ...s, n: s.n + 1, again: s.again + (rating === 1 ? 1 : 0) }))
-    setI((x) => x + 1)
-    busy.current = false
-  }, [cur, p.id])
+  const rate = useCallback((rating: ReviewRating, response?: AnswerResult) => {
+    if (!cur) return
+    const elapsed = performance.now() - shownAt.current
+    const apply = () => reviewWord(p.id, cur.s.wordId, rating, elapsed)
+    void run(async () => {
+      if (question && response) await recordAnswer(p.id, question, response, 'review', apply)
+      else await apply()
+      setStats(s => ({ ...s, n: s.n + 1, again: s.again + (rating === 1 ? 1 : 0) }))
+      answer.current = null
+      setI(x => x + 1)
+    })
+  }, [cur, p.id, question, run])
 
   // Keyboard: space flips, 1–4 rate
   useEffect(() => {
@@ -108,12 +111,13 @@ export function ReviewSession() {
   if (question) {
     return (
       <SessionFrame progress={progress} count={count}>
-        <QuestionView q={question}
-          onAnswer={(r) => {
-            lastRating.current = ratingFromAnswer(r.correct, r.ms, r.typo)
-            void recordAnswer(p.id, question, r, 'review')
-          }}
-          onContinue={() => void rate(lastRating.current)} />
+        {notice}
+        <QuestionView key={question.uid} q={question} blocked={blocked}
+          onAnswer={r => { answer.current = r }}
+          onContinue={() => {
+            const r = answer.current
+            if (r) rate(ratingFromAnswer(r.correct, r.ms, r.typo), r)
+          }} />
       </SessionFrame>
     )
   }
@@ -124,7 +128,7 @@ export function ReviewSession() {
   ]
   return (
     <SessionFrame progress={progress} count={count}
-      footer={flipped ? (
+      footer={blocked ? null : flipped ? (
         <div className="rating-bar fade-in">
           {ratings.map(({ r, key }) => (
             <button key={key} className={`rating rating-${key}`} onClick={() => void rate(r)}>
@@ -136,6 +140,7 @@ export function ReviewSession() {
       ) : (
         <button className="btn btn-primary btn-lg btn-block" onClick={() => setFlipped(true)}>{t('flash.showAnswer')}</button>
       )}>
+      {notice}
       <Flashcard w={cur.w} flipped={flipped} onFlip={() => setFlipped((f) => !f)} autoPlay={p.settings.autoPlayAudio} />
     </SessionFrame>
   )

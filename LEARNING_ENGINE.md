@@ -20,8 +20,8 @@ recognition 20 + recall 25 + listening 15 + usage 20 + retention 20 (log-scaled 
 
 ## Learning loop for new words (`learningLoop.ts`)
 0 present · 1 recognise · 2 understand (question about the example) · 3 use (cloze) · 4 recall (typed TR→EN) · 5 hear (spoken sentence) · 6 transfer (typed cloze in a *different* sentence).
-Words in a batch are interleaved round-robin (spacing within the session). A wrong step is re-queued 3 positions later.
-Graduation enters FSRS with rating by errors: 0 → Good, 1 → Hard, ≥2 → Again. Unfinished words resume at their stage next session.
+Words in a batch are interleaved round-robin (spacing within the session). A failed step can move behind up to three steps for other words. It always stays ahead of the next step for its own word.
+Graduation enters FSRS with rating by errors: 0 → Good, 1 → Hard, ≥2 → Again. Unfinished words resume at their stage next session. Only incorrect learning attempts for that profile and word since its introduction count toward the initial rating.
 
 ## Reviews
 - Flashcards: learner self-rates; FSRS schedules. Self-ratings do **not** change Word DNA (not objective evidence).

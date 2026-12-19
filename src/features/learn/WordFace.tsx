@@ -11,18 +11,20 @@ export function WordDetails({ w, compact }: { w: Word; compact?: boolean }) {
         <div className="flash-meaning">{w.tr}</div>
         <div className="flash-def">{w.definition}</div>
       </div>
-      <div className="flash-section">
-        <div className="eyebrow">{t('flash.examples')}</div>
-        {w.examples.slice(0, compact ? 1 : 3).map((e, i) => (
-          <div key={e} className="row" style={{ alignItems: 'flex-start' }}>
-            <div className="grow">
-              <p className="flash-example"><Highlighted text={e} /></p>
-              <TrReveal text={w.examplesTr?.[i]} />
+      {w.examples.length > 0 && (
+        <div className="flash-section">
+          <div className="eyebrow">{t('flash.examples')}</div>
+          {w.examples.slice(0, compact ? 1 : 3).map((e, i) => (
+            <div key={e} className="row" style={{ alignItems: 'flex-start' }}>
+              <div className="grow">
+                <p className="flash-example"><Highlighted text={e} /></p>
+                <TrReveal text={w.examplesTr?.[i]} />
+              </div>
+              <SpeakButton text={e.replace(/[{}]/g, '')} />
             </div>
-            <SpeakButton text={e.replace(/[{}]/g, '')} />
-          </div>
-        ))}
-      </div>
+          ))}
+        </div>
+      )}
       {!compact && (
         <dl className="kv">
           {w.synonyms.length > 0 && <><dt>{t('flash.synonyms')}</dt><dd>{w.synonyms.join(', ')}</dd></>}
