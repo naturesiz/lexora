@@ -12,7 +12,7 @@
 | 7 | Daily personalised plan | ✅ done |
 | 8 | Progress & analytics | ✅ done |
 | 9 | Innovative modules | ✅ first versions (Radar, DNA, Mistake Lab, Stories, Map, Exam, Simulator) |
-| 10 | Settings, backup, offline | ✅ done (reminders limited, see status) |
+| 10 | Settings, backup, offline | Backup validation and restore preview added. Verify large files on physical iOS. Reminders remain limited. |
 | 11 | Security, tests, optimisation | 🟡 partial — Playwright flows in step 3 run before deployment on Chromium. Physical iOS testing remains open. |
 | 12 | Production deployment | ⬜ not started |
 

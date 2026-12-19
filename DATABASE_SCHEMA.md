@@ -26,3 +26,7 @@ Every user table carries `profileId`; all queries filter by it. `deleteProfile` 
 
 ## Backup format
 `{ app:'lexora', format:1, schemaVersion, exportedAt, profiles[], wordStates[], attempts[], reviewLogs[], dailyStats[], placements[], customWords[] }`. Import merges by `updatedAt` (newer wins), validates with zod, rejects orphan records.
+
+### Restore validation
+
+Version 1 requires all seven exported arrays and valid profile references. The reader accepts v1 settings without voiceURI or showTranslations. A new database version needs an explicit reader or converter for the next shape. Duplicate primary keys, invalid records and unsupported versions fail before writing. Preview reads the same merge rules as restore. Files larger than 32 MiB trigger a memory warning before reading, with the option to continue.

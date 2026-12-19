@@ -97,6 +97,13 @@ test('restore a downloaded profile alongside a new profile', async ({ page }) =>
   await createProfile(page, 'Leo')
   await page.goto('/#/settings')
   await page.locator('input[type=file]').setInputFiles(path)
+  const dialog = page.getByRole('dialog')
+  await expect(dialog).toContainText('Mira')
+  await button(page, 'Cancel').click()
+  await expect(dialog).toHaveCount(0)
+  await page.locator('input[type=file]').setInputFiles(path)
+  await expect(dialog).toContainText('Records to add or update — 1')
+  await dialog.getByRole('button', { name: 'Restore from backup' }).click()
   await expect(page.getByText(/^Restored: [1-9]/)).toBeVisible()
   await button(page, 'Switch profile').click()
   await expect(page.getByRole('heading', { name: "Who's learning?" })).toBeVisible()
@@ -112,4 +119,15 @@ test('reload offline and open a previously unvisited word', async ({ page, conte
   await expect(page.getByRole('heading', { name: /, Mira$/ })).toBeVisible()
   await page.goto('/#/words/family')
   await expect(page.getByText('aile', { exact: true }).first()).toBeVisible()
+})
+
+test('refuse a newer backup version without offering to merge', async ({ page }) => {
+  await page.goto('/#/settings')
+  await page.locator('input[type=file]').setInputFiles({
+    name: 'future.json', mimeType: 'application/json',
+    buffer: Buffer.from(JSON.stringify({ app: 'lexora', format: 1, schemaVersion: 999 })),
+  })
+  await expect(page.getByText(/This backup version is unsupported/)).toBeVisible()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page.getByRole('textbox')).toHaveValue('Mira')
 })

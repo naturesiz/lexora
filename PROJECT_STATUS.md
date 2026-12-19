@@ -1,5 +1,8 @@
 # Project Status — v0.3.0 (2026-12-18)
 
+## Backup validation (unreleased, v0.3.1 candidate)
+- Validate the v1 envelope and all seven tables before restore. Settings previews the merge and supports cancellation, including reselecting the same file. Legacy preferences remain optional.
+
 ## Option shuffle fix (2026-12-19)
 - Removed the retry/fallback that excluded the authored first option from the first displayed position. All positions are now possible with the existing Fisher–Yates shuffle; content and answer keys are unchanged.
 - Fixed-seed tests cover every correct-answer position for 2, 3 and 4 options, preserving the option set and authored order in storage. All three cases fail against the previous implementation.
