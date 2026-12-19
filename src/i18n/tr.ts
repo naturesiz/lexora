@@ -93,7 +93,7 @@ export const tr: Record<StringKey, string> = {
   'settings.reminders': 'Günlük hatırlatma', 'settings.remindersNote': 'Tarayıcı bildirimleri yalnızca uygulama açıkken çalışır; gerçek push hatırlatmaları bir sunucu gerektirir (planlandı).',
   'settings.offline': 'Çevrimdışı mod', 'settings.offlineReady': 'Hazır — uygulama ve tüm içerik bu cihazda saklanıyor.', 'settings.offlineNot': 'Çevrimdışı önbellek etkin değil (geliştirme modu veya desteklenmeyen tarayıcı).',
   'settings.storage': 'Kalıcı depolama', 'settings.storageOn': 'Verildi — tarayıcı verilerini otomatik silmez.', 'settings.storageOff': 'Verilmedi. iPhone’da verilerin daha güvende olması için uygulamayı ana ekrana ekle.',
-  'settings.backup': 'Bu profili yedekle', 'settings.backupAll': 'Tüm profilleri yedekle', 'settings.restore': 'Yedekten geri yükle', 'settings.restored': 'Geri yüklendi: {n} kayıt güncellendi, {m} kayıt aynı',
+  'settings.backup': 'Bu profili yedekle', 'settings.backupAll': 'Tüm profilleri yedekle', 'settings.restore': 'Yedekten geri yükle', 'settings.restored': 'Geri yüklendi: {n} kayıt güncellendi, {m} kayıt atlandı (aynı, daha eski veya başka profile ait)',
   'settings.restoreError': 'Bu dosya geçerli bir LEXORA yedeği değil.', 'settings.privacy': 'Gizlilik', 'settings.privacyText': 'Her şey bu cihazda kalır. LEXORA’da hesap, takip veya dışarıya veri gönderimi yoktur.',
   'settings.reset': 'Öğrenme verilerini sıfırla', 'settings.resetText': 'Bu profilin kelimelerini, tekrarlarını ve istatistiklerini siler. Ayarlar korunur.', 'settings.deleteProfile': 'Profili sil',
   'settings.deleteText': 'Bu profili ve tüm verilerini bu cihazdan siler. Diğer profiller etkilenmez.',

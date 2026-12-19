@@ -32,6 +32,7 @@
 - Run `npx playwright install chromium` then `npm run e2e` for the production preview suite. All eight checks passed on Chromium with desktop and iPhone 13 viewports.
 
 ## Works, with limits (honest list)
+- **Backup ownership** (unreleased) — incoming IDs owned by another profile are skipped even when newer. Four collision tests and a same-owner control cover this rule.
 - The content packs remain a starter collection. Reading, stories and scenarios still need more material.
 - **Placement**: item difficulties are author-assigned CEFR levels, not statistically calibrated. Treat results as a starting point.
 - **Listening** uses the device's speech synthesis; quality depends on installed voices (best on iOS/macOS). No recorded audio.

@@ -14,6 +14,7 @@
 | 9 | 2026-12-18 | Hand-written SVG charts instead of a chart library | Smaller bundle, full token control, consistent look |
 | 10 | 2026-12-18 | Web Speech API for pronunciation/listening | Free, on-device, offline on Apple platforms |
 | 11 | 2026-12-18 | String UUID ids + `updatedAt` on every record | Ready for last-write-wins sync (Supabase) |
+| D2 | 2026-12-20 | Compare owner before modification time when restoring globally keyed records | A newer timestamp cannot transfer a row between profiles |
 | 12 | 2026-12-18 | Learning Score separate from FSRS recall probability | Requirement §8; they answer different questions |
 | 13 | 2026-12-18 | Self-rated flashcards don't update Word DNA | DNA should hold objective evidence only |
 | 14 | 2026-12-18 | Fonts bundled (@fontsource Inter + Newsreader) | Offline + consistent typography on all devices |

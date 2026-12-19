@@ -22,7 +22,7 @@
 3. **E2E tests** — Playwright flows: onboarding, learn loop, review, backup round-trip, offline reload.
 4. **Bundle size** — entry now 446.97 kB. Monitor the study chunk as vocabulary grows.
 5. **FSRS personalisation** — optimise parameters per profile once ≥ 400 reviews exist.
-6. **Sync (Supabase)** — auth, `sync/` module, tombstones for deletes, conflict tests.
+6. **Sync (Supabase)** — auth, `sync/` module, tombstones for deletes, conflict tests. Keep the local restore ownership check when adding remote merges.
 7. **AI integration** — optional provider interface: generated examples, mistake explanations, open-ended writing feedback, conversational simulator. Validate all outputs with content schemas.
 8. **Speaking** — pronunciation practice with Web Speech recognition (where supported).
 9. **Reminders** — real push needs a server (Web Push; iOS 16.4+ for installed PWAs).

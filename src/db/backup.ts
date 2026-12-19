@@ -68,6 +68,12 @@ export async function importBackup(data: BackupFile): Promise<ImportReport> {
         const key = t.schema.primKey.keyPath
         const k = Array.isArray(key) ? key.map((p) => (row as Record<string, unknown>)[p]) : (row as Record<string, unknown>)[key as string]
         const existing = await t.get(k as never)
+        // Globally keyed rows can collide across profiles. Timestamps only
+        // decide between revisions from the same owner.
+        if (existing && 'profileId' in existing && (!('profileId' in row) || existing.profileId !== row.profileId)) {
+          report.skipped++
+          continue
+        }
         if (existing && existing.updatedAt >= row.updatedAt) { report.skipped++; continue }
         await t.put(row)
         report.written++
