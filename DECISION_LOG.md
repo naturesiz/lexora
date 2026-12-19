@@ -16,6 +16,7 @@
 | 11 | 2026-12-18 | String UUID ids + `updatedAt` on every record | Ready for last-write-wins sync (Supabase) |
 | 12 | 2026-12-18 | Learning Score separate from FSRS recall probability | Requirement §8; they answer different questions |
 | 13 | 2026-12-18 | Self-rated flashcards don't update Word DNA | DNA should hold objective evidence only |
+| K1 | 2026-12-20 | Use the full review interval for daily active time, capped once | Quiz latency is already inside this interval. Preserve attempt and review timings for analysis. |
 | 14 | 2026-12-18 | Fonts bundled (@fontsource Inter + Newsreader) | Offline + consistent typography on all devices |
 | 15 | 2026-12-18 | Turkish default UI for Turkish devices, switchable per profile | Target audience; each profile chooses |
 | 16 | 2026-12-18 | Rank on-device voices instead of paid neural TTS | Free and offline; paid cloud TTS would send text to a third party and needs owner approval |

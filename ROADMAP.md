@@ -10,7 +10,7 @@
 | 5 | Adaptive placement test | ✅ done — item bank small (see below) |
 | 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates |
 | 7 | Daily personalised plan | ✅ done |
-| 8 | Progress & analytics | ✅ done |
+| 8 | Progress & analytics | ✅ done — one active interval per completed review |
 | 9 | Innovative modules | ✅ first versions (Radar, DNA, Mistake Lab, Stories, Map, Exam, Simulator) |
 | 10 | Settings, backup, offline | ✅ done (reminders limited, see status) |
 | 11 | Security, tests, optimisation | 🟡 partial — Playwright flows in step 3 run before deployment on Chromium. Physical iOS testing remains open. |

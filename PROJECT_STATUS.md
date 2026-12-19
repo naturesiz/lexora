@@ -31,6 +31,9 @@
 - Headless Chrome smoke run (390×844 and 1366×900): onboarding → Today → learning loop (40 steps) → all main screens, no console errors.
 - Run `npx playwright install chromium` then `npm run e2e` for the production preview suite. All eight checks passed on Chromium with desktop and iPhone 13 viewports.
 
+## Review duration (unreleased)
+- Count each completed review interval once. Keep response latency in the attempt and full elapsed time in the review log. Historical aggregates stay unchanged.
+
 ## Works, with limits (honest list)
 - The content packs remain a starter collection. Reading, stories and scenarios still need more material.
 - **Placement**: item difficulties are author-assigned CEFR levels, not statistically calibrated. Treat results as a starting point.

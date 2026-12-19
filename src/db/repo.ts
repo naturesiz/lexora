@@ -149,7 +149,10 @@ export async function recordAnswer(profileId: string, q: Question, r: AnswerResu
       const s = await getState(profileId, q.wordId)
       await db.wordStates.put({ ...s, dna: updateDna(s.dna, q.kind as QuestionKind, r.correct, now), updatedAt: now })
     }
-    await bumpDaily(profileId, { answered: 1, correct: r.correct ? 1 : 0, activeMs: Math.min(r.ms, MAX_ACTIVE_MS) }, now)
+    // Quiz and Radar reviews also call reviewWord with the entire interval
+    // from showing the card until Continue. Keep the response latency on the attempt only.
+    const activeMs = context === 'review' ? 0 : Math.min(r.ms, MAX_ACTIVE_MS)
+    await bumpDaily(profileId, { answered: 1, correct: r.correct ? 1 : 0, activeMs }, now)
   })
 }
 
