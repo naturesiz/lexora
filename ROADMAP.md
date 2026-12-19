@@ -16,6 +16,8 @@
 | 11 | Security, tests, optimisation | 🟡 partial — Playwright flows in step 3 run before deployment on Chromium. Physical iOS testing remains open. |
 | 12 | Production deployment | ⬜ not started |
 
+Pull requests targeting main have a dedicated verification workflow without deployment permissions.
+
 ## Next steps (priority order)
 1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (currently 8). Calibrate placement item difficulty with real answer data.
 2. **Deploy (Phase 12)** — static HTTPS host (Cloudflare Pages / Netlify / GitHub Pages). `npm run build` → `dist/`. Test Add to Home Screen on iPhone/iPad.

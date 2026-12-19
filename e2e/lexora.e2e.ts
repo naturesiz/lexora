@@ -1,13 +1,13 @@
 import { expect, test as base, type Page } from '@playwright/test'
 
 const test = base.extend({
-  page: async ({ page }, use) => {
+  page: async ({ page }, runTest) => {
     const errors: string[] = []
     page.context().on('console', msg => {
       if (msg.type() === 'error') errors.push(msg.text())
     })
     page.context().on('weberror', event => errors.push(event.error().message))
-    await use(page)
+    await runTest(page)
     expect(errors).toEqual([])
   },
 })

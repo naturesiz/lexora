@@ -23,6 +23,9 @@
 - **Updates**: installed apps check for a new version whenever they return to the foreground (iOS resumes instead of reloading), plus hourly.
 
 
+## Pull request checks (unreleased)
+- A separate workflow runs lint, type checking, unit tests, production build and Chromium E2E on PRs to main. Local checks do not confirm a hosted Actions run.
+
 ## Verified
 - Added eight grammar and five listening items per level, bringing the totals to 80 and 48 respectively.
 - `npm run typecheck` clean (TS strict + noUncheckedIndexedAccess).
