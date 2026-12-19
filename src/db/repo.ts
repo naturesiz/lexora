@@ -29,13 +29,24 @@ export async function updateProfile(id: string, patch: Partial<Omit<Profile, 'id
 /** Deletes a profile and ALL of its data. Other profiles are untouched. */
 export async function deleteProfile(id: string) {
   await db.transaction('rw', [db.profiles, db.wordStates, db.attempts, db.reviewLogs, db.dailyStats, db.placements, db.customWords], async () => {
-    await clearProfileData(id)
+    await removeLearningRows(id)
     await db.profiles.delete(id)
   })
 }
 
 /** Removes learning data but keeps the profile and settings. */
 export async function clearProfileData(id: string) {
+  await db.transaction('rw', [db.profiles, db.wordStates, db.attempts, db.reviewLogs, db.dailyStats, db.placements, db.customWords], async () => {
+    await removeLearningRows(id)
+    await updateProfile(id, {
+      placementAt: null,
+      level: { overall: null, vocabulary: null, grammar: null, reading: null, listening: null },
+    })
+  })
+}
+
+// Both callers include the profile mutation in the same transaction as these deletes.
+async function removeLearningRows(id: string) {
   await Promise.all([
     db.wordStates.where('profileId').equals(id).delete(),
     db.attempts.where('profileId').equals(id).delete(),

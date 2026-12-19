@@ -4,7 +4,7 @@
 |---|---|---|
 | 0 | Architecture, tooling, git | ✅ done |
 | 1 | PWA infrastructure, design system | ✅ done |
-| 2 | Multi-user profiles | ✅ done |
+| 2 | Multi-user profiles | ✅ done — profile reset includes levels and progress in one transaction |
 | 3 | Flashcards, word bank (120 words) | ✅ done — content needs to grow |
 | 4 | FSRS + learning algorithm (DNA, score) | ✅ done |
 | 5 | Adaptive placement test | ✅ done — item bank small (see below) |

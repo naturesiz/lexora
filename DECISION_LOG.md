@@ -5,6 +5,7 @@
 | 1 | 2026-12-18 | React 19 + TypeScript (strict) + Vite 8 | Mature ecosystem, fast builds, easy for other agents to work on |
 | 2 | 2026-12-18 | PWA via vite-plugin-pwa (generateSW, `registerType: prompt`) | Installable without App Store; user confirms updates; IndexedDB untouched by SW updates |
 | 3 | 2026-12-18 | IndexedDB via Dexie 4 + dexie-react-hooks live queries | Offline, large quota, reactive UI without a custom cache layer |
+| D4 | 2026-12-20 | Reset learning rows and profile levels in one Dexie transaction | A failed final write must restore every deleted row |
 | 4 | 2026-12-18 | zustand only for UI state | Learning data already reactive via live queries; avoids duplicated state |
 | 5 | 2026-12-18 | ts-fsrs for scheduling | Maintained reference implementation of FSRS |
 | 6 | 2026-12-18 | Content as validated JSON packs (zod) under `/content/packs` | Content independent from code; new packs need no code changes; same schema can validate AI output later |

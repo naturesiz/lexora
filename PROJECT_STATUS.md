@@ -24,6 +24,7 @@
 
 
 ## Verified
+- Profile reset now commits placement, levels and all learning records together. Tests cover failure of the final write, retained settings and an untouched second profile.
 - Added eight grammar and five listening items per level, bringing the totals to 80 and 48 respectively.
 - `npm run typecheck` clean (TS strict + noUncheckedIndexedAccess).
 - `npm test`: 41 unit/integration tests pass (engine, content validation, profile isolation, FSRS reviews, custom words, backup round-trip).

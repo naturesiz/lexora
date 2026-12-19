@@ -95,6 +95,7 @@ export const tr: Record<StringKey, string> = {
   'settings.storage': 'Kalıcı depolama', 'settings.storageOn': 'Verildi — tarayıcı verilerini otomatik silmez.', 'settings.storageOff': 'Verilmedi. iPhone’da verilerin daha güvende olması için uygulamayı ana ekrana ekle.',
   'settings.backup': 'Bu profili yedekle', 'settings.backupAll': 'Tüm profilleri yedekle', 'settings.restore': 'Yedekten geri yükle', 'settings.restored': 'Geri yüklendi: {n} kayıt güncellendi, {m} kayıt aynı',
   'settings.restoreError': 'Bu dosya geçerli bir LEXORA yedeği değil.', 'settings.privacy': 'Gizlilik', 'settings.privacyText': 'Her şey bu cihazda kalır. LEXORA’da hesap, takip veya dışarıya veri gönderimi yoktur.',
+  'settings.resetFailed': 'Sıfırlama tamamlanamadı. Öğrenme verilerin korundu.',
   'settings.reset': 'Öğrenme verilerini sıfırla', 'settings.resetText': 'Bu profilin kelimelerini, tekrarlarını ve istatistiklerini siler. Ayarlar korunur.', 'settings.deleteProfile': 'Profili sil',
   'settings.deleteText': 'Bu profili ve tüm verilerini bu cihazdan siler. Diğer profiller etkilenmez.',
   'settings.install': 'Uygulamayı yükle', 'settings.version': 'Sürüm', 'settings.content': 'İçerik', 'settings.contentPacks': '{n} içerik paketi · {w} kelime',

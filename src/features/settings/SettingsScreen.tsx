@@ -176,7 +176,7 @@ export default function SettingsScreen() {
       </Section>
 
       <ConfirmDialog open={confirm === 'reset'} onClose={() => setConfirm(null)} danger title={t('settings.reset')} body={t('settings.resetText')} confirmLabel={t('settings.reset')}
-        onConfirm={() => void clearProfileData(p.id).then(() => updateProfile(p.id, { placementAt: null, level: { overall: null, vocabulary: null, grammar: null, reading: null, listening: null } }))} />
+        onConfirm={() => void clearProfileData(p.id).catch(() => useApp.getState().toast(t('settings.resetFailed')))} />
       <ConfirmDialog open={confirm === 'delete'} onClose={() => setConfirm(null)} danger title={t('settings.deleteProfile')} body={t('settings.deleteText')} confirmLabel={t('common.delete')}
         onConfirm={() => { const id = p.id; setActive(null); navigate('/profiles'); void deleteProfile(id) }} />
     </div>

@@ -93,6 +93,7 @@ export const en = {
   'settings.storage': 'Persistent storage', 'settings.storageOn': 'Granted — the browser will not clear your data automatically.', 'settings.storageOff': 'Not granted. On iPhone, add the app to the Home Screen to keep data safer.',
   'settings.backup': 'Back up this profile', 'settings.backupAll': 'Back up all profiles', 'settings.restore': 'Restore from backup', 'settings.restored': 'Restored: {n} records updated, {m} unchanged',
   'settings.restoreError': 'This file is not a valid LEXORA backup.', 'settings.privacy': 'Privacy', 'settings.privacyText': 'Everything stays on this device. LEXORA has no account, no tracking and sends no data anywhere.',
+  'settings.resetFailed': 'Reset failed. Your learning data was preserved.',
   'settings.reset': 'Reset learning data', 'settings.resetText': 'Deletes this profile’s words, reviews and statistics. Settings are kept.', 'settings.deleteProfile': 'Delete profile',
   'settings.deleteText': 'Deletes this profile and all of its data from this device. Other profiles are not affected.',
   'settings.install': 'Install the app', 'settings.version': 'Version', 'settings.content': 'Content', 'settings.contentPacks': '{n} content packs · {w} words',
