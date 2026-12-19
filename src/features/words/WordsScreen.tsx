@@ -59,7 +59,11 @@ export default function WordsScreen() {
         <button className="btn btn-secondary btn-sm" onClick={() => downloadText('lexora-words.json', JSON.stringify(list, null, 2))}><Download /> JSON</button>
         <button className="btn btn-primary btn-sm" onClick={() => setAdding(true)}><Plus /> {t('words.add')}</button>
       </>} />
-      <input ref={fileRef} type="file" accept=".csv,.json,text/csv,application/json" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) void onImport(f); e.target.value = '' }} />
+      <input ref={fileRef} type="file" accept=".csv,.json,text/csv,application/json" hidden onChange={(e) => {
+        const f = e.target.files?.[0]
+        e.target.value = ''
+        if (f && window.confirm(t('words.importScope'))) void onImport(f)
+      }} />
 
       <div className="stack-sm">
         <div className="row" style={{ position: 'relative' }}>

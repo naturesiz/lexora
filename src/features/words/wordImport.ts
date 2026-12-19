@@ -5,17 +5,32 @@ import { parseCsv, toCsv } from '../../lib/csv'
 export type NewCustomWord = Omit<CustomWord, 'id' | 'profileId' | 'createdAt' | 'updatedAt'>
 
 const asLevel = (v: unknown): Cefr => (CEFR_LEVELS.includes(String(v).toUpperCase() as Cefr) ? (String(v).toUpperCase() as Cefr) : 'B1')
-const asCats = (v: unknown): Category[] => String(v ?? '').split(/[|/]/).map((x) => x.trim().toLowerCase()).filter((x): x is Category => (CATEGORIES as readonly string[]).includes(x))
+const isTextList = (v: unknown): v is string[] => Array.isArray(v) && v.every(x => typeof x === 'string')
 
-function normalise(r: Record<string, unknown>): NewCustomWord | null {
-  const word = String(r.word ?? '').trim()
-  const tr = String(r.tr ?? r.turkish ?? r.meaning ?? '').trim()
+function categories(value: unknown): Category[] | null {
+  if (value == null) return []
+  const values = typeof value === 'string' ? value.split(/[|/]/) : value
+  if (!isTextList(values)) return null
+  return values.map(x => x.trim().toLowerCase()).filter((x): x is Category => (CATEGORIES as readonly string[]).includes(x))
+}
+
+export function normalise(r: Record<string, unknown>): NewCustomWord | null {
+  const meaning = r.tr ?? r.turkish ?? r.meaning
+  if (typeof r.word !== 'string' || typeof meaning !== 'string') return null
+  const word = r.word.trim()
+  const tr = meaning.trim()
   if (!word || !tr || word.length > 60) return null
-  const example = String(r.example ?? '').trim()
+
+  const cats = categories(r.category ?? r.categories)
+  const single = typeof r.example === 'string' ? r.example.trim() : ''
+  const examples = r.examples ?? (single ? [single.slice(0, 300)] : [])
+  const synonyms = r.synonyms ?? []
+  const antonyms = r.antonyms ?? []
+  if (!cats || !isTextList(examples) || !isTextList(synonyms) || !isTextList(antonyms)) return null
   return {
     word, tr: tr.slice(0, 200), definition: String(r.definition ?? '').trim().slice(0, 300), pos: String(r.pos ?? 'other').trim().toLowerCase(),
-    level: asLevel(r.level), categories: asCats(r.category ?? r.categories), examples: example ? [example.slice(0, 300)] : [],
-    ipa: r.ipa ? String(r.ipa) : undefined, synonyms: [], antonyms: [],
+    level: asLevel(r.level), categories: cats, examples,
+    ipa: typeof r.ipa === 'string' ? r.ipa : undefined, synonyms, antonyms,
   }
 }
 

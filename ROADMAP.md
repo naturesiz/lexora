@@ -17,7 +17,7 @@
 | 12 | Production deployment | ⬜ not started |
 
 ## Next steps (priority order)
-1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (currently 8). Calibrate placement item difficulty with real answer data.
+1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (currently 8). Calibrate placement item difficulty with real answer data. Before expanding the bank, keep JSON compatibility for multiple examples per word.
 2. **Deploy (Phase 12)** — static HTTPS host (Cloudflare Pages / Netlify / GitHub Pages). `npm run build` → `dist/`. Test Add to Home Screen on iPhone/iPad.
 3. **E2E tests** — Playwright flows: onboarding, learn loop, review, backup round-trip, offline reload.
 4. **Bundle size** — entry now 446.97 kB. Monitor the study chunk as vocabulary grows.

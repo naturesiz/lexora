@@ -20,6 +20,7 @@
 | 15 | 2026-12-18 | Turkish default UI for Turkish devices, switchable per profile | Target audience; each profile chooses |
 | 16 | 2026-12-18 | Rank on-device voices instead of paid neural TTS | Free and offline; paid cloud TTS would send text to a third party and needs owner approval |
 | 17 | 2026-12-18 | Translations stored next to content (`examplesTr`, `paragraphsTr`), revealed on tap, never shown before answering | Helps comprehension without turning recall into reading Turkish |
+| D3 | 2026-12-20 | Accept array fields from JSON word-list exports alongside the original CSV columns | Preserve supported fields without importing record identities or changing the profile backup format |
 | 18 | 2026-12-18 | Comprehension checks name their example (`check.ex`) | Prevents question/sentence mismatches |
 | 19 | 2026-12-18 | SW update check on `visibilitychange` | iOS standalone PWAs resume rather than reload |
 | Loading | 2026-12-18 | Split study content from reading, listening and scenarios at route boundaries | Today uses vocabulary across levels for selection and progress. Workbox precaches every chunk for offline use. |

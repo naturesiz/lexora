@@ -73,6 +73,7 @@ export const tr: Record<StringKey, string> = {
   'progress.retentionHelp': 'Son 30 günde "Tekrar" denmeyen aralıklı tekrarların oranı.',
   'mastery.new': 'Yeni', 'mastery.fragile': 'Kırılgan', 'mastery.developing': 'Gelişiyor', 'mastery.solid': 'Sağlam', 'mastery.mastered': 'Ustalaşıldı',
 
+  'words.importScope': 'Her aktarım yeni kişisel kelimeler ekler. Yinelenen kelimeler de eklenir. JSON İngilizce örnekleri, kategorileri, IPA bilgisini, eş ve zıt anlamlıları korur. CSV yalnızca ilk örneği içerir. Paketlerdeki örnek çevirileri, kelime aileleri, sözcük birliktelikleri, sorular ve öğrenme geçmişi aktarılmaz. Devam edilsin mi?',
   'words.title': 'Sözlük', 'words.subtitle': 'Kişisel sözlüğün: yerleşik kelimeler ve kendi eklediklerin.', 'words.search': 'Kelime veya anlam ara', 'words.add': 'Kelime ekle',
   'words.favorites': 'Favoriler', 'words.mine': 'Kelimelerim', 'words.learning': 'Öğreniliyor', 'words.import': 'İçe aktar', 'words.export': 'Dışa aktar', 'words.count': '{n} kelime',
   'words.none': 'Bu filtrelerle eşleşen kelime yok.', 'words.dna': 'Kelime DNA’sı', 'words.recallProb': 'Şu anki hatırlama olasılığı', 'words.score': 'Öğrenme puanı',

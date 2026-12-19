@@ -71,6 +71,7 @@ export const en = {
   'progress.retentionHelp': 'Share of spaced reviews not rated "Again" (last 30 days).',
   'mastery.new': 'New', 'mastery.fragile': 'Fragile', 'mastery.developing': 'Developing', 'mastery.solid': 'Solid', 'mastery.mastered': 'Mastered',
 
+  'words.importScope': 'Each import adds new personal words, including duplicates. JSON keeps English examples, categories, IPA, synonyms and antonyms. CSV includes only the first example. Pack translations of examples, word families, collocations, questions and study history are excluded. Continue?',
   'words.title': 'Words', 'words.subtitle': 'Your personal dictionary: built-in words plus your own.', 'words.search': 'Search words or meanings', 'words.add': 'Add word',
   'words.favorites': 'Favourites', 'words.mine': 'My words', 'words.learning': 'Learning', 'words.import': 'Import', 'words.export': 'Export', 'words.count': '{n} words',
   'words.none': 'No words match these filters.', 'words.dna': 'Word DNA', 'words.recallProb': 'Recall probability now', 'words.score': 'Learning score',

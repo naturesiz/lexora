@@ -16,6 +16,9 @@
 - **9 more comprehension checks** pointed at the wrong sentence (friend, rarely, undermine, feasible, pervasive, alleviate, resilient, equivocal, cogent). A test now compares each question with every example sentence.
 
 
+## Vocabulary file compatibility (unreleased)
+- JSON word-list import preserves multiple English examples, categories, IPA, synonyms and antonyms. CSV keeps one example. Import creates personal copies and does not restore pack questions, translations or study history.
+
 ## v0.2.0 changes
 - **Voice**: speech now ranks installed voices (Premium/Enhanced/known natural voices first, novelty and compact voices last) and Settings has a voice picker. Quality still depends on the voices installed on the device.
 - **Tap-to-translate**: every vocabulary example and story paragraph has a Turkish translation behind a small "Türkçesi" chip. In questions it appears only in the feedback, after answering. Can be turned off in Settings.
