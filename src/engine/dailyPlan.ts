@@ -16,7 +16,7 @@ export interface PlanItem {
   done: number
   skill?: Skill
   topic?: string
-  reason: 'due' | 'goal' | 'backlog' | 'fading' | 'weakest' | 'mistakes' | 'noPlacement'
+  reason: 'natureReview' | 'natureLearn' | 'due' | 'goal' | 'backlog' | 'fading' | 'weakest' | 'mistakes' | 'noPlacement'
 }
 
 export interface PlanInput {
@@ -44,8 +44,8 @@ export function buildDailyPlan(input: PlanInput): PlanItem[] {
     items.push({ kind: 'placement', count: 20, minutes: 8, done: 0, reason: 'noPlacement' })
   }
 
-  // 1. Reviews due (cap at budget * 0.6)
-  const reviewCap = Math.max(10, Math.floor((budget * 0.6) / SEC_PER_REVIEW))
+  // 1. Reviews due (one session within remaining time)
+  const reviewCap = Math.min(40, Math.floor(budget / SEC_PER_REVIEW))
   const reviewCount = Math.min(input.dueCount, reviewCap)
   if (reviewCount > 0 || input.doneToday.reviews > 0) {
     used += reviewCount * SEC_PER_REVIEW
@@ -60,21 +60,22 @@ export function buildDailyPlan(input: PlanInput): PlanItem[] {
   const remainingBudget = Math.max(0, budget - used)
   const affordable = Math.floor(remainingBudget / SEC_PER_NEW_WORD)
   const remainingNew = Math.max(0, goal - input.doneToday.newWords)
-  const newCount = Math.min(remainingNew, Math.max(affordable, Math.min(remainingNew, 3)), input.newWordsAvailable)
+  const newCount = Math.min(remainingNew, affordable, input.newWordsAvailable)
   if (newCount > 0 || input.doneToday.newWords > 0) {
     used += newCount * SEC_PER_NEW_WORD
     items.push({ kind: 'learn', count: newCount + input.doneToday.newWords, done: input.doneToday.newWords, minutes: Math.max(1, Math.ceil(newCount * SEC_PER_NEW_WORD / 60)), reason })
   }
 
   // 3. Memory Radar — words that are fading but not yet due
-  const radarCount = Math.min(input.fadingCount, 10)
+  const radarCount = Math.min(input.fadingCount, 10, Math.floor((budget - used) / SEC_PER_RADAR))
   if (radarCount >= 3) {
     used += radarCount * SEC_PER_RADAR
     items.push({ kind: 'radar', count: radarCount, done: 0, minutes: Math.max(1, Math.ceil(radarCount * SEC_PER_RADAR / 60)), reason: 'fading' })
   }
 
   // 4. Weakness work
-  if (input.weakTopic) {
+  if (budget - used < 180) return items
+  if (input.weakTopic && budget - used >= 240) {
     items.push({ kind: 'mistakes', count: 6, done: 0, minutes: 4, topic: input.weakTopic, reason: 'mistakes' })
   } else if (input.weakestSkill) {
     const mins = Math.max(3, Math.min(8, Math.round((budget - used) / 60)))

@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { naturePlan } from '../../engine/studyMode'
+import { dateKey } from '../../lib/date'
+import { Link, useSearchParams } from 'react-router-dom'
 import type { Word } from '../../content/schema'
 import { allWordsFor, dueStates, getStates, recordAnswer, reviewWord } from '../../db/repo'
 import type { WordState } from '../../db/types'
@@ -30,7 +32,10 @@ export function ReviewSession() {
   const lang = useLang()
   const p = useProfile()
   const [params] = useSearchParams()
-  const mode = params.get('mode') === 'quiz' ? 'quiz' : 'cards'
+  const nature = p.settings.learningMode === 'nature' && params.get('source') === 'nature'
+  const [newCount, setNewCount] = useState(0)
+  const limit = Math.min(MAX_PER_SESSION, Math.max(1, Number(params.get('n')) || MAX_PER_SESSION))
+  const mode = nature || params.get('mode') === 'quiz' ? 'quiz' : 'cards'
   const source = params.get('source') === 'radar' ? 'radar' : 'due'
   const [items, setItems] = useState<Array<{ s: WordState; w: Word }> | null>(null)
   const [pool, setPool] = useState<Word[]>([])
@@ -47,34 +52,40 @@ export function ReviewSession() {
       const words = await allWordsFor(p.id)
       const byId = new Map(words.map((w) => [w.id, w]))
       let states: WordState[]
-      if (source === 'radar') {
+      if (nature) {
+        const all = await getStates(p.id)
+        const seen = new Set(all.filter(s => s.card || s.status === 'suspended').map(s => s.wordId))
+        const schedule = naturePlan(all, byId, dateKey(), words.filter(w => !seen.has(w.id)).length)
+        states = schedule.pending
+        setNewCount(schedule.remaining)
+      } else if (source === 'radar') {
         const all = await getStates(p.id)
         const now = Date.now()
         const pts = memoryRadar(all, now).filter((x) => x.zone !== 'safe')
         const sm = new Map(all.map((s) => [s.wordId, s]))
         states = pts.slice(0, 12).map((x) => sm.get(x.wordId)).filter((s): s is WordState => !!s)
       } else {
-        states = (await dueStates(p.id)).sort((a, b) => a.due - b.due).slice(0, MAX_PER_SESSION)
+        states = (await dueStates(p.id)).sort((a, b) => a.due - b.due).slice(0, limit)
         // light shuffle within chunks of 5 so order is not predictable but overdue still comes first
         states = states.reduce<WordState[][]>((acc, s, k) => { (acc[Math.floor(k / 5)] ??= []).push(s); return acc }, []).flatMap((c) => shuffle(c))
       }
       setPool(words)
       setItems(states.map((s) => ({ s, w: byId.get(s.wordId) })).filter((x): x is { s: WordState; w: Word } => !!x.w))
     })()
-  }, [p.id, source])
+  }, [p.id, source, nature, limit])
 
   const cur = items?.[i]
   useEffect(() => {
     shownAt.current = performance.now()
     setFlipped(false)
-    if (cur && (mode === 'quiz' || source === 'radar')) setQuestion(firstAvailable(cur.w, adaptiveReviewKinds(cur.s.dna), { pool, lang }))
+    if (cur && (mode === 'quiz' || source === 'radar')) setQuestion(firstAvailable(cur.w, nature ? ['reverse-choice', 'meaning-choice', 'recall-typed'] : adaptiveReviewKinds(cur.s.dna), { pool, lang }))
     else setQuestion(null)
   }, [cur?.s.wordId, i, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const rate = useCallback((rating: ReviewRating, response?: AnswerResult) => {
     if (!cur) return
     const elapsed = performance.now() - shownAt.current
-    const apply = () => reviewWord(p.id, cur.s.wordId, rating, elapsed)
+    const apply = () => reviewWord(p.id, cur.s.wordId, rating, elapsed, nature)
     void run(async () => {
       if (question && response) await recordAnswer(p.id, question, response, 'review', apply)
       else await apply()
@@ -82,18 +93,18 @@ export function ReviewSession() {
       answer.current = null
       setI(x => x + 1)
     })
-  }, [cur, p.id, question, run])
+  }, [cur, p.id, question, run, nature])
 
   // Keyboard: space flips, 1–4 rate
   useEffect(() => {
-    if (question || !cur) return
+    if (nature || question || !cur) return
     const h = (e: KeyboardEvent) => {
       if (e.key === ' ') { e.preventDefault(); setFlipped((f) => !f) }
       if (flipped && ['1', '2', '3', '4'].includes(e.key)) void rate(Number(e.key) as ReviewRating)
     }
     window.addEventListener('keydown', h)
     return () => window.removeEventListener('keydown', h)
-  }, [question, cur, flipped, rate])
+  }, [question, cur, flipped, rate, nature])
 
   if (!items) return <div className="session" />
   if (items.length === 0) {
@@ -102,7 +113,9 @@ export function ReviewSession() {
   if (!cur) {
     const lines = [t('session.summaryReviewed', { n: stats.n })]
     if (stats.n) lines.push(t('session.summaryAccuracy', { n: Math.round(((stats.n - stats.again) / stats.n) * 100) }))
-    return <SessionSummary title={t('session.summary')} lines={lines} />
+    return <SessionSummary title={t('session.summary')} lines={lines}>
+      {nature && newCount > 0 && <Link className="btn btn-secondary btn-block" to="/session/learn">{t('learn.startNew', { n: newCount })}</Link>}
+    </SessionSummary>
   }
 
   const progress = i / items.length
@@ -122,6 +135,7 @@ export function ReviewSession() {
     )
   }
 
+  if (nature) return <div className="session" />
   const preview = cur.s.card ? previewIntervals(cur.s.card) : null
   const ratings: Array<{ r: ReviewRating; key: 'again' | 'hard' | 'good' | 'easy' }> = [
     { r: 1, key: 'again' }, { r: 2, key: 'hard' }, { r: 3, key: 'good' }, { r: 4, key: 'easy' },

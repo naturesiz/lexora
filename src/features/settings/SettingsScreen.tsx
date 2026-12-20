@@ -84,7 +84,10 @@ export default function SettingsScreen() {
 
       <Section title={t('settings.learning')}>
         <Row label={t('settings.dailyMinutes')}><Segmented value={s.dailyMinutes} onChange={(v) => set({ dailyMinutes: v })} options={[5, 10, 15, 20, 30, 45].map((m) => ({ value: m, label: `${m}` }))} /></Row>
-        <Row label={t('settings.newWords')}><Segmented value={s.newWordsPerDay} onChange={(v) => set({ newWordsPerDay: v })} options={[3, 5, 8, 12, 20].map((m) => ({ value: m, label: `${m}` }))} /></Row>
+        <Row label={t('method.title')} hint={t(s.learningMode === 'nature' ? 'method.natureHelp' : 'method.adaptiveHelp')}>
+          <Segmented label={t('method.title')} value={s.learningMode ?? 'adaptive'} onChange={v => set({ learningMode: v })}
+            options={[{ value: 'adaptive', label: t('method.adaptive') }, { value: 'nature', label: t('method.nature') }]} />
+        </Row>
         <Row label={t('onboard.focus')}>
           <div className="row wrap" style={{ gap: 6 }}>
             {CATEGORIES.filter((c) => c !== 'grammar').map((c: Category) => (

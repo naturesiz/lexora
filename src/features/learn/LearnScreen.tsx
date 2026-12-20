@@ -1,22 +1,21 @@
 import { Link, useNavigate } from 'react-router-dom'
 import { BookOpen, Layers, Zap } from 'lucide-react'
 import { CATEGORIES, CEFR_LEVELS } from '../../content/schema'
-import { useProfile, useT, useWordStates, useWords } from '../../state/hooks'
+import { useProfile, useT } from '../../state/hooks'
 import { PageHeader } from '../../components/ui'
-import { isUnfinished, selectNewWords } from '../../engine/wordSelection'
+import { useDashboard } from '../today/useDashboard'
+import { natureRoute } from '../../engine/studyMode'
 import { STAGES } from '../../engine/learningLoop'
 
 export function LearnScreen() {
   const t = useT()
   const p = useProfile()
   const navigate = useNavigate()
-  const words = useWords(p.id)
-  const states = useWordStates(p.id)
-  if (!words || !states) return null
-  const now = Date.now()
-  const due = [...states.values()].filter((s) => s.card && s.due <= now && s.status !== 'suspended').length
-  const next = selectNewWords(words.words, states, p.level.vocabulary, p.settings.focusCategories, p.settings.newWordsPerDay)
-  const inLoop = [...states.values()].filter(isUnfinished)
+  const dashboard = useDashboard(p)
+  if (!dashboard) return null
+  const { words, stateMap: states, nextNew: next, batch, due: dueWords, plan } = dashboard
+  const due = dueWords.length
+  const quick = plan.find(i => i.reason === 'natureReview' && i.done < i.count)
 
   return (
     <div className="page rise-in">
@@ -27,9 +26,9 @@ export function LearnScreen() {
           <div className="row wrap" style={{ gap: 6 }}>
             {STAGES.map((s, i) => <span key={s.key} className="badge">{i + 1}. {t(`stage.${s.key}` as 'stage.present')}</span>)}
           </div>
-          <div className="muted" style={{ fontSize: 'var(--text-sm)' }}>{next.slice(0, 6).map((w) => w.word).join(' · ') || t('learn.noNew')}</div>
-          <button className="btn btn-primary btn-block" disabled={!next.length && !inLoop.length} onClick={() => navigate('/session/learn')}>
-            {t('learn.startNew', { n: Math.min(6, Math.max(next.length, inLoop.length)) })}
+          <div className="muted" style={{ fontSize: 'var(--text-sm)' }}>{next.slice(0, 6).map((w) => w.word).join(' · ') || (batch ? '' : t('method.complete'))}</div>
+          <button className="btn btn-primary btn-block" disabled={!quick && !batch} onClick={() => navigate(quick ? natureRoute : '/session/learn?n=' + batch)}>
+            {quick ? t('plan.reason.natureReview') : batch ? t('learn.startNew', { n: batch }) : t('method.complete')}
           </button>
         </section>
         <section className="card card-pad-lg stack">

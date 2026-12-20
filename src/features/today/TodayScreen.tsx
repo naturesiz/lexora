@@ -63,7 +63,7 @@ export function TodayScreen() {
               <div className="row-between wrap">
                 <div style={{ minWidth: 0 }}>
                   <div style={{ fontSize: 'var(--text-xl)', fontWeight: 600, letterSpacing: '-0.015em' }}>{planTitle(t, next)}</div>
-                  <div className="muted" style={{ fontSize: 'var(--text-sm)' }}>{t(`plan.reason.${next.reason}`)} · {t('today.planMinutes', { n: mins })}</div>
+                  <div className="muted" style={{ fontSize: 'var(--text-sm)' }}>{t(`plan.reason.${next.reason}`)} · {t('today.planMinutes', { n: next.minutes })}</div>
                 </div>
                 <button className="btn btn-primary" onClick={() => navigate(planRoute(next))}>{t('common.start')} <ArrowRight /></button>
               </div>
@@ -128,9 +128,9 @@ export function TodayScreen() {
 
       <div className="grid grid-3">
         {/* New words */}
-        <Link to="/session/learn" className="card card-interactive stack-sm">
+        <Link to={d.batch ? "/session/learn?n=" + d.batch : "/learn"} className="card card-interactive stack-sm">
           <div className="row-between"><span className="eyebrow">{t('today.newWords')}</span><Sparkles size={16} className="subtle" /></div>
-          <div className="stat-value">{today?.newWords ?? 0}<span className="subtle" style={{ fontSize: 'var(--text-lg)' }}> / {p.settings.newWordsPerDay}</span></div>
+          <div className="stat-value">{today?.newWords ?? 0}</div>
           <div className="subtle" style={{ fontSize: 'var(--text-sm)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{d.nextNew.map((w) => w.word).join(' · ') || '—'}</div>
         </Link>
         {/* Due */}

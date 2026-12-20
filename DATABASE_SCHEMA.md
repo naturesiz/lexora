@@ -1,4 +1,4 @@
-# Database Schema (IndexedDB via Dexie) — version 1
+# Database Schema (IndexedDB via Dexie) — version 2
 
 DB name `lexora`. Defined in `src/db/db.ts`, types in `src/db/types.ts`.
 
@@ -31,3 +31,6 @@ Every user table carries `profileId`; all queries filter by it. `deleteProfile` 
 ### Restore validation
 
 Version 1 requires all seven exported arrays and valid profile references. The reader accepts v1 settings without voiceURI or showTranslations. A new database version needs an explicit reader or converter for the next shape. Duplicate primary keys, invalid records and unsupported versions fail before writing. Preview reads the same merge rules as restore. Files larger than 32 MiB trigger a memory warning before reading, with the option to continue.
+
+## Version 2
+Keep all stores and indexes. Default legacy profiles to adaptive study without changing their timestamps. Profile settings may carry learningMode (adaptive or nature). Word states optionally record natureDay at graduation and natureTestDay at the last quick test, both local YYYY-MM-DD. Omitted fields in v1 imports imply adaptive mode and no Nature membership. Exports use schemaVersion 2. Readers support versions 1 and 2.

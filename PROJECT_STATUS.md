@@ -25,6 +25,11 @@
 - Fixed a race in the E2E restore test (waited for the profiles screen).
 - **Not merged**: Codex vocabulary expansion (180 words). Every new word was an adjective, sentences were templated ("Can drew a big garden…"), and 110 of 180 comprehension checks only asked for a person's name. Needs rewriting before it is merged.
 
+## Learning methods (pending release)
+- Adaptive uses FSRS due cards first, then available time and the last 30 vocabulary answers within 30 days. Start at 3. After ten answers the daily suggestion is 1, 2, 3 or 5 based on accuracy thresholds of 65%, 80% and 90%. These are tunable heuristics.
+- Nature tests all active earlier Nature words once per local day before up to three new words. A wrong answer receives feedback and the Again rating. The estimate uses ten seconds per review and 75 seconds per new word.
+- Research on [retrieval practice](https://pubmed.ncbi.nlm.nih.gov/18276894/) and [distributed practice](https://pubmed.ncbi.nlm.nih.gov/16719566/) motivates the adaptive design. Neither study validates these particular cutoffs.
+
 ## Learning order (v0.3.1)
 - A failed stage now precedes all later stages of that word. Resumed sessions recover earlier mistakes from the active learner’s history. Both mobile and desktop tests cover a failed listening stage followed by the final retry.
 

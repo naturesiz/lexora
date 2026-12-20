@@ -205,13 +205,13 @@ export async function recordAnswer(
 }
 
 /** A new word finished the learning loop → enters FSRS with a first rating. */
-export async function graduateWord(profileId: string, wordId: string, rating: ReviewRating) {
+export async function graduateWord(profileId: string, wordId: string, rating: ReviewRating, nature = false) {
   const now = Date.now()
   await db.transaction('rw', db.wordStates, db.reviewLogs, db.dailyStats, async () => {
     const s = await getState(profileId, wordId)
     if (s.card && s.card.reps > 0) return // already graduated
     const card = fsrsReview(newCard(now), rating, now)
-    await db.wordStates.put({ ...s, status: 'review', stage: 7, card, due: card.due, introducedAt: s.introducedAt ?? now, updatedAt: now })
+    await db.wordStates.put({ ...s, ...(nature ? { natureDay: dateKey(now) } : {}), status: 'review', stage: 7, card, due: card.due, introducedAt: s.introducedAt ?? now, updatedAt: now })
     await db.reviewLogs.add({ id: uid(), profileId, wordId, at: now, rating, ms: 0, stateBefore: 0, retrievability: null, updatedAt: now })
     await bumpDaily(profileId, { newWords: 1 }, now)
   })
@@ -224,13 +224,14 @@ export async function markIntroduced(profileId: string, wordId: string, stage: n
 }
 
 /** Spaced review of a graduated word. */
-export async function reviewWord(profileId: string, wordId: string, rating: ReviewRating, ms: number): Promise<WordState> {
+export async function reviewWord(profileId: string, wordId: string, rating: ReviewRating, ms: number, nature = false): Promise<WordState> {
   const now = Date.now()
   return db.transaction('rw', db.wordStates, db.reviewLogs, db.dailyStats, async () => {
     const s = await getState(profileId, wordId)
     const before = s.card ?? newCard(now)
     const card = fsrsReview(before, rating, now)
     const next: WordState = { ...s, status: 'review', card, due: card.due, introducedAt: s.introducedAt ?? now, updatedAt: now }
+    if (nature && s.natureDay) next.natureTestDay = dateKey(now)
     if (!s.card) next.stage = 7
     await db.wordStates.put(next)
     const entry: ReviewLogEntry = { id: uid(), profileId, wordId, at: now, rating, ms: Math.round(ms), stateBefore: before.state, retrievability: retrievability(before, now), updatedAt: now }

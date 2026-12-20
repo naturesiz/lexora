@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { naturePlan, natureRoute } from '../../engine/studyMode'
+import { useNavigate, useSearchParams } from 'react-router-dom'
 import type { Word } from '../../content/schema'
 import { allWordsFor, getStates, graduateWord, markIntroduced, recordAnswer } from '../../db/repo'
 import { buildLoopQueue, graduationRating, LAST_STAGE, questionForStep, requeueFailed, STAGES, type LoopStep } from '../../engine/learningLoop'
@@ -12,7 +13,6 @@ import { SessionFrame, SessionSummary } from '../session/SessionFrame'
 import { WordDetails, WordHeading } from './WordFace'
 import { EmptyState } from '../../components/ui'
 import { dateKey } from '../../lib/date'
-import { db } from '../../db/db'
 import { learningErrors } from '../../db/learningErrors'
 import type { StringKey } from '../../i18n'
 
@@ -22,6 +22,8 @@ export function LearnSession() {
   const t = useT()
   const lang = useLang()
   const p = useProfile()
+  const navigate = useNavigate()
+  const nature = p.settings.learningMode === 'nature'
   const [params] = useSearchParams()
   const [data, setData] = useState<Loaded | null>(null)
   const [queue, setQueue] = useState<LoopStep[]>([])
@@ -37,16 +39,21 @@ export function LearnSession() {
   useEffect(() => {
     let cancelled = false
     void (async () => {
-      const [pool, states, today] = await Promise.all([allWordsFor(p.id), getStates(p.id), db.dailyStats.get([p.id, dateKey()])])
+      const [pool, states] = await Promise.all([allWordsFor(p.id), getStates(p.id)])
       const stateMap = new Map(states.map((s) => [s.wordId, s]))
       const byId = new Map(pool.map((w) => [w.id, w]))
       const focusId = params.get('word')
-      const resume = states.filter((s) => isUnfinished(s) && byId.has(s.wordId)).slice(0, 5)
-      const requested = Number(params.get('n')) || Math.max(3, p.settings.newWordsPerDay - (today?.newWords ?? 0))
-      const batch = Math.min(6, Math.max(1, requested))
+      const schedule = nature ? naturePlan(states, byId, dateKey(), pool.length) : null
+      if (schedule?.pending.length) {
+        if (!cancelled) navigate(natureRoute, { replace: true })
+        return
+      }
+      const requested = Math.floor(Number(params.get('n'))) || 3
+      const batch = Math.min(schedule?.remaining ?? 6, Math.max(1, requested))
+      const resume = states.filter((s) => isUnfinished(s) && byId.has(s.wordId)).slice(0, batch)
       const fresh = selectNewWords(pool, stateMap, p.level.vocabulary, p.settings.focusCategories, Math.max(0, batch - resume.length))
       let ids = [...resume.map((s) => s.wordId), ...fresh.map((w) => w.id)]
-      if (focusId && byId.has(focusId) && stateMap.get(focusId)?.status !== 'suspended') ids = [focusId, ...ids.filter((x) => x !== focusId)].slice(0, batch)
+      if (focusId && (!nature || !stateMap.get(focusId)?.card) && byId.has(focusId) && stateMap.get(focusId)?.status !== 'suspended') ids = [focusId, ...ids.filter((x) => x !== focusId)].slice(0, batch)
       const fromStage = Object.fromEntries(resume.map((s) => [s.wordId, s.stage]))
       const q = buildLoopQueue(ids, fromStage)
       const priorErrors = await learningErrors(p.id, resume)
@@ -57,7 +64,7 @@ export function LearnSession() {
       }
     })()
     return () => { cancelled = true }
-  }, [p.id]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [p.id, params, nature]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const step = queue[0]
   const word = step && data ? data.words.get(step.wordId) : undefined
@@ -81,7 +88,7 @@ export function LearnSession() {
   if (data.queue.length === 0) {
     return (
       <SessionFrame progress={0} confirmExit={false}>
-        <EmptyState title={t('learn.title')}>{t('learn.noNew')}</EmptyState>
+        <EmptyState title={t('learn.title')}>{nature ? t('method.complete') : t('learn.noNew')}</EmptyState>
       </SessionFrame>
     )
   }
@@ -125,7 +132,7 @@ export function LearnSession() {
             const last = step.stage >= LAST_STAGE
             await recordAnswer(p.id, question, r, 'learn', async () => {
               if (!r.correct) return
-              if (last) await graduateWord(p.id, step.wordId, graduationRating(errors[step.wordId] ?? 0))
+              if (last) await graduateWord(p.id, step.wordId, graduationRating(errors[step.wordId] ?? 0), nature)
               else await markIntroduced(p.id, step.wordId, step.stage + 1)
             })
             lastCorrect.current = r.correct

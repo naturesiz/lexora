@@ -13,7 +13,7 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 | 4 | FSRS + learning algorithm (DNA, score) | ✅ done — retries respect prerequisites and resume includes prior mistakes |
 | 5 | Adaptive placement test | ✅ done — item bank small (see below) |
 | 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates. Practice and exam targets exclude suspended words |
-| 7 | Daily personalised plan | ✅ done |
+| 7 | Daily personalised plan | Adaptive and Nature modes. Compare retention and time burden over multiple weeks. |
 | 8 | Progress & analytics | ✅ done — one active interval per completed review |
 | 9 | Innovative modules | ✅ first versions (Radar, DNA, Mistake Lab, Stories, Map, Exam, Simulator) |
 | 10 | Settings, backup, offline | Backup validation and restore preview added. Verify large files on physical iOS. Reminders remain limited. |

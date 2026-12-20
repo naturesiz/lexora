@@ -10,7 +10,8 @@ export function defaultSettings(uiLang: 'tr' | 'en' = 'tr'): ProfileSettings {
     uiLang,
     accent: 'en-GB',
     dailyMinutes: 15,
-    newWordsPerDay: 8,
+    newWordsPerDay: 3, // retained for v1 interchange
+    learningMode: 'adaptive',
     theme: 'system',
     fontScale: 1,
     speechRate: 0.95,

@@ -8,6 +8,7 @@
 | D4 | 2026-12-20 | Reset learning rows and profile levels in one Dexie transaction | A failed final write must restore every deleted row |
 | 4 | 2026-12-18 | zustand only for UI state | Learning data already reactive via live queries; avoids duplicated state |
 | 5 | 2026-12-18 | ts-fsrs for scheduling | Maintained reference implementation of FSRS |
+| Nature | 2026-12-20 | Store each Nature graduation and latest quick-test date on the corresponding profile word | Resume after interruptions, retain FSRS history and exclude prior adaptive-only words. No test cap or missed-day backlog. |
 | K2 | 2026-12-20 | Commit dependent answer and card changes together, using the generated question UID as the attempt ID | Prevent duplicate deliveries and make failures recoverable while the session remains open |
 | 6 | 2026-12-18 | Content as validated JSON packs (zod) under `/content/packs` | Content independent from code; new packs need no code changes; same schema can validate AI output later |
 | D4 words | 2026-12-20 | Validate word rows before one transactional bulk add | One failed insert should never leave the preceding rows imported |
