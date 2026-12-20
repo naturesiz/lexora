@@ -16,6 +16,7 @@ Local verification included 89 tests and 18 Chromium E2E cases. Counts in earlie
 - `npm run e2e`: the standard browser could not be installed (download HTTP 403). All eight tests passed using Chromium 158 with a temporary local Playwright executable-path override; no repository configuration or dependency changes.
 
 ## PWA updates (v0.4.0)
+- Audit follow-up (pending release). The worker reports the version embedded alongside its own precache manifest. A separate metadata request could previously report a newer deployment while serving older files.
 - Settings → About reports the running version and short CI commit, checks for a new worker, and displays its version before activation. Last successful check time is stored on this device when local storage is available.
 - The accepting tab reloads after activation on idle screens. Other tabs and active lessons defer reload. Offline startup reuses the installed registration. No cache or learner data is cleared by the update UI.
 - Confirm on physical iPadOS after deployment. A tab still running the old update code can require closing and reopening once to adopt this change.

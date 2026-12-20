@@ -30,6 +30,7 @@ Daily reminders stay informational until a scheduler exists. Preserve existing p
 | L1 | 2026-12-20 | Recover graduation errors from the existing attempt history for unfinished words | Keep the initial FSRS rating consistent after resuming without adding a second counter to storage |
 | 13 | 2026-12-18 | Self-rated flashcards don't update Word DNA | DNA should hold objective evidence only |
 | K1 | 2026-12-20 | Use the full review interval for daily active time, capped once | Quiz latency is already inside this interval. Preserve attempt and review timings for analysis. |
+| W1 follow-up | 2026-12-20 | Embed version replies directly in the generated service worker after Workbox finishes | A separate import could change between requests and falsely label the older precache. Keep the existing message protocol. |
 | 14 | 2026-12-18 | Fonts bundled (@fontsource Inter + Newsreader) | Offline + consistent typography on all devices |
 | 15 | 2026-12-18 | Turkish default UI for Turkish devices, switchable per profile | Target audience; each profile chooses |
 | D5 | 2026-12-20 | Validate personal examples in the study view and export original examples in JSON | Keep unsupported forms in storage without manufacturing sentence questions |

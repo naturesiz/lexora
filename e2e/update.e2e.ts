@@ -8,7 +8,7 @@ const next = process.env.LEXORA_NEXT_DIST!
 const build = process.env.LEXORA_NEXT_BUILD!
 
 // Serve two independent production builds at one origin under a Pages-style path.
-async function versions() {
+async function versions(splitMetadata = false) {
   const files = [resolve('dist'), next].map(dir => new Set(readdirSync(dir, { recursive: true, encoding: 'utf8' })))
   let current = 0
   const server = createServer((req, res) => {
@@ -21,7 +21,9 @@ async function versions() {
     const types: Record<string, string> = { js: 'text/javascript', css: 'text/css', html: 'text/html', woff2: 'font/woff2', svg: 'image/svg+xml', png: 'image/png' }
     res.setHeader('Content-Type', types[name.split('.').pop()!] ?? 'application/json')
     res.setHeader('Cache-Control', 'no-store')
-    res.end(readFileSync(join(current ? next : 'dist', name)))
+    // A rollout can change the imported version script after the old sw.js was fetched.
+    const newer = current || (splitMetadata && name === 'worker-version.js')
+    res.end(readFileSync(join(newer ? next : 'dist', name)))
   })
   server.listen(0, '127.0.0.1')
   await once(server, 'listening')
@@ -111,3 +113,28 @@ for (const returning of [false, true]) {
     } finally { site.close() }
   })
 }
+
+test('worker reports its own build when version metadata changes during installation', async ({ page, context }) => {
+  const site = await versions(true)
+  const errors: string[] = []
+  context.on('console', m => { if (m.type() === 'error') errors.push(m.text()) })
+  context.on('weberror', e => errors.push(e.error().message))
+  try {
+    await page.goto(site.url)
+    const version = await page.evaluate(async () => {
+      const registration = await navigator.serviceWorker.ready
+      const channel = new MessageChannel()
+      return new Promise<string>(resolve => {
+        channel.port1.onmessage = event => {
+          channel.port1.close()
+          resolve(event.data)
+        }
+        registration.active!.postMessage('LEXORA_VERSION', [channel.port2])
+      })
+    })
+    const pkg = JSON.parse(readFileSync('package.json', 'utf8')) as { version: string }
+    const sha = process.env.GITHUB_SHA?.slice(0, 7)
+    expect(version).toBe(sha ? pkg.version + ' · ' + sha : pkg.version)
+    expect(errors).toEqual([])
+  } finally { site.close() }
+})
