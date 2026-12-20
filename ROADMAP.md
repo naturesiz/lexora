@@ -33,3 +33,5 @@ Pull requests targeting main have a dedicated verification workflow without depl
 8. **Speaking** — pronunciation practice with Web Speech recognition (where supported).
 9. **Reminders** — real push needs a server (Web Push; iOS 16.4+ for installed PWAs).
 10. **Content tooling** — pack validator CLI, CSV→pack converter, pack import from Settings. Custom word files now report skipped rows and commit valid rows atomically.
+
+E2 — Four flagged questions revised. Continue independent editorial review of the remaining bank before expansion.

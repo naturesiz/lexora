@@ -17,6 +17,7 @@
 | E2E | 2026-12-18 | Run Playwright against Vite preview after the build job | Tests the production service worker and blocks Pages deployment on browser failures |
 | T2 | 2026-12-20 | Run PR checks under a separate read-only workflow | Avoid Pages credentials and deployment concurrency on unmerged code |
 | 9 | 2026-12-18 | Hand-written SVG charts instead of a chart library | Smaller bundle, full token control, consistent look |
+| E2 | 2026-12-20 | Keep existing item IDs when clarifying a prompt or inference | Preserve links to learner history and avoid retroactive regrading |
 | 10 | 2026-12-18 | Web Speech API for pronunciation/listening | Free, on-device, offline on Apple platforms |
 | 11 | 2026-12-18 | String UUID ids + `updatedAt` on every record | Ready for last-write-wins sync (Supabase) |
 | D2 | 2026-12-20 | Compare owner before modification time when restoring globally keyed records | A newer timestamp cannot transfer a row between profiles |

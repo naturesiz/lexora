@@ -38,6 +38,9 @@
 ## Pull request checks (v0.3.1 candidate)
 - A separate workflow runs lint, type checking, unit tests, production build and Chromium E2E on PRs to main. Local checks do not confirm a hosted Actions run.
 
+## Question evidence (unreleased)
+- Revised the B1 sushi question, B2 deduction, A1 weather check and C2 reception inference. Item IDs, levels and the first-correct convention are preserved.
+
 ## Verified
 - Profile reset now commits placement, levels and all learning records together. Tests cover failure of the final write, retained settings and an untouched second profile.
 - Added eight grammar and five listening items per level, bringing the totals to 80 and 48 respectively.

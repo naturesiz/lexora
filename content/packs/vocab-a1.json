@@ -376,7 +376,7 @@
       "check": {
         "q": "Why did they stay inside?",
         "options": [
-          "It was raining or stormy",
+          "Because of the bad weather",
           "They were tired",
           "The door was locked"
         ],
