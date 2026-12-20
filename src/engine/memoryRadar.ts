@@ -47,3 +47,8 @@ export function radarSummary(points: RadarPoint[]) {
     critical: points.filter((p) => p.zone === 'critical').length,
   }
 }
+
+/** Cards already due belong to the due queue, not the daily early-review task. */
+export function plannedRadar(points: RadarPoint[], states: ReadonlyMap<string, WordState>, now: number) {
+  return points.filter(p => p.zone !== 'safe' && (states.get(p.wordId)?.due ?? 0) > now)
+}

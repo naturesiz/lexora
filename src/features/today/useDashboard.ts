@@ -5,7 +5,7 @@ import { content } from '../../content/study'
 import type { Profile, Skill, WordState, Attempt, DailyStat } from '../../db/types'
 import { SKILLS } from '../../db/types'
 import { CEFR_LEVELS } from '../../content/schema'
-import { memoryRadar, radarSummary } from '../../engine/memoryRadar'
+import { memoryRadar, radarSummary, plannedRadar } from '../../engine/memoryRadar'
 import { adaptiveGoal, naturePlan, natureRoute } from '../../engine/studyMode'
 import { buildDailyPlan, type PlanItem } from '../../engine/dailyPlan'
 import { topicWeaknesses } from '../../engine/mistakes'
@@ -57,20 +57,21 @@ export function useDashboard(p: Profile) {
   return useMemo(() => {
     if (!words || !states || !attempts || !stats) return null
     const stateMap = new Map<string, WordState>(states.map((s) => [s.wordId, s]))
-    const due = states.filter((s) => (s.status === 'review' || s.status === 'learning') && s.card && s.due <= now)
-    const radar = memoryRadar(states, now)
+    const due = states.filter((s) => words.byId.has(s.wordId) && (s.status === 'review' || s.status === 'learning') && s.card && s.due <= now)
+    const radar = memoryRadar(states.filter(s => words.byId.has(s.wordId)), now)
     const radarCounts = radarSummary(radar)
-    const fadingNotDue = radar.filter((r) => r.zone !== 'safe' && (stateMap.get(r.wordId)?.due ?? 0) > now)
+    const fadingNotDue = plannedRadar(radar, stateMap, now)
     const today = stats.find((s) => s.date === dateKey(now))
     const byDay = new Map<string, DailyStat>(stats.map((s) => [s.date, s]))
     const week = days.map((d) => ({ date: d, stat: byDay.get(d) }))
     const acc = skillAccuracy(attempts)
     const weakest = weakestSkills(p, acc)
-    const weakTopics = topicWeaknesses(attempts, now)
+    const weakTopics = topicWeaknesses(attempts.filter(a => a.context !== 'placement'), now)
     const freshAvailable = selectNewWords(words.words, stateMap, p.level.vocabulary, [], 999).length
     const inProgress = states.filter(isUnfinished).length
     const todayAttempts = attempts.filter((a) => dateKey(a.at) === dateKey(now) && a.context !== 'placement')
-    const skillMinutesToday = todayAttempts.filter((a) => a.skill !== 'vocabulary').length
+    const topic = weakTopics.find(w => content.grammarItems.some(g => g.topic === w.topic))?.topic
+    const skill = weakest[0] ?? (p.placementAt ? 'grammar' : null)
 
     const nature = p.settings.learningMode === 'nature'
     const plan: PlanItem[] = nature
@@ -81,10 +82,12 @@ export function useDashboard(p: Profile) {
         newWordsGoal: adaptiveGoal(attempts.filter(a => a.skill === 'vocabulary' && a.context !== 'placement')),
         newWordsAvailable: freshAvailable + inProgress,
         dailyMinutes: Math.max(0, p.settings.dailyMinutes - (today?.activeMs ?? 0) / 60000),
-        weakestSkill: weakest[0] ?? (p.placementAt ? 'grammar' : null),
-        weakTopic: weakTopics[0]?.topic ?? null,
+        weakestSkill: skill,
+        weakTopic: topic ?? null,
+        topicAvailable: topic ? content.grammarItems.filter(g => g.topic === topic).length : undefined,
+        skillAvailable: skill === 'vocabulary' ? words.words.filter(w => stateMap.get(w.id)?.status !== 'suspended').length : undefined,
         hasPlacement: !!p.placementAt || !!p.level.overall,
-        doneToday: { reviews: today?.reviews ?? 0, newWords: today?.newWords ?? 0, skillMinutes: skillMinutesToday },
+        doneToday: { reviews: today?.reviews ?? 0, newWords: today?.newWords ?? 0, answers: todayAttempts },
       })
     const learning = plan.find(i => i.kind === 'learn')
     const batch = learning ? learning.count - learning.done : 0
@@ -102,9 +105,9 @@ export function planRoute(item: PlanItem): string {
   switch (item.kind) {
     case 'review': return item.reason === 'natureReview' ? natureRoute : '/session/review?mode=quiz&n=' + (item.count - item.done)
     case 'learn': return '/session/learn?n=' + (item.count - item.done)
-    case 'radar': return '/session/review?source=radar'
-    case 'skill': return `/session/quiz?preset=skill&skill=${item.skill ?? 'grammar'}`
-    case 'mistakes': return `/session/quiz?preset=topic&topic=${encodeURIComponent(item.topic ?? '')}`
+    case 'radar': return '/session/review?source=radar&n=' + (item.count - item.done)
+    case 'skill': return `/session/quiz?preset=skill&skill=${item.skill ?? 'grammar'}&n=${item.count - item.done}`
+    case 'mistakes': return `/session/quiz?preset=topic&topic=${encodeURIComponent(item.topic ?? '')}&n=${item.count - item.done}`
     case 'placement': return '/placement'
   }
 }

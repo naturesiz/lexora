@@ -4,6 +4,7 @@ import { content } from '../../content'
 import { db } from '../../db/db'
 import { allWordsFor, getStates, recordAnswer } from '../../db/repo'
 import type { AnswerResult, Question } from '../../engine/questions/types'
+import { examResult, expired } from '../../engine/sessionResults'
 import { DAY_MS } from '../../lib/date'
 import { EmptyState } from '../../components/ui'
 import { useLang, useProfile, useT } from '../../state/hooks'
@@ -24,7 +25,7 @@ export function QuizSession() {
   const [lessonSeen, setLessonSeen] = useState(false)
   const [log, setLog] = useState<Array<{ q: Question; r: AnswerResult }>>([])
   const [deadline, setDeadline] = useState<number | null>(null)
-  const [now, setNow] = useState(Date.now())
+  const [now, setNow] = useState(() => Date.now())
   const ctx = params.get('preset') === 'exam' ? 'exam' : 'practice'
   const save = useSessionSave()
 
@@ -40,11 +41,13 @@ export function QuizSession() {
     })()
   }, [p.id, params.toString()]) // eslint-disable-line react-hooks/exhaustive-deps
 
+  const timeUp = expired(deadline, now)
+  const complete = !!quiz && log.length === quiz.questions.length
   useEffect(() => {
-    if (!deadline) return
-    const id = setInterval(() => setNow(Date.now()), 1000)
-    return () => clearInterval(id)
-  }, [deadline])
+    if (!deadline || timeUp || complete) return
+    const id = setTimeout(() => setNow(Date.now()), Math.min(1000, Math.max(0, deadline - Date.now())))
+    return () => clearTimeout(id)
+  }, [deadline, now, timeUp, complete])
 
   if (!quiz) return <div className="session" />
   if (!quiz.questions.length) return <SessionFrame progress={0} confirmExit={false}><EmptyState title={t('exam.empty')} /></SessionFrame>
@@ -59,13 +62,18 @@ export function QuizSession() {
     )
   }
 
-  const timeUp = deadline != null && now >= deadline
   const q = quiz.questions[i]
-  if (!q || (timeUp && !save.blocked)) {
-    const correct = log.filter((x) => x.r.correct).length
-    const wrong = log.filter((x) => !x.r.correct)
+  if (!q || (timeUp && !complete && !save.blocked)) {
+    const submitted = ctx === 'exam' ? log.filter(x => x.r.chosen !== '') : log
+    const result = examResult(quiz.questions.length, submitted.map(x => x.r.correct))
+    const lines = [`${result.correct} / ${result.total}`, t('session.summaryAccuracy', { n: result.score ?? 0 })]
+    if (ctx === 'exam') {
+      lines.push(t('exam.completion', { n: result.answered, total: result.total }),
+        t('exam.breakdown', { wrong: result.wrong, blank: result.blank }))
+    }
+    const wrong = submitted.filter((x) => !x.r.correct)
     return (
-      <SessionSummary title={t('session.summary')} lines={[`${correct} / ${log.length}`, log.length ? t('session.summaryAccuracy', { n: Math.round((correct / log.length) * 100) }) : '']} to={ctx === 'exam' ? '/practice/exam' : '/'}>
+      <SessionSummary title={t('session.summary')} lines={lines} to={ctx === 'exam' ? '/practice/exam' : '/'}>
         {wrong.length > 0 && (
           <div className="card list">
             {wrong.map(({ q: wq, r }) => (
@@ -89,10 +97,14 @@ export function QuizSession() {
       {q.level && <div className="row-between"><span className="stage-tag"><span className="dot" style={{ background: `var(--c-${q.skill})` }} />{t(`skill.${q.skill}`)}</span><span className="badge badge-level">{q.level}</span></div>}
       {save.notice}
       <QuestionView key={q.uid} q={q} blocked={save.blocked}
-        onAnswer={r => void save.run(async () => {
-          await recordAnswer(p.id, q, r, ctx)
-          setLog(l => [...l, { q, r }])
-        })}
+        onAnswer={r => {
+          const submitted = Date.now()
+          if (expired(deadline, submitted)) { setNow(submitted); return }
+          void save.run(async () => {
+            await recordAnswer(p.id, q, r, ctx)
+            setLog(l => [...l, { q, r }])
+          })
+        }}
         onContinue={() => setI((x) => x + 1)} />
     </SessionFrame>
   )

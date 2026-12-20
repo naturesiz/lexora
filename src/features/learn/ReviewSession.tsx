@@ -7,7 +7,7 @@ import { allWordsFor, dueStates, getStates, recordAnswer, reviewWord } from '../
 import type { WordState } from '../../db/types'
 import { formatInterval, previewIntervals, type ReviewRating } from '../../engine/fsrs'
 import { adaptiveReviewKinds, ratingFromAnswer } from '../../engine/learningLoop'
-import { memoryRadar } from '../../engine/memoryRadar'
+import { memoryRadar, plannedRadar } from '../../engine/memoryRadar'
 import { firstAvailable } from '../../engine/questions/generate'
 import type { AnswerResult, Question } from '../../engine/questions/types'
 import { shuffle } from '../../engine/random'
@@ -19,6 +19,9 @@ import { SessionFrame, SessionSummary } from '../session/SessionFrame'
 import { Flashcard } from './Flashcard'
 
 const MAX_PER_SESSION = 40
+const ratings = [
+  { r: 1, key: 'again' }, { r: 2, key: 'hard' }, { r: 3, key: 'good' }, { r: 4, key: 'easy' },
+] as const
 
 /**
  * Spaced review.
@@ -34,7 +37,8 @@ export function ReviewSession() {
   const [params] = useSearchParams()
   const nature = p.settings.learningMode === 'nature' && params.get('source') === 'nature'
   const [newCount, setNewCount] = useState(0)
-  const limit = Math.min(MAX_PER_SESSION, Math.max(1, Number(params.get('n')) || MAX_PER_SESSION))
+  const planned = params.has('n')
+  const limit = Math.min(MAX_PER_SESSION, Math.max(1, Math.floor(Number(params.get('n'))) || MAX_PER_SESSION))
   const mode = nature || params.get('mode') === 'quiz' ? 'quiz' : 'cards'
   const source = params.get('source') === 'radar' ? 'radar' : 'due'
   const [items, setItems] = useState<Array<{ s: WordState; w: Word }> | null>(null)
@@ -42,7 +46,8 @@ export function ReviewSession() {
   const [i, setI] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [question, setQuestion] = useState<Question | null>(null)
-  const [stats, setStats] = useState({ n: 0, again: 0, correct: 0 })
+  const [stats, setStats] = useState({ correct: 0, counts: { 1: 0, 2: 0, 3: 0, 4: 0 } })
+  const objective = mode === 'quiz' || source === 'radar'
   const shownAt = useRef(performance.now())
   const answer = useRef<AnswerResult | null>(null)
   const { run, blocked, notice } = useSessionSave()
@@ -61,24 +66,25 @@ export function ReviewSession() {
       } else if (source === 'radar') {
         const all = await getStates(p.id)
         const now = Date.now()
-        const pts = memoryRadar(all, now).filter((x) => x.zone !== 'safe')
         const sm = new Map(all.map((s) => [s.wordId, s]))
-        states = pts.slice(0, 12).map((x) => sm.get(x.wordId)).filter((s): s is WordState => !!s)
+        const radar = memoryRadar(all.filter(s => byId.has(s.wordId)), now)
+        const pts = planned ? plannedRadar(radar, sm, now) : radar.filter(x => x.zone !== 'safe')
+        states = pts.slice(0, planned ? limit : 12).map((x) => sm.get(x.wordId)).filter((s): s is WordState => !!s)
       } else {
-        states = (await dueStates(p.id)).sort((a, b) => a.due - b.due).slice(0, limit)
+        states = (await dueStates(p.id)).filter(s => s.card && byId.has(s.wordId)).sort((a, b) => a.due - b.due).slice(0, limit)
         // light shuffle within chunks of 5 so order is not predictable but overdue still comes first
         states = states.reduce<WordState[][]>((acc, s, k) => { (acc[Math.floor(k / 5)] ??= []).push(s); return acc }, []).flatMap((c) => shuffle(c))
       }
       setPool(words)
       setItems(states.map((s) => ({ s, w: byId.get(s.wordId) })).filter((x): x is { s: WordState; w: Word } => !!x.w))
     })()
-  }, [p.id, source, nature, limit])
+  }, [p.id, source, nature, limit, planned])
 
   const cur = items?.[i]
   useEffect(() => {
     shownAt.current = performance.now()
     setFlipped(false)
-    if (cur && (mode === 'quiz' || source === 'radar')) setQuestion(firstAvailable(cur.w, nature ? ['reverse-choice', 'meaning-choice', 'recall-typed'] : adaptiveReviewKinds(cur.s.dna), { pool, lang }))
+    if (cur && objective) setQuestion(firstAvailable(cur.w, nature ? ['reverse-choice', 'meaning-choice', 'recall-typed'] : adaptiveReviewKinds(cur.s.dna), { pool, lang }))
     else setQuestion(null)
   }, [cur?.s.wordId, i, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -89,7 +95,10 @@ export function ReviewSession() {
     void run(async () => {
       if (question && response) await recordAnswer(p.id, question, response, 'review', apply)
       else await apply()
-      setStats(s => ({ ...s, n: s.n + 1, again: s.again + (rating === 1 ? 1 : 0) }))
+      setStats(s => ({
+        correct: s.correct + Number(response?.correct ?? false),
+        counts: { ...s.counts, [rating]: s.counts[rating] + 1 },
+      }))
       answer.current = null
       setI(x => x + 1)
     })
@@ -97,22 +106,23 @@ export function ReviewSession() {
 
   // Keyboard: space flips, 1–4 rate
   useEffect(() => {
-    if (nature || question || !cur) return
+    if (objective || question || !cur) return
     const h = (e: KeyboardEvent) => {
       if (e.key === ' ') { e.preventDefault(); setFlipped((f) => !f) }
       if (flipped && ['1', '2', '3', '4'].includes(e.key)) void rate(Number(e.key) as ReviewRating)
     }
     window.addEventListener('keydown', h)
     return () => window.removeEventListener('keydown', h)
-  }, [question, cur, flipped, rate, nature])
+  }, [question, cur, flipped, rate, objective])
 
   if (!items) return <div className="session" />
   if (items.length === 0) {
     return <SessionFrame progress={0} confirmExit={false}><EmptyState title={t('learn.reviewNone')} /></SessionFrame>
   }
   if (!cur) {
-    const lines = [t('session.summaryReviewed', { n: stats.n })]
-    if (stats.n) lines.push(t('session.summaryAccuracy', { n: Math.round(((stats.n - stats.again) / stats.n) * 100) }))
+    const lines = [t('session.summaryReviewed', { n: i })]
+    if (objective) lines.push(t('session.summaryAccuracy', { n: Math.round(stats.correct / i * 100) }))
+    else lines.push(t('session.selfRating'), ...ratings.map(({ key, r }) => `${t(`flash.${key}`)} · ${stats.counts[r]}`))
     return <SessionSummary title={t('session.summary')} lines={lines}>
       {nature && newCount > 0 && <Link className="btn btn-secondary btn-block" to="/session/learn">{t('learn.startNew', { n: newCount })}</Link>}
     </SessionSummary>
@@ -135,11 +145,8 @@ export function ReviewSession() {
     )
   }
 
-  if (nature) return <div className="session" />
+  if (objective) return <div className="session" />
   const preview = cur.s.card ? previewIntervals(cur.s.card) : null
-  const ratings: Array<{ r: ReviewRating; key: 'again' | 'hard' | 'good' | 'easy' }> = [
-    { r: 1, key: 'again' }, { r: 2, key: 'hard' }, { r: 3, key: 'good' }, { r: 4, key: 'easy' },
-  ]
   return (
     <SessionFrame progress={progress} count={count}
       footer={blocked ? null : flipped ? (

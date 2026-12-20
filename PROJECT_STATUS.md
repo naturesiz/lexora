@@ -25,6 +25,11 @@
 - Fixed a race in the E2E restore test (waited for the profiles screen).
 - **Not merged**: Codex vocabulary expansion (180 words). Every new word was an adjective, sentences were templated ("Can drew a big garden…"), and 110 of 180 comprehension checks only asked for a person's name. Needs rewriting before it is merged.
 
+## Phase 8 · Plan and result checks
+- Adaptive reserves whole displayed minutes for placement, due reviews, vocabulary, early reviews and targeted exercises. With a completed placement and 30 due cards, five minutes buys 30 estimated reviews. Actual duration depends on answer speed. Nature keeps its cumulative test.
+- Daily exercises count same-skill answers outside placement. A grammar topic uses only its own answers. Reading uses four questions across two passages. A daily Radar session excludes due words.
+- Card summaries list self-ratings. Objective reviews use recorded correctness. Exam results use the full question count, including skipped and unreached questions. No historical attempts are rewritten.
+
 ## Learning methods (pending release)
 - Adaptive uses FSRS due cards first, then available time and the last 30 vocabulary answers within 30 days. Start at 3. After ten answers the daily suggestion is 1, 2, 3 or 5 based on accuracy thresholds of 65%, 80% and 90%. These are tunable heuristics.
 - Nature tests all active earlier Nature words once per local day before up to three new words. A wrong answer receives feedback and the Again rating. The estimate uses ten seconds per review and 75 seconds per new word.

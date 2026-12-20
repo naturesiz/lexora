@@ -92,7 +92,7 @@ export function TodayScreen() {
                     <div style={{ fontWeight: 560, textDecoration: complete ? 'line-through' : undefined }}>{planTitle(t, item)}</div>
                     <div className="subtle" style={{ fontSize: 'var(--text-xs)' }}>{t(`plan.reason.${item.reason}`)}</div>
                   </div>
-                  <span className="subtle num" style={{ fontSize: 'var(--text-xs)' }}>{item.kind === 'review' || item.kind === 'learn' ? `${item.done}/${item.count}` : `${item.minutes} ${t('common.min')}`}</span>
+                  <span className="subtle num" style={{ fontSize: 'var(--text-xs)' }}>{item.kind !== 'placement' ? `${item.done}/${item.count}` : `${item.minutes} ${t('common.min')}`}</span>
                   <ChevronRight size={16} className="subtle" />
                 </Link>
               )

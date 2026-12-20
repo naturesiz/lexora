@@ -33,5 +33,5 @@ it('starts small, adapts to recent answers and avoids forced words without time'
   expect(adaptiveGoal(Array(30).fill({ correct: false }))).toBe(1)
   expect(buildDailyPlan({ dailyMinutes: 1, hasPlacement: true, newWordsAvailable: 20,
     dueCount: 0, fadingCount: 0, newWordsGoal: 3, weakestSkill: null, weakTopic: null,
-    doneToday: { reviews: 0, newWords: 0, skillMinutes: 0 } })).toEqual([])
+    doneToday: { reviews: 0, newWords: 0, answers: [] } })).toEqual([])
 })

@@ -90,6 +90,11 @@ test('retry the last step, graduate and review the due flashcard', async ({ page
   }
   await page.getByRole('button', { name: /^Good/ }).click()
   await expect(page.getByText('1 reviews')).toBeVisible()
+  await expect(page.getByText('Your self-ratings')).toBeVisible()
+  for (const label of ['Again · 0', 'Hard · 0', 'Good · 1', 'Easy · 0']) {
+    await expect(page.getByText(label, { exact: true })).toBeVisible()
+  }
+  await expect(page.getByText(/% correct/)).toHaveCount(0)
 })
 
 test('change interface language and control Turkish examples', async ({ page }) => {
@@ -211,4 +216,20 @@ test('Nature checks yesterday before new words and saves a failed quick test', a
   await page.goto('/#/learn')
   await button(page, 'Learn 3 new words').click()
   await expect(button(page, 'Got it')).toBeVisible()
+})
+
+test('timed exam reports an unanswered paper and freezes its summary', async ({ page }) => {
+  await page.clock.install()
+  await page.goto('/#/session/quiz?preset=exam&exam=mixed')
+  await expect(button(page, "I don't know")).toBeVisible()
+  await button(page, "I don't know").click()
+  await button(page, 'Continue').click()
+  await page.clock.fastForward(601000)
+  await expect(page.getByText('Session complete')).toBeVisible()
+  await expect(page.getByText(/^Answered 0 of [1-9]/)).toBeVisible()
+  await expect(page.getByText(/^0 incorrect · [1-9]\d* unanswered$/)).toBeVisible()
+  await expect(page.getByText('0% correct', { exact: true })).toBeVisible()
+  const summary = await page.locator('.summary-hero').innerText()
+  await page.clock.fastForward(60000)
+  expect(await page.locator('.summary-hero').innerText()).toBe(summary)
 })
