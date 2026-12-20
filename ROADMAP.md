@@ -22,6 +22,8 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 | 11 | Security, tests, optimisation | 🟡 partial — Playwright flows in step 3 run before deployment on Chromium. Physical iOS testing remains open. |
 | 12 | Production deployment | Pages deployment configured with build and E2E gates |
 
+D6 — Recheck Workbox’s glob range on upgrades. Remove the override when possible, run npm ci and both npm audit scopes, then verify both builds in the offline transition tests.
+
 W1 — Verify foreground and manual checks on a home-screen iPad with an existing profile. Compare the displayed build, completed lessons and offline reopen before and after acceptance.
 
 Pull requests targeting main have a dedicated verification workflow without deployment permissions.

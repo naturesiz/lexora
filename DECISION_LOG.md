@@ -19,6 +19,7 @@ Daily reminders stay informational until a scheduler exists. Preserve existing p
 | 7 | 2026-12-18 | Authoring convention: first option is correct; engine shuffles | Simple, reviewable authoring; answers are independent of display order |
 | 8 | 2026-12-18 | HashRouter | Works on any static host and in iOS standalone mode without rewrite rules |
 | L2 | 2026-12-20 | Use introduction time to recognise partially studied words without cards | Restore the existing stage even for legacy new-labelled rows, without rewriting history |
+| D6 | 2026-12-20 | Scope a temporary glob 15.0.9 override to workbox-build | Workbox 7.4.1 declares glob ^11.0.1. This override is outside that range. Verify clean install, both audits, real cache entries and two-build updates. Remove it once upstream resolves to patched dependencies. |
 | E2E | 2026-12-18 | Run Playwright against Vite preview after the build job | Tests the production service worker and blocks Pages deployment on browser failures |
 | T2 | 2026-12-20 | Run PR checks under a separate read-only workflow | Avoid Pages credentials and deployment concurrency on unmerged code |
 | 9 | 2026-12-18 | Hand-written SVG charts instead of a chart library | Smaller bundle, full token control, consistent look |

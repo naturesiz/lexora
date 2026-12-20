@@ -29,6 +29,17 @@ async function versions() {
   if (!address || typeof address === 'string') throw new Error('No port')
   return {
     url: `http://127.0.0.1:${address.port}/lexora/`,
+    async checkPrecache(page: Page) {
+      const expected = [...files[current]!].filter(path =>
+        /\.(js|css|html|svg|png|woff2|json)$/.test(path) && !/^(sw|workbox-[^/]+)\.js$/.test(path))
+      const paths = await page.evaluate(async () => {
+        const keys = await caches.keys()
+        const entries = await Promise.all(keys.map(async key => (await caches.open(key)).keys()))
+        return entries.flat().map(request => new URL(request.url).pathname)
+      })
+      expect(expected.some(path => path.startsWith('assets/') && path.endsWith('.js'))).toBe(true)
+      expect(expected.filter(path => !paths.includes('/lexora/' + path))).toEqual([])
+    },
     publish() { current = 1 },
     close() { server.close(); server.closeAllConnections() },
   }
@@ -52,6 +63,7 @@ for (const returning of [false, true]) {
       await button(page, 'Skip for now').click()
       await expect(page.getByRole('heading', { name: /, Mira$/ })).toBeVisible()
       await page.evaluate(async () => { await navigator.serviceWorker.ready })
+      await site.checkPrecache(page)
       if (returning) await page.reload()
       await expect(page.getByRole('heading', { name: /, Mira$/ })).toBeVisible()
       expect(await page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(returning)
@@ -95,6 +107,7 @@ for (const returning of [false, true]) {
       }, original, { timeout: 10000 })
       await page.goto(site.url + '#/settings')
       await expect(page.getByText(new RegExp(build)).first()).toBeVisible()
+      await site.checkPrecache(page)
       if (lesson) {
         expect(await script(lesson)).toBe(original)
         await lesson.getByRole('group').getByText('aile', { exact: true }).click()

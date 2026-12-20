@@ -15,6 +15,9 @@ Local verification included 89 tests and 18 Chromium E2E cases. Counts in earlie
 - `npm run check`: 43 tests passed; typecheck and production build passed.
 - `npm run e2e`: the standard browser could not be installed (download HTTP 403). All eight tests passed using Chromium 158 with a temporary local Playwright executable-path override; no repository configuration or dependency changes.
 
+## Audit phase 13 · Build dependencies (pending release)
+A clean install with the Workbox glob override yielded zero npm audit findings both with and without development dependencies. The same 71 unique files were precached on the local baseline build. Recheck after dependency updates.
+
 ## PWA updates (v0.4.0)
 - Settings → About reports the running version and short CI commit, checks for a new worker, and displays its version before activation. Last successful check time is stored on this device when local storage is available.
 - The accepting tab reloads after activation on idle screens. Other tabs and active lessons defer reload. Offline startup reuses the installed registration. No cache or learner data is cleared by the update UI.
