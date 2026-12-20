@@ -494,19 +494,19 @@
       "level": "B1",
       "topic": "present-perfect-vs-past-simple",
       "type": "choice",
-      "prompt": "___ you ever ___ sushi?",
+      "prompt": "___ you ___ sushi at this restaurant since it opened?",
       "options": [
         "Have / eaten",
-        "Did / eat",
-        "Do / eat",
+        "Has / eaten",
+        "Have / eat",
         "Have / ate"
       ],
-      "explanation": "'ever' asks about life experience up to now → present perfect: Have you ever eaten…?",
+      "explanation": "The question covers a period from the opening to now. Use the present perfect with the subject 'you' and the past participle 'eaten'.",
       "why": [
         null,
-        "Past simple needs a finished time; 'ever' refers to your whole life.",
-        "Present simple asks about habits.",
-        "After 'have' use the past participle 'eaten', not 'ate'."
+        "The subject 'you' takes 'have'.",
+        "'Eat' is the base form. The present perfect requires a past participle.",
+        "'Ate' is the simple past. The past participle is 'eaten'."
       ]
     },
     {
@@ -692,19 +692,19 @@
       "level": "B2",
       "topic": "modals-deduction",
       "type": "choice",
-      "prompt": "The lights are off. They ___ be at home.",
+      "prompt": "I'm sitting beside them in Tokyo right now. They ___ be at home in London at the same time.",
       "options": [
         "can't",
-        "mustn't",
-        "don't have to",
-        "shouldn't"
+        "might",
+        "could",
+        "must"
       ],
-      "explanation": "For a logical conclusion that something is impossible, use 'can't'.",
+      "explanation": "Being in Tokyo rules out being in London at the same time. Use 'can’t' to express impossibility.",
       "why": [
         null,
-        "'mustn't' means prohibition, not deduction.",
-        "'don't have to' means no obligation.",
-        "'shouldn't' gives advice or expectation."
+        "'Might' leaves open a possibility that the speaker has ruled out.",
+        "'Could' would mean that being in London is possible.",
+        "'Must' would mean the speaker is certain they are in London. The evidence shows the opposite."
       ]
     },
     {
