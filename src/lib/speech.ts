@@ -19,7 +19,7 @@ if (typeof speechSynthesis !== 'undefined') {
 }
 
 const NOVELTY = /\b(albert|bad news|bahh|bells|boing|bubbles|cellos|deranged|fred|good news|hysterical|jester|junior|kathy|organ|pipe organ|princess|ralph|superstar|trinoids|whisper|wobble|zarvox|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley)\b/i
-const QUALITY = /(premium|enhanced|neural|natural|online|wavenet|studio)/i
+const QUALITY = /(enhanced|neural|natural|wavenet|studio)/i
 // Voices that sound natural on common platforms (Apple, Google, Microsoft)
 const GOOD = /^(ava|samantha|allison|susan|zoe|evan|nathan|tom|joelle|noelle|daniel|serena|kate|oliver|arthur|martha|stephanie|jamie|google (us|uk) english|microsoft (aria|jenny|guy|sonia|libby|ryan|ava|andrew|emma|brian))/i
 
@@ -33,32 +33,28 @@ export function englishVoices(): SpeechSynthesisVoice[] {
 }
 
 export function voiceScore(v: SpeechSynthesisVoice, accent: Accent): number {
-  let s = 0
-  const lang = v.lang.replace('_', '-')
-  if (lang === accent) s += 40
-  else if (lang.startsWith('en-')) s += 10
-  if (QUALITY.test(v.name)) s += 30
-  if (GOOD.test(v.name)) s += 20
-  if (/compact/i.test(v.name)) s -= 25
-  if (v.localService) s += 3 // works offline
-  return s
+  // Apple often exposes the quality tier only in the identifier.
+  const id = v.name + ' ' + v.voiceURI
+  const quality = /premium/i.test(id) ? 80 : QUALITY.test(id) ? 60 : /compact/i.test(id) ? -35 : 0
+  const match = v.lang.replace('_', '-').toLowerCase() === accent.toLowerCase()
+  return quality + (match ? 140 : 0) + (GOOD.test(v.name) ? 10 : 0) + (v.localService ? 200 : 0)
 }
 
 export function rankedVoices(accent: Accent): SpeechSynthesisVoice[] {
-  return englishVoices().slice().sort((a, b) => voiceScore(b, accent) - voiceScore(a, accent))
+  return englishVoices().filter(v => globalThis.navigator?.onLine !== false || v.localService).sort((a, b) => voiceScore(b, accent) - voiceScore(a, accent))
 }
 
 export function pickVoice(accent: Accent, preferredURI?: string): SpeechSynthesisVoice | undefined {
-  const list = englishVoices()
+  const list = rankedVoices(accent)
   if (preferredURI) {
     const chosen = list.find((v) => v.voiceURI === preferredURI)
     if (chosen) return chosen
   }
-  return rankedVoices(accent)[0]
+  return list[0]
 }
 
 export function hasEnglishVoice(): boolean {
-  return englishVoices().length > 0
+  return rankedVoices('en-US').length > 0
 }
 
 export interface SpeakOptions { accent: Accent; rate: number; voiceURI?: string; onEnd?: () => void }
@@ -66,14 +62,19 @@ export interface SpeakOptions { accent: Accent; rate: number; voiceURI?: string;
 export function speak(text: string, opts: SpeakOptions) {
   if (!speechSupported() || !text) { opts.onEnd?.(); return }
   speechSynthesis.cancel()
-  const u = new SpeechSynthesisUtterance(text)
+  const u = new SpeechSynthesisUtterance(text.replace(/[{}]/g, '').replace(/\s+/g, ' ').trim())
   const v = pickVoice(opts.accent, opts.voiceURI)
   if (v) u.voice = v
   u.lang = v?.lang ?? opts.accent
   u.rate = opts.rate
   u.pitch = 1
   u.onend = () => opts.onEnd?.()
-  u.onerror = () => opts.onEnd?.()
+  u.onerror = (event) => {
+    const local = rankedVoices(opts.accent).find(candidate => candidate.localService)
+    if (v && !v.localService && local && ['network', 'voice-unavailable', 'synthesis-failed'].includes(event.error)) {
+      speak(text, { ...opts, voiceURI: local.voiceURI })
+    } else opts.onEnd?.()
+  }
   speechSynthesis.speak(u)
 }
 

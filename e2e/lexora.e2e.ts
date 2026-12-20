@@ -79,38 +79,7 @@ test('show placement results only after a failed final save is retried', async (
 })
 
 test('retry the last step, graduate and review the due flashcard', async ({ page }) => {
-  await page.goto('/#/session/learn?word=family&n=1')
-  await button(page, 'Got it').click()
-  async function advance(feedback = 'Correct') {
-    await expect(page.getByText(feedback, { exact: true })).toBeVisible()
-    await button(page, 'Continue').click()
-  }
-  async function choose(answer: string) {
-    await page.getByRole('group').getByText(answer, { exact: true }).click()
-    await advance()
-  }
-  async function typeAnswer(answer: string) {
-    await page.getByRole('textbox').fill(answer)
-    await button(page, 'Check').click()
-  }
-  await choose('aile')
-  await choose('In a small town near the sea')
-  await choose('family')
-  await typeAnswer('family')
-  await advance()
-  await expect(page.getByText(/· 5\/6/)).toBeVisible()
-  await button(page, "I don't know").click()
-  await advance('No problem — here it is')
-  await expect(page.getByText(/· 5\/6/)).toBeVisible()
-  await choose('family')
-  await expect(page.getByText(/· 6\/6/)).toBeVisible()
-  await typeAnswer('garden')
-  await advance('Not quite')
-  await expect(page.getByRole('textbox')).toHaveValue('')
-  await typeAnswer('family')
-  await advance()
-  await expect(page.getByText('Session complete')).toBeVisible()
-  await expect(page.getByText('1 words entered spaced repetition')).toBeVisible()
+  await graduateFamily(page)
 
   await page.clock.setFixedTime(new Date(Date.now() + 7 * 86400000))
   await page.goto('/#/learn')
@@ -121,10 +90,17 @@ test('retry the last step, graduate and review the due flashcard', async ({ page
   }
   await page.getByRole('button', { name: /^Good/ }).click()
   await expect(page.getByText('1 reviews')).toBeVisible()
+  await expect(page.getByText('Your self-ratings')).toBeVisible()
+  for (const label of ['Again · 0', 'Hard · 0', 'Good · 1', 'Easy · 0']) {
+    await expect(page.getByText(label, { exact: true })).toBeVisible()
+  }
+  await expect(page.getByText(/% correct/)).toHaveCount(0)
 })
 
 test('change interface language and control Turkish examples', async ({ page }) => {
   await page.goto('/#/settings')
+  await expect(page.getByText(/Daily reminders are unavailable/)).toBeVisible()
+  await expect(page.getByRole('switch', { name: 'Daily reminder' })).toHaveCount(0)
   await page.getByText('Türkçe', { exact: true }).click()
   await expect(page.getByRole('heading', { name: 'Ayarlar' })).toBeVisible()
   await page.goto('/#/words/family')
@@ -186,4 +162,76 @@ test('refuse a newer backup version without offering to merge', async ({ page })
   await expect(page.getByText(/This backup version is unsupported/)).toBeVisible()
   await expect(page.getByRole('dialog')).toHaveCount(0)
   await expect(page.getByRole('textbox')).toHaveValue('Mira')
+})
+
+async function graduateFamily(page: Page) {
+  await page.goto('/#/session/learn?word=family&n=1')
+  await button(page, 'Got it').click()
+  async function advance(feedback = 'Correct') {
+    await expect(page.getByText(feedback, { exact: true })).toBeVisible()
+    await button(page, 'Continue').click()
+  }
+  async function choose(answer: string) {
+    await page.getByRole('group').getByText(answer, { exact: true }).click()
+    await advance()
+  }
+  async function typeAnswer(answer: string) {
+    await page.getByRole('textbox').fill(answer)
+    await button(page, 'Check').click()
+  }
+  await choose('aile')
+  await choose('In a small town near the sea')
+  await choose('family')
+  await typeAnswer('family')
+  await advance()
+  await expect(page.getByText(/· 5\/6/)).toBeVisible()
+  await button(page, "I don't know").click()
+  await advance('No problem — here it is')
+  await expect(page.getByText(/· 5\/6/)).toBeVisible()
+  await choose('family')
+  await expect(page.getByText(/· 6\/6/)).toBeVisible()
+  await typeAnswer('garden')
+  await advance('Not quite')
+  await expect(page.getByRole('textbox')).toHaveValue('')
+  await typeAnswer('family')
+  await advance()
+  await expect(page.getByText('Session complete')).toBeVisible()
+  await expect(page.getByText('1 words entered spaced repetition')).toBeVisible()
+}
+
+test('Nature checks yesterday before new words and saves a failed quick test', async ({ page }) => {
+  await page.goto('/#/settings')
+  await button(page, 'Nature').click()
+  await expect(button(page, 'Nature')).toHaveAttribute('aria-pressed', 'true')
+  await graduateFamily(page)
+  await page.clock.setFixedTime(new Date(Date.now() + 86400000))
+  await button(page, 'Back to Today').click()
+  await expect(page.getByText('Nature · Quick review').first()).toBeVisible()
+  await expect(page.getByText('Nature · Quick review · About 1 min', { exact: true }).first()).toBeVisible()
+  await expect(page.getByText('About 5 min', { exact: true }).first()).toBeVisible()
+  await page.goto('/#/session/learn')
+  await expect(page).toHaveURL(/source=nature/)
+  await button(page, "I don't know").click()
+  await button(page, 'Continue').click()
+  await expect(page.getByText('1 reviews')).toBeVisible()
+  await page.reload()
+  await page.goto('/#/learn')
+  await button(page, 'Learn 3 new words').click()
+  await expect(button(page, 'Got it')).toBeVisible()
+})
+
+test('timed exam reports an unanswered paper and freezes its summary', async ({ page }) => {
+  await page.clock.install()
+  await page.goto('/#/session/quiz?preset=exam&exam=mixed')
+  await expect(button(page, "I don't know")).toBeVisible()
+  await button(page, "I don't know").click()
+  await button(page, 'Continue').click()
+  await page.clock.fastForward(601000)
+  await expect(page.getByText('Session complete')).toBeVisible()
+  await expect(page.getByText(/^Answered 0 of [1-9]/)).toBeVisible()
+  await expect(page.getByText(/^0 incorrect · [1-9]\d* unanswered$/)).toBeVisible()
+  await expect(page.getByText('0% correct', { exact: true })).toBeVisible()
+  const summary = await page.locator('.summary-hero').innerText()
+  await page.clock.fastForward(60000)
+  expect(await page.locator('.summary-hero').innerText()).toBe(summary)
 })

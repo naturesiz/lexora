@@ -1,4 +1,4 @@
-import type { Skill } from '../db/types'
+import type { Attempt, Skill } from '../db/types'
 
 /**
  * Daily plan: what to study today, so the learner never has to decide.
@@ -16,7 +16,7 @@ export interface PlanItem {
   done: number
   skill?: Skill
   topic?: string
-  reason: 'due' | 'goal' | 'backlog' | 'fading' | 'weakest' | 'mistakes' | 'noPlacement'
+  reason: 'natureReview' | 'natureLearn' | 'due' | 'goal' | 'backlog' | 'fading' | 'weakest' | 'mistakes' | 'noPlacement'
 }
 
 export interface PlanInput {
@@ -28,7 +28,9 @@ export interface PlanInput {
   weakestSkill: Skill | null
   weakTopic: string | null
   hasPlacement: boolean
-  doneToday: { reviews: number; newWords: number; skillMinutes: number }
+  topicAvailable?: number
+  skillAvailable?: number
+  doneToday: { reviews: number; newWords: number; answers: Pick<Attempt, 'skill' | 'topic' | 'context'>[] }
 }
 
 const SEC_PER_REVIEW = 10
@@ -37,18 +39,19 @@ const SEC_PER_RADAR = 15
 
 export function buildDailyPlan(input: PlanInput): PlanItem[] {
   const items: PlanItem[] = []
-  const budget = input.dailyMinutes * 60
+  const budget = Math.max(0, Math.floor(input.dailyMinutes)) * 60
   let used = 0
 
-  if (!input.hasPlacement) {
+  if (!input.hasPlacement && budget >= 480) {
+    used += 480
     items.push({ kind: 'placement', count: 20, minutes: 8, done: 0, reason: 'noPlacement' })
   }
 
-  // 1. Reviews due (cap at budget * 0.6)
-  const reviewCap = Math.max(10, Math.floor((budget * 0.6) / SEC_PER_REVIEW))
+  // 1. Reviews due (one session within remaining time)
+  const reviewCap = Math.min(40, Math.floor((budget - used) / SEC_PER_REVIEW))
   const reviewCount = Math.min(input.dueCount, reviewCap)
   if (reviewCount > 0 || input.doneToday.reviews > 0) {
-    used += reviewCount * SEC_PER_REVIEW
+    used += Math.ceil(reviewCount * SEC_PER_REVIEW / 60) * 60
     items.push({ kind: 'review', count: reviewCount + input.doneToday.reviews, done: input.doneToday.reviews, minutes: Math.max(1, Math.ceil(reviewCount * SEC_PER_REVIEW / 60)), reason: 'due' })
   }
 
@@ -60,25 +63,34 @@ export function buildDailyPlan(input: PlanInput): PlanItem[] {
   const remainingBudget = Math.max(0, budget - used)
   const affordable = Math.floor(remainingBudget / SEC_PER_NEW_WORD)
   const remainingNew = Math.max(0, goal - input.doneToday.newWords)
-  const newCount = Math.min(remainingNew, Math.max(affordable, Math.min(remainingNew, 3)), input.newWordsAvailable)
+  const newCount = Math.min(remainingNew, affordable, input.newWordsAvailable)
   if (newCount > 0 || input.doneToday.newWords > 0) {
-    used += newCount * SEC_PER_NEW_WORD
+    used += Math.ceil(newCount * SEC_PER_NEW_WORD / 60) * 60
     items.push({ kind: 'learn', count: newCount + input.doneToday.newWords, done: input.doneToday.newWords, minutes: Math.max(1, Math.ceil(newCount * SEC_PER_NEW_WORD / 60)), reason })
   }
 
   // 3. Memory Radar — words that are fading but not yet due
-  const radarCount = Math.min(input.fadingCount, 10)
+  const radarCount = Math.min(input.fadingCount, 10, Math.floor((budget - used) / SEC_PER_RADAR))
   if (radarCount >= 3) {
-    used += radarCount * SEC_PER_RADAR
+    used += Math.ceil(radarCount * SEC_PER_RADAR / 60) * 60
     items.push({ kind: 'radar', count: radarCount, done: 0, minutes: Math.max(1, Math.ceil(radarCount * SEC_PER_RADAR / 60)), reason: 'fading' })
   }
 
-  // 4. Weakness work
-  if (input.weakTopic) {
-    items.push({ kind: 'mistakes', count: 6, done: 0, minutes: 4, topic: input.weakTopic, reason: 'mistakes' })
-  } else if (input.weakestSkill) {
-    const mins = Math.max(3, Math.min(8, Math.round((budget - used) / 60)))
-    items.push({ kind: 'skill', count: 6, done: Math.min(6, Math.round(input.doneToday.skillMinutes)), minutes: mins, skill: input.weakestSkill, reason: 'weakest' })
+  // Progress is a count of relevant answers, never elapsed minutes.
+  const topic = input.weakTopic
+  const skill = topic ? 'grammar' : input.weakestSkill
+  if (skill) {
+    const available = topic ? input.topicAvailable : input.skillAvailable
+    // Two passages of two questions keep reading within the learner's adjacent levels.
+    const count = Math.min(skill === 'reading' ? 4 : 6, available ?? 6)
+    const done = Math.min(count, input.doneToday.answers.filter(a =>
+      a.context !== 'placement' && a.skill === skill && (!topic || a.topic === topic)).length)
+    const minutes = Math.ceil((count - done) * (topic ? 40 : 30) / 60)
+    if (count && minutes * 60 <= budget - used) {
+      items.push(topic
+        ? { kind: 'mistakes', count, done, minutes, topic, reason: 'mistakes' }
+        : { kind: 'skill', count, done, minutes, skill, reason: 'weakest' })
+    }
   }
 
   return items

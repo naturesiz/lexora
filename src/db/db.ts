@@ -35,10 +35,14 @@ export class LexoraDB extends Dexie {
       customWords: 'id, profileId, updatedAt',
       meta: 'key',
     })
+    this.version(2).stores({}).upgrade(tx =>
+      tx.table<Profile>('profiles').toCollection().modify(profile => {
+        profile.settings.learningMode ??= 'adaptive'
+      }))
   }
 }
 
-export const DB_SCHEMA_VERSION = 1
+export const DB_SCHEMA_VERSION = 2
 
 export let db = new LexoraDB()
 

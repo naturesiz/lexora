@@ -17,6 +17,7 @@ export interface ProfileSettings {
   theme: ThemeMode
   fontScale: number
   speechRate: number
+  learningMode?: 'adaptive' | 'nature'
   /** Chosen speech voice (voiceURI); empty = best available voice for the accent */
   voiceURI?: string
   /** Show the Turkish translation under example sentences on tap */
@@ -76,6 +77,8 @@ export type WordStatus = 'new' | 'learning' | 'review' | 'suspended'
 export interface WordState {
   profileId: string
   wordId: string
+  natureDay?: string
+  natureTestDay?: string
   status: WordStatus
   /** Index of the next step in the in-session learning loop (see engine/learningLoop.ts). */
   stage: number

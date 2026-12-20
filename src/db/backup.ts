@@ -34,7 +34,7 @@ export function parseBackup(text: string): { ok: true; data: BackupFile } | { ok
 
 function validateBackup(json: unknown): ReturnType<typeof parseBackup> {
   if (json && typeof json === 'object' && 'app' in json && json.app === 'lexora' &&
-    'schemaVersion' in json && 'format' in json && (json.schemaVersion !== backupSchema.shape.schemaVersion.value || json.format !== BACKUP_FORMAT)) {
+    'schemaVersion' in json && 'format' in json && (!backupSchema.shape.schemaVersion.safeParse(json.schemaVersion).success || json.format !== BACKUP_FORMAT)) {
     return { ok: false, error: 'unsupported-version' }
   }
   const r = backupSchema.safeParse(json)
