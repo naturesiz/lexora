@@ -13,7 +13,7 @@ export function defaultSettings(uiLang: 'tr' | 'en' = 'tr'): ProfileSettings {
     newWordsPerDay: 8,
     theme: 'system',
     fontScale: 1,
-    speechRate: 0.95,
+    speechRate: 1,
     voiceURI: '',
     showTranslations: true,
     autoPlayAudio: true,

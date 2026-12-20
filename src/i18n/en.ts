@@ -95,6 +95,8 @@ export const en = {
   'settings.theme': 'Theme', 'settings.theme.system': 'System', 'settings.theme.light': 'Light', 'settings.theme.dark': 'Dark', 'settings.fontSize': 'Text size', 'settings.reduceMotion': 'Reduce motion',
   'settings.speechRate': 'Speech rate', 'settings.autoplay': 'Play pronunciation automatically', 'settings.testVoice': 'Test voice', 'settings.noVoice': 'No English voice found on this device. Listening exercises need speech synthesis.',
   'settings.voice': 'Voice', 'settings.voiceAuto': 'Best available (automatic)',
+  'settings.localVoice': 'On device', 'settings.networkVoice': 'Online',
+  'settings.voiceSample': 'After the rain stopped, we walked home. Can you hear the birds?',
   'settings.voiceHelp': 'For the most natural voice on iPhone/iPad: Settings → Accessibility → Spoken Content → Voices → English → download a “Premium” or “Enhanced” voice (e.g. Ava, Zoe, Serena, Jamie). Then pick it here.',
   'settings.translations': 'Turkish translation under sentences', 'settings.translationsHint': 'Tap “Türkçesi” under an example to reveal it. Hidden during questions until you answer.',
   'common.showTr': 'Turkish', 'common.hideTr': 'Hide',

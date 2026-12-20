@@ -88,3 +88,6 @@ The entry fell from 738.74 kB (230.74 gzip) to 446.97 kB (143.56 gzip). The serv
 ## Personal examples (v0.3.1)
 
 Personal examples without a matching whole target and context are skipped in study. JSON word lists retain the original examples. Common regular inflections and exact pack examples are supported. Other irregular forms may be skipped. Spreadsheet-like text in CSV exports gets a leading apostrophe, which can remain visible on reimport.
+
+## English pronunciation
+Automatic playback ranks device voices by accent and quality tier. Settings identifies the automatic choice and online alternatives. Verify audible results on real devices.

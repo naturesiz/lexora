@@ -39,3 +39,5 @@ Cloze follow-up (E1) — review generated distractors with a second editor befor
 10. **Content tooling** — pack validator CLI, CSV→pack converter, pack import from Settings. Custom word files now report skipped rows and commit valid rows atomically.
 
 E2 — Four flagged questions revised. Continue independent editorial review of the remaining bank before expansion.
+
+- Test premium and compact voice selection on physical iPads with and without connectivity.

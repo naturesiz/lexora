@@ -97,6 +97,8 @@ export const tr: Record<StringKey, string> = {
   'settings.theme': 'Tema', 'settings.theme.system': 'Sistem', 'settings.theme.light': 'Açık', 'settings.theme.dark': 'Koyu', 'settings.fontSize': 'Yazı boyutu', 'settings.reduceMotion': 'Hareketi azalt',
   'settings.speechRate': 'Konuşma hızı', 'settings.autoplay': 'Telaffuzu otomatik çal', 'settings.testVoice': 'Sesi dene', 'settings.noVoice': 'Bu cihazda İngilizce ses bulunamadı. Dinleme alıştırmaları konuşma sentezine ihtiyaç duyar.',
   'settings.voice': 'Ses', 'settings.voiceAuto': 'En iyi mevcut ses (otomatik)',
+  'settings.localVoice': 'Cihazda', 'settings.networkVoice': 'İnternet',
+  'settings.voiceSample': 'After the rain stopped, we walked home. Can you hear the birds?',
   'settings.voiceHelp': 'iPhone/iPad’de en doğal ses için: Ayarlar → Erişilebilirlik → Seslendirilen İçerik → Sesler → İngilizce → “Premium” veya “Geliştirilmiş” bir ses indir (ör. Ava, Zoe, Serena, Jamie). Sonra buradan seç.',
   'settings.translations': 'Cümlelerin altında Türkçe çeviri', 'settings.translationsHint': 'Örnek cümlenin altındaki “Türkçesi”ne dokununca görünür. Sorularda cevap verene kadar gizli kalır.',
   'common.showTr': 'Türkçesi', 'common.hideTr': 'Gizle',

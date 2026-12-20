@@ -41,3 +41,6 @@
 
 | Release 0.3.1 | 2026-12-20 | Combine audited PRs in a single tested release branch | Avoid intermediate deployments of partially integrated fixes |
 Release 0.4.0 combines the two question branches and the PWA feature in a single deployment. User data stays at schema v1.
+
+## Speech
+Keep native synthesis and explicit voice choices. Prefer installed voices for offline lessons. Apple quality markers can live in the URI.
