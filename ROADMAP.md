@@ -1,5 +1,7 @@
 # Roadmap
 
+Phase 11 follow-up — measure long-history cold opens on physical iPads before adding persistent summaries. Check all font variants offline and compare CI build metrics across releases.
+
 v0.5.0 brings Adaptive and Nature, voice selection, honest reminders and task-specific daily progress. Verify speech and database upgrades on physical iPads.
 
 v0.4.0 combines contextual question fixes (E1/E2) and manual update checks (W1). Verify on physical iOS.

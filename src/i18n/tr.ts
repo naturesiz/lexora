@@ -89,6 +89,7 @@ export const tr: Record<StringKey, string> = {
   'words.importScope': 'Her aktarım yeni kişisel kelimeler ekler. Yinelenen kelimeler de eklenir. JSON İngilizce örnekleri, kategorileri, IPA bilgisini, eş ve zıt anlamlıları korur. CSV yalnızca ilk örneği içerir. Paketlerdeki örnek çevirileri, kelime aileleri, sözcük birliktelikleri, sorular ve öğrenme geçmişi aktarılmaz. Devam edilsin mi?',
   'words.title': 'Sözlük', 'words.subtitle': 'Kişisel sözlüğün: yerleşik kelimeler ve kendi eklediklerin.', 'words.search': 'Kelime veya anlam ara', 'words.add': 'Kelime ekle',
   'words.favorites': 'Favoriler', 'words.mine': 'Kelimelerim', 'words.learning': 'Öğreniliyor', 'words.import': 'İçe aktar', 'words.export': 'Dışa aktar', 'words.count': '{n} kelime',
+  'words.more': 'Daha fazla kelime göster',
   'words.none': 'Bu filtrelerle eşleşen kelime yok.', 'words.dna': 'Kelime DNA’sı', 'words.recallProb': 'Şu anki hatırlama olasılığı', 'words.score': 'Öğrenme puanı',
   'words.dnaRecognition': 'Tanıma', 'words.dnaRecall': 'Aktif hatırlama', 'words.dnaListening': 'Dinleyerek tanıma', 'words.dnaUsage': 'Cümlede kullanma', 'words.retention': 'Hafıza kalıcılığı',
   'words.notStudied': 'Henüz çalışılmadı', 'words.due': 'Tekrar: {when}', 'words.addToday': 'Sıradaki derse ekle', 'words.suspend': 'Askıya al', 'words.unsuspend': 'Devam ettir',

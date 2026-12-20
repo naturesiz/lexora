@@ -15,11 +15,21 @@ export function isUnfinished(s: WordState) {
 export function selectNewWords(
   words: Word[], states: Map<string, WordState>, level: Cefr | null, focus: Category[], n: number,
 ): Word[] {
-  const target = CEFR_LEVELS.indexOf(level ?? 'A1')
-  const fresh = words.filter((w) => {
+  return rankFresh(freshWords(words, states), states, level, focus, n)
+}
+
+export function freshWords(words: Word[], states: Map<string, WordState>) {
+  return words.filter((w) => {
     const s = states.get(w.id)
     return !s || (s.status === 'new' && s.introducedAt == null)
   })
+}
+
+export function rankFresh(
+  fresh: Word[], states: Map<string, WordState>, level: Cefr | null, focus: Category[], n: number,
+): Word[] {
+  if (n <= 0) return []
+  const target = CEFR_LEVELS.indexOf(level ?? 'A1')
   const levelCost = (w: Word) => {
     const d = CEFR_LEVELS.indexOf(w.level) - target
     if (d === 0) return 0

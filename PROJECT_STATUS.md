@@ -1,5 +1,8 @@
 # Project Status — v0.5.0 (2026-12-20)
 
+## Phase 11 · Pending release
+Progress uses bounded chart windows and returns aggregate lifetime answer data. Today counts all fresh words. The dictionary reveals another 300 matches per click. CI reports entry gzip and unique offline bytes and checks every built JavaScript asset against the precache.
+
 
 ## v0.4.0 release baseline
 Local verification included 89 tests and 18 Chromium E2E cases. Counts in earlier sections reflect individual changes. The reminders section now explains that no notification scheduler is available.

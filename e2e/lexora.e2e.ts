@@ -16,7 +16,14 @@ const button = (page: Page, name: string) => page.getByRole('button', { name, ex
 
 async function createProfile(page: Page, name: string) {
   await page.goto('/')
-  await page.getByText('Add profile').click()
+  const add = page.getByText('Add profile')
+  await add.waitFor()
+  if (test.info().title.startsWith('searches the entire')) {
+    const scripts = await page.evaluate(() => performance.getEntriesByType('resource')
+      .filter(r => (r as PerformanceResourceTiming).initiatorType === 'script').map(r => r.name))
+    console.log('Initial scripts', scripts)
+  }
+  await add.click()
   await page.getByRole('textbox').fill(name)
   await button(page, 'Create profile').click()
   await button(page, 'Skip for now').click()
@@ -52,6 +59,24 @@ test('hold the current step after a failed storage write and retry it once', asy
   await expect(page.getByText(/· 2\/6/)).toBeVisible()
   await page.reload()
   await expect(page.getByText(/· 2\/6/)).toBeVisible()
+})
+
+test('searches the entire library and reveals matches beyond 300', async ({ page }) => {
+  await page.goto('/#/words')
+  const rows = Array.from({ length: 301 }, (_, i) => ({ word: 'extraentry' + i, tr: 'örnek' }))
+  page.once('dialog', dialog => dialog.accept())
+  await page.locator('input[type=file]').setInputFiles({
+    name: 'words.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(rows)),
+  })
+  const search = page.getByRole('searchbox')
+  await search.fill('extraentry')
+  const more = button(page, 'Show more words')
+  await more.click()
+  await expect(page.locator('.list-row-link')).toHaveCount(301)
+  await search.fill('extraentry300')
+  await expect(page.locator('.list-row-link')).toHaveCount(1)
+  await search.fill('extraentry')
+  await expect(more).toBeVisible()
 })
 
 test('show placement results only after a failed final save is retried', async ({ page }) => {

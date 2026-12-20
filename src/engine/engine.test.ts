@@ -12,7 +12,7 @@ import * as G from './questions/generate'
 import { memoryRadar } from './memoryRadar'
 import { topicWeaknesses, confusions } from './mistakes'
 import type { Attempt, WordState } from '../db/types'
-import { selectNewWords } from './wordSelection'
+import { freshWords, rankFresh, selectNewWords } from './wordSelection'
 
 const DAY = 86_400_000
 
@@ -247,4 +247,12 @@ describe('requeueFailed', () => {
     expect(next[0]).not.toBe(step)
     expect(next[0]).toMatchObject({ wordId: 'decide', stage: 6, attempt: 1 })
   })
+})
+
+it.each([120, 300, 301, 1200])('counts all %i eligible words without truncating the preview pool', size => {
+  const words = Array.from({ length: size }, (_, i) => ({ ...content.words[0]!, id: String(i) }))
+  const states = new Map<string, WordState>()
+  const fresh = freshWords(words, states)
+  expect(fresh).toHaveLength(size)
+  expect(rankFresh(fresh, states, null, [], 5)).toEqual(words.slice(0, 5))
 })

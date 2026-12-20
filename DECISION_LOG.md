@@ -1,5 +1,7 @@
 # Decision Log
 
+Keep lifetime accuracy and errors independent of chart windows. Read all profile attempts for these metrics but return only summaries to React. Use existing date indexes for the eight-week retention trend and six-month activity chart. Keep font variants pending Turkish and IPA offline checks.
+
 
 Daily reminders stay informational until a scheduler exists. Preserve existing preferences without requesting notification access.
 
