@@ -1,3 +1,4 @@
+import { profileLanguage } from '../state/hooks'
 import { useEffect } from 'react'
 import type { Profile } from '../db/types'
 
@@ -6,7 +7,7 @@ export function useAppearance(p: Profile | null | undefined) {
   const theme = p?.settings.theme ?? 'system'
   const scale = p?.settings.fontScale ?? 1
   const reduce = p?.settings.reduceMotion ?? false
-  const lang = p?.settings.uiLang
+  const lang = profileLanguage(p)
   useEffect(() => {
     const root = document.documentElement
     const mq = window.matchMedia('(prefers-color-scheme: dark)')
@@ -21,5 +22,5 @@ export function useAppearance(p: Profile | null | undefined) {
   }, [theme])
   useEffect(() => { document.documentElement.style.setProperty('--font-scale', String(scale)) }, [scale])
   useEffect(() => { document.documentElement.dataset.motion = reduce ? 'reduced' : 'full' }, [reduce])
-  useEffect(() => { if (lang) document.documentElement.lang = lang }, [lang])
+  useEffect(() => { document.documentElement.lang = lang }, [lang])
 }

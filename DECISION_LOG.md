@@ -1,5 +1,7 @@
 # Decision Log
 
+Keep lifetime accuracy and errors independent of chart windows. Read all profile attempts for these metrics but return only summaries to React. Use existing date indexes for the eight-week retention trend and six-month activity chart. Keep font variants pending Turkish and IPA offline checks.
+
 
 Daily reminders stay informational until a scheduler exists. Preserve existing preferences without requesting notification access.
 
@@ -9,6 +11,7 @@ Daily reminders stay informational until a scheduler exists. Preserve existing p
 | 2 | 2026-12-18 | PWA via vite-plugin-pwa (generateSW, `registerType: prompt`) | Installable without App Store; user confirms updates; IndexedDB untouched by SW updates |
 | 3 | 2026-12-18 | IndexedDB via Dexie 4 + dexie-react-hooks live queries | Offline, large quota, reactive UI without a custom cache layer |
 | D4 | 2026-12-20 | Reset learning rows and profile levels in one Dexie transaction | A failed final write must restore every deleted row |
+| K3 | 2026-12-20 | Share one selected-profile query above all routes and tag its result with the requested ID | Suppress stale results during switches. Remount guarded screen state by profile and use the browser locale without a selection. |
 | 4 | 2026-12-18 | zustand only for UI state | Learning data already reactive via live queries; avoids duplicated state |
 | 5 | 2026-12-18 | ts-fsrs for scheduling | Maintained reference implementation of FSRS |
 | Nature | 2026-12-20 | Store each Nature graduation and latest quick-test date on the corresponding profile word | Resume after interruptions, retain FSRS history and exclude prior adaptive-only words. No test cap or missed-day backlog. |
@@ -19,6 +22,7 @@ Daily reminders stay informational until a scheduler exists. Preserve existing p
 | 7 | 2026-12-18 | Authoring convention: first option is correct; engine shuffles | Simple, reviewable authoring; answers are independent of display order |
 | 8 | 2026-12-18 | HashRouter | Works on any static host and in iOS standalone mode without rewrite rules |
 | L2 | 2026-12-20 | Use introduction time to recognise partially studied words without cards | Restore the existing stage even for legacy new-labelled rows, without rewriting history |
+| D6 | 2026-12-20 | Scope a temporary glob 15.0.9 override to workbox-build | Workbox 7.4.1 declares glob ^11.0.1. This override is outside that range. Verify clean install, both audits, real cache entries and two-build updates. Remove it once upstream resolves to patched dependencies. |
 | E2E | 2026-12-18 | Run Playwright against Vite preview after the build job | Tests the production service worker and blocks Pages deployment on browser failures |
 | T2 | 2026-12-20 | Run PR checks under a separate read-only workflow | Avoid Pages credentials and deployment concurrency on unmerged code |
 | 9 | 2026-12-18 | Hand-written SVG charts instead of a chart library | Smaller bundle, full token control, consistent look |
@@ -30,6 +34,7 @@ Daily reminders stay informational until a scheduler exists. Preserve existing p
 | L1 | 2026-12-20 | Recover graduation errors from the existing attempt history for unfinished words | Keep the initial FSRS rating consistent after resuming without adding a second counter to storage |
 | 13 | 2026-12-18 | Self-rated flashcards don't update Word DNA | DNA should hold objective evidence only |
 | K1 | 2026-12-20 | Use the full review interval for daily active time, capped once | Quiz latency is already inside this interval. Preserve attempt and review timings for analysis. |
+| W1 follow-up | 2026-12-20 | Embed version replies directly in the generated service worker after Workbox finishes | A separate import could change between requests and falsely label the older precache. Keep the existing message protocol. |
 | 14 | 2026-12-18 | Fonts bundled (@fontsource Inter + Newsreader) | Offline + consistent typography on all devices |
 | 15 | 2026-12-18 | Turkish default UI for Turkish devices, switchable per profile | Target audience; each profile chooses |
 | D5 | 2026-12-20 | Validate personal examples in the study view and export original examples in JSON | Keep unsupported forms in storage without manufacturing sentence questions |
@@ -39,6 +44,8 @@ Daily reminders stay informational until a scheduler exists. Preserve existing p
 | E1 | 2026-12-20 | Pair generated cloze prompts with a meaning cue and match case and common inflections | Avoid grading a plausible completion against a hidden intention |
 | 18 | 2026-12-18 | Comprehension checks name their example (`check.ex`) | Prevents question/sentence mismatches |
 | 19 | 2026-12-18 | SW update check on `visibilitychange` | iOS standalone PWAs resume rather than reload |
+| L6 | 2026-12-20 | Shuffle ties before sorting by Word DNA strength and vary formats within each channel | Prefer alternatives to the last format 75% of the time, retaining same-kind comparisons. Skip ambiguous word formation prompts. Keep Nature quick tests and the teaching sequence unchanged. |
+| L7 | 2026-12-20 | Keep existing score weights and exclude whole matching rounds from individual evidence | A combined result cannot identify the missed pair. Two perfect attempts reach only 2/3, so the effective 70% recall threshold requires three observations. |
 | W1 | 2026-12-20 | Listen to the waiting worker's activation and query its own build metadata | A first visit may have no controller. Reload only after explicit acceptance on a safe screen. Keep Workbox precaching. |
 | Loading | 2026-12-18 | Split study content from reading, listening and scenarios at route boundaries | Today uses vocabulary across levels for selection and progress. Workbox precaches every chunk for offline use. |
 | 20 | 2026-12-19 | Use unmodified Fisher–Yates for option display | Every answer position, including the first, must be possible; authored options and answer keys remain unchanged |
@@ -49,3 +56,21 @@ Release 0.4.0 combines the two question branches and the PWA feature in a single
 
 ## Speech
 Keep native synthesis and explicit voice choices. Prefer installed voices for offline lessons. Apple quality markers can live in the URI.
+
+## Placement follow-up and content review
+
+After at least four answers, offer new probes for a skill with accuracy ≥80%, estimated ability ≥3.5 and posterior SD ≥0.5. These are provisional product thresholds. Draw at most one C1 and one C2 item for each eligible skill. Exclude previously used source IDs including whole reading passages. Apply the same estimator with no promotion bonus. A one-SD band describes uncertainty under this model. It carries no certified coverage probability.
+
+For new vocabulary, check the intended sense and British transcription against Cambridge Dictionary. Omit syllable separators in broad IPA. Use original examples and Turkish translations. Review sources for [constraint](https://dictionary.cambridge.org/dictionary/english/constraint) and [reconcile](https://dictionary.cambridge.org/dictionary/english/reconcile). Keep existing levels stable pending a separate editorial review of sense-dependent differences. Check new grammar prompts against existing trigger and answer patterns and support listening explanations with words from the audio.
+
+## Phase 10 · Listening evidence
+
+Require start and completion events before a listening answer can count. Ignore callbacks from replaced utterances. A missing English voice, a failed start, a timeout or an interruption permits replay or a neutral skip. A neutral skip advances the lesson stage without creating an attempt. It cannot rate a review card. Exclude unavailable questions from exam denominators and unmeasured listening from placement aggregation. Retain the profile's prior listening level when no listening answer was recorded. Placement history uses the existing answered count to mark unmeasured sections. This needs no database migration.
+
+Playback events cannot establish whether the device was muted. A headless test voice verifies event handling only.
+
+## Personal recall pace
+Use a moving personal distribution for meaning, reverse and typed recall separately. The most recent 100 answers of the same kind within 90 days provide candidate comparisons. Require eight valid correct reviews across four other words. Both this answer and the last attempt on the word must be unassisted correct reviews of the same kind at least 24 hours apart, each strictly below the personal lower quartile. Exclude timings outside 0.5–60 seconds from promotion. These are conservative product heuristics, not validated learning outcomes. A slow correct answer earns Good. Typos earn Hard and errors Again. Never infer permanent mastery from speed.
+
+## v0.6.0
+Integrate #24–31 together through one release PR. Keep the build-only Workbox override isolated and validate the update from the previous client, including offline reopening. Avoid intermediate deployments.

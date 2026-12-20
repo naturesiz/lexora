@@ -12,6 +12,8 @@ import { downloadText } from '../../lib/download'
 import { normalizeAnswer } from '../../engine/text'
 import { type ImportIssue, readWordRows, wordsToCsv } from './wordImport'
 
+const PAGE_SIZE = 300
+
 type Filter = 'all' | 'favorites' | 'mine' | 'learning'
 
 export default function WordsScreen() {
@@ -30,6 +32,11 @@ export default function WordsScreen() {
   const level = (params.get('level') as Cefr | null) ?? null
   const cat = (params.get('cat') as Category | null) ?? null
   const setParam = (k: string, v: string | null) => { const n = new URLSearchParams(params); if (v) n.set(k, v); else n.delete(k); setParams(n, { replace: true }) }
+
+  const key = JSON.stringify([p.id, q, filter, level, cat])
+  const [page, setPage] = useState({ key, limit: PAGE_SIZE })
+  if (page.key !== key) setPage({ key, limit: PAGE_SIZE })
+  const limit = page.limit
 
   const list = useMemo(() => {
     if (!words || !states) return []
@@ -116,7 +123,7 @@ export default function WordsScreen() {
       <section className="card" style={{ paddingTop: 'var(--space-2)', paddingBottom: 'var(--space-2)' }}>
         {list.length === 0 ? <EmptyState>{t('words.none')}</EmptyState> : (
           <div className="list">
-            {list.slice(0, 300).map((w) => {
+            {list.slice(0, limit).map((w) => {
               const s = states.get(w.id)
               const score = s?.introducedAt ? learningScore(s).score : null
               return (
@@ -134,6 +141,9 @@ export default function WordsScreen() {
                 </Link>
               )
             })}
+            {limit < list.length && (
+              <button className="btn btn-secondary" onClick={() => setPage({ key, limit: limit + PAGE_SIZE })}>{t('words.more')}</button>
+            )}
           </div>
         )}
       </section>

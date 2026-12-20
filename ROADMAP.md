@@ -1,8 +1,14 @@
 # Roadmap
 
+v0.6.0 includes audit phases 9–13 and personal recall pacing. Validate installed iPad upgrades, speech and retention outcomes before tuning the heuristics.
+
+Phase 11 follow-up — measure long-history cold opens on physical iPads before adding persistent summaries. Check all font variants offline and compare CI build metrics across releases.
+
 v0.5.0 brings Adaptive and Nature, voice selection, honest reminders and task-specific daily progress. Verify speech and database upgrades on physical iPads.
 
 v0.4.0 combines contextual question fixes (E1/E2) and manual update checks (W1). Verify on physical iOS.
+
+K3 — Verify rapid profile switches and language changes on a physical iPad, including returning from the background.
 
 Personal vocabulary uses contextual examples for study. Further work includes feedback for unsupported forms at import.
 
@@ -11,9 +17,9 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 | 0 | Architecture, tooling, git | ✅ done |
 | 1 | PWA infrastructure, design system | ✅ done |
 | 2 | Multi-user profiles | ✅ done — profile reset includes levels and progress in one transaction |
-| 3 | Flashcards, word bank (120 words) | ✅ done — content needs to grow |
+| 3 | Flashcards, word bank (122 words) | ✅ done — content needs to grow |
 | 4 | FSRS + learning algorithm (DNA, score) | ✅ done — retries respect prerequisites and resume includes prior mistakes |
-| 5 | Adaptive placement test | ✅ done — item bank small (see below) |
+| 5 | Adaptive placement test | Optional upper-band checks and per-skill uncertainty. Independent calibration pending. |
 | 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates. Practice and exam targets exclude suspended words |
 | 7 | Daily personalised plan | Adaptive budget and target counts aligned with sessions. Nature keeps cumulative review. Compare retention and time burden over multiple weeks. |
 | 8 | Progress & analytics | ✅ done — one active interval per completed review |
@@ -22,16 +28,21 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 | 11 | Security, tests, optimisation | 🟡 partial — Playwright flows in step 3 run before deployment on Chromium. Physical iOS testing remains open. |
 | 12 | Production deployment | Pages deployment configured with build and E2E gates |
 
+D6 — Recheck Workbox’s glob range on upgrades. Remove the override when possible, run npm ci and both npm audit scopes, then verify both builds in the offline transition tests.
+
 W1 — Verify foreground and manual checks on a home-screen iPad with an existing profile. Compare the displayed build, completed lessons and offline reopen before and after acceptance.
 
 Pull requests targeting main have a dedicated verification workflow without deployment permissions.
 
 Cloze follow-up (E1) — review generated distractors with a second editor before expanding the bank.
 
+## Learning quality follow-up
+After audit phase 12, check the balance of typed and choice questions across levels and measure delayed recall before adjusting the preference for variety. Review derivative meanings with a bilingual editor. Pair-level matching feedback would require separate evidence for each word.
+
 ## Next steps (priority order)
-1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (currently 8). Calibrate placement item difficulty with real answer data. Before expanding the bank, keep JSON compatibility for multiple examples per word.
+1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (8 at A1–B2 and 10 at C1–C2). Calibrate placement item difficulty with real answer data. Before expanding the bank, keep JSON compatibility for multiple examples per word.
 2. **Deploy (Phase 12)** — static HTTPS host (Cloudflare Pages / Netlify / GitHub Pages). `npm run build` → `dist/`. Test Add to Home Screen on iPhone/iPad.
-3. **E2E tests** — Playwright flows: onboarding, learn loop, review, backup round-trip, offline reload. Quota-failure tests now cover learning and placement retry.
+3. **E2E tests** — Playwright flows: onboarding, learn loop, review, backup round-trip, offline reload. Quota-failure tests now cover learning and placement retry. Check mixed-deployment version handling whenever the worker generator changes.
 4. **Bundle size** — entry now 446.97 kB. Monitor the study chunk as vocabulary grows.
 5. **FSRS personalisation** — optimise parameters per profile once ≥ 400 reviews exist.
 6. **Sync (Supabase)** — auth, `sync/` module, tombstones for deletes, conflict tests. Keep the local restore ownership check when adding remote merges.
@@ -43,3 +54,10 @@ Cloze follow-up (E1) — review generated distractors with a second editor befor
 E2 — Four flagged questions revised. Continue independent editorial review of the remaining bank before expansion.
 
 - Test premium and compact voice selection on physical iPads with and without connectivity.
+
+Phase 9 follow-up — Compare the short and extended versions on the same independently rated learner sample. Report error by skill, adjacent-level agreement and C1/C2 confusion, including those declining extra questions. Audit remaining UK IPA and sense labels before moving any existing items.
+
+Phase 10 follow-up — On a home-screen iPad, check VoiceOver announcements, external keyboard focus, enlarged text and audio interruption while switching apps. Compare installed English voices in airplane mode.
+
+## Recall calibration
+Compare delayed recall after Easy versus Good by question type before changing thresholds. Check backgrounding, audio interruptions, offline upgrades and typed responses on physical iPads. No new telemetry.

@@ -39,10 +39,14 @@ export class LexoraDB extends Dexie {
       tx.table<Profile>('profiles').toCollection().modify(profile => {
         profile.settings.learningMode ??= 'adaptive'
       }))
+    // IndexedDB backfills these indexes. Leave historical timing quality unknown.
+    this.version(3).stores({
+      attempts: 'id, profileId, [profileId+at], [profileId+skill], [profileId+topic], updatedAt, [profileId+kind+at], [profileId+wordId+at]',
+    }).upgrade(() => { /* No existing row can prove that a hint was not used. */ })
   }
 }
 
-export const DB_SCHEMA_VERSION = 2
+export const DB_SCHEMA_VERSION = 3
 
 export let db = new LexoraDB()
 

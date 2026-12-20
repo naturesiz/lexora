@@ -2,13 +2,13 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
-import { readFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
+import { resolve } from 'node:path'
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as { version: string }
 
 const build = process.env.GITHUB_SHA?.slice(0, 7)
 const version = build ? pkg.version + ' · ' + build : pkg.version
-const infoScript = 'worker-version.js'
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -18,18 +18,6 @@ export default defineConfig({
   },
   plugins: [
     react(),
-    {
-      name: 'lexora-worker-version',
-      apply: 'build',
-      generateBundle() {
-        this.emitFile({
-          type: 'asset', fileName: infoScript,
-          source: `self.addEventListener('message', e => {
-            if (e.data === 'LEXORA_VERSION') e.ports[0]?.postMessage(${JSON.stringify(version)})
-          })`,
-        })
-      },
-    },
     VitePWA({
       // "prompt": a new service worker waits until the user accepts the update.
       // User data lives in IndexedDB and is never touched by SW updates.
@@ -56,12 +44,30 @@ export default defineConfig({
         ],
       },
       workbox: {
-        importScripts: [infoScript],
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
       },
     }),
+    {
+      name: 'lexora-worker-version',
+      apply: 'build',
+      // Keep the version and precache manifest in the same response during a rollout.
+      closeBundle: {
+        order: 'post',
+        sequential: true,
+        handler(error) {
+          if (error) return
+          const { root, build } = this.environment.config
+          const worker = resolve(root, build.outDir, 'sw.js')
+          writeFileSync(worker, readFileSync(worker, 'utf8') + `
+self.addEventListener('message', e => {
+  if (e.data === 'LEXORA_VERSION') e.ports[0]?.postMessage(${JSON.stringify(version)})
+})
+`)
+        },
+      },
+    },
   ],
   test: {
     environment: 'jsdom',

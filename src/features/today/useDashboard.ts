@@ -9,7 +9,7 @@ import { memoryRadar, radarSummary, plannedRadar } from '../../engine/memoryRada
 import { adaptiveGoal, naturePlan, natureRoute } from '../../engine/studyMode'
 import { buildDailyPlan, type PlanItem } from '../../engine/dailyPlan'
 import { topicWeaknesses } from '../../engine/mistakes'
-import { isUnfinished, selectNewWords } from '../../engine/wordSelection'
+import { freshWords, isUnfinished, rankFresh } from '../../engine/wordSelection'
 import { DAY_MS, dateKey, lastNDays } from '../../lib/date'
 import { useWords } from '../../state/hooks'
 
@@ -67,7 +67,8 @@ export function useDashboard(p: Profile) {
     const acc = skillAccuracy(attempts)
     const weakest = weakestSkills(p, acc)
     const weakTopics = topicWeaknesses(attempts.filter(a => a.context !== 'placement'), now)
-    const freshAvailable = selectNewWords(words.words, stateMap, p.level.vocabulary, [], 999).length
+    const fresh = freshWords(words.words, stateMap)
+    const freshAvailable = fresh.length
     const inProgress = states.filter(isUnfinished).length
     const todayAttempts = attempts.filter((a) => dateKey(a.at) === dateKey(now) && a.context !== 'placement')
     const topic = weakTopics.find(w => content.grammarItems.some(g => g.topic === w.topic))?.topic
@@ -91,7 +92,7 @@ export function useDashboard(p: Profile) {
       })
     const learning = plan.find(i => i.kind === 'learn')
     const batch = learning ? learning.count - learning.done : 0
-    const nextNew = selectNewWords(words.words, stateMap, p.level.vocabulary, p.settings.focusCategories, Math.max(0, batch - inProgress))
+    const nextNew = rankFresh(fresh, stateMap, p.level.vocabulary, p.settings.focusCategories, Math.max(0, batch - inProgress))
     return {
       batch, words, stateMap, states, due, radar, radarCounts, today, week, acc, weakest, weakTopics, plan, nextNew,
       learnedCount: states.filter((s) => s.card && s.card.reps > 0).length,

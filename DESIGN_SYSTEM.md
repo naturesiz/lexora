@@ -27,3 +27,7 @@ lucide-react only, stroke 1.6–1.8, 16–22 px.
 
 ## Accessibility
 Focus-visible rings, ≥44 px touch targets, aria labels on icon buttons, `role=progressbar/switch/dialog`, keyboard shortcuts in sessions (1–4 answer/rate, Space flip, Enter continue), text-size setting, reduced motion.
+
+## Touch and keyboard checks
+
+Use the 44px touch token for buttons and compact controls. Swatches and switch tracks can remain visually smaller inside the button. Wrap segmented groups when text is enlarged. Test tertiary text against each solid surface in both themes (target 4.5:1). Check the dialog in both tab directions and restore focus to its opener on dismissal.

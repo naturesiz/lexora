@@ -1,6 +1,7 @@
+import { newCard, review } from '../../engine/fsrs'
 import { expect, it } from 'vitest'
 import { CEFR_LEVELS, content } from '../../content'
-import { newProfile } from '../../db/defaults'
+import { newProfile, newWordState } from '../../db/defaults'
 import { SKILLS } from '../../db/types'
 import { buildDailyPlan } from '../../engine/dailyPlan'
 import { planRoute } from '../today/useDashboard'
@@ -35,4 +36,22 @@ it('passes the topic and remaining count, leaving independent practice untouched
   expect(quiz.questions).toMatchObject([{ topic }])
   expect(buildQuiz(new URLSearchParams('preset=skill&skill=grammar'), data).questions).toHaveLength(8)
   expect(planRoute({ kind: 'radar', reason: 'fading', count: 7, done: 0, minutes: 2 })).toBe('/session/review?source=radar&n=7')
+})
+
+it('keeps planned vocabulary on skill when listening is weakest and recall comes next', () => {
+  const words = content.words.slice(0, 6)
+  const states = words.map(w => {
+    const state = newWordState(data.profile.id, w.id)
+    state.card = review(newCard(), 3)
+    state.dna.recognition = state.dna.usage = { n: 3, correct: 3, ema: 1, lastAt: 1 }
+    state.dna.recall = { n: 1, correct: 1, ema: 1, lastAt: 1 }
+    return state
+  })
+  const params = new URLSearchParams('preset=skill&skill=vocabulary&n=6')
+  const { questions } = buildQuiz(params, { ...data, states, words })
+  expect(questions).toHaveLength(6)
+  for (const q of questions) {
+    expect(q.skill).toBe('vocabulary')
+    expect(['recall-typed', 'reverse-choice', 'word-formation']).toContain(q.kind)
+  }
 })

@@ -10,6 +10,7 @@ import type { DnaChannel, DnaKey, QuestionKind, WordDna } from '../db/types'
  */
 
 export const DNA_KEYS: DnaKey[] = ['recognition', 'recall', 'listening', 'usage']
+export const FULL_EVIDENCE = 3
 const ALPHA = 0.35
 
 export function emptyChannel(): DnaChannel {
@@ -22,7 +23,7 @@ export function emptyDna(): WordDna {
 
 export function dnaKeyForKind(kind: QuestionKind): DnaKey | null {
   switch (kind) {
-    case 'meaning-choice': case 'true-false': case 'synonym': case 'antonym': case 'matching':
+    case 'meaning-choice': case 'true-false': case 'synonym': case 'antonym':
       return 'recognition'
     case 'recall-typed': case 'reverse-choice': case 'word-formation':
       return 'recall'
@@ -30,6 +31,7 @@ export function dnaKeyForKind(kind: QuestionKind): DnaKey | null {
       return 'listening'
     case 'cloze': case 'cloze-context': case 'comprehension': case 'ordering':
       return 'usage'
+    // A matching round has one aggregate verdict, not evidence about each pair.
     default:
       return null
   }
@@ -54,6 +56,6 @@ export function updateDna(dna: WordDna, kind: QuestionKind, correct: boolean, no
 /** Confidence-weighted channel strength 0–1 (few answers → pulled toward 0). */
 export function channelStrength(ch: DnaChannel): number {
   if (ch.n === 0) return 0
-  const confidence = Math.min(1, ch.n / 3)
+  const confidence = Math.min(1, ch.n / FULL_EVIDENCE)
   return ch.ema * confidence
 }

@@ -50,3 +50,18 @@ it('keeps all study data available without the deferred activities', async () =>
   expect(study.stories).toEqual(content.stories)
   expect(study.packs.length).toBeLessThan(content.packs.length)
 })
+
+it('keeps adjective examples and their Turkish lines paired with the right context', () => {
+  const early = content.wordById.get('early')!
+  expect(early.pos).toBe('adjective')
+  expect(early.examples[0]).toContain('the {early} bus')
+  expect(early.examplesTr?.[0]).toContain('otobüs')
+  expect(early.examples[early.check!.ex!]).toContain('were {early}')
+  expect(early.examplesTr?.[early.check!.ex!]).toContain('dışarıda')
+  for (const [id, phrase] of [['meticulous', 'titizlikle'], ['pervasive', 'hemen her alanını'],
+    ['esoteric', 'uzmanlık'], ['pernicious', 'fark ettirmeden']] as const) {
+    const word = content.wordById.get(id)!
+    expect(word.examples[0]).toContain('{' + id + '}')
+    expect(word.examplesTr?.[0]).toContain(phrase)
+  }
+})

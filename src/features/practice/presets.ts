@@ -1,6 +1,7 @@
 import { content } from '../../content'
 import { CEFR_LEVELS, type Cefr, type Word } from '../../content/schema'
 import type { Attempt, Profile, Skill, WordState } from '../../db/types'
+import { lastWordKinds } from '../../engine/lastWordKinds'
 import { adaptiveReviewKinds } from '../../engine/learningLoop'
 import { memoryRadar } from '../../engine/memoryRadar'
 import { wordWeaknesses } from '../../engine/mistakes'
@@ -33,12 +34,18 @@ function grammarSet(levels: Cefr[], attempts: Attempt[], n: number, lang: Lang, 
   return ranked.slice(0, n).map((g) => grammarQuestion(g, lang))
 }
 
-function wordQuestions(ws: Word[], states: Map<string, WordState>, pool: Word[], lang: Lang): Question[] {
+function wordQuestions(ws: Word[], states: Map<string, WordState>, pool: Word[], lang: Lang, attempts: Attempt[], vocabularyOnly = false): Question[] {
+  const recent = lastWordKinds(attempts)
   const qs = ws.map((w) => {
     const s = states.get(w.id)
-    return s ? firstAvailable(w, adaptiveReviewKinds(s.dna), { pool, lang }) : meaningChoice(w, { pool, lang })
+    if (!s) {
+      if (!vocabularyOnly) return meaningChoice(w, { pool, lang })
+      return firstAvailable(w, shuffle(['meaning-choice', 'reverse-choice']), { pool, lang })
+    }
+    const kinds = adaptiveReviewKinds(s.dna, Math.random, recent.get(w.id))
+    return firstAvailable(w, vocabularyOnly ? kinds.filter(k => !k.startsWith('listening')) : kinds, { pool, lang })
   })
-  if (ws.length >= 4) {
+  if (!vocabularyOnly && ws.length >= 4) {
     const m = matching(sample(ws, 4), { pool, lang })
     if (m) qs.splice(Math.min(3, qs.length), 0, m)
   }
@@ -87,11 +94,11 @@ export function buildQuiz(params: URLSearchParams, d: QuizData): BuiltQuiz {
     if (limit) {
       // Adaptive word questions can be listening. Keep a planned vocabulary set on skill.
       const preferred = learned.length >= limit ? learned : words.filter(w => near(lv).includes(w.level))
-      return { questions: sample(preferred.length >= limit ? preferred : words, limit)
-        .map(w => firstAvailable(w, ['reverse-choice', 'meaning-choice'], { pool: words, lang })) }
+      const ws = sample(preferred.length >= limit ? preferred : words, limit)
+      return { questions: wordQuestions(ws, stateMap, words, lang, attempts, true) }
     }
     const ws = learned.length >= 6 ? sample(learned, 10) : sample(words.filter((w) => near(d.profile.level.vocabulary).includes(w.level)), 10)
-    return { questions: wordQuestions(ws, stateMap, words, lang) }
+    return { questions: wordQuestions(ws, stateMap, words, lang, attempts) }
   }
 
   if (preset === 'exam') {
@@ -99,11 +106,11 @@ export function buildQuiz(params: URLSearchParams, d: QuizData): BuiltQuiz {
     const now = Date.now()
     if (exam === 'mostMissed') {
       const ws = wordWeaknesses(attempts).slice(0, 20).map((x) => byId.get(x.wordId)).filter((w): w is Word => !!w)
-      return { questions: wordQuestions(ws, stateMap, words, lang) }
+      return { questions: wordQuestions(ws, stateMap, words, lang, attempts) }
     }
     if (exam === 'recent') {
       const ws = states.filter((s) => s.introducedAt && s.introducedAt > now - 30 * DAY_MS && s.card).map((s) => byId.get(s.wordId)).filter((w): w is Word => !!w)
-      return { questions: wordQuestions(sample(ws, 20), stateMap, words, lang) }
+      return { questions: wordQuestions(sample(ws, 20), stateMap, words, lang, attempts) }
     }
     if (exam === 'grammar') {
       const level = (params.get('level') ?? 'B2') as Cefr
@@ -111,11 +118,11 @@ export function buildQuiz(params: URLSearchParams, d: QuizData): BuiltQuiz {
     }
     if (exam === 'forgetting') {
       const ws = memoryRadar(states, now).filter((p) => p.zone !== 'safe').slice(0, 15).map((p) => byId.get(p.wordId)).filter((w): w is Word => !!w)
-      return { questions: wordQuestions(ws, stateMap, words, lang) }
+      return { questions: wordQuestions(ws, stateMap, words, lang, attempts) }
     }
     // mixed 10 minutes
     const lv = d.profile.level
-    const vocab = wordQuestions(sample(learned.length >= 5 ? learned : words.filter((w) => near(lv.vocabulary).includes(w.level)), 8), stateMap, words, lang)
+    const vocab = wordQuestions(sample(learned.length >= 5 ? learned : words.filter((w) => near(lv.vocabulary).includes(w.level)), 8), stateMap, words, lang, attempts)
     const gram = grammarSet(near(lv.grammar), attempts, 6, lang)
     const passage = shuffle(content.passages.filter((p) => near(lv.reading).includes(p.level)))[0]
     const read = passage ? passage.questions.map((_, i) => readingQuestion(passage, i, lang)).filter((q): q is Question => !!q) : []

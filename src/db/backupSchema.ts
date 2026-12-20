@@ -53,7 +53,7 @@ const attempt = z.object({
     'word-formation', 'matching', 'ordering', 'grammar', 'error-correction', 'reading', 'scenario']),
   skill: z.enum(['vocabulary', 'grammar', 'reading', 'listening']),
   context: z.enum(['learn', 'review', 'practice', 'placement', 'exam']),
-  correct: z.boolean(), ms: count, chosen: z.string().optional(), expected: z.string().optional(),
+  correct: z.boolean(), ms: count, unassisted: z.boolean().optional(), chosen: z.string().optional(), expected: z.string().optional(),
 }) satisfies z.ZodType<Attempt>
 
 const review = z.object({
@@ -79,7 +79,7 @@ const custom = z.object({
 
 // Pin the wire schema. A database version bump must not silently accept a new backup shape.
 export const backupSchema = z.object({
-  app: z.literal('lexora'), format: z.literal(BACKUP_FORMAT), schemaVersion: z.literal([1, 2]), exportedAt: timestamp,
+  app: z.literal('lexora'), format: z.literal(BACKUP_FORMAT), schemaVersion: z.literal([1, 2, 3]), exportedAt: timestamp,
   profiles: z.array(profile), wordStates: z.array(wordState), attempts: z.array(attempt),
   reviewLogs: z.array(review), dailyStats: z.array(daily), placements: z.array(placement), customWords: z.array(custom),
 })

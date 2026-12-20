@@ -98,6 +98,8 @@ export type QuestionKind =
   | 'grammar' | 'error-correction' | 'reading' | 'scenario'
 
 export interface Attempt {
+  /** No hint, typo or interruption. Unknown for legacy answers. */
+  unassisted?: boolean
   id: string
   profileId: string
   at: number

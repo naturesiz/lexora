@@ -2,10 +2,9 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
 import { content } from '../../content/study'
 import { CATEGORIES, CEFR_LEVELS } from '../../content/schema'
-import { db } from '../../db/db'
+import { loadProgress } from './loadProgress'
 import { SKILLS } from '../../db/types'
 import { learningScore } from '../../engine/learningScore'
-import { topicWeaknesses, wordWeaknesses } from '../../engine/mistakes'
 import { BarChart, CalendarHeatmap, Distribution, Legend, LineChart, RadarChart } from '../../components/charts'
 import { LevelBadge, NoData, PageHeader, Stat } from '../../components/ui'
 import { useProfile, useT, useWords } from '../../state/hooks'
@@ -17,29 +16,20 @@ export default function ProgressScreen() {
   const t = useT()
   const p = useProfile()
   const words = useWords(p.id)
-  const data = useLiveQuery(async () => ({
-    states: await db.wordStates.where('profileId').equals(p.id).toArray(),
-    attempts: await db.attempts.where('profileId').equals(p.id).toArray(),
-    logs: await db.reviewLogs.where('profileId').equals(p.id).toArray(),
-    stats: await db.dailyStats.where('profileId').equals(p.id).toArray(),
-  }), [p.id])
+  const data = useLiveQuery(() => loadProgress(p.id), [p.id])
   if (!data || !words) return null
-  const now = Date.now()
+  const { now, accuracy, skillAcc, missedWords, missedTopics } = data
   const locale = p.settings.uiLang === 'tr' ? 'tr-TR' : 'en-GB'
   const totals = A.vocabularyTotals(data.states, now)
   const retention = A.retentionRate(data.logs, now)
-  const accuracy = A.answerAccuracy(data.attempts)
   const due = data.states.filter((s) => s.card && s.due <= now && s.status !== 'suspended').length
   const growth = A.vocabularyGrowth(data.states, 30, now)
   const trend = A.retentionTrend(data.logs, 8, now)
-  const skillAcc = A.skillAccuracy30(data.attempts, now)
   const hasSkillData = Object.values(skillAcc).some((v) => v != null)
   const cal = A.calendar(data.stats, 112, now)
   const mastery = A.masteryDistribution(data.states, now)
   const weeks = A.periodTotals(data.stats, 'week', 8, now, locale)
   const months = A.periodTotals(data.stats, 'month', 6, now, locale)
-  const missedWords = wordWeaknesses(data.attempts.filter((a) => a.context !== 'placement')).slice(0, 5)
-  const missedTopics = topicWeaknesses(data.attempts.filter((a) => a.context !== 'placement')).slice(0, 3)
   const stateMap = new Map(data.states.map((s) => [s.wordId, s]))
   const bandColors = { new: 'var(--c-surface-3)', fragile: 'var(--c-danger)', developing: 'var(--c-warning)', solid: 'var(--c-info)', mastered: 'var(--c-success)' }
 

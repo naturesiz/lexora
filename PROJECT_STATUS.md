@@ -1,4 +1,12 @@
-# Project Status — v0.5.0 (2026-12-20)
+# Project Status — v0.6.0 (2026-12-20)
+
+## Release overview
+Includes PRs #24–31. Placement, listening feedback, adaptive question variety and personal recall timing are updated. Nature retains its daily three words and cumulative checks. Settings shares a single profile subscription. The service worker embeds its build version.
+
+IndexedDB v3 preserves existing attempts and adds indexes. Backups from schema versions 1–3 are accepted. Older builds cannot restore new v3 files. Physical iPadOS testing remains open.
+
+## Phase 11 · v0.6.0
+Progress uses bounded chart windows and returns aggregate lifetime answer data. Today counts all fresh words. The dictionary reveals another 300 matches per click. CI reports entry gzip and unique offline bytes and checks every built JavaScript asset against the precache.
 
 
 ## v0.4.0 release baseline
@@ -15,7 +23,11 @@ Local verification included 89 tests and 18 Chromium E2E cases. Counts in earlie
 - `npm run check`: 43 tests passed; typecheck and production build passed.
 - `npm run e2e`: the standard browser could not be installed (download HTTP 403). All eight tests passed using Chromium 158 with a temporary local Playwright executable-path override; no repository configuration or dependency changes.
 
+## Audit phase 13 · Build dependencies (v0.6.0)
+A clean install with the Workbox glob override yielded zero npm audit findings both with and without development dependencies. The same 71 unique files were precached on the local baseline build. Recheck after dependency updates.
+
 ## PWA updates (v0.4.0)
+- Audit follow-up (v0.6.0). The worker reports the version embedded alongside its own precache manifest. A separate metadata request could previously report a newer deployment while serving older files.
 - Settings → About reports the running version and short CI commit, checks for a new worker, and displays its version before activation. Last successful check time is stored on this device when local storage is available.
 - The accepting tab reloads after activation on idle screens. Other tabs and active lessons defer reload. Offline startup reuses the installed registration. No cache or learner data is cleared by the update UI.
 - Confirm on physical iPadOS after deployment. A tab still running the old update code can require closing and reopening once to adopt this change.
@@ -28,10 +40,16 @@ Local verification included 89 tests and 18 Chromium E2E cases. Counts in earlie
 - Fixed a race in the E2E restore test (waited for the profiles screen).
 - **Not merged**: Codex vocabulary expansion (180 words). Every new word was an adjective, sentences were templated ("Can drew a big garden…"), and 110 of 180 comprehension checks only asked for a person's name. Needs rewriting before it is merged.
 
+## Audit phase 12 · Learning quality (v0.6.0)
+Adaptive review considers a profile’s latest 120 attempts. Practice uses its existing 90-day history. For each word, placement evidence is ignored when choosing a different format. Short vocabulary plans keep their requested size and skill. Progress and Word DNA explain the evidence threshold and matching exclusion in both languages. Corrected early, meticulous, pervasive, esoteric and pernicious examples or translations and reviewed derivatives for family, busy and equivocal.
+
 ## Phase 8 · Plan and result checks
 - Adaptive reserves whole displayed minutes for placement, due reviews, vocabulary, early reviews and targeted exercises. With a completed placement and 30 due cards, five minutes buys 30 estimated reviews. Actual duration depends on answer speed. Nature keeps its cumulative test.
 - Daily exercises count same-skill answers outside placement. A grammar topic uses only its own answers. Reading uses four questions across two passages. A daily Radar session excludes due words.
 - Card summaries list self-ratings. Objective reviews use recorded correctness. Exam results use the full question count, including skipped and unreached questions. No historical attempts are rewritten.
+
+## Audit phase 13 · Shared profile (v0.6.0)
+Settings, appearance, speech and translated labels share the selected profile. Three local React Profiler runs on Settings measured one profile get per mount and language change, down from nine. These are Dexie method calls, not disk I/O or device timings.
 
 ## Learning methods (v0.5.0)
 - Adaptive uses FSRS due cards first, then available time and the last 30 vocabulary answers within 30 days. Start at 3. After ten answers the daily suggestion is 1, 2, 3 or 5 based on accuracy thresholds of 65%, 80% and 90%. These are tunable heuristics.
@@ -104,3 +122,18 @@ Personal examples without a matching whole target and context are skipped in stu
 
 ## English pronunciation
 Automatic playback ranks device voices by accent and quality tier. Settings identifies the automatic choice and online alternatives. Verify audible results on real devices.
+
+## Phase 9 · Placement (v0.6.0)
+
+- The base test still has 20 items. A high but uncertain skill estimate can prompt an optional pair of previously unseen C1/C2 sources. Learners may save without them. Only a completed placement writes levels. Existing profiles are not reclassified.
+- Results report the model standard deviation and the levels spanning one standard deviation either side of each estimate. A perfect base run with seed 0 returned C1/C1/B2/B2 for vocabulary, grammar, reading and listening. Correct follow-ups returned C1/C1/C1/C1. This is a synthetic check, not validation against externally rated learners.
+- Four independent advanced passages (eight questions), four listening items and two C2 words bring the totals to 10 passages, 52 listening items and 122 words. C2 adjectives now account for 14 of 22 words, down from 14 of 20. The revised C1 inversion exercise keeps its ID. Listening item l-a1-3 cites the order.
+
+## Phase 10 · Accessibility and listening (v0.6.0)
+
+- Profile colours have English and Turkish names. Larger activation areas, wrapping controls, stronger secondary contrast and modal focus handling target the accessibility findings.
+- Failed audio supports replay or unscored advancement. Successful playback keeps the normal answer flow, including the scored “I don't know” action.
+- Physical iPad audio, VoiceOver and external keyboard testing remain open.
+
+## Personal recall pace · v0.6.0
+Question latency counts foreground time until submission. Listening starts after successful playback. Quiz, Radar and Nature reviews can earn Easy for repeated fast, correct, unassisted vocabulary recall. Manual flashcards, first graduation and Nature’s three-word quota stay unchanged.
