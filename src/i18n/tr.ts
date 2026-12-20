@@ -82,7 +82,7 @@ export const tr: Record<StringKey, string> = {
   'progress.retention': 'Hatırlama oranı', 'progress.accuracy': 'Doğru cevap oranı', 'progress.due': 'Tekrar bekleyen', 'progress.level': 'Tahmini seviye',
   'progress.growth': 'Kelime büyümesi', 'progress.retentionTrend': 'Hatırlama eğilimi', 'progress.skillRadar': 'Beceri radarı', 'progress.heatmap': 'Bilgi ısı haritası',
   'progress.calendar': 'Öğrenme takvimi', 'progress.mastery': 'Ustalık dağılımı', 'progress.weekly': 'Haftalık gelişim', 'progress.monthly': 'Aylık gelişim', 'progress.topMistakes': 'En sık yapılan hatalar',
-  'progress.estimatedHelp': 'Güncel hatırlama olasılıklarının toplamı (FSRS).', 'progress.activeHelp': 'Kelimeyi kendin üretebiliyorsun (hatırlama ≥ %70).', 'progress.passiveHelp': 'Tanıyorsun ama henüz güvenilir şekilde üretemiyorsun.',
+  'progress.estimatedHelp': 'Güncel hatırlama olasılıklarının toplamı (FSRS).', 'progress.activeHelp': 'En az 3 hatırlama denemesi ve en az %70 hatırlama puanı. Son yanıtlar daha çok ağırlık taşır.', 'progress.passiveHelp': 'Tekrara alınmış ancak aktif kelime eşiğine henüz ulaşmamış kelimeler.',
   'progress.retentionHelp': 'Son 30 günde "Tekrar" denmeyen aralıklı tekrarların oranı.',
   'mastery.new': 'Yeni', 'mastery.fragile': 'Kırılgan', 'mastery.developing': 'Gelişiyor', 'mastery.solid': 'Sağlam', 'mastery.mastered': 'Ustalaşıldı',
 
@@ -101,7 +101,7 @@ export const tr: Record<StringKey, string> = {
   'words.reject.length': '{record}. kayıt — Kelime 60 karakteri aşıyor.',
   'words.noValidRows': 'Geçerli kelime bulunamadı. Her satırda kelime ve Türkçe anlamı olmalı.',
   'words.importFailed': 'Dosya içe aktarılamadı. Hiçbir kelime eklenmedi.',
-  'words.scoreExplain': 'Öğrenme puanı (0–100) tanıma, hatırlama, dinleme, kullanım ve hafıza kalıcılığını birleştirir. Hatırlama olasılığı ise FSRS’in kelimeyi şu an hatırlayacağına dair tahminidir — ikisi farklı şeylerdir.',
+  'words.scoreExplain': 'Her beceride son yanıtların ağırlığı daha fazladır. Her beceri 3 denemeden sonra tam ağırlığıyla hesaba katılır. Eşleştirme turları Kelime DNA’sını etkilemez. Kalıcılık 60 günlük bellek istikrarında tam puana ulaşır. Hatırlama olasılığı, FSRS’in şu an için yaptığı ayrı bir tahmindir.',
 
   'settings.title': 'Ayarlar', 'settings.profile': 'Profil', 'settings.learning': 'Öğrenme', 'settings.appearance': 'Görünüm', 'settings.audio': 'Ses ve telaffuz', 'settings.data': 'Veri ve gizlilik', 'settings.about': 'Hakkında',
   'settings.uiLang': 'Arayüz dili', 'settings.accent': 'İngilizce türü', 'settings.dailyMinutes': 'Günlük çalışma süresi', 'settings.newWords': 'Günlük yeni kelime',

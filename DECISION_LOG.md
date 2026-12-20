@@ -39,6 +39,8 @@ Daily reminders stay informational until a scheduler exists. Preserve existing p
 | E1 | 2026-12-20 | Pair generated cloze prompts with a meaning cue and match case and common inflections | Avoid grading a plausible completion against a hidden intention |
 | 18 | 2026-12-18 | Comprehension checks name their example (`check.ex`) | Prevents question/sentence mismatches |
 | 19 | 2026-12-18 | SW update check on `visibilitychange` | iOS standalone PWAs resume rather than reload |
+| L6 | 2026-12-20 | Shuffle ties before sorting by Word DNA strength and vary formats within each channel | Prefer alternatives to the last format 75% of the time, retaining same-kind comparisons. Skip ambiguous word formation prompts. Keep Nature quick tests and the teaching sequence unchanged. |
+| L7 | 2026-12-20 | Keep existing score weights and exclude whole matching rounds from individual evidence | A combined result cannot identify the missed pair. Two perfect attempts reach only 2/3, so the effective 70% recall threshold requires three observations. |
 | W1 | 2026-12-20 | Listen to the waiting worker's activation and query its own build metadata | A first visit may have no controller. Reload only after explicit acceptance on a safe screen. Keep Workbox precaching. |
 | Loading | 2026-12-18 | Split study content from reading, listening and scenarios at route boundaries | Today uses vocabulary across levels for selection and progress. Workbox precaches every chunk for offline use. |
 | 20 | 2026-12-19 | Use unmodified Fisher–Yates for option display | Every answer position, including the first, must be possible; authored options and answer keys remain unchanged |

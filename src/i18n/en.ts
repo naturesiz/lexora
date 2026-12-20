@@ -80,7 +80,7 @@ export const en = {
   'progress.retention': 'Retention rate', 'progress.accuracy': 'Answer accuracy', 'progress.due': 'Due for review', 'progress.level': 'Estimated level',
   'progress.growth': 'Vocabulary growth', 'progress.retentionTrend': 'Retention trend', 'progress.skillRadar': 'Skill radar', 'progress.heatmap': 'Knowledge heatmap',
   'progress.calendar': 'Learning calendar', 'progress.mastery': 'Mastery distribution', 'progress.weekly': 'Weekly progress', 'progress.monthly': 'Monthly progress', 'progress.topMistakes': 'Most frequent mistakes',
-  'progress.estimatedHelp': 'Sum of current recall probabilities (FSRS).', 'progress.activeHelp': 'You can produce the word (recall ≥ 70%).', 'progress.passiveHelp': 'You recognise it but cannot reliably produce it yet.',
+  'progress.estimatedHelp': 'Sum of current recall probabilities (FSRS).', 'progress.activeHelp': 'At least 3 recall attempts and a recall score of 70% or more. Recent answers carry more weight.', 'progress.passiveHelp': 'Words in spaced review that have not yet reached the active threshold.',
   'progress.retentionHelp': 'Share of spaced reviews not rated "Again" (last 30 days).',
   'mastery.new': 'New', 'mastery.fragile': 'Fragile', 'mastery.developing': 'Developing', 'mastery.solid': 'Solid', 'mastery.mastered': 'Mastered',
 
@@ -99,7 +99,7 @@ export const en = {
   'words.reject.length': 'Record {record} — Word exceeds 60 characters.',
   'words.noValidRows': 'No valid words found. Each row needs a word and a Turkish meaning.',
   'words.importFailed': 'Could not import the file. No words were added.',
-  'words.scoreExplain': 'Learning score (0–100) combines recognition, recall, listening, usage and memory stability. Recall probability is FSRS’s estimate that you would remember it right now — they are different things.',
+  'words.scoreExplain': 'Recent answers carry more weight. Each skill reaches its full weighting after 3 attempts. Matching rounds do not affect Word DNA. The stability component reaches full credit at 60 days of memory stability. FSRS estimates your current recall probability separately.',
 
   'settings.title': 'Settings', 'settings.profile': 'Profile', 'settings.learning': 'Learning', 'settings.appearance': 'Appearance', 'settings.audio': 'Audio & pronunciation', 'settings.data': 'Data & privacy', 'settings.about': 'About',
   'settings.uiLang': 'Interface language', 'settings.accent': 'English variety', 'settings.dailyMinutes': 'Daily study time', 'settings.newWords': 'New words per day',

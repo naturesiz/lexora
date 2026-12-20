@@ -298,17 +298,23 @@ export function parseFamily(entry: string): { form: string; pos: string } | null
 
 export function wordFormation(w: Word, ctx: GenContext): Question | null {
   const forms = w.family.map(parseFamily).filter((f): f is { form: string; pos: string } => !!f && f.pos !== w.pos && !f.form.includes(' '))
-  const target = pick(forms, ctx.rng)
+  // An isolated prompt cannot disambiguate two derivatives of the same part of speech.
+  const target = pick(forms.filter(f => f.form !== w.word && forms.every(other => other === f || other.pos !== f.pos)), ctx.rng)
   if (!target) return null
   const t = L[ctx.lang]
-  // Distractors: other words' family forms with the same POS tag + the base word itself
-  const others = ctx.pool
-    .filter((p) => p.id !== w.id)
-    .flatMap((p) => p.family.map(parseFamily))
-    .filter((f): f is { form: string; pos: string } => !!f && f.pos === target.pos && !f.form.includes(' '))
-    .map((f) => f.form)
-  const ds = sample([...new Set(others)], 2, ctx.rng)
-  const options = [...new Set([target.form, w.word, ...ds])].slice(0, 4)
+  const excluded = new Set([w.word, ...forms.map(f => f.form)].map(x => x.toLowerCase()))
+  const others = new Map<string, string>()
+  for (const other of ctx.pool) {
+    if (other.id === w.id) continue
+    for (const entry of other.family) {
+      const f = parseFamily(entry)
+      if (f?.pos !== target.pos || f.form.includes(' ')) continue
+      const key = f.form.toLowerCase()
+      if (!excluded.has(key)) others.set(key, f.form)
+    }
+  }
+  if (others.size < 2) return null
+  const options = [target.form, ...sample([...others.values()], 3, ctx.rng)]
   const posName = t.posName[target.pos] ?? target.pos
   return base(w, 'word-formation', {
     format: 'choice', instruction: t.formation(posName, w.word), prompt: w.word, audio: w.word,

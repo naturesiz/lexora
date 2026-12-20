@@ -27,7 +27,6 @@
       ],
       "antonyms": [],
       "family": [
-        "familiar (adj)",
         "families (n, plural)"
       ],
       "collocations": [
@@ -325,7 +324,6 @@
         "free"
       ],
       "family": [
-        "business (n)",
         "busily (adv)"
       ],
       "collocations": [
@@ -483,8 +481,8 @@
       "tr": "erken",
       "definition": "happening before the usual or expected time",
       "examples": [
-        "I get up {early} on weekdays.",
-        "We arrived {early}, so we waited outside."
+        "I take the {early} bus to school.",
+        "We were {early}, so we waited outside."
       ],
       "synonyms": [],
       "antonyms": [
@@ -495,7 +493,7 @@
       ],
       "collocations": [
         "early morning",
-        "get up early",
+        "early bus",
         "too early"
       ],
       "check": {
@@ -508,8 +506,8 @@
         "ex": 1
       },
       "examplesTr": [
-        "Hafta içi erken kalkarım.",
-        "Erken vardık, bu yüzden dışarıda bekledik."
+        "Okula sabah erken kalkan otobüsle giderim.",
+        "Erken gelmiştik, bu yüzden dışarıda bekledik."
       ]
     },
     {

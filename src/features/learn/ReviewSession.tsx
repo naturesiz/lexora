@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { db } from '../../db/db'
+import { lastWordKinds } from '../../engine/lastWordKinds'
 import { naturePlan } from '../../engine/studyMode'
 import { dateKey } from '../../lib/date'
 import { Link, useSearchParams } from 'react-router-dom'
 import type { Word } from '../../content/schema'
 import { allWordsFor, dueStates, getStates, recordAnswer, reviewWord } from '../../db/repo'
-import type { WordState } from '../../db/types'
+import type { QuestionKind, WordState } from '../../db/types'
 import { formatInterval, previewIntervals, type ReviewRating } from '../../engine/fsrs'
 import { adaptiveReviewKinds, ratingFromAnswer } from '../../engine/learningLoop'
 import { memoryRadar, plannedRadar } from '../../engine/memoryRadar'
@@ -41,7 +43,7 @@ export function ReviewSession() {
   const limit = Math.min(MAX_PER_SESSION, Math.max(1, Math.floor(Number(params.get('n'))) || MAX_PER_SESSION))
   const mode = nature || params.get('mode') === 'quiz' ? 'quiz' : 'cards'
   const source = params.get('source') === 'radar' ? 'radar' : 'due'
-  const [items, setItems] = useState<Array<{ s: WordState; w: Word }> | null>(null)
+  const [items, setItems] = useState<Array<{ s: WordState; w: Word; previous?: QuestionKind }> | null>(null)
   const [pool, setPool] = useState<Word[]>([])
   const [i, setI] = useState(0)
   const [flipped, setFlipped] = useState(false)
@@ -53,6 +55,7 @@ export function ReviewSession() {
   const { run, blocked, notice } = useSessionSave()
 
   useEffect(() => {
+    let cancelled = false
     void (async () => {
       const words = await allWordsFor(p.id)
       const byId = new Map(words.map((w) => [w.id, w]))
@@ -75,16 +78,23 @@ export function ReviewSession() {
         // light shuffle within chunks of 5 so order is not predictable but overdue still comes first
         states = states.reduce<WordState[][]>((acc, s, k) => { (acc[Math.floor(k / 5)] ??= []).push(s); return acc }, []).flatMap((c) => shuffle(c))
       }
+      const recent = objective && !nature ? lastWordKinds(await db.attempts.where('[profileId+at]')
+        .between([p.id, 0], [p.id, Infinity], true).reverse().limit(120).toArray()) : null
+      if (cancelled) return
       setPool(words)
-      setItems(states.map((s) => ({ s, w: byId.get(s.wordId) })).filter((x): x is { s: WordState; w: Word } => !!x.w))
+      setItems(states.flatMap(s => {
+        const w = byId.get(s.wordId)
+        return w ? [{ s, w, previous: recent?.get(s.wordId) }] : []
+      }))
     })()
-  }, [p.id, source, nature, limit, planned])
+    return () => { cancelled = true }
+  }, [p.id, source, nature, limit, planned, objective])
 
   const cur = items?.[i]
   useEffect(() => {
     shownAt.current = performance.now()
     setFlipped(false)
-    if (cur && objective) setQuestion(firstAvailable(cur.w, nature ? ['reverse-choice', 'meaning-choice', 'recall-typed'] : adaptiveReviewKinds(cur.s.dna), { pool, lang }))
+    if (cur && objective) setQuestion(firstAvailable(cur.w, nature ? ['reverse-choice', 'meaning-choice', 'recall-typed'] : adaptiveReviewKinds(cur.s.dna, Math.random, cur.previous), { pool, lang }))
     else setQuestion(null)
   }, [cur?.s.wordId, i, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 

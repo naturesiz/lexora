@@ -28,6 +28,9 @@ Local verification included 89 tests and 18 Chromium E2E cases. Counts in earlie
 - Fixed a race in the E2E restore test (waited for the profiles screen).
 - **Not merged**: Codex vocabulary expansion (180 words). Every new word was an adjective, sentences were templated ("Can drew a big garden…"), and 110 of 180 comprehension checks only asked for a person's name. Needs rewriting before it is merged.
 
+## Audit phase 12 · Learning quality (pending release)
+Adaptive review considers a profile’s latest 120 attempts. Practice uses its existing 90-day history. For each word, placement evidence is ignored when choosing a different format. Short vocabulary plans keep their requested size and skill. Progress and Word DNA explain the evidence threshold and matching exclusion in both languages. Corrected early, meticulous, pervasive, esoteric and pernicious examples or translations and reviewed derivatives for family, busy and equivocal.
+
 ## Phase 8 · Plan and result checks
 - Adaptive reserves whole displayed minutes for placement, due reviews, vocabulary, early reviews and targeted exercises. With a completed placement and 30 due cards, five minutes buys 30 estimated reviews. Actual duration depends on answer speed. Nature keeps its cumulative test.
 - Daily exercises count same-skill answers outside placement. A grammar topic uses only its own answers. Reading uses four questions across two passages. A daily Radar session excludes due words.
