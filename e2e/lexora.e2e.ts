@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs"
 import { expect, test as base, type Page } from '@playwright/test'
 
 const test = base.extend({
@@ -235,3 +236,33 @@ test('timed exam reports an unanswered paper and freezes its summary', async ({ 
   await page.clock.fastForward(60000)
   expect(await page.locator('.summary-hero').innerText()).toBe(summary)
 })
+
+for (const accept of [true, false]) {
+  test('advanced vocabulary check ' + (accept ? 'accepted' : 'declined'), async ({ page }) => {
+    const answers = new Map<string, string>()
+    for (const level of ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']) {
+      const pack = JSON.parse(readFileSync('content/packs/vocab-' + level + '.json', 'utf8'))
+      for (const item of pack.items) answers.set(item.word, item.tr)
+    }
+    await page.goto('/#/placement')
+    await button(page, 'Start').click()
+    for (let i = 0; i < 20; i++) {
+      await expect(page.getByText(i + '/20', { exact: true })).toBeVisible()
+      if (i < 6) {
+        const word = await page.locator('.q-prompt').innerText()
+        await page.getByRole('group').getByText(answers.get(word)!, { exact: true }).click()
+      } else await button(page, "I don't know").click()
+    }
+    await expect(page.getByText(/Try 2 more questions/)).toBeVisible()
+    if (accept) {
+      await button(page, 'Try extra questions').click()
+      for (let i = 0; i < 2; i++) {
+        await expect(page.getByText(i + '/2', { exact: true })).toBeVisible()
+        await button(page, "I don't know").click()
+      }
+    } else await button(page, 'Save current results').click()
+    await expect(page.getByText('Your estimated level', { exact: true })).toBeVisible()
+    await expect(page.getByText(accept ? '6/8' : '6/6', { exact: true })).toBeVisible()
+    await expect(page.getByText(/Estimated range/)).toHaveCount(4)
+  })
+}

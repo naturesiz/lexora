@@ -51,6 +51,12 @@ export const en = {
   'flash.meaning': 'Meaning', 'flash.examples': 'Examples', 'flash.synonyms': 'Synonyms', 'flash.antonyms': 'Antonyms', 'flash.family': 'Word family', 'flash.collocations': 'Collocations',
   'flash.definition': 'Definition',
 
+  'placement.followTitle': 'Advanced check',
+  'placement.followBody': 'You scored highly in these skills. Try {n} more questions for a more precise estimate.',
+  'placement.followStart': 'Try extra questions',
+  'placement.followSkip': 'Save current results',
+  'placement.band': 'Estimated range {band} · Standard deviation {se}',
+  'placement.uncertainty': 'The range extends one model standard deviation each way. A wider range means more uncertainty.',
   'placement.title': 'Placement test', 'placement.intro': 'Questions adapt to your answers: they get harder when you are right and easier when you are not. Guessing is fine; "I don\'t know" is better than a random guess.',
   'placement.disclaimer': 'This is an estimate for personalising your study plan — not an official CEFR certificate.',
   'placement.section': 'Section {n} of 4', 'placement.result': 'Your estimated level', 'placement.strengths': 'Strengths', 'placement.weaknesses': 'Focus areas',

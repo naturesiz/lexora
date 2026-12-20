@@ -2,7 +2,7 @@
   "id": "core-grammar",
   "kind": "grammar",
   "title": "Core Grammar A1–C2",
-  "version": 1,
+  "version": 2,
   "license": "Original LEXORA content, CC BY 4.0",
   "topics": [
     {
@@ -1520,17 +1520,17 @@
       "level": "C1",
       "topic": "inversion",
       "type": "choice",
-      "prompt": "Never before ___ such a storm.",
+      "prompt": "Only after the second vote ___ the proposal.",
       "options": [
-        "have I seen",
-        "I have seen",
-        "have seen I"
+        "did the board approve",
+        "the board approved",
+        "did the board approved"
       ],
-      "explanation": "Fronted never requires auxiliary–subject inversion.",
+      "explanation": "A fronted restriction with only after triggers inversion in the main clause.",
       "why": [
         null,
-        "Statement order fails after fronted never.",
-        "The subject belongs before seen."
+        "The auxiliary must precede the subject after this opening restriction.",
+        "Did carries the past tense, so approve must be in the base form."
       ]
     },
     {

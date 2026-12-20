@@ -53,6 +53,12 @@ export const tr: Record<StringKey, string> = {
   'flash.meaning': 'Anlamı', 'flash.examples': 'Örnekler', 'flash.synonyms': 'Eş anlamlılar', 'flash.antonyms': 'Zıt anlamlılar', 'flash.family': 'Kelime ailesi', 'flash.collocations': 'Eşdizimler',
   'flash.definition': 'Tanım',
 
+  'placement.followTitle': 'İleri düzey kontrolü',
+  'placement.followBody': 'Bu becerilerde yüksek puan aldın. Daha net bir tahmin için {n} ek soru çözebilirsin.',
+  'placement.followStart': 'Ek sorulara geç',
+  'placement.followSkip': 'Mevcut sonuçları kaydet',
+  'placement.band': 'Tahmini aralık {band} · Standart sapma {se}',
+  'placement.uncertainty': 'Aralık, modelin tahmininin bir standart sapma altını ve üstünü gösterir. Geniş aralık daha fazla belirsizlik demektir.',
   'placement.title': 'Seviye belirleme sınavı', 'placement.intro': 'Sorular cevaplarına göre uyarlanır: doğru bildikçe zorlaşır, yanıldıkça kolaylaşır. Emin değilsen rastgele tahmin yerine "Bilmiyorum" de.',
   'placement.disclaimer': 'Bu sonuç çalışma planını kişiselleştirmek için bir tahmindir — resmi bir CEFR sertifikası değildir.',
   'placement.section': 'Bölüm {n} / 4', 'placement.result': 'Tahmini seviyen', 'placement.strengths': 'Güçlü yönler', 'placement.weaknesses': 'Odaklanılacaklar',

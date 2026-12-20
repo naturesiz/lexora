@@ -11,9 +11,9 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 | 0 | Architecture, tooling, git | ✅ done |
 | 1 | PWA infrastructure, design system | ✅ done |
 | 2 | Multi-user profiles | ✅ done — profile reset includes levels and progress in one transaction |
-| 3 | Flashcards, word bank (120 words) | ✅ done — content needs to grow |
+| 3 | Flashcards, word bank (122 words) | ✅ done — content needs to grow |
 | 4 | FSRS + learning algorithm (DNA, score) | ✅ done — retries respect prerequisites and resume includes prior mistakes |
-| 5 | Adaptive placement test | ✅ done — item bank small (see below) |
+| 5 | Adaptive placement test | Optional upper-band checks and per-skill uncertainty. Independent calibration pending. |
 | 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates. Practice and exam targets exclude suspended words |
 | 7 | Daily personalised plan | Adaptive budget and target counts aligned with sessions. Nature keeps cumulative review. Compare retention and time burden over multiple weeks. |
 | 8 | Progress & analytics | ✅ done — one active interval per completed review |
@@ -29,7 +29,7 @@ Pull requests targeting main have a dedicated verification workflow without depl
 Cloze follow-up (E1) — review generated distractors with a second editor before expanding the bank.
 
 ## Next steps (priority order)
-1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (currently 8). Calibrate placement item difficulty with real answer data. Before expanding the bank, keep JSON compatibility for multiple examples per word.
+1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (8 at A1–B2 and 10 at C1–C2). Calibrate placement item difficulty with real answer data. Before expanding the bank, keep JSON compatibility for multiple examples per word.
 2. **Deploy (Phase 12)** — static HTTPS host (Cloudflare Pages / Netlify / GitHub Pages). `npm run build` → `dist/`. Test Add to Home Screen on iPhone/iPad.
 3. **E2E tests** — Playwright flows: onboarding, learn loop, review, backup round-trip, offline reload. Quota-failure tests now cover learning and placement retry.
 4. **Bundle size** — entry now 446.97 kB. Monitor the study chunk as vocabulary grows.
@@ -43,3 +43,5 @@ Cloze follow-up (E1) — review generated distractors with a second editor befor
 E2 — Four flagged questions revised. Continue independent editorial review of the remaining bank before expansion.
 
 - Test premium and compact voice selection on physical iPads with and without connectivity.
+
+Phase 9 follow-up — Compare the short and extended versions on the same independently rated learner sample. Report error by skill, adjacent-level agreement and C1/C2 confusion, including those declining extra questions. Audit remaining UK IPA and sense labels before moving any existing items.

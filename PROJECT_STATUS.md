@@ -104,3 +104,9 @@ Personal examples without a matching whole target and context are skipped in stu
 
 ## English pronunciation
 Automatic playback ranks device voices by accent and quality tier. Settings identifies the automatic choice and online alternatives. Verify audible results on real devices.
+
+## Phase 9 · Placement (pending release)
+
+- The base test still has 20 items. A high but uncertain skill estimate can prompt an optional pair of previously unseen C1/C2 sources. Learners may save without them. Only a completed placement writes levels. Existing profiles are not reclassified.
+- Results report the model standard deviation and the levels spanning one standard deviation either side of each estimate. A perfect base run with seed 0 returned C1/C1/B2/B2 for vocabulary, grammar, reading and listening. Correct follow-ups returned C1/C1/C1/C1. This is a synthetic check, not validation against externally rated learners.
+- Four independent advanced passages (eight questions), four listening items and two C2 words bring the totals to 10 passages, 52 listening items and 122 words. C2 adjectives now account for 14 of 22 words, down from 14 of 20. The revised C1 inversion exercise keeps its ID. Listening item l-a1-3 cites the order.

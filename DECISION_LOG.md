@@ -49,3 +49,9 @@ Release 0.4.0 combines the two question branches and the PWA feature in a single
 
 ## Speech
 Keep native synthesis and explicit voice choices. Prefer installed voices for offline lessons. Apple quality markers can live in the URI.
+
+## Placement follow-up and content review
+
+After at least four answers, offer new probes for a skill with accuracy ≥80%, estimated ability ≥3.5 and posterior SD ≥0.5. These are provisional product thresholds. Draw at most one C1 and one C2 item for each eligible skill. Exclude previously used source IDs including whole reading passages. Apply the same estimator with no promotion bonus. A one-SD band describes uncertainty under this model. It carries no certified coverage probability.
+
+For new vocabulary, check the intended sense and British transcription against Cambridge Dictionary. Omit syllable separators in broad IPA. Use original examples and Turkish translations. Review sources for [constraint](https://dictionary.cambridge.org/dictionary/english/constraint) and [reconcile](https://dictionary.cambridge.org/dictionary/english/reconcile). Keep existing levels stable pending a separate editorial review of sense-dependent differences. Check new grammar prompts against existing trigger and answer patterns and support listening explanations with words from the audio.
