@@ -1,5 +1,8 @@
 # Decision Log
 
+
+Daily reminders stay informational until a scheduler exists. Preserve existing preferences without requesting notification access.
+
 | # | Date | Decision | Why |
 |---|---|---|---|
 | 1 | 2026-12-18 | React 19 + TypeScript (strict) + Vite 8 | Mature ecosystem, fast builds, easy for other agents to work on |

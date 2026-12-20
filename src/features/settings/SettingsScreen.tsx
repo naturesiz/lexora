@@ -123,12 +123,7 @@ export default function SettingsScreen() {
       </Section>
 
       <Section title={t('settings.reminders')}>
-        <Row label={t('settings.reminders')} hint={t('settings.remindersNote')}>
-          <Switch checked={s.reminders} label={t('settings.reminders')} onChange={async (v) => {
-            if (v && 'Notification' in window && Notification.permission === 'default') await Notification.requestPermission()
-            set({ reminders: v })
-          }} />
-        </Row>
+        <p className="muted">{t('settings.remindersNote')}</p>
       </Section>
 
       <Section title={t('settings.data')}>

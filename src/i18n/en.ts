@@ -98,7 +98,7 @@ export const en = {
   'settings.voiceHelp': 'For the most natural voice on iPhone/iPad: Settings → Accessibility → Spoken Content → Voices → English → download a “Premium” or “Enhanced” voice (e.g. Ava, Zoe, Serena, Jamie). Then pick it here.',
   'settings.translations': 'Turkish translation under sentences', 'settings.translationsHint': 'Tap “Türkçesi” under an example to reveal it. Hidden during questions until you answer.',
   'common.showTr': 'Turkish', 'common.hideTr': 'Hide',
-  'settings.reminders': 'Daily reminder', 'settings.remindersNote': 'Browser notifications work only while the app is open; true push reminders need a server (planned).',
+  'settings.reminders': 'Daily reminder', 'settings.remindersNote': 'Daily reminders are unavailable. Lexora will not send notifications.',
   'settings.offline': 'Offline mode', 'settings.offlineReady': 'Ready — the app and all content are stored on this device.', 'settings.offlineNot': 'Offline cache is not active (development mode or unsupported browser).',
   'settings.storage': 'Persistent storage', 'settings.storageOn': 'Granted — the browser will not clear your data automatically.', 'settings.storageOff': 'Not granted. On iPhone, add the app to the Home Screen to keep data safer.',
   'settings.backup': 'Back up this profile', 'settings.backupAll': 'Back up all profiles', 'settings.restore': 'Restore from backup', 'settings.restored': 'Restored: {n} records updated, {m} skipped (unchanged, older or owned by another profile)',

@@ -1,5 +1,8 @@
 # Project Status — v0.4.0 (2026-12-20)
 
+
+## v0.4.0 release baseline
+Local verification included 89 tests and 18 Chromium E2E cases. Counts in earlier sections reflect individual changes. The reminders section now explains that no notification scheduler is available.
 ## Cloze questions (v0.4.0)
 - Generated choices include a Turkish meaning cue. The full example translation remains in feedback. A small pool or unsupported form can trigger typed recall.
 
@@ -49,11 +52,11 @@
 ## Question evidence (v0.4.0)
 - Revised the B1 sushi question, B2 deduction, A1 weather check and C2 reception inference. Item IDs, levels and the first-correct convention are preserved.
 
-## Verified
+## Historical verification before v0.3.1
 - Profile reset now commits placement, levels and all learning records together. Tests cover failure of the final write, retained settings and an untouched second profile.
 - Added eight grammar and five listening items per level, bringing the totals to 80 and 48 respectively.
 - `npm run typecheck` clean (TS strict + noUncheckedIndexedAccess).
-- `npm test`: 41 unit/integration tests pass (engine, content validation, profile isolation, FSRS reviews, custom words, backup round-trip).
+- `npm test`: 41 unit/integration tests passed (engine, content validation, profile isolation, FSRS reviews, custom words, backup round-trip).
 - `npm run build`: production build + service worker (74 precached files).
 - Headless Chrome smoke run (390×844 and 1366×900): onboarding → Today → learning loop (40 steps) → all main screens, no console errors.
 - Run `npx playwright install chromium` then `npm run e2e` for the production preview suite. All eight checks passed on Chromium with desktop and iPhone 13 viewports.

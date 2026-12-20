@@ -125,6 +125,8 @@ test('retry the last step, graduate and review the due flashcard', async ({ page
 
 test('change interface language and control Turkish examples', async ({ page }) => {
   await page.goto('/#/settings')
+  await expect(page.getByText(/Daily reminders are unavailable/)).toBeVisible()
+  await expect(page.getByRole('switch', { name: 'Daily reminder' })).toHaveCount(0)
   await page.getByText('Türkçe', { exact: true }).click()
   await expect(page.getByRole('heading', { name: 'Ayarlar' })).toBeVisible()
   await page.goto('/#/words/family')

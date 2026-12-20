@@ -100,7 +100,7 @@ export const tr: Record<StringKey, string> = {
   'settings.voiceHelp': 'iPhone/iPad’de en doğal ses için: Ayarlar → Erişilebilirlik → Seslendirilen İçerik → Sesler → İngilizce → “Premium” veya “Geliştirilmiş” bir ses indir (ör. Ava, Zoe, Serena, Jamie). Sonra buradan seç.',
   'settings.translations': 'Cümlelerin altında Türkçe çeviri', 'settings.translationsHint': 'Örnek cümlenin altındaki “Türkçesi”ne dokununca görünür. Sorularda cevap verene kadar gizli kalır.',
   'common.showTr': 'Türkçesi', 'common.hideTr': 'Gizle',
-  'settings.reminders': 'Günlük hatırlatma', 'settings.remindersNote': 'Tarayıcı bildirimleri yalnızca uygulama açıkken çalışır; gerçek push hatırlatmaları bir sunucu gerektirir (planlandı).',
+  'settings.reminders': 'Günlük hatırlatma', 'settings.remindersNote': 'Günlük hatırlatmalar henüz kullanılamıyor. Lexora bildirim göndermeyecek.',
   'settings.offline': 'Çevrimdışı mod', 'settings.offlineReady': 'Hazır — uygulama ve tüm içerik bu cihazda saklanıyor.', 'settings.offlineNot': 'Çevrimdışı önbellek etkin değil (geliştirme modu veya desteklenmeyen tarayıcı).',
   'settings.storage': 'Kalıcı depolama', 'settings.storageOn': 'Verildi — tarayıcı verilerini otomatik silmez.', 'settings.storageOff': 'Verilmedi. iPhone’da verilerin daha güvende olması için uygulamayı ana ekrana ekle.',
   'settings.backup': 'Bu profili yedekle', 'settings.backupAll': 'Tüm profilleri yedekle', 'settings.restore': 'Yedekten geri yükle', 'settings.restored': 'Geri yüklendi: {n} kayıt güncellendi, {m} kayıt atlandı (aynı, daha eski veya başka profile ait)',

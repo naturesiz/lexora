@@ -16,9 +16,9 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 | 7 | Daily personalised plan | ✅ done |
 | 8 | Progress & analytics | ✅ done — one active interval per completed review |
 | 9 | Innovative modules | ✅ first versions (Radar, DNA, Mistake Lab, Stories, Map, Exam, Simulator) |
-| 10 | Settings, backup, offline | Backup validation and restore preview added. Verify large files on physical iOS. Reminders remain limited. |
+| 10 | Settings, backup, offline | Backup validation and restore preview added. Verify large files on physical iOS. Reminder scheduling is unavailable. Do not request permission until scheduling works. |
 | 11 | Security, tests, optimisation | 🟡 partial — Playwright flows in step 3 run before deployment on Chromium. Physical iOS testing remains open. |
-| 12 | Production deployment | ⬜ not started |
+| 12 | Production deployment | Pages deployment configured with build and E2E gates |
 
 W1 — Verify foreground and manual checks on a home-screen iPad with an existing profile. Compare the displayed build, completed lessons and offline reopen before and after acceptance.
 
