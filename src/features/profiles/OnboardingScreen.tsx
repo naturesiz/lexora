@@ -17,6 +17,7 @@ export function OnboardingScreen() {
   const t = makeT(lang)
   const [name, setName] = useState('')
   const [color, setColor] = useState(PROFILE_COLORS[Math.floor(Math.random() * PROFILE_COLORS.length)] as string)
+  const [learningMode, setLearningMode] = useState<'adaptive' | 'nature'>('adaptive')
   const [minutes, setMinutes] = useState(15)
   const [focus, setFocus] = useState<Category[]>(['general', 'daily'])
   const [busy, setBusy] = useState(false)
@@ -24,7 +25,7 @@ export function OnboardingScreen() {
   const submit = async () => {
     if (!name.trim() || busy) return
     setBusy(true)
-    const p = await createProfile(name, color, { uiLang: lang, dailyMinutes: minutes, newWordsPerDay: minutes <= 10 ? 5 : minutes >= 30 ? 12 : 8, focusCategories: focus })
+    const p = await createProfile(name, color, { uiLang: lang, dailyMinutes: minutes, learningMode, focusCategories: focus })
     setActive(p.id)
     navigate('/welcome', { replace: true })
   }
@@ -58,6 +59,10 @@ export function OnboardingScreen() {
             <Segmented value={lang} onChange={setLang} options={[{ value: 'tr', label: 'Türkçe' }, { value: 'en', label: 'English' }]} />
           </div>
           <div className="row-between wrap">
+            <span className="field-label">{t('onboard.goal')}</span>
+            <Segmented label={t('method.title')} value={learningMode} onChange={setLearningMode}
+              options={[{ value: 'adaptive', label: t('method.adaptive') }, { value: 'nature', label: t('method.nature') }]} />
+            <small className="muted">{t(learningMode === 'nature' ? 'method.natureHelp' : 'method.adaptiveHelp')}</small>
             <span className="field-label">{t('onboard.goal')}</span>
             <Segmented value={minutes} onChange={setMinutes} options={[5, 10, 15, 30].map((m) => ({ value: m, label: `${m} ${t('common.min')}` }))} />
           </div>

@@ -179,7 +179,7 @@ describe('learning loop', () => {
 })
 
 describe('daily plan', () => {
-  const base = { dueCount: 0, fadingCount: 0, newWordsGoal: 8, newWordsAvailable: 100, dailyMinutes: 15, weakestSkill: null, weakTopic: null, hasPlacement: true, doneToday: { reviews: 0, newWords: 0, skillMinutes: 0 } }
+  const base = { dueCount: 0, fadingCount: 0, newWordsGoal: 8, newWordsAvailable: 100, dailyMinutes: 15, weakestSkill: null, weakTopic: null, hasPlacement: true, doneToday: { reviews: 0, newWords: 0, answers: [] } }
   it('suggests new words when there is no backlog', () => {
     const p = buildDailyPlan(base)
     expect(p.find((i) => i.kind === 'learn')!.count).toBe(8)

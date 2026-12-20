@@ -63,24 +63,32 @@ export function buildQuiz(params: URLSearchParams, d: QuizData): BuiltQuiz {
   const byId = new Map(words.map((w) => [w.id, w]))
   const learned = states.filter((s) => s.card && s.card.reps > 0).map((s) => byId.get(s.wordId)).filter((w): w is Word => !!w)
 
+  const requested = Math.floor(Number(params.get('n')))
+  const limit = requested > 0 ? Math.min(6, requested) : undefined
   if (preset === 'topic') {
     const topic = params.get('topic') ?? ''
-    return { questions: grammarSet([], attempts, 8, lang, topic), lessonTopic: topic }
+    return { questions: grammarSet([], attempts, limit ?? 8, lang, topic), lessonTopic: topic }
   }
 
   if (preset === 'skill') {
     const skill = (params.get('skill') ?? 'grammar') as Skill
     const lv = d.profile.level[skill]
-    if (skill === 'grammar') return { questions: grammarSet(near(lv), attempts, 8, lang) }
+    if (skill === 'grammar') return { questions: grammarSet(near(lv), attempts, limit ?? 8, lang) }
     if (skill === 'reading') {
       const ps = shuffle(content.passages.filter((p) => near(lv, 0).includes(p.level))).concat(shuffle(content.passages.filter((p) => near(lv).includes(p.level))))
       const chosen = [...new Map(ps.map((p) => [p.id, p])).values()].slice(0, 2)
-      return { questions: chosen.flatMap((p) => p.questions.map((_, i) => readingQuestion(p, i, lang)).filter((q): q is Question => !!q)) }
+      return { questions: chosen.flatMap((p) => p.questions.map((_, i) => readingQuestion(p, i, lang)).filter((q): q is Question => !!q)).slice(0, limit) }
     }
     if (skill === 'listening') {
       const items = shuffle(content.listening.filter((l) => near(lv).includes(l.level))).slice(0, 6)
       const wordListen = sample(learned, 3).map((w) => firstAvailable(w, ['listening-sentence', 'listening-word'], { pool: words, lang }))
-      return { questions: shuffle([...items.map((l) => listeningQuestion(l, lang)), ...wordListen]) }
+      return { questions: shuffle([...items.map((l) => listeningQuestion(l, lang)), ...wordListen]).slice(0, limit) }
+    }
+    if (limit) {
+      // Adaptive word questions can be listening. Keep a planned vocabulary set on skill.
+      const preferred = learned.length >= limit ? learned : words.filter(w => near(lv).includes(w.level))
+      return { questions: sample(preferred.length >= limit ? preferred : words, limit)
+        .map(w => firstAvailable(w, ['reverse-choice', 'meaning-choice'], { pool: words, lang })) }
     }
     const ws = learned.length >= 6 ? sample(learned, 10) : sample(words.filter((w) => near(d.profile.level.vocabulary).includes(w.level)), 10)
     return { questions: wordQuestions(ws, stateMap, words, lang) }

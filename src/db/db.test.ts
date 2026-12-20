@@ -1,3 +1,6 @@
+import Dexie from 'dexie'
+import { newProfile, newWordState } from './defaults'
+import { dateKey } from '../lib/date'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { __setDb, db, LexoraDB } from './db'
 import * as repo from './repo'
@@ -78,4 +81,30 @@ describe('backup', () => {
     expect(parseBackup('nope').ok).toBe(false)
     expect(parseBackup('{"app":"other"}').ok).toBe(false)
   })
+})
+
+it('opens a v1 profile, reads old backups and persists profile-specific Nature tests', async () => {
+  const old = new Dexie('study-mode')
+  old.version(1).stores({ profiles: 'id, updatedAt',
+    wordStates: '[profileId+wordId], profileId, [profileId+due], [profileId+status], updatedAt' })
+  const p = newProfile('old', 'Ada', '#123')
+  delete p.settings.learningMode
+  await old.table('profiles').add(p)
+  const prior = { ...newWordState(p.id, 'garden'), favorite: true }
+  await old.table('wordStates').add(prior)
+  old.close()
+  __setDb(new LexoraDB('study-mode'))
+  await db.open()
+  expect((await db.profiles.get(p.id))?.settings.learningMode).toBe('adaptive')
+  expect(await repo.getState(p.id, 'garden')).toEqual(prior)
+  const legacy = { ...await exportBackup(), profiles: [p], schemaVersion: 1 }
+  expect(parseBackup(JSON.stringify(legacy)).ok).toBe(true)
+  const b = await repo.createProfile('Bo', '#456', { learningMode: 'nature' })
+  await repo.graduateWord(p.id, 'family', 3)
+  await repo.graduateWord(b.id, 'family', 3, true)
+  await repo.reviewWord(b.id, 'family', 1, 2000, true)
+  expect((await repo.getState(p.id, 'family')).natureDay).toBeUndefined()
+  const result = parseBackup(JSON.stringify(await exportBackup(b.id)))
+  expect(result.ok && result.data.wordStates[0]).toMatchObject({ natureDay: dateKey(), natureTestDay: dateKey() })
+  await db.delete()
 })

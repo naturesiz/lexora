@@ -1,5 +1,7 @@
 # Roadmap
 
+v0.5.0 brings Adaptive and Nature, voice selection, honest reminders and task-specific daily progress. Verify speech and database upgrades on physical iPads.
+
 v0.4.0 combines contextual question fixes (E1/E2) and manual update checks (W1). Verify on physical iOS.
 
 Personal vocabulary uses contextual examples for study. Further work includes feedback for unsupported forms at import.
@@ -13,12 +15,12 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 | 4 | FSRS + learning algorithm (DNA, score) | ✅ done — retries respect prerequisites and resume includes prior mistakes |
 | 5 | Adaptive placement test | ✅ done — item bank small (see below) |
 | 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates. Practice and exam targets exclude suspended words |
-| 7 | Daily personalised plan | ✅ done |
+| 7 | Daily personalised plan | Adaptive budget and target counts aligned with sessions. Nature keeps cumulative review. Compare retention and time burden over multiple weeks. |
 | 8 | Progress & analytics | ✅ done — one active interval per completed review |
 | 9 | Innovative modules | ✅ first versions (Radar, DNA, Mistake Lab, Stories, Map, Exam, Simulator) |
-| 10 | Settings, backup, offline | Backup validation and restore preview added. Verify large files on physical iOS. Reminders remain limited. |
+| 10 | Settings, backup, offline | Backup validation and restore preview added. Verify large files on physical iOS. Reminder scheduling is unavailable. Do not request permission until scheduling works. |
 | 11 | Security, tests, optimisation | 🟡 partial — Playwright flows in step 3 run before deployment on Chromium. Physical iOS testing remains open. |
-| 12 | Production deployment | ⬜ not started |
+| 12 | Production deployment | Pages deployment configured with build and E2E gates |
 
 W1 — Verify foreground and manual checks on a home-screen iPad with an existing profile. Compare the displayed build, completed lessons and offline reopen before and after acceptance.
 
@@ -39,3 +41,5 @@ Cloze follow-up (E1) — review generated distractors with a second editor befor
 10. **Content tooling** — pack validator CLI, CSV→pack converter, pack import from Settings. Custom word files now report skipped rows and commit valid rows atomically.
 
 E2 — Four flagged questions revised. Continue independent editorial review of the remaining bank before expansion.
+
+- Test premium and compact voice selection on physical iPads with and without connectivity.

@@ -61,9 +61,17 @@ export default function SettingsScreen() {
   useEffect(() => {
     void navigator.storage?.persisted?.().then(setPersisted).catch(() => setPersisted(false))
     const load = () => { setVoice(speechSupported() && hasEnglishVoice()); setVoiceList(rankedVoices(p.settings.accent)) }
-    setTimeout(load, 400)
+    load()
+    window.addEventListener('online', load)
+    window.addEventListener('offline', load)
+    window.addEventListener('focus', load)
     if (speechSupported()) speechSynthesis.addEventListener?.('voiceschanged', load)
-    return () => { if (speechSupported()) speechSynthesis.removeEventListener?.('voiceschanged', load) }
+    return () => {
+      window.removeEventListener('online', load)
+      window.removeEventListener('offline', load)
+      window.removeEventListener('focus', load)
+      if (speechSupported()) speechSynthesis.removeEventListener?.('voiceschanged', load)
+    }
   }, [p.settings.accent])
 
   return (
@@ -84,7 +92,10 @@ export default function SettingsScreen() {
 
       <Section title={t('settings.learning')}>
         <Row label={t('settings.dailyMinutes')}><Segmented value={s.dailyMinutes} onChange={(v) => set({ dailyMinutes: v })} options={[5, 10, 15, 20, 30, 45].map((m) => ({ value: m, label: `${m}` }))} /></Row>
-        <Row label={t('settings.newWords')}><Segmented value={s.newWordsPerDay} onChange={(v) => set({ newWordsPerDay: v })} options={[3, 5, 8, 12, 20].map((m) => ({ value: m, label: `${m}` }))} /></Row>
+        <Row label={t('method.title')} hint={t(s.learningMode === 'nature' ? 'method.natureHelp' : 'method.adaptiveHelp')}>
+          <Segmented label={t('method.title')} value={s.learningMode ?? 'adaptive'} onChange={v => set({ learningMode: v })}
+            options={[{ value: 'adaptive', label: t('method.adaptive') }, { value: 'nature', label: t('method.nature') }]} />
+        </Row>
         <Row label={t('onboard.focus')}>
           <div className="row wrap" style={{ gap: 6 }}>
             {CATEGORIES.filter((c) => c !== 'grammar').map((c: Category) => (
@@ -107,9 +118,9 @@ export default function SettingsScreen() {
       <Section title={t('settings.audio')}>
         <Row label={t('settings.accent')}><Segmented value={s.accent} onChange={(v) => set({ accent: v })} options={[{ value: 'en-GB', label: 'British' }, { value: 'en-US', label: 'American' }]} /></Row>
         <Row label={t('settings.voice')} hint={t('settings.voiceHelp')}>
-          <select className="select" style={{ maxWidth: 260 }} value={s.voiceURI ?? ''} onChange={(e) => { set({ voiceURI: e.target.value }); const v = voiceList.find((x) => x.voiceURI === e.target.value); speak('She was reluctant to accept the offer.', { accent: s.accent, rate: s.speechRate, voiceURI: v?.voiceURI }) }} aria-label={t('settings.voice')}>
-            <option value="">{t('settings.voiceAuto')}</option>
-            {voiceList.map((v) => <option key={v.voiceURI} value={v.voiceURI}>{v.name} · {v.lang}</option>)}
+          <select className="select" style={{ maxWidth: 260 }} value={voiceList.find(v => v.voiceURI === s.voiceURI)?.voiceURI ?? ''} onChange={(e) => { set({ voiceURI: e.target.value }); const v = voiceList.find((x) => x.voiceURI === e.target.value); speak(t('settings.voiceSample'), { accent: s.accent, rate: s.speechRate, voiceURI: v?.voiceURI }) }} aria-label={t('settings.voice')}>
+            <option value="">{t('settings.voiceAuto')} {voiceList[0]?.name}</option>
+            {voiceList.map((v) => <option key={v.voiceURI} value={v.voiceURI}>{v.name} · {v.lang} · {t(v.localService ? 'settings.localVoice' : 'settings.networkVoice')}</option>)}
           </select>
         </Row>
         <Row label={t('settings.translations')} hint={t('settings.translationsHint')}><Switch checked={s.showTranslations !== false} onChange={(v) => set({ showTranslations: v })} label={t('settings.translations')} /></Row>
@@ -118,17 +129,12 @@ export default function SettingsScreen() {
         </Row>
         <Row label={t('settings.autoplay')}><Switch checked={s.autoPlayAudio} onChange={(v) => set({ autoPlayAudio: v })} label={t('settings.autoplay')} /></Row>
         <Row label={t('settings.testVoice')} hint={voice ? undefined : t('settings.noVoice')}>
-          <button className="btn btn-secondary btn-sm" onClick={() => speak('She was reluctant to accept the offer.', { accent: s.accent, rate: s.speechRate, voiceURI: s.voiceURI })}><Volume2 /> {t('common.listen')}</button>
+          <button className="btn btn-secondary btn-sm" onClick={() => speak(t('settings.voiceSample'), { accent: s.accent, rate: s.speechRate, voiceURI: s.voiceURI })}><Volume2 /> {t('common.listen')}</button>
         </Row>
       </Section>
 
       <Section title={t('settings.reminders')}>
-        <Row label={t('settings.reminders')} hint={t('settings.remindersNote')}>
-          <Switch checked={s.reminders} label={t('settings.reminders')} onChange={async (v) => {
-            if (v && 'Notification' in window && Notification.permission === 'default') await Notification.requestPermission()
-            set({ reminders: v })
-          }} />
-        </Row>
+        <p className="muted">{t('settings.remindersNote')}</p>
       </Section>
 
       <Section title={t('settings.data')}>

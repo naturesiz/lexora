@@ -1,5 +1,8 @@
-# Project Status — v0.4.0 (2026-12-20)
+# Project Status — v0.5.0 (2026-12-20)
 
+
+## v0.4.0 release baseline
+Local verification included 89 tests and 18 Chromium E2E cases. Counts in earlier sections reflect individual changes. The reminders section now explains that no notification scheduler is available.
 ## Cloze questions (v0.4.0)
 - Generated choices include a Turkish meaning cue. The full example translation remains in feedback. A small pool or unsupported form can trigger typed recall.
 
@@ -25,6 +28,16 @@
 - Fixed a race in the E2E restore test (waited for the profiles screen).
 - **Not merged**: Codex vocabulary expansion (180 words). Every new word was an adjective, sentences were templated ("Can drew a big garden…"), and 110 of 180 comprehension checks only asked for a person's name. Needs rewriting before it is merged.
 
+## Phase 8 · Plan and result checks
+- Adaptive reserves whole displayed minutes for placement, due reviews, vocabulary, early reviews and targeted exercises. With a completed placement and 30 due cards, five minutes buys 30 estimated reviews. Actual duration depends on answer speed. Nature keeps its cumulative test.
+- Daily exercises count same-skill answers outside placement. A grammar topic uses only its own answers. Reading uses four questions across two passages. A daily Radar session excludes due words.
+- Card summaries list self-ratings. Objective reviews use recorded correctness. Exam results use the full question count, including skipped and unreached questions. No historical attempts are rewritten.
+
+## Learning methods (v0.5.0)
+- Adaptive uses FSRS due cards first, then available time and the last 30 vocabulary answers within 30 days. Start at 3. After ten answers the daily suggestion is 1, 2, 3 or 5 based on accuracy thresholds of 65%, 80% and 90%. These are tunable heuristics.
+- Nature tests all active earlier Nature words once per local day before up to three new words. A wrong answer receives feedback and the Again rating. The estimate uses ten seconds per review and 75 seconds per new word.
+- Research on [retrieval practice](https://pubmed.ncbi.nlm.nih.gov/18276894/) and [distributed practice](https://pubmed.ncbi.nlm.nih.gov/16719566/) motivates the adaptive design. Neither study validates these particular cutoffs.
+
 ## Learning order (v0.3.1)
 - A failed stage now precedes all later stages of that word. Resumed sessions recover earlier mistakes from the active learner’s history. Both mobile and desktop tests cover a failed listening stage followed by the final retry.
 
@@ -49,11 +62,11 @@
 ## Question evidence (v0.4.0)
 - Revised the B1 sushi question, B2 deduction, A1 weather check and C2 reception inference. Item IDs, levels and the first-correct convention are preserved.
 
-## Verified
+## Historical verification before v0.3.1
 - Profile reset now commits placement, levels and all learning records together. Tests cover failure of the final write, retained settings and an untouched second profile.
 - Added eight grammar and five listening items per level, bringing the totals to 80 and 48 respectively.
 - `npm run typecheck` clean (TS strict + noUncheckedIndexedAccess).
-- `npm test`: 41 unit/integration tests pass (engine, content validation, profile isolation, FSRS reviews, custom words, backup round-trip).
+- `npm test`: 41 unit/integration tests passed (engine, content validation, profile isolation, FSRS reviews, custom words, backup round-trip).
 - `npm run build`: production build + service worker (74 precached files).
 - Headless Chrome smoke run (390×844 and 1366×900): onboarding → Today → learning loop (40 steps) → all main screens, no console errors.
 - Run `npx playwright install chromium` then `npm run e2e` for the production preview suite. All eight checks passed on Chromium with desktop and iPhone 13 viewports.
@@ -88,3 +101,6 @@ The entry fell from 738.74 kB (230.74 gzip) to 446.97 kB (143.56 gzip). The serv
 ## Personal examples (v0.3.1)
 
 Personal examples without a matching whole target and context are skipped in study. JSON word lists retain the original examples. Common regular inflections and exact pack examples are supported. Other irregular forms may be skipped. Spreadsheet-like text in CSV exports gets a leading apostrophe, which can remain visible on reimport.
+
+## English pronunciation
+Automatic playback ranks device voices by accent and quality tier. Settings identifies the automatic choice and online alternatives. Verify audible results on real devices.
