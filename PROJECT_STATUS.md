@@ -1,6 +1,9 @@
-# Project Status — v0.3.1 candidate (2026-12-20)
+# Project Status — v0.4.0 (2026-12-20)
 
-## Backup validation (v0.3.1 candidate)
+## Cloze questions (v0.4.0)
+- Generated choices include a Turkish meaning cue. The full example translation remains in feedback. A small pool or unsupported form can trigger typed recall.
+
+## Backup validation (v0.3.1)
 - Validate the v1 envelope and all seven tables before restore. Settings previews the merge and supports cancellation, including reselecting the same file. Legacy preferences remain optional.
 
 ## Option shuffle fix (2026-12-19)
@@ -9,7 +12,12 @@
 - `npm run check`: 43 tests passed; typecheck and production build passed.
 - `npm run e2e`: the standard browser could not be installed (download HTTP 403). All eight tests passed using Chromium 158 with a temporary local Playwright executable-path override; no repository configuration or dependency changes.
 
-## Session write failures (v0.3.1 candidate)
+## PWA updates (v0.4.0)
+- Settings → About reports the running version and short CI commit, checks for a new worker, and displays its version before activation. Last successful check time is stored on this device when local storage is available.
+- The accepting tab reloads after activation on idle screens. Other tabs and active lessons defer reload. Offline startup reuses the installed registration. No cache or learner data is cleared by the update UI.
+- Confirm on physical iPadOS after deployment. A tab still running the old update code can require closing and reopening once to adopt this change.
+
+## Session write failures (v0.3.1)
 - Reuse the question ID for duplicate deliveries. Save the answer and dependent progress together. A failed write keeps the session open for manual retry. Quiz reviews commit on Continue. Leaving the screen discards a pending retry.
 
 ## v0.3.0 (Codex patches, reviewed)
@@ -17,7 +25,7 @@
 - Fixed a race in the E2E restore test (waited for the profiles screen).
 - **Not merged**: Codex vocabulary expansion (180 words). Every new word was an adjective, sentences were templated ("Can drew a big garden…"), and 110 of 180 comprehension checks only asked for a person's name. Needs rewriting before it is merged.
 
-## Learning order (v0.3.1 candidate)
+## Learning order (v0.3.1)
 - A failed stage now precedes all later stages of that word. Resumed sessions recover earlier mistakes from the active learner’s history. Both mobile and desktop tests cover a failed listening stage followed by the final retry.
 
 ## v0.2.1 fixes
@@ -25,7 +33,7 @@
 - **9 more comprehension checks** pointed at the wrong sentence (friend, rarely, undermine, feasible, pervasive, alleviate, resilient, equivocal, cogent). A test now compares each question with every example sentence.
 
 
-## Vocabulary file compatibility (v0.3.1 candidate)
+## Vocabulary file compatibility (v0.3.1)
 - JSON word-list import preserves multiple English examples, categories, IPA, synonyms and antonyms. CSV keeps one example. Import creates personal copies and does not restore pack questions, translations or study history.
 
 ## v0.2.0 changes
@@ -35,8 +43,11 @@
 - **Updates**: installed apps check for a new version whenever they return to the foreground (iOS resumes instead of reloading), plus hourly.
 
 
-## Pull request checks (v0.3.1 candidate)
+## Pull request checks (v0.3.1)
 - A separate workflow runs lint, type checking, unit tests, production build and Chromium E2E on PRs to main. Local checks do not confirm a hosted Actions run.
+
+## Question evidence (v0.4.0)
+- Revised the B1 sushi question, B2 deduction, A1 weather check and C2 reception inference. Item IDs, levels and the first-correct convention are preserved.
 
 ## Verified
 - Profile reset now commits placement, levels and all learning records together. Tests cover failure of the final write, retained settings and an untouched second profile.
@@ -47,11 +58,11 @@
 - Headless Chrome smoke run (390×844 and 1366×900): onboarding → Today → learning loop (40 steps) → all main screens, no console errors.
 - Run `npx playwright install chromium` then `npm run e2e` for the production preview suite. All eight checks passed on Chromium with desktop and iPhone 13 viewports.
 
-## Review duration (v0.3.1 candidate)
+## Review duration (v0.3.1)
 - Count each completed review interval once. Keep response latency in the attempt and full elapsed time in the review log. Historical aggregates stay unchanged.
 
 ## Works, with limits (honest list)
-- **Backup ownership** (v0.3.1 candidate) — incoming IDs owned by another profile are skipped even when newer. Four collision tests and a same-owner control cover this rule.
+- **Backup ownership** (v0.3.1) — incoming IDs owned by another profile are skipped even when newer. Four collision tests and a same-owner control cover this rule.
 - The content packs remain a starter collection. Reading, stories and scenarios still need more material.
 - **Placement**: item difficulties are author-assigned CEFR levels, not statistically calibrated. Treat results as a starting point.
 - **Listening** uses the device's speech synthesis; quality depends on installed voices (best on iOS/macOS). No recorded audio.
@@ -60,20 +71,20 @@
 - **Sync** between devices: not implemented; use Backup/Restore (JSON) to move data.
 - Self-rated flashcards don't feed Word DNA (by design).
 
-## Suspended words (v0.3.1 candidate)
+## Suspended words (v0.3.1)
 - Practice and exam pools exclude paused targets. A cardless word with a prior introduction resumes at its saved stage even in older restores. The current word page only exposes the pause button for scheduled cards.
 
 ## Baseline before the loading changes
 - Main JS chunk ~720 kB (gzip ~223 kB). Fine offline, slower first load on mobile networks.
 - Not yet tested on a physical iPhone/iPad.
 
-## Word imports (v0.3.1 candidate)
+## Word imports (v0.3.1)
 - Import valid rows in a single transaction and report the rejected record numbers and reasons (nonempty records, excluding the CSV header). A duplicate primary key in the final row was tested to roll back prior inserts.
 
 ## Startup and offline loading
 
 The entry fell from 738.74 kB (230.74 gzip) to 446.97 kB (143.56 gzip). The service worker includes all 51 JavaScript assets. All eight Playwright journeys passed against the production preview.
 
-## Personal examples (v0.3.1 candidate)
+## Personal examples (v0.3.1)
 
 Personal examples without a matching whole target and context are skipped in study. JSON word lists retain the original examples. Common regular inflections and exact pack examples are supported. Other irregular forms may be skipped. Spreadsheet-like text in CSV exports gets a leading apostrophe, which can remain visible on reimport.

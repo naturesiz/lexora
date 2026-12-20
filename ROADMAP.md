@@ -1,6 +1,6 @@
 # Roadmap
 
-The v0.3.1 release candidate consolidates the first four audit priorities and PR checks. Next: ambiguous questions (E1/E2), then the PWA update lifecycle (W1).
+v0.4.0 combines contextual question fixes (E1/E2) and manual update checks (W1). Verify on physical iOS.
 
 Personal vocabulary uses contextual examples for study. Further work includes feedback for unsupported forms at import.
 
@@ -20,7 +20,11 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 | 11 | Security, tests, optimisation | 🟡 partial — Playwright flows in step 3 run before deployment on Chromium. Physical iOS testing remains open. |
 | 12 | Production deployment | ⬜ not started |
 
+W1 — Verify foreground and manual checks on a home-screen iPad with an existing profile. Compare the displayed build, completed lessons and offline reopen before and after acceptance.
+
 Pull requests targeting main have a dedicated verification workflow without deployment permissions.
+
+Cloze follow-up (E1) — review generated distractors with a second editor before expanding the bank.
 
 ## Next steps (priority order)
 1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (currently 8). Calibrate placement item difficulty with real answer data. Before expanding the bank, keep JSON compatibility for multiple examples per word.
@@ -33,3 +37,5 @@ Pull requests targeting main have a dedicated verification workflow without depl
 8. **Speaking** — pronunciation practice with Web Speech recognition (where supported).
 9. **Reminders** — real push needs a server (Web Push; iOS 16.4+ for installed PWAs).
 10. **Content tooling** — pack validator CLI, CSV→pack converter, pack import from Settings. Custom word files now report skipped rows and commit valid rows atomically.
+
+E2 — Four flagged questions revised. Continue independent editorial review of the remaining bank before expansion.

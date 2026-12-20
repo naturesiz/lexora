@@ -17,6 +17,7 @@
 | E2E | 2026-12-18 | Run Playwright against Vite preview after the build job | Tests the production service worker and blocks Pages deployment on browser failures |
 | T2 | 2026-12-20 | Run PR checks under a separate read-only workflow | Avoid Pages credentials and deployment concurrency on unmerged code |
 | 9 | 2026-12-18 | Hand-written SVG charts instead of a chart library | Smaller bundle, full token control, consistent look |
+| E2 | 2026-12-20 | Keep existing item IDs when clarifying a prompt or inference | Preserve links to learner history and avoid retroactive regrading |
 | 10 | 2026-12-18 | Web Speech API for pronunciation/listening | Free, on-device, offline on Apple platforms |
 | 11 | 2026-12-18 | String UUID ids + `updatedAt` on every record | Ready for last-write-wins sync (Supabase) |
 | D2 | 2026-12-20 | Compare owner before modification time when restoring globally keyed records | A newer timestamp cannot transfer a row between profiles |
@@ -30,10 +31,13 @@
 | 16 | 2026-12-18 | Rank on-device voices instead of paid neural TTS | Free and offline; paid cloud TTS would send text to a third party and needs owner approval |
 | 17 | 2026-12-18 | Translations stored next to content (`examplesTr`, `paragraphsTr`), revealed on tap, never shown before answering | Helps comprehension without turning recall into reading Turkish |
 | D3 | 2026-12-20 | Accept array fields from JSON word-list exports alongside the original CSV columns | Preserve supported fields without importing record identities or changing the profile backup format |
+| E1 | 2026-12-20 | Pair generated cloze prompts with a meaning cue and match case and common inflections | Avoid grading a plausible completion against a hidden intention |
 | 18 | 2026-12-18 | Comprehension checks name their example (`check.ex`) | Prevents question/sentence mismatches |
 | 19 | 2026-12-18 | SW update check on `visibilitychange` | iOS standalone PWAs resume rather than reload |
+| W1 | 2026-12-20 | Listen to the waiting worker's activation and query its own build metadata | A first visit may have no controller. Reload only after explicit acceptance on a safe screen. Keep Workbox precaching. |
 | Loading | 2026-12-18 | Split study content from reading, listening and scenarios at route boundaries | Today uses vocabulary across levels for selection and progress. Workbox precaches every chunk for offline use. |
 | 20 | 2026-12-19 | Use unmodified Fisher–Yates for option display | Every answer position, including the first, must be possible; authored options and answer keys remain unchanged |
 | D1 | 2026-12-20 | Pin v1 backup validation separately from the Dexie version and preview in a read-only transaction | Unknown input must not reach writes. Recheck timestamps at confirmation so a preview cannot override fresher local data. |
 
 | Release 0.3.1 | 2026-12-20 | Combine audited PRs in a single tested release branch | Avoid intermediate deployments of partially integrated fixes |
+Release 0.4.0 combines the two question branches and the PWA feature in a single deployment. User data stays at schema v1.
