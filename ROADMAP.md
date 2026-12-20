@@ -20,6 +20,8 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 | 11 | Security, tests, optimisation | 🟡 partial — Playwright flows in step 3 run before deployment on Chromium. Physical iOS testing remains open. |
 | 12 | Production deployment | ⬜ not started |
 
+W1 — Verify foreground and manual checks on a home-screen iPad with an existing profile. Compare the displayed build, completed lessons and offline reopen before and after acceptance.
+
 Pull requests targeting main have a dedicated verification workflow without deployment permissions.
 
 ## Next steps (priority order)

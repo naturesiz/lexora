@@ -1,27 +1,44 @@
-import { useEffect } from 'react'
-import { useRegisterSW } from 'virtual:pwa-register/react'
+import { useEffect, useEffectEvent } from 'react'
+import { useLocation } from 'react-router-dom'
 import { useApp } from '../state/app'
 import { useT } from '../state/hooks'
+import { applyUpdate, checkUpdates, safeToReload, startUpdates, useUpdates } from './updates'
 
-/**
- * Service worker registration with an explicit "Update" prompt.
- * Updating only swaps cached app files; IndexedDB user data is never touched.
- */
 export function PwaPrompt() {
   const t = useT()
-  const toast = useApp((s) => s.toast)
-  const { needRefresh: [needRefresh], offlineReady: [offlineReady], updateServiceWorker } = useRegisterSW({
-    onRegisteredSW(_url, reg) {
-      if (!reg) return
-      const check = () => { if (navigator.onLine) reg.update().catch(() => undefined) }
-      // Installed iOS apps are usually resumed rather than reloaded, so also check when the app comes back to the foreground.
-      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check() })
-      setInterval(check, 60 * 60 * 1000)
-    },
-  })
-  useEffect(() => {
-    if (needRefresh) toast(t('update.available'), { label: t('update.reload'), run: () => updateServiceWorker(true) }, 0)
-  }, [needRefresh]) // eslint-disable-line react-hooks/exhaustive-deps
-  useEffect(() => { if (offlineReady) toast(t('offline.ready')) }, [offlineReady]) // eslint-disable-line react-hooks/exhaustive-deps
-  return null
+  const { pathname } = useLocation()
+  const toast = useApp(s => s.toast)
+  const status = useUpdates(s => s.status)
+  const onReady = useEffectEvent(() => toast(t('offline.ready')))
+  useEffect(() => startUpdates(onReady), [])
+  if (!safeToReload(pathname) || pathname === '/settings') return null
+  if (status !== 'available' && status !== 'reloadNeeded') return null
+  return (
+    <div className="toast-wrap" role="status">
+      <div className="toast">
+        <span>{t(`update.${status}`)}</span>
+        <button onClick={applyUpdate}>{t(status === 'available' ? 'update.reload' : 'error.reload')}</button>
+      </div>
+    </div>
+  )
+}
+
+export function UpdateControls() {
+  const t = useT()
+  const { status, version, checked } = useUpdates()
+  const apply = status === 'available' || status === 'reloadNeeded'
+  const busy = status === 'checking' || status === 'applying'
+  return (
+    <div className="list-row" style={{ flexWrap: 'wrap' }}>
+      <div className="grow" role="status">
+        {status !== 'idle' && <div>{status === 'available' && version
+          ? t('update.version', { version }) : t(`update.${status}`)}</div>}
+        {checked && <div className="subtle">{t('update.checked', { time: new Date(checked).toLocaleString() })}</div>}
+      </div>
+      <button className="btn btn-secondary btn-sm" disabled={busy || status === 'unsupported'}
+        onClick={apply ? applyUpdate : checkUpdates}>
+        {t(status === 'reloadNeeded' ? 'error.reload' : apply ? 'update.reload' : 'update.check')}
+      </button>
+    </div>
+  )
 }

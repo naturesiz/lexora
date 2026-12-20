@@ -9,6 +9,11 @@
 - `npm run check`: 43 tests passed; typecheck and production build passed.
 - `npm run e2e`: the standard browser could not be installed (download HTTP 403). All eight tests passed using Chromium 158 with a temporary local Playwright executable-path override; no repository configuration or dependency changes.
 
+## PWA updates (unreleased)
+- Settings → About reports the running version and short CI commit, checks for a new worker, and displays its version before activation. Last successful check time is stored on this device when local storage is available.
+- The accepting tab reloads after activation on idle screens. Other tabs and active lessons defer reload. Offline startup reuses the installed registration. No cache or learner data is cleared by the update UI.
+- Confirm on physical iPadOS after deployment. A tab still running the old update code can require closing and reopening once to adopt this change.
+
 ## Session write failures (v0.3.1 candidate)
 - Reuse the question ID for duplicate deliveries. Save the answer and dependent progress together. A failed write keeps the session open for manual retry. Quiz reviews commit on Continue. Leaving the screen discards a pending retry.
 

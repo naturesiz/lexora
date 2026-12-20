@@ -32,6 +32,7 @@
 | D3 | 2026-12-20 | Accept array fields from JSON word-list exports alongside the original CSV columns | Preserve supported fields without importing record identities or changing the profile backup format |
 | 18 | 2026-12-18 | Comprehension checks name their example (`check.ex`) | Prevents question/sentence mismatches |
 | 19 | 2026-12-18 | SW update check on `visibilitychange` | iOS standalone PWAs resume rather than reload |
+| W1 | 2026-12-20 | Listen to the waiting worker's activation and query its own build metadata | A first visit may have no controller. Reload only after explicit acceptance on a safe screen. Keep Workbox precaching. |
 | Loading | 2026-12-18 | Split study content from reading, listening and scenarios at route boundaries | Today uses vocabulary across levels for selection and progress. Workbox precaches every chunk for offline use. |
 | 20 | 2026-12-19 | Use unmodified Fisher–Yates for option display | Every answer position, including the first, must be possible; authored options and answer keys remain unchanged |
 | D1 | 2026-12-20 | Pin v1 backup validation separately from the Dexie version and preview in a read-only transaction | Unknown input must not reach writes. Recheck timestamps at confirmation so a preview cannot override fresher local data. |

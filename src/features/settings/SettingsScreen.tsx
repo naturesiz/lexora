@@ -1,4 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
+import { UpdateControls } from '../../app/PwaPrompt'
+import { useUpdates } from '../../app/updates'
 import { useNavigate } from 'react-router-dom'
 import { Download, Smartphone, Volume2 } from 'lucide-react'
 import { content } from '../../content'
@@ -51,14 +53,13 @@ export default function SettingsScreen() {
   const [name, setName] = useState(p.name)
   const [confirm, setConfirm] = useState<'reset' | 'delete' | null>(null)
   const [persisted, setPersisted] = useState<boolean | null>(null)
-  const [swActive, setSwActive] = useState(false)
+  const swActive = useUpdates(s => s.ready)
   const [voice, setVoice] = useState(true)
   const [voiceList, setVoiceList] = useState<SpeechSynthesisVoice[]>([])
   const standalone = typeof window !== 'undefined' && (window.matchMedia?.('(display-mode: standalone)').matches || (navigator as unknown as { standalone?: boolean }).standalone === true)
 
   useEffect(() => {
     void navigator.storage?.persisted?.().then(setPersisted).catch(() => setPersisted(false))
-    setSwActive(!!navigator.serviceWorker?.controller)
     const load = () => { setVoice(speechSupported() && hasEnglishVoice()); setVoiceList(rankedVoices(p.settings.accent)) }
     setTimeout(load, 400)
     if (speechSupported()) speechSynthesis.addEventListener?.('voiceschanged', load)
@@ -161,6 +162,7 @@ export default function SettingsScreen() {
 
       <Section title={t('settings.about')}>
         <Row label={t('settings.version')}><span className="num muted">{__APP_VERSION__}</span></Row>
+        <UpdateControls />
         <Row label={t('settings.content')} hint={content.packs.map((x) => x.license).filter((v, i, a) => a.indexOf(v) === i).join(' · ')}>
           <span className="muted num" style={{ fontSize: 'var(--text-sm)' }}>{t('settings.contentPacks', { n: content.packs.length, w: content.words.length })}</span>
         </Row>
