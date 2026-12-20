@@ -1,3 +1,5 @@
+import { reviewGrade } from './reviewGrade'
+import { DAY_MS } from '../lib/date'
 import Dexie from 'dexie'
 import { newProfile, newWordState } from './defaults'
 import { dateKey } from '../lib/date'
@@ -107,4 +109,45 @@ it('opens a v1 profile, reads old backups and persists profile-specific Nature t
   const result = parseBackup(JSON.stringify(await exportBackup(b.id)))
   expect(result.ok && result.data.wordStates[0]).toMatchObject({ natureDay: dateKey(), natureTestDay: dateKey() })
   await db.delete()
+})
+
+it('keeps a previous listening level when the placement audio was unavailable', async () => {
+  const p = await repo.createProfile('Ada', '#123')
+  await repo.updateProfile(p.id, { level: { ...p.level, listening: 'C1' } })
+  const skill = { level: 'B1' as const, theta: 3, se: 0.7, answered: 4, correct: 2 }
+  await repo.savePlacement(p.id, { overall: 'B1', skills: {
+    grammar: skill, vocabulary: skill, reading: skill, listening: { ...skill, answered: 0, correct: 0 },
+  } })
+  expect((await db.profiles.get(p.id))?.level.listening).toBe('C1')
+})
+
+it('indexes v2 history without fabricating timing quality and grades only this profile', async () => {
+  const old = new Dexie('pace-upgrade')
+  old.version(2).stores({ attempts: 'id, profileId, [profileId+at], [profileId+skill], [profileId+topic], updatedAt' })
+  const now = Date.now()
+  const p = newProfile('p', 'Mira', '#123')
+  const row = { profileId: p.id, id: 'old', itemId: 'family', wordId: 'family', context: 'review', at: now - DAY_MS,
+    skill: 'vocabulary', kind: 'meaning-choice', correct: true, ms: 1200, updatedAt: now } as const
+  await old.table('attempts').add(row)
+  old.close()
+  __setDb(new LexoraDB('pace-upgrade'))
+  await db.open()
+  try {
+    await db.profiles.add(p)
+    expect(await db.attempts.where('[profileId+wordId+at]').equals([p.id, 'family', row.at]).first()).toEqual(row)
+    const q = meaningChoice(content.wordById.get('family')!, { pool: content.words, lang: 'en' })
+    const r = { correct: true, chosen: q.answer, ms: 1200, unassisted: true }
+    const peers = Array.from({ length: 8 }, (_, i) => ({ ...row, id: String(i), wordId: String(i), ms: 3600, unassisted: true }))
+    await db.attempts.bulkAdd(peers)
+    expect(await reviewGrade(p.id, q, r, now)).toBe(3)
+    await db.attempts.put({ ...row, unassisted: true })
+    await db.attempts.add({ ...row, id: 'other', profileId: 'other', correct: false, at: now - 500 })
+    expect(await reviewGrade(p.id, q, r, now)).toBe(4)
+    await repo.recordAnswer(p.id, q, { ...r, correct: false }, 'review')
+    expect(await reviewGrade(p.id, q, r, Date.now())).toBe(3)
+    const backup = await exportBackup(p.id)
+    const parsed = parseBackup(JSON.stringify(backup))
+    expect(parsed.ok && parsed.data.attempts.find(a => a.id === q.uid)?.unassisted).toBe(true)
+    expect(parseBackup(JSON.stringify({ ...backup, schemaVersion: 2, attempts: [row] })).ok).toBe(true)
+  } finally { await db.delete() }
 })

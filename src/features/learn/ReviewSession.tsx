@@ -1,12 +1,16 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { db } from '../../db/db'
+import { lastWordKinds } from '../../engine/lastWordKinds'
 import { naturePlan } from '../../engine/studyMode'
 import { dateKey } from '../../lib/date'
 import { Link, useSearchParams } from 'react-router-dom'
 import type { Word } from '../../content/schema'
 import { allWordsFor, dueStates, getStates, recordAnswer, reviewWord } from '../../db/repo'
-import type { WordState } from '../../db/types'
+import type { QuestionKind, WordState } from '../../db/types'
 import { formatInterval, previewIntervals, type ReviewRating } from '../../engine/fsrs'
-import { adaptiveReviewKinds, ratingFromAnswer } from '../../engine/learningLoop'
+import { reviewGrade } from '../../db/reviewGrade'
+import { useActiveTimer } from '../session/useActiveTimer'
+import { adaptiveReviewKinds } from '../../engine/learningLoop'
 import { memoryRadar, plannedRadar } from '../../engine/memoryRadar'
 import { firstAvailable } from '../../engine/questions/generate'
 import type { AnswerResult, Question } from '../../engine/questions/types'
@@ -41,18 +45,20 @@ export function ReviewSession() {
   const limit = Math.min(MAX_PER_SESSION, Math.max(1, Math.floor(Number(params.get('n'))) || MAX_PER_SESSION))
   const mode = nature || params.get('mode') === 'quiz' ? 'quiz' : 'cards'
   const source = params.get('source') === 'radar' ? 'radar' : 'due'
-  const [items, setItems] = useState<Array<{ s: WordState; w: Word }> | null>(null)
+  const [items, setItems] = useState<Array<{ s: WordState; w: Word; previous?: QuestionKind }> | null>(null)
   const [pool, setPool] = useState<Word[]>([])
+  const [excluded, setExcluded] = useState(0)
   const [i, setI] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [question, setQuestion] = useState<Question | null>(null)
   const [stats, setStats] = useState({ correct: 0, counts: { 1: 0, 2: 0, 3: 0, 4: 0 } })
   const objective = mode === 'quiz' || source === 'radar'
-  const shownAt = useRef(performance.now())
+  const timer = useActiveTimer(items?.[i]?.s.wordId)
   const answer = useRef<AnswerResult | null>(null)
   const { run, blocked, notice } = useSessionSave()
 
   useEffect(() => {
+    let cancelled = false
     void (async () => {
       const words = await allWordsFor(p.id)
       const byId = new Map(words.map((w) => [w.id, w]))
@@ -75,26 +81,40 @@ export function ReviewSession() {
         // light shuffle within chunks of 5 so order is not predictable but overdue still comes first
         states = states.reduce<WordState[][]>((acc, s, k) => { (acc[Math.floor(k / 5)] ??= []).push(s); return acc }, []).flatMap((c) => shuffle(c))
       }
+      const recent = objective && !nature ? lastWordKinds(await db.attempts.where('[profileId+at]')
+        .between([p.id, 0], [p.id, Infinity], true).reverse().limit(120).toArray()) : null
+      if (cancelled) return
       setPool(words)
-      setItems(states.map((s) => ({ s, w: byId.get(s.wordId) })).filter((x): x is { s: WordState; w: Word } => !!x.w))
+      setItems(states.flatMap(s => {
+        const w = byId.get(s.wordId)
+        return w ? [{ s, w, previous: recent?.get(s.wordId) }] : []
+      }))
     })()
-  }, [p.id, source, nature, limit, planned])
+    return () => { cancelled = true }
+  }, [p.id, source, nature, limit, planned, objective])
 
   const cur = items?.[i]
   useEffect(() => {
-    shownAt.current = performance.now()
     setFlipped(false)
-    if (cur && objective) setQuestion(firstAvailable(cur.w, nature ? ['reverse-choice', 'meaning-choice', 'recall-typed'] : adaptiveReviewKinds(cur.s.dna), { pool, lang }))
+    if (cur && objective) setQuestion(firstAvailable(cur.w, nature ? ['reverse-choice', 'meaning-choice', 'recall-typed'] : adaptiveReviewKinds(cur.s.dna, Math.random, cur.previous), { pool, lang }))
     else setQuestion(null)
   }, [cur?.s.wordId, i, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  const rate = useCallback((rating: ReviewRating, response?: AnswerResult) => {
+  const rate = useCallback((value: ReviewRating | AnswerResult) => {
     if (!cur) return
-    const elapsed = performance.now() - shownAt.current
-    const apply = () => reviewWord(p.id, cur.s.wordId, rating, elapsed, nature)
+    const elapsed = timer.current.read(performance.now()).ms
+    const response = typeof value === 'number' ? undefined : value
     void run(async () => {
-      if (question && response) await recordAnswer(p.id, question, response, 'review', apply)
-      else await apply()
+      let rating: ReviewRating
+      if (typeof value !== 'number') {
+        if (!question) return
+        rating = await reviewGrade(p.id, question, value)
+        await recordAnswer(p.id, question, value, 'review',
+          () => reviewWord(p.id, cur.s.wordId, rating, elapsed, nature))
+      } else {
+        rating = value
+        await reviewWord(p.id, cur.s.wordId, rating, elapsed, nature)
+      }
       setStats(s => ({
         correct: s.correct + Number(response?.correct ?? false),
         counts: { ...s.counts, [rating]: s.counts[rating] + 1 },
@@ -102,7 +122,7 @@ export function ReviewSession() {
       answer.current = null
       setI(x => x + 1)
     })
-  }, [cur, p.id, question, run, nature])
+  }, [cur, p.id, question, run, nature, timer])
 
   // Keyboard: space flips, 1–4 rate
   useEffect(() => {
@@ -120,9 +140,11 @@ export function ReviewSession() {
     return <SessionFrame progress={0} confirmExit={false}><EmptyState title={t('learn.reviewNone')} /></SessionFrame>
   }
   if (!cur) {
-    const lines = [t('session.summaryReviewed', { n: i })]
-    if (objective) lines.push(t('session.summaryAccuracy', { n: Math.round(stats.correct / i * 100) }))
-    else lines.push(t('session.selfRating'), ...ratings.map(({ key, r }) => `${t(`flash.${key}`)} · ${stats.counts[r]}`))
+    const scored = i - excluded
+    const lines = [t('session.summaryReviewed', { n: scored })]
+    if (excluded) lines.push(t('audio.excluded', { n: excluded }))
+    if (objective && scored) lines.push(t('session.summaryAccuracy', { n: Math.round(stats.correct / scored * 100) }))
+    if (!objective) lines.push(t('session.selfRating'), ...ratings.map(({ key, r }) => `${t(`flash.${key}`)} · ${stats.counts[r]}`))
     return <SessionSummary title={t('session.summary')} lines={lines}>
       {nature && newCount > 0 && <Link className="btn btn-secondary btn-block" to="/session/learn">{t('learn.startNew', { n: newCount })}</Link>}
     </SessionSummary>
@@ -136,10 +158,14 @@ export function ReviewSession() {
       <SessionFrame progress={progress} count={count}>
         {notice}
         <QuestionView key={question.uid} q={question} blocked={blocked}
+          onUnavailable={() => {
+            setExcluded(n => n + 1)
+            setI(n => n + 1)
+          }}
           onAnswer={r => { answer.current = r }}
           onContinue={() => {
             const r = answer.current
-            if (r) rate(ratingFromAnswer(r.correct, r.ms, r.typo), r)
+            if (r) rate(r)
           }} />
       </SessionFrame>
     )

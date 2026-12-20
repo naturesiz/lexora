@@ -7,7 +7,7 @@ import { content } from '../../content'
 import { CATEGORIES, type Category } from '../../content/schema'
 import { backupFileName, exportBackup } from '../../db/backup'
 import { RestoreBackup } from './RestoreBackup'
-import { PROFILE_COLORS } from '../../db/defaults'
+import { ProfileColors } from '../../components/ui'
 import { clearProfileData, deleteProfile, updateProfile } from '../../db/repo'
 import type { ProfileSettings } from '../../db/types'
 import { ConfirmDialog, PageHeader, Segmented, Switch } from '../../components/ui'
@@ -83,9 +83,7 @@ export default function SettingsScreen() {
           <input className="input" style={{ maxWidth: 240 }} value={name} maxLength={40} onChange={(e) => setName(e.target.value)} onBlur={() => name.trim() && name !== p.name && void updateProfile(p.id, { name: name.trim() })} />
         </Row>
         <Row label={t('onboard.color')}>
-          <div className="row" style={{ gap: 6 }}>
-            {PROFILE_COLORS.map((c) => <button key={c} aria-label={c} aria-pressed={c === p.color} onClick={() => void updateProfile(p.id, { color: c })} style={{ width: 24, height: 24, borderRadius: 99, border: 0, background: c, outline: c === p.color ? '2px solid var(--c-ink)' : undefined, outlineOffset: 2 }} />)}
-          </div>
+          <ProfileColors t={t} value={p.color} onChange={color => void updateProfile(p.id, { color })} />
         </Row>
         <Row label={t('nav.switchProfile')}><button className="btn btn-secondary btn-sm" onClick={() => { setActive(null); navigate('/profiles') }}>{t('nav.switchProfile')}</button></Row>
       </Section>

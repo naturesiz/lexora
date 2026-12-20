@@ -187,7 +187,7 @@ export async function recordAnswer(
     if (await db.attempts.get({ id: q.uid, profileId })) return
     const attempt: Attempt = {
       id: q.uid, profileId, at: now, kind: q.kind, skill: q.skill, itemId: q.itemId, wordId: q.wordId, topic: q.topic,
-      level: q.level, correct: r.correct, ms: Math.round(r.ms), context, updatedAt: now,
+      level: q.level, correct: r.correct, ms: Math.round(r.ms), unassisted: r.unassisted, context, updatedAt: now,
       chosen: r.correct ? undefined : r.chosen.slice(0, 120), expected: r.correct ? undefined : q.answer.slice(0, 120),
     }
     await db.attempts.add(attempt)
@@ -248,9 +248,10 @@ export async function savePlacement(profileId: string, result: Omit<PlacementRes
   const rec: PlacementResult = { ...result, id: uid(), profileId, at: now, updatedAt: now }
   await db.transaction('rw', db.placements, db.profiles, async () => {
     await db.placements.add(rec)
-    const levels: Record<Skill, Cefr> = {
+    const levels: Record<Skill, Cefr | null> = {
       vocabulary: result.skills.vocabulary.level, grammar: result.skills.grammar.level,
-      reading: result.skills.reading.level, listening: result.skills.listening.level,
+      reading: result.skills.reading.level,
+      listening: result.skills.listening.answered ? result.skills.listening.level : (await db.profiles.get(profileId))?.level.listening ?? null,
     }
     await updateProfile(profileId, { level: { overall: result.overall, ...levels }, placementAt: now })
   })

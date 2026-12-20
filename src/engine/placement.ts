@@ -84,3 +84,17 @@ export function strengthsAndWeaknesses(skills: SkillSummary[]): { strengths: Ski
   }
   return { strengths, weaknesses }
 }
+
+/** Product rule for offering extra evidence, never an automatic level promotion. */
+export function needsFollowUp(responses: Response[]) {
+  if (responses.length < 4 || responses.filter(r => r.correct).length < 0.8 * responses.length) return false
+  const { theta, se } = estimate(responses)
+  return theta >= 3.5 && se >= 0.5
+}
+
+/** Descriptive band of one posterior SD either side, not a calibrated CEFR interval. */
+export function placementBand(theta: number, se: number) {
+  const low = thetaToLevel(theta - se)
+  const high = thetaToLevel(theta + se)
+  return low === high ? low : low + '–' + high
+}

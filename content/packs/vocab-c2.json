@@ -2,7 +2,7 @@
   "id": "core-vocab-c2",
   "kind": "vocabulary",
   "title": "Core Vocabulary C2",
-  "version": 1,
+  "version": 2,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -118,7 +118,7 @@
       ],
       "family": [
         "equivocate (v)",
-        "unequivocally (adv)"
+        "equivocally (adv)"
       ],
       "collocations": [
         "equivocal response",
@@ -486,7 +486,7 @@
         ]
       },
       "examplesTr": [
-        "Ders çoğu öğrenci için fazla anlaşılması zordu.",
+        "Ders o kadar uzmanlık gerektiriyordu ki çoğu öğrenci konuyu anlamakta zorlandı.",
         "Müzikte oldukça sıra dışı zevkleri var."
       ]
     },
@@ -722,7 +722,7 @@
       "definition": "having a harmful effect, especially gradually or in a way that is not easily noticed",
       "examples": [
         "Misinformation has a {pernicious} effect on public debate.",
-        "the {pernicious} influence of gambling advertisements"
+        "Parents worry about the {pernicious} influence of gambling ads on children."
       ],
       "synonyms": [
         "harmful",
@@ -748,8 +748,8 @@
         ]
       },
       "examplesTr": [
-        "Yanlış bilgi, kamusal tartışma üzerinde sinsice zararlı bir etki yaratır.",
-        "kumar reklamlarının sinsi etkisi"
+        "Yanlış bilgi, toplumdaki tartışma ortamını fark ettirmeden bozar.",
+        "Anne babalar, kumar reklamlarının çocuklar üzerindeki sinsi etkisinden endişe ediyor."
       ]
     },
     {
@@ -878,6 +878,8 @@
         "Yardım kuruluşu yoksul bölgelerdeki yaşam koşullarını iyileştirmek için çalışıyor.",
         "Durumu iyileştirmek için adımlar atıldı."
       ]
-    }
+    },
+    {"id": "constraint", "word": "constraint", "level": "C2", "pos": "noun", "categories": ["academic", "business"], "ipa": "/kənˈstreɪnt/", "tr": "kısıt, sınırlama", "definition": "A condition that limits what you can do.", "examples": ["The main {constraint} on the exhibition was the height of the ceiling.", "A tight budget need not be a {constraint} on creativity."], "examplesTr": ["Sergiyi en çok sınırlayan etken tavanın yüksekliğiydi.", "Dar bir bütçenin yaratıcılığı sınırlaması gerekmez."], "synonyms": ["restriction"], "antonyms": ["freedom"], "family": ["constrain"], "collocations": ["financial constraint", "impose a constraint"], "check": {"q": "What limited the exhibition?", "options": ["The height of the ceiling", "The number of painters", "The cost of transport"], "ex": 0}},
+    {"id": "reconcile", "word": "reconcile", "level": "C2", "pos": "verb", "categories": ["academic", "general"], "ipa": "/ˈrekənsaɪl/", "tr": "bağdaştırmak, uzlaştırmak", "definition": "To find a way for two apparently conflicting things to fit together.", "examples": ["Mina struggled to {reconcile} the witness statement with the video.", "We need to {reconcile} the demand for housing with the need for green space."], "examplesTr": ["Mina tanığın ifadesini video kaydıyla bağdaştırmakta zorlandı.", "Konut talebiyle yeşil alan ihtiyacını uzlaştırmamız gerekiyor."], "synonyms": ["harmonise"], "antonyms": [], "family": ["reconciliation"], "collocations": ["reconcile differences", "reconcile two accounts"], "check": {"q": "What did Mina compare with the witness statement?", "options": ["The video", "A map", "A receipt"], "ex": 0}}
   ]
 }

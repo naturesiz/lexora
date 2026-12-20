@@ -46,6 +46,7 @@ export interface AnswerResult {
   correct: boolean
   /** typed answers with a small typo */
   typo?: boolean
+  unassisted?: boolean
   chosen: string
   ms: number
 }

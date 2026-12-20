@@ -1,6 +1,6 @@
 import type { Attempt, DailyStat, ReviewLogEntry, Skill, WordState } from '../../db/types'
 import { SKILLS } from '../../db/types'
-import { channelStrength } from '../../engine/dna'
+import { channelStrength, FULL_EVIDENCE } from '../../engine/dna'
 import { retrievability } from '../../engine/fsrs'
 import { learningScore, masteryBand, type MasteryBand } from '../../engine/learningScore'
 import { DAY_MS, dateKey, lastNDays, startOfDay } from '../../lib/date'
@@ -17,7 +17,7 @@ export function vocabularyTotals(states: WordState[], now = Date.now()) {
   for (const s of learned) {
     retained += retrievability(s.card, now) ?? 0
     const recall = s.dna.recall
-    if (recall.n >= 2 && channelStrength(recall) >= 0.7) active++
+    if (recall.n >= FULL_EVIDENCE && channelStrength(recall) >= 0.7) active++
     else passive++
   }
   return { learned: learned.length, retained: Math.round(retained), active, passive }

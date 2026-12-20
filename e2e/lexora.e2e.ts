@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs"
 import { expect, test as base, type Page } from '@playwright/test'
 
 const test = base.extend({
@@ -16,7 +17,14 @@ const button = (page: Page, name: string) => page.getByRole('button', { name, ex
 
 async function createProfile(page: Page, name: string) {
   await page.goto('/')
-  await page.getByText('Add profile').click()
+  const add = page.getByText('Add profile')
+  await add.waitFor()
+  if (test.info().title.startsWith('searches the entire')) {
+    const scripts = await page.evaluate(() => performance.getEntriesByType('resource')
+      .filter(r => (r as PerformanceResourceTiming).initiatorType === 'script').map(r => r.name))
+    console.log('Initial scripts', scripts)
+  }
+  await add.click()
   await page.getByRole('textbox').fill(name)
   await button(page, 'Create profile').click()
   await button(page, 'Skip for now').click()
@@ -24,7 +32,23 @@ async function createProfile(page: Page, name: string) {
   await expect(page.getByText("Today's plan").first()).toBeVisible()
 }
 
-test.beforeEach(async ({ page }) => createProfile(page, 'Mira'))
+test.beforeEach(async ({ page }) => {
+  // Chromium headless has no installed speech engine. Model successful playback by default.
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class {} })
+    const voice = { name: 'Test', lang: 'en-GB', localService: true, voiceURI: 'test' }
+    const synth = Object.assign(new EventTarget(), {
+      getVoices: () => [voice],
+      cancel: () => {},
+      speak(u: SpeechSynthesisUtterance) {
+        u.onstart?.({} as SpeechSynthesisEvent)
+        u.onend?.({} as SpeechSynthesisEvent)
+      },
+    })
+    Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: synth })
+  })
+  await createProfile(page, 'Mira')
+})
 
 test('hold the current step after a failed storage write and retry it once', async ({ page }) => {
   await page.goto('/#/session/learn?word=family&n=1')
@@ -52,6 +76,24 @@ test('hold the current step after a failed storage write and retry it once', asy
   await expect(page.getByText(/· 2\/6/)).toBeVisible()
   await page.reload()
   await expect(page.getByText(/· 2\/6/)).toBeVisible()
+})
+
+test('searches the entire library and reveals matches beyond 300', async ({ page }) => {
+  await page.goto('/#/words')
+  const rows = Array.from({ length: 301 }, (_, i) => ({ word: 'extraentry' + i, tr: 'örnek' }))
+  page.once('dialog', dialog => dialog.accept())
+  await page.locator('input[type=file]').setInputFiles({
+    name: 'words.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(rows)),
+  })
+  const search = page.getByRole('searchbox')
+  await search.fill('extraentry')
+  const more = button(page, 'Show more words')
+  await more.click()
+  await expect(page.locator('.list-row-link')).toHaveCount(301)
+  await search.fill('extraentry300')
+  await expect(page.locator('.list-row-link')).toHaveCount(1)
+  await search.fill('extraentry')
+  await expect(more).toBeVisible()
 })
 
 test('show placement results only after a failed final save is retried', async ({ page }) => {
@@ -235,3 +277,170 @@ test('timed exam reports an unanswered paper and freezes its summary', async ({ 
   await page.clock.fastForward(60000)
   expect(await page.locator('.summary-hero').innerText()).toBe(summary)
 })
+
+for (const accept of [true, false]) {
+  test('advanced vocabulary check ' + (accept ? 'accepted' : 'declined'), async ({ page }) => {
+    const answers = new Map<string, string>()
+    for (const level of ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']) {
+      const pack = JSON.parse(readFileSync('content/packs/vocab-' + level + '.json', 'utf8'))
+      for (const item of pack.items) answers.set(item.word, item.tr)
+    }
+    await page.goto('/#/placement')
+    await button(page, 'Start').click()
+    for (let i = 0; i < 20; i++) {
+      await expect(page.getByText(i + '/20', { exact: true })).toBeVisible()
+      if (i < 6) {
+        const word = await page.locator('.q-prompt').innerText()
+        await page.getByRole('group').getByText(answers.get(word)!, { exact: true }).click()
+      } else await button(page, "I don't know").click()
+    }
+    await expect(page.getByText(/Try 2 more questions/)).toBeVisible()
+    if (accept) {
+      await button(page, 'Try extra questions').click()
+      for (let i = 0; i < 2; i++) {
+        await expect(page.getByText(i + '/2', { exact: true })).toBeVisible()
+        await button(page, "I don't know").click()
+      }
+    } else await button(page, 'Save current results').click()
+    await expect(page.getByText('Your estimated level', { exact: true })).toBeVisible()
+    await expect(page.getByText(accept ? '6/8' : '6/6', { exact: true })).toBeVisible()
+    await expect(page.getByText(/Estimated range/)).toHaveCount(4)
+  })
+}
+
+test('failed playback can be retried or left unscored', async ({ page }) => {
+  await page.evaluate(() => {
+    const play = speechSynthesis.speak.bind(speechSynthesis)
+    let attempts = 0
+    speechSynthesis.speak = u => {
+      if (++attempts === 2) play(u)
+      else u.onerror?.({ error: 'synthesis-failed' } as SpeechSynthesisErrorEvent)
+    }
+  })
+  await page.goto('/#/session/quiz?preset=skill&skill=listening&n=2')
+  await expect(button(page, "I don't know")).toHaveCount(0)
+  await button(page, 'Retry audio').click()
+  await button(page, "I don't know").click()
+  await button(page, 'Continue').click()
+  await button(page, 'Skip without scoring').click()
+  await expect(page.getByText('0 / 1', { exact: true })).toBeVisible()
+  await expect(page.getByText('Unscored audio items · 1')).toBeVisible()
+})
+
+test('unavailable speech cannot create a listening result during placement', async ({ page }) => {
+  await page.evaluate(() => { Object.defineProperty(window, 'speechSynthesis', { value: undefined }) })
+  await page.goto('/#/placement')
+  await button(page, 'Start').click()
+  for (let i = 0; i < 20; i++) {
+    await expect(page.getByText(i + '/20', { exact: true })).toBeVisible()
+    await button(page, i < 16 ? "I don't know" : 'Skip without scoring').click()
+  }
+  await expect(page.getByText('Not assessed', { exact: true })).toBeVisible()
+  await expect(page.getByText('0/4', { exact: true })).toHaveCount(1)
+})
+
+test('dialog contains keyboard focus and returns it on Escape', async ({ page }) => {
+  await page.goto('/#/settings')
+  const trigger = button(page, 'Reset learning data')
+  await trigger.focus()
+  await trigger.click()
+  const dialog = page.getByRole('dialog')
+  const cancel = dialog.getByRole('button', { name: 'Cancel' })
+  await expect(cancel).toBeFocused()
+  await page.keyboard.press('Shift+Tab')
+  await expect(dialog.getByRole('button', { name: 'Reset learning data' })).toBeFocused()
+  await page.keyboard.press('Tab')
+  await expect(cancel).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect(dialog).toHaveCount(0)
+  await expect(trigger).toBeFocused()
+})
+
+test('settings touch targets and contrast at enlarged text sizes', async ({ page }, info) => {
+  if (info.project.name === 'desktop') await page.setViewportSize({ width: 1180, height: 820 })
+  await page.goto('/#/settings')
+  await button(page, 'A++').click()
+  await expect(button(page, 'A++')).toHaveAttribute('aria-pressed', 'true')
+  await expect(button(page, 'Blue')).toBeVisible()
+  for (const theme of ['Dark', 'Light']) {
+    await button(page, theme).click()
+    await expect(page.locator('html')).toHaveAttribute('data-theme', theme.toLowerCase())
+    const contrast = await page.evaluate(() => {
+      const style = getComputedStyle(document.documentElement)
+      // Resolve minified shorthand and other CSS colour syntaxes to sRGB bytes.
+      const ctx = document.createElement('canvas').getContext('2d')!
+      function luminance(token: string) {
+        const color = style.getPropertyValue(token).trim()
+        if (!CSS.supports('color', color)) throw new Error(token)
+        ctx.fillStyle = color
+        ctx.fillRect(0, 0, 1, 1)
+        const pixels = ctx.getImageData(0, 0, 1, 1).data
+        return [0.2126, 0.7152, 0.0722].reduce((sum, weight, index) => {
+          const c = pixels[index]! / 255
+          return sum + weight * (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)
+        }, 0)
+      }
+      const a = luminance('--c-text-3')
+      return Math.min(...['--c-bg', '--c-surface', '--c-surface-2', '--c-surface-3'].map(token => {
+        const b = luminance(token)
+        return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05)
+      }))
+    })
+    expect(contrast).toBeGreaterThanOrEqual(4.5)
+  }
+  await button(page, 'Türkçe').click()
+  await expect(button(page, 'Mavi')).toBeVisible()
+  expect(await page.locator('.profile-colors button, .btn-sm, .switch, .segmented button').evaluateAll(nodes =>
+    nodes.filter(n => n.clientWidth && (n.getBoundingClientRect().width < 44 || n.getBoundingClientRect().height < 44))
+      .map(n => n.outerHTML.slice(0, 120)))).toEqual([])
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+})
+
+test('a hidden minute cannot become fast recall or active question time', async ({ page }) => {
+  await page.goto('/#/session/learn?word=family&n=1')
+  await button(page, 'Got it').click()
+  const correct = page.getByRole('group').getByText('aile', { exact: true })
+  await expect(correct).toBeVisible()
+  await page.evaluate(() => {
+    const now = performance.now.bind(performance)
+    Object.defineProperty(document, 'hidden', { configurable: true, value: true })
+    document.dispatchEvent(new Event('visibilitychange'))
+    performance.now = () => now() + 60000
+    Reflect.deleteProperty(document, 'hidden')
+    document.dispatchEvent(new Event('visibilitychange'))
+  })
+  await correct.click()
+  await button(page, 'Continue').click()
+  await expect(page.getByText(/· 2\/6/)).toBeVisible()
+  const attempt = await firstAttempt(page)
+  expect(attempt.unassisted).toBe(false)
+  expect(attempt.ms).toBeGreaterThanOrEqual(0)
+  expect(attempt.ms).toBeLessThan(60000)
+})
+
+test('timing includes dialogue choices outside the standard quiz', async ({ page }) => {
+  await page.goto('/#/practice/sim')
+  await page.locator('a[href*="/practice/sim/"]').first().click()
+  const option = page.locator('.options .option').first()
+  await expect(option).toBeVisible()
+  await option.click()
+  await expect.poll(async () => (await firstAttempt(page))?.ms).toBeGreaterThan(0)
+})
+
+async function firstAttempt(page: Page) {
+  return page.evaluate(async () => {
+    const id = localStorage.getItem('lexora.activeProfile')!
+    const db = await new Promise<IDBDatabase>((resolve, reject) => {
+      const request = indexedDB.open('lexora')
+      request.onsuccess = () => resolve(request.result)
+      request.onerror = () => reject(request.error)
+    })
+    try {
+      return await new Promise<{ ms: number; unassisted: boolean }>((resolve, reject) => {
+        const request = db.transaction('attempts').objectStore('attempts').index('profileId').get(id)
+        request.onsuccess = () => resolve(request.result)
+        request.onerror = () => reject(request.error)
+      })
+    } finally { db.close() }
+  })
+}

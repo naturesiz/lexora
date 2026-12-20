@@ -57,27 +57,67 @@ export function hasEnglishVoice(): boolean {
   return rankedVoices('en-US').length > 0
 }
 
-export interface SpeakOptions { accent: Accent; rate: number; voiceURI?: string; onEnd?: () => void }
+export type Playback = 'waiting' | 'playing' | 'completed' | 'failed' | 'interrupted'
+export interface SpeakOptions { accent: Accent; rate: number; voiceURI?: string; onState?: (state: Playback) => void }
+
+let cancelActive: (() => void) | undefined
 
 export function speak(text: string, opts: SpeakOptions) {
-  if (!speechSupported() || !text) { opts.onEnd?.(); return }
-  speechSynthesis.cancel()
-  const u = new SpeechSynthesisUtterance(text.replace(/[{}]/g, '').replace(/\s+/g, ' ').trim())
-  const v = pickVoice(opts.accent, opts.voiceURI)
-  if (v) u.voice = v
-  u.lang = v?.lang ?? opts.accent
-  u.rate = opts.rate
-  u.pitch = 1
-  u.onend = () => opts.onEnd?.()
-  u.onerror = (event) => {
-    const local = rankedVoices(opts.accent).find(candidate => candidate.localService)
-    if (v && !v.localService && local && ['network', 'voice-unavailable', 'synthesis-failed'].includes(event.error)) {
-      speak(text, { ...opts, voiceURI: local.voiceURI })
-    } else opts.onEnd?.()
+  stopSpeaking()
+  const sentence = text.replace(/[{}]/g, '').replace(/\s+/g, ' ').trim()
+  if (!speechSupported() || !sentence) { opts.onState?.('failed'); return }
+  let timer: ReturnType<typeof setTimeout>
+  let active = true
+  let started = false
+  const finish = (state: Playback) => {
+    if (!active) return
+    active = false
+    clearTimeout(timer)
+    cancelActive = undefined
+    opts.onState?.(state)
   }
-  speechSynthesis.speak(u)
+  cancelActive = () => finish('interrupted')
+  const timeout = () => {
+    if (!active) return
+    finish('failed')
+    speechSynthesis.cancel()
+  }
+  try {
+    refresh()
+    const v = pickVoice(opts.accent, opts.voiceURI)
+    if (!v) { finish('failed'); return }
+    const u = new SpeechSynthesisUtterance(sentence)
+    u.voice = v
+    u.lang = v.lang
+    u.rate = opts.rate
+    u.pitch = 1
+    u.onstart = () => {
+      if (!active) return
+      started = true
+      clearTimeout(timer)
+      timer = setTimeout(timeout, 15000 + sentence.length * 250 / opts.rate)
+      opts.onState?.('playing')
+    }
+    u.onend = () => finish(started ? 'completed' : 'failed')
+    u.onerror = event => {
+      if (!active) return
+      const local = rankedVoices(opts.accent).find(candidate => candidate.localService)
+      if (!v.localService && local && ['network', 'voice-unavailable', 'synthesis-failed'].includes(event.error)) {
+        active = false
+        clearTimeout(timer)
+        cancelActive = undefined
+        speak(text, { ...opts, voiceURI: local.voiceURI })
+      } else finish(['canceled', 'interrupted'].includes(event.error) ? 'interrupted' : 'failed')
+    }
+    opts.onState?.('waiting')
+    timer = setTimeout(timeout, 6000)
+    speechSynthesis.speak(u)
+  } catch {
+    finish('failed')
+  }
 }
 
 export function stopSpeaking() {
+  cancelActive?.()
   if (speechSupported()) speechSynthesis.cancel()
 }

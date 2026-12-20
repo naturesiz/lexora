@@ -1,4 +1,4 @@
-# Database Schema (IndexedDB via Dexie) — version 2
+# Database Schema (IndexedDB via Dexie) — version 3
 
 DB name `lexora`. Defined in `src/db/db.ts`, types in `src/db/types.ts`.
 
@@ -6,7 +6,7 @@ DB name `lexora`. Defined in `src/db/db.ts`, types in `src/db/types.ts`.
 |---|---|---|---|
 | profiles | id | updatedAt | Profile, CEFR levels per skill, settings |
 | wordStates | [profileId+wordId] | profileId, [profileId+due], [profileId+status], updatedAt | FSRS card, Word DNA, loop stage, favourite, suspended |
-| attempts | id | profileId, [profileId+at], [profileId+skill], [profileId+topic], updatedAt | Every answered question (kind, skill, topic, correct, ms, chosen/expected when wrong) |
+| attempts | id | profileId, [profileId+at], [profileId+skill], [profileId+topic], [profileId+kind+at], [profileId+wordId+at], updatedAt | Every answered question (kind, skill, topic, correct, ms, chosen/expected when wrong) |
 | reviewLogs | id | profileId, [profileId+at], [profileId+wordId], updatedAt | FSRS review history (rating, state before, R before) |
 | dailyStats | [profileId+date] | profileId, updatedAt | Per-day active ms, reviews, new words, answers |
 | placements | id | profileId, [profileId+at], updatedAt | Placement results per skill (θ, SE, level) |
@@ -34,3 +34,6 @@ Version 1 requires all seven exported arrays and valid profile references. The r
 
 ## Version 2
 Keep all stores and indexes. Default legacy profiles to adaptive study without changing their timestamps. Profile settings may carry learningMode (adaptive or nature). Word states optionally record natureDay at graduation and natureTestDay at the last quick test, both local YYYY-MM-DD. Omitted fields in v1 imports imply adaptive mode and no Nature membership. Exports use schemaVersion 2. Readers support versions 1 and 2.
+
+## Version 3
+Add compound attempt indexes for per-profile type and word history. IndexedDB builds them without rewriting answers. Optional unassisted records an uninterrupted answer without hint or typo. Missing values are unknown and never provide a speed bonus. Export schema 3 and accept 1–3. Older apps cannot import v3 files.

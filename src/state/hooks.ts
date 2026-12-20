@@ -5,32 +5,31 @@ import type { Word } from '../content/schema'
 import { allWordsFor } from '../db/repo'
 import type { Profile, WordState } from '../db/types'
 import { makeT, type TFn } from '../i18n'
-import { useApp } from './app'
-import { dateKey } from '../lib/date'
 
-export function useActiveProfile(): Profile | null | undefined {
-  const id = useApp((s) => s.activeProfileId)
-  return useLiveQuery(async () => (id ? (await db.profiles.get(id)) ?? null : null), [id])
+/** Undefined while loading, null if signed out or the selected record is gone. */
+export const ProfileContext = createContext<Profile | null | undefined>(undefined)
+
+export function useActiveProfile() {
+  return useContext(ProfileContext)
 }
 
-/** Returns the active profile; only call inside routes guarded by <RequireProfile>. */
-export const ProfileContext = createContext<Profile | null>(null)
-
-/** Returns the active profile; only call inside routes guarded by <RequireProfile> (which provides it). */
+/** Only call inside routes guarded by RequireProfile. */
 export function useProfile(): Profile {
-  const p = useContext(ProfileContext)
+  const p = useActiveProfile()
   if (!p) throw new Error('useProfile used without an active profile')
   return p
 }
 
 export function useT(): TFn {
-  const p = useActiveProfile()
-  const lang = p?.settings.uiLang ?? (navigator.language?.startsWith('tr') ? 'tr' : 'en')
+  const lang = useLang()
   return useMemo(() => makeT(lang), [lang])
 }
 
 export function useLang(): 'tr' | 'en' {
-  const p = useActiveProfile()
+  return profileLanguage(useActiveProfile())
+}
+
+export function profileLanguage(p: Profile | null | undefined) {
   return p?.settings.uiLang ?? (navigator.language?.startsWith('tr') ? 'tr' : 'en')
 }
 
@@ -43,9 +42,4 @@ export function useWords(profileId: string): { words: Word[]; byId: Map<string, 
 export function useWordStates(profileId: string): Map<string, WordState> | undefined {
   const rows = useLiveQuery(() => db.wordStates.where('profileId').equals(profileId).toArray(), [profileId])
   return useMemo(() => (rows ? new Map(rows.map((r) => [r.wordId, r])) : undefined), [rows])
-}
-
-export function useTodayStat(profileId: string) {
-  const key = dateKey()
-  return useLiveQuery(() => db.dailyStats.get([profileId, key]), [profileId, key])
 }

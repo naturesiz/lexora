@@ -22,5 +22,6 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run check
+      - run: node scripts/build-metrics.mjs
       - run: npx playwright install --with-deps chromium
       - run: npm run e2e

@@ -1,9 +1,9 @@
 import type { Word } from '../content/schema'
-import type { WordDna } from '../db/types'
+import type { DnaKey, QuestionKind, WordDna } from '../db/types'
 import { channelStrength, DNA_KEYS } from './dna'
 import { firstAvailable, type GenContext } from './questions/generate'
 import type { Question } from './questions/types'
-import type { Rng } from './random'
+import { shuffle, type Rng } from './random'
 import { RATING, type ReviewRating } from './fsrs'
 
 /**
@@ -70,20 +70,23 @@ export function graduationRating(errors: number): ReviewRating {
  * Adaptive review question: target the weakest Word DNA channel,
  * so a word you recognise but can't produce gets recall practice.
  */
-export function adaptiveReviewKinds(dna: WordDna, rng: Rng = Math.random): string[] {
-  const order = DNA_KEYS.slice().sort((a, b) => channelStrength(dna[a]) - channelStrength(dna[b]) + (rng() - 0.5) * 0.15)
-  const byChannel: Record<string, string[]> = {
+export function adaptiveReviewKinds(dna: WordDna, rng: Rng = Math.random, previous?: QuestionKind): QuestionKind[] {
+  // Stable sort preserves the shuffled tie order. A weaker channel always comes first.
+  const order = shuffle(DNA_KEYS, rng).sort((a, b) => channelStrength(dna[a]) - channelStrength(dna[b]))
+  const byChannel: Record<DnaKey, QuestionKind[]> = {
     recognition: ['meaning-choice', 'synonym', 'true-false', 'antonym'],
     recall: ['recall-typed', 'reverse-choice', 'word-formation'],
     listening: ['listening-sentence', 'listening-word'],
     usage: ['cloze-context', 'cloze', 'comprehension', 'ordering'],
   }
-  return order.flatMap((k) => byChannel[k] ?? [])
-}
-
-/** Map an objective answer to an FSRS rating (used in quiz-style reviews). */
-export function ratingFromAnswer(correct: boolean, ms: number, typo = false): ReviewRating {
-  if (!correct) return RATING.again
-  if (typo || ms > 15000) return RATING.hard
-  return RATING.good
+  for (const key of order) {
+    const kinds = shuffle(byChannel[key], rng)
+    // Prefer variety, but keep repeat questions possible for comparable recall timings.
+    if (previous && kinds.includes(previous) && rng() < 0.75) {
+      kinds.splice(kinds.indexOf(previous), 1)
+      kinds.push(previous)
+    }
+    byChannel[key] = kinds
+  }
+  return order.flatMap(k => byChannel[k])
 }
