@@ -116,3 +116,6 @@ Automatic playback ranks device voices by accent and quality tier. Settings iden
 - Profile colours have English and Turkish names. Larger activation areas, wrapping controls, stronger secondary contrast and modal focus handling target the accessibility findings.
 - Failed audio supports replay or unscored advancement. Successful playback keeps the normal answer flow, including the scored “I don't know” action.
 - Physical iPad audio, VoiceOver and external keyboard testing remain open.
+
+## Personal recall pace · Pending release
+Question latency counts foreground time until submission. Listening starts after successful playback. Quiz, Radar and Nature reviews can earn Easy for repeated fast, correct, unassisted vocabulary recall. Manual flashcards, first graduation and Nature’s three-word quota stay unchanged.

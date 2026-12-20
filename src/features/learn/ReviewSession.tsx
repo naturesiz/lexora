@@ -6,7 +6,9 @@ import type { Word } from '../../content/schema'
 import { allWordsFor, dueStates, getStates, recordAnswer, reviewWord } from '../../db/repo'
 import type { WordState } from '../../db/types'
 import { formatInterval, previewIntervals, type ReviewRating } from '../../engine/fsrs'
-import { adaptiveReviewKinds, ratingFromAnswer } from '../../engine/learningLoop'
+import { reviewGrade } from '../../db/reviewGrade'
+import { useActiveTimer } from '../session/useActiveTimer'
+import { adaptiveReviewKinds } from '../../engine/learningLoop'
 import { memoryRadar, plannedRadar } from '../../engine/memoryRadar'
 import { firstAvailable } from '../../engine/questions/generate'
 import type { AnswerResult, Question } from '../../engine/questions/types'
@@ -49,7 +51,7 @@ export function ReviewSession() {
   const [question, setQuestion] = useState<Question | null>(null)
   const [stats, setStats] = useState({ correct: 0, counts: { 1: 0, 2: 0, 3: 0, 4: 0 } })
   const objective = mode === 'quiz' || source === 'radar'
-  const shownAt = useRef(performance.now())
+  const timer = useActiveTimer(items?.[i]?.s.wordId)
   const answer = useRef<AnswerResult | null>(null)
   const { run, blocked, notice } = useSessionSave()
 
@@ -83,19 +85,26 @@ export function ReviewSession() {
 
   const cur = items?.[i]
   useEffect(() => {
-    shownAt.current = performance.now()
     setFlipped(false)
     if (cur && objective) setQuestion(firstAvailable(cur.w, nature ? ['reverse-choice', 'meaning-choice', 'recall-typed'] : adaptiveReviewKinds(cur.s.dna), { pool, lang }))
     else setQuestion(null)
   }, [cur?.s.wordId, i, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  const rate = useCallback((rating: ReviewRating, response?: AnswerResult) => {
+  const rate = useCallback((value: ReviewRating | AnswerResult) => {
     if (!cur) return
-    const elapsed = performance.now() - shownAt.current
-    const apply = () => reviewWord(p.id, cur.s.wordId, rating, elapsed, nature)
+    const elapsed = timer.current.read(performance.now()).ms
+    const response = typeof value === 'number' ? undefined : value
     void run(async () => {
-      if (question && response) await recordAnswer(p.id, question, response, 'review', apply)
-      else await apply()
+      let rating: ReviewRating
+      if (typeof value !== 'number') {
+        if (!question) return
+        rating = await reviewGrade(p.id, question, value)
+        await recordAnswer(p.id, question, value, 'review',
+          () => reviewWord(p.id, cur.s.wordId, rating, elapsed, nature))
+      } else {
+        rating = value
+        await reviewWord(p.id, cur.s.wordId, rating, elapsed, nature)
+      }
       setStats(s => ({
         correct: s.correct + Number(response?.correct ?? false),
         counts: { ...s.counts, [rating]: s.counts[rating] + 1 },
@@ -103,7 +112,7 @@ export function ReviewSession() {
       answer.current = null
       setI(x => x + 1)
     })
-  }, [cur, p.id, question, run, nature])
+  }, [cur, p.id, question, run, nature, timer])
 
   // Keyboard: space flips, 1–4 rate
   useEffect(() => {
@@ -146,7 +155,7 @@ export function ReviewSession() {
           onAnswer={r => { answer.current = r }}
           onContinue={() => {
             const r = answer.current
-            if (r) rate(ratingFromAnswer(r.correct, r.ms, r.typo), r)
+            if (r) rate(r)
           }} />
       </SessionFrame>
     )

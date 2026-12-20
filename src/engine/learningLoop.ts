@@ -80,10 +80,3 @@ export function adaptiveReviewKinds(dna: WordDna, rng: Rng = Math.random): strin
   }
   return order.flatMap((k) => byChannel[k] ?? [])
 }
-
-/** Map an objective answer to an FSRS rating (used in quiz-style reviews). */
-export function ratingFromAnswer(correct: boolean, ms: number, typo = false): ReviewRating {
-  if (!correct) return RATING.again
-  if (typo || ms > 15000) return RATING.hard
-  return RATING.good
-}

@@ -6,6 +6,7 @@ import type { Scenario, ScenarioChoice } from '../../content/schema'
 import { LevelBadge, PageHeader, SpeakButton } from '../../components/ui'
 import { useProfile, useT } from '../../state/hooks'
 import { db } from '../../db/db'
+import { useActiveTimer } from '../session/useActiveTimer'
 import { uid } from '../../lib/id'
 
 /** Real Life Simulator: branching dialogues; the next line depends on what the learner says. */
@@ -37,13 +38,15 @@ function Conversation({ sc }: { sc: Scenario }) {
   const p = useProfile()
   const [nodeId, setNodeId] = useState(sc.start)
   const [turns, setTurns] = useState<Turn[]>([])
+  const timer = useActiveTimer(`${sc.id}:${nodeId}:${turns.length}`)
   const node = sc.nodes[nodeId]
   const choose = (c: ScenarioChoice) => {
     if (!node) return
     setTurns((x) => [...x, { speaker: node.speaker, line: node.line, reply: c }])
     setNodeId(c.next)
     const now = Date.now()
-    void db.attempts.add({ id: uid(), profileId: p.id, at: now, kind: 'scenario', skill: 'reading', itemId: `${sc.id}:${nodeId}`, correct: c.quality !== 'awkward', ms: 0, context: 'practice', updatedAt: now })
+    const { ms, interrupted } = timer.current.read(performance.now())
+    void db.attempts.add({ id: uid(), profileId: p.id, at: now, kind: 'scenario', skill: 'reading', itemId: `${sc.id}:${nodeId}`, correct: c.quality !== 'awkward', ms: Math.round(ms), unassisted: !interrupted, context: 'practice', updatedAt: now })
   }
   const ended = !node || node.choices.length === 0
   const replies = turns.map((x) => x.reply).filter((r): r is ScenarioChoice => !!r)

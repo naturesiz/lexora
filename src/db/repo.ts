@@ -187,7 +187,7 @@ export async function recordAnswer(
     if (await db.attempts.get({ id: q.uid, profileId })) return
     const attempt: Attempt = {
       id: q.uid, profileId, at: now, kind: q.kind, skill: q.skill, itemId: q.itemId, wordId: q.wordId, topic: q.topic,
-      level: q.level, correct: r.correct, ms: Math.round(r.ms), context, updatedAt: now,
+      level: q.level, correct: r.correct, ms: Math.round(r.ms), unassisted: r.unassisted, context, updatedAt: now,
       chosen: r.correct ? undefined : r.chosen.slice(0, 120), expected: r.correct ? undefined : q.answer.slice(0, 120),
     }
     await db.attempts.add(attempt)

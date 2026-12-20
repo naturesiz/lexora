@@ -47,3 +47,6 @@ E2 — Four flagged questions revised. Continue independent editorial review of 
 Phase 9 follow-up — Compare the short and extended versions on the same independently rated learner sample. Report error by skill, adjacent-level agreement and C1/C2 confusion, including those declining extra questions. Audit remaining UK IPA and sense labels before moving any existing items.
 
 Phase 10 follow-up — On a home-screen iPad, check VoiceOver announcements, external keyboard focus, enlarged text and audio interruption while switching apps. Compare installed English voices in airplane mode.
+
+## Recall calibration
+Compare delayed recall after Easy versus Good by question type before changing thresholds. Check backgrounding, audio interruptions, offline upgrades and typed responses on physical iPads. No new telemetry.

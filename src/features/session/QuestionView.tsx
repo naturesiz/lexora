@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { useActiveTimer } from './useActiveTimer'
 import type { Playback } from '../../lib/speech'
 import { Check, X, Lightbulb } from 'lucide-react'
 import type { AnswerResult, Question } from '../../engine/questions/types'
@@ -27,13 +28,15 @@ export function QuestionView({ q, onAnswer, onContinue, onUnavailable, onHeard, 
   const [heard, setHeard] = useState(false)
   const ready = !q.audioOnly || heard
   const failed = audio === 'failed' || audio === 'interrupted'
-  const started = useRef(performance.now())
+  const timer = useActiveTimer(q.uid)
+  const hinted = useRef(false)
   const [result, setResult] = useState<AnswerResult | null>(null)
-  useEffect(() => { started.current = performance.now(); setResult(null) }, [q.uid])
+  useEffect(() => { hinted.current = false; setResult(null) }, [q.uid])
 
   const submit = (chosen: string, correct: boolean, typo = false) => {
     if (result || !ready || blocked) return
-    const r: AnswerResult = { chosen, correct, typo, ms: performance.now() - started.current }
+    const { ms, interrupted } = timer.current.read(performance.now())
+    const r: AnswerResult = { chosen, correct, typo, ms, unassisted: !interrupted && !hinted.current && !typo }
     setResult(r)
     onAnswer(r)
     if (!feedback) onContinue()
@@ -60,7 +63,7 @@ export function QuestionView({ q, onAnswer, onContinue, onUnavailable, onHeard, 
               onState={state => {
                 setAudio(state)
                 if (state === 'completed' && !heard) {
-                  started.current = performance.now()
+                  timer.current.reset(performance.now(), document.hidden)
                   setHeard(true)
                   onHeard?.()
                 }
@@ -86,7 +89,7 @@ export function QuestionView({ q, onAnswer, onContinue, onUnavailable, onHeard, 
       </div>
 
       {ready && q.format === 'choice' && <ChoiceInput q={q} result={result} onSubmit={submit} />}
-      {q.format === 'typed' && <TypedInput q={q} result={result} onSubmit={submit} />}
+      {q.format === 'typed' && <TypedInput onHint={() => { hinted.current = true }} q={q} result={result} onSubmit={submit} />}
       {q.format === 'match' && <MatchInput q={q} result={result} onSubmit={submit} />}
       {q.format === 'order' && <OrderInput q={q} result={result} onSubmit={submit} />}
 
@@ -155,7 +158,7 @@ function ChoiceInput({ q, result, onSubmit }: { q: Question; result: AnswerResul
   )
 }
 
-function TypedInput({ q, result, onSubmit }: { q: Question; result: AnswerResult | null; onSubmit: (c: string, ok: boolean, typo?: boolean) => void }) {
+function TypedInput({ q, result, onSubmit, onHint }: { onHint: () => void; q: Question; result: AnswerResult | null; onSubmit: (c: string, ok: boolean, typo?: boolean) => void }) {
   const t = useT()
   const [value, setValue] = useState('')
   const [hint, setHint] = useState(false)
@@ -174,7 +177,7 @@ function TypedInput({ q, result, onSubmit }: { q: Question; result: AnswerResult
       </form>
       {!result && q.hint && (
         hint ? <div className="subtle num" style={{ letterSpacing: '0.12em' }}>{q.hint}</div>
-          : <button className="btn btn-ghost btn-sm" style={{ alignSelf: 'flex-start' }} onClick={() => setHint(true)}><Lightbulb /> {t('common.hint')}</button>
+          : <button className="btn btn-ghost btn-sm" style={{ alignSelf: 'flex-start' }} onClick={() => { onHint(); setHint(true) }}><Lightbulb /> {t('common.hint')}</button>
       )}
     </div>
   )

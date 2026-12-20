@@ -370,3 +370,52 @@ test('settings touch targets and contrast at enlarged text sizes', async ({ page
       .map(n => n.outerHTML.slice(0, 120)))).toEqual([])
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
 })
+
+test('a hidden minute cannot become fast recall or active question time', async ({ page }) => {
+  await page.goto('/#/session/learn?word=family&n=1')
+  await button(page, 'Got it').click()
+  const correct = page.getByRole('group').getByText('aile', { exact: true })
+  await expect(correct).toBeVisible()
+  await page.evaluate(() => {
+    const now = performance.now.bind(performance)
+    Object.defineProperty(document, 'hidden', { configurable: true, value: true })
+    document.dispatchEvent(new Event('visibilitychange'))
+    performance.now = () => now() + 60000
+    Reflect.deleteProperty(document, 'hidden')
+    document.dispatchEvent(new Event('visibilitychange'))
+  })
+  await correct.click()
+  await button(page, 'Continue').click()
+  await expect(page.getByText(/· 2\/6/)).toBeVisible()
+  const attempt = await firstAttempt(page)
+  expect(attempt.unassisted).toBe(false)
+  expect(attempt.ms).toBeGreaterThanOrEqual(0)
+  expect(attempt.ms).toBeLessThan(60000)
+})
+
+test('timing includes dialogue choices outside the standard quiz', async ({ page }) => {
+  await page.goto('/#/practice/sim')
+  await page.locator('a[href*="/practice/sim/"]').first().click()
+  const option = page.locator('.options .option').first()
+  await expect(option).toBeVisible()
+  await option.click()
+  await expect.poll(async () => (await firstAttempt(page))?.ms).toBeGreaterThan(0)
+})
+
+async function firstAttempt(page: Page) {
+  return page.evaluate(async () => {
+    const id = localStorage.getItem('lexora.activeProfile')!
+    const db = await new Promise<IDBDatabase>((resolve, reject) => {
+      const request = indexedDB.open('lexora')
+      request.onsuccess = () => resolve(request.result)
+      request.onerror = () => reject(request.error)
+    })
+    try {
+      return await new Promise<{ ms: number; unassisted: boolean }>((resolve, reject) => {
+        const request = db.transaction('attempts').objectStore('attempts').index('profileId').get(id)
+        request.onsuccess = () => resolve(request.result)
+        request.onerror = () => reject(request.error)
+      })
+    } finally { db.close() }
+  })
+}
