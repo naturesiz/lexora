@@ -45,6 +45,8 @@ Zones by recall probability: safe ≥90 %, fading 75–90 %, critical <75 %. Pri
 Grammar topics with ≥2 errors and <75 % accuracy, recency-weighted (half-life 21 days); words missed repeatedly; confusion pairs (same wrong choice ≥2×).
 
 ## Question engine (`questions/generate.ts`)
+Generated multiple-choice cloze questions show the target Turkish gloss alongside the blank. Distractors use the same part of speech, initial capitalisation and a matching base or attested -ed, -ing or -s form. With fewer than two suitable distractors, the same sentence becomes a typed usage question. These rules do not establish semantic uniqueness for every personal vocabulary list.
+
 Kinds: meaning-choice, reverse-choice, recall-typed, cloze, cloze-context, comprehension, listening-word, listening-sentence, synonym, antonym, true-false, word-formation, matching, ordering, grammar, error-correction, reading.
 Distractors: same part of speech, nearest CEFR level. Options use Fisher–Yates without excluding any answer position (including the authored order). Wrong-option explanations (`whyWrong`) come from content (`why` arrays) or are generated ("you chose X, which means Y").
 Typed answers: normalised; one edit allowed on words ≥6 letters (flagged as typo, rated Hard).

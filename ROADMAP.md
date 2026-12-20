@@ -22,6 +22,8 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 
 Pull requests targeting main have a dedicated verification workflow without deployment permissions.
 
+Cloze follow-up (E1) — review generated distractors with a second editor before expanding the bank.
+
 ## Next steps (priority order)
 1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (currently 8). Calibrate placement item difficulty with real answer data. Before expanding the bank, keep JSON compatibility for multiple examples per word.
 2. **Deploy (Phase 12)** — static HTTPS host (Cloudflare Pages / Netlify / GitHub Pages). `npm run build` → `dist/`. Test Add to Home Screen on iPhone/iPad.

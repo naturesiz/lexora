@@ -1,5 +1,8 @@
 # Project Status — v0.3.1 candidate (2026-12-20)
 
+## Cloze questions (unreleased)
+- Generated choices include a Turkish meaning cue. The full example translation remains in feedback. A small pool or unsupported form can trigger typed recall.
+
 ## Backup validation (v0.3.1 candidate)
 - Validate the v1 envelope and all seven tables before restore. Settings previews the merge and supports cancellation, including reselecting the same file. Legacy preferences remain optional.
 

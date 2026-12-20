@@ -140,8 +140,8 @@ export function recallTyped(w: Word, ctx: GenContext): Question {
   })
 }
 
-/** Pick cloze distractors that look like the target form (other words' marked forms, same POS). */
-function formDistractors(w: Word, pool: Word[], n: number, rng?: Rng): Array<{ form: string; word: Word }> {
+/** The listening task plays the actual missing form aloud. */
+function listeningDistractors(w: Word, pool: Word[], n: number, rng?: Rng): Array<{ form: string; word: Word }> {
   const ds = distractorWords(w, pool, n, rng)
   return ds.map((d) => {
     const forms = d.examples.map((e) => splitCloze(e)?.target).filter((x): x is string => !!x)
@@ -149,20 +149,52 @@ function formDistractors(w: Word, pool: Word[], n: number, rng?: Rng): Array<{ f
   })
 }
 
+/** Match common inflections using attested forms only. Unknown forms use typed recall. */
+function formClass(word: Word, form: string) {
+  const lower = form.toLowerCase()
+  if (lower === word.word.toLowerCase()) return 'base'
+  return lower.match(/(ing|ed|s)$/)?.[0]
+}
+
+function clozeOptions(w: Word, target: string, ctx: GenContext) {
+  const shape = formClass(w, target)
+  if (!shape) return []
+  const forms = new Map<Word, string>()
+  const seen = new Set([target.toLowerCase()])
+  for (const other of ctx.pool) {
+    if (other.pos !== w.pos || other.id === w.id) continue
+    const raw = shape === 'base' ? other.word : other.examples
+      .map(e => splitCloze(e)?.target)
+      .find(f => f && formClass(other, f) === shape)
+    if (!raw || seen.has(raw.toLowerCase())) continue
+    seen.add(raw.toLowerCase())
+    const first = /^[A-Z]/.test(target) ? raw.charAt(0).toUpperCase() : raw.charAt(0).toLowerCase()
+    forms.set(other, first + raw.slice(1))
+  }
+  return distractorWords(w, [...forms.keys()], 3, ctx.rng).map(word => ({ word, form: forms.get(word)! }))
+}
+
 export function cloze(w: Word, ctx: GenContext, exampleIndex = 0): Question | null {
   const ex = w.examples[exampleIndex]
   const parts = ex ? splitCloze(ex) : null
   if (!ex || !parts) return null
   const t = L[ctx.lang]
-  const ds = formDistractors(w, ctx.pool, 3, ctx.rng)
+  const ds = clozeOptions(w, parts.target, ctx)
+  const common = {
+    prompt: blankOut(ex), context: w.tr, answer: parts.target,
+    explanation: `${t.correctForm(parts.target)} ${t.means(w.word, w.tr)}`,
+    audio: stripBraces(ex), translation: w.examplesTr?.[exampleIndex],
+  }
+  if (ds.length < 2) {
+    return base(w, 'cloze', {
+      ...common, format: 'typed', instruction: t.fillBlankTyped, accept: [parts.target],
+    })
+  }
   const whyWrong: Record<string, string> = {}
   for (const d of ds) whyWrong[d.form] = t.chosenWordMeans(d.form, d.word.tr)
-  const options = [...new Set([parts.target, ...ds.map((d) => d.form)])]
   return base(w, 'cloze', {
-    format: 'choice', instruction: t.fillBlank, prompt: blankOut(ex),
-    options: shuffleOptions(options, ctx.rng), answer: parts.target,
-    explanation: `${t.correctForm(parts.target)} ${t.means(w.word, w.tr)}`, whyWrong, audio: stripBraces(ex),
-    translation: w.examplesTr?.[exampleIndex],
+    ...common, format: 'choice', instruction: t.fillBlank, whyWrong,
+    options: shuffleOptions([parts.target, ...ds.map(d => d.form)], ctx.rng),
   })
 }
 
@@ -211,7 +243,7 @@ export function listeningSentence(w: Word, ctx: GenContext): Question | null {
   const parts = ex ? splitCloze(ex) : null
   if (!ex || !parts) return null
   const t = L[ctx.lang]
-  const ds = formDistractors(w, ctx.pool, 3, ctx.rng)
+  const ds = listeningDistractors(w, ctx.pool, 3, ctx.rng)
   return base(w, 'listening-sentence', {
     format: 'choice', instruction: t.listenSentence, prompt: '', audio: stripBraces(ex), audioOnly: true,
     context: blankOut(ex),
