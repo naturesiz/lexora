@@ -126,6 +126,10 @@ export function LearnSession() {
       ) : question ? (
         <QuestionView
           key={question.uid}
+          onUnavailable={() => void save.run(async () => {
+            await markIntroduced(p.id, step.wordId, step.stage + 1)
+            advance(true)
+          })}
           q={question}
           blocked={save.blocked}
           onAnswer={r => void save.run(async () => {

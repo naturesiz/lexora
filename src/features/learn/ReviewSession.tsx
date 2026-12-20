@@ -43,6 +43,7 @@ export function ReviewSession() {
   const source = params.get('source') === 'radar' ? 'radar' : 'due'
   const [items, setItems] = useState<Array<{ s: WordState; w: Word }> | null>(null)
   const [pool, setPool] = useState<Word[]>([])
+  const [excluded, setExcluded] = useState(0)
   const [i, setI] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [question, setQuestion] = useState<Question | null>(null)
@@ -120,9 +121,11 @@ export function ReviewSession() {
     return <SessionFrame progress={0} confirmExit={false}><EmptyState title={t('learn.reviewNone')} /></SessionFrame>
   }
   if (!cur) {
-    const lines = [t('session.summaryReviewed', { n: i })]
-    if (objective) lines.push(t('session.summaryAccuracy', { n: Math.round(stats.correct / i * 100) }))
-    else lines.push(t('session.selfRating'), ...ratings.map(({ key, r }) => `${t(`flash.${key}`)} · ${stats.counts[r]}`))
+    const scored = i - excluded
+    const lines = [t('session.summaryReviewed', { n: scored })]
+    if (excluded) lines.push(t('audio.excluded', { n: excluded }))
+    if (objective && scored) lines.push(t('session.summaryAccuracy', { n: Math.round(stats.correct / scored * 100) }))
+    if (!objective) lines.push(t('session.selfRating'), ...ratings.map(({ key, r }) => `${t(`flash.${key}`)} · ${stats.counts[r]}`))
     return <SessionSummary title={t('session.summary')} lines={lines}>
       {nature && newCount > 0 && <Link className="btn btn-secondary btn-block" to="/session/learn">{t('learn.startNew', { n: newCount })}</Link>}
     </SessionSummary>
@@ -136,6 +139,10 @@ export function ReviewSession() {
       <SessionFrame progress={progress} count={count}>
         {notice}
         <QuestionView key={question.uid} q={question} blocked={blocked}
+          onUnavailable={() => {
+            setExcluded(n => n + 1)
+            setI(n => n + 1)
+          }}
           onAnswer={r => { answer.current = r }}
           onContinue={() => {
             const r = answer.current

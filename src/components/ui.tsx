@@ -1,7 +1,9 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { Volume2 } from 'lucide-react'
+import type { TFn } from '../i18n'
+import { PROFILE_COLORS } from '../db/defaults'
+import { useLayoutEffect, useEffect, useRef, useState, type ReactNode } from 'react'
+import { Check, Volume2 } from 'lucide-react'
 import type { Cefr } from '../content/schema'
-import { speak, stopSpeaking } from '../lib/speech'
+import { speak, stopSpeaking, type Playback } from '../lib/speech'
 import { useActiveProfile, useT } from '../state/hooks'
 import { useApp } from '../state/app'
 
@@ -91,25 +93,57 @@ export function Segmented<T extends string | number>({ value, options, onChange,
 }
 
 export function Switch({ checked, onChange, label }: { checked: boolean; onChange: (v: boolean) => void; label: string }) {
-  return <button type="button" role="switch" aria-checked={checked} aria-label={label} className="switch" onClick={() => onChange(!checked)} />
+  return <button type="button" role="switch" aria-checked={checked} aria-label={label} className="switch" onClick={() => onChange(!checked)}><span /></button>
 }
 
 export function Dialog({ open, onClose, title, children }: { open: boolean; onClose: () => void; title: string; children: ReactNode }) {
-  const ref = useRef<HTMLDivElement>(null)
-  useEffect(() => {
-    if (!open) return
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose() }
-    window.addEventListener('keydown', onKey)
-    ref.current?.querySelector<HTMLElement>('input, button, select, textarea')?.focus()
-    return () => window.removeEventListener('keydown', onKey)
-  }, [open, onClose])
+  const ref = useRef<HTMLDialogElement>(null)
+  useLayoutEffect(() => {
+    const dialog = ref.current
+    if (!open || !dialog) return
+    const trigger = document.activeElement
+    dialog.showModal()
+    return () => {
+      dialog.close()
+      if (trigger instanceof HTMLElement && trigger.isConnected) trigger.focus()
+    }
+  }, [open])
   if (!open) return null
   return (
-    <div className="overlay" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose() }}>
-      <div className="dialog" role="dialog" aria-modal="true" aria-label={title} ref={ref}>
-        <h2 className="section-title" style={{ fontSize: 'var(--text-xl)', marginBottom: 'var(--space-4)' }}>{title}</h2>
+    <dialog className="overlay" ref={ref} aria-label={title} aria-modal="true"
+      onCancel={e => { e.preventDefault(); onClose() }}
+      onKeyDown={e => {
+        e.stopPropagation()
+        if (e.key !== 'Tab') return
+        const controls = [...e.currentTarget.querySelectorAll<HTMLElement>('button:enabled, input:enabled, select:enabled, textarea:enabled, a[href], [tabindex="0"]')]
+          .filter(el => el.tabIndex >= 0 && el.getClientRects().length)
+        const first = controls[0]
+        const last = controls.at(-1)
+        if (first && last && document.activeElement === (e.shiftKey ? first : last)) {
+          e.preventDefault()
+          const target = e.shiftKey ? last : first
+          target.focus()
+        }
+      }}
+      onMouseDown={e => { if (e.target === e.currentTarget) onClose() }}>
+      <div className="dialog">
+        <h2 className="section-title">{title}</h2>
         {children}
       </div>
+    </dialog>
+  )
+}
+
+const colors = ['blue', 'green', 'orange', 'purple', 'teal', 'amber', 'pink', 'grey'] as const
+
+export function ProfileColors({ t, value, onChange }: { t: TFn; value: string; onChange: (color: string) => void }) {
+  return (
+    <div className="row wrap profile-colors" role="group" aria-label={t('onboard.color')}>
+      {PROFILE_COLORS.map((color, i) => (
+        <button key={color} type="button" aria-label={t(`color.${colors[i]!}`)} aria-pressed={color === value} onClick={() => onChange(color)}>
+          <span style={{ background: color }}>{color === value && <Check aria-hidden />}</span>
+        </button>
+      ))}
     </div>
   )
 }
@@ -127,20 +161,22 @@ export function ConfirmDialog({ open, title, body, confirmLabel, danger, onConfi
   )
 }
 
-export function useSpeaker() {
+export function useSpeaker(onState?: (state: Playback) => void) {
   const p = useActiveProfile()
   const [playing, setPlaying] = useState(false)
   useEffect(() => () => stopSpeaking(), [])
   const play = (text: string, rate?: number) => {
-    setPlaying(true)
-    speak(text, { accent: p?.settings.accent ?? 'en-GB', voiceURI: p?.settings.voiceURI, rate: rate ?? p?.settings.speechRate ?? 0.95, onEnd: () => setPlaying(false) })
+    speak(text, { accent: p?.settings.accent ?? 'en-GB', voiceURI: p?.settings.voiceURI, rate: rate ?? p?.settings.speechRate ?? 0.95, onState: state => {
+      setPlaying(state === 'playing' || state === 'waiting')
+      onState?.(state)
+    } })
   }
   return { play, playing }
 }
 
-export function SpeakButton({ text, label, big, autoPlay }: { text: string; label?: string; big?: boolean; autoPlay?: boolean }) {
+export function SpeakButton({ text, label, big, autoPlay, onState }: { onState?: (state: Playback) => void; text: string; label?: string; big?: boolean; autoPlay?: boolean }) {
   const t = useT()
-  const { play, playing } = useSpeaker()
+  const { play, playing } = useSpeaker(onState)
   useEffect(() => { if (autoPlay) play(text) }, [text]) // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <button type="button" className={big ? `audio-big${playing ? ' playing' : ''}` : `icon-btn${playing ? ' active' : ''}`}

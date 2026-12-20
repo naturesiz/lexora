@@ -4,6 +4,7 @@
    See DESIGN_SYSTEM.md.
    ========================================================================= */
 :root {
+  --touch: 44px;
   /* Typography */
   --font-ui: 'Inter Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
   --font-display: 'Newsreader Variable', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
@@ -85,7 +86,7 @@
   --c-border-strong: #d4d0c8;
   --c-text: #17171b;
   --c-text-2: #55545b;
-  --c-text-3: #8b8990;
+  --c-text-3: #626168;
   --c-text-inverse: #f7f6f3;
 
   --c-ink: #17171b;          /* primary action */
@@ -133,7 +134,7 @@
   --c-border-strong: #3a3a40;
   --c-text: #f2f1ee;
   --c-text-2: #a9a8ae;
-  --c-text-3: #74737a;
+  --c-text-3: #a5a4ac;
   --c-text-inverse: #17171b;
 
   --c-ink: #f2f1ee;

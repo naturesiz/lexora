@@ -108,3 +108,13 @@ it('opens a v1 profile, reads old backups and persists profile-specific Nature t
   expect(result.ok && result.data.wordStates[0]).toMatchObject({ natureDay: dateKey(), natureTestDay: dateKey() })
   await db.delete()
 })
+
+it('keeps a previous listening level when the placement audio was unavailable', async () => {
+  const p = await repo.createProfile('Ada', '#123')
+  await repo.updateProfile(p.id, { level: { ...p.level, listening: 'C1' } })
+  const skill = { level: 'B1' as const, theta: 3, se: 0.7, answered: 4, correct: 2 }
+  await repo.savePlacement(p.id, { overall: 'B1', skills: {
+    grammar: skill, vocabulary: skill, reading: skill, listening: { ...skill, answered: 0, correct: 0 },
+  } })
+  expect((await db.profiles.get(p.id))?.level.listening).toBe('C1')
+})

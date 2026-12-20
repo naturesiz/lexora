@@ -20,6 +20,7 @@ export function PlacementSession() {
   const banks = useMemo(() => buildBanks(lang), [lang])
   const save = useSessionSave()
   const [started, setStarted] = useState(false)
+  const [excluded, setExcluded] = useState(0)
   const [skillIdx, setSkillIdx] = useState(0)
   const [responses, setResponses] = useState<Record<Skill, Response[]>>({ vocabulary: [], grammar: [], reading: [], listening: [] })
   const used = useRef<Record<Skill, Set<number>>>({ vocabulary: new Set(), grammar: new Set(), reading: new Set(), listening: new Set() })
@@ -30,14 +31,14 @@ export function PlacementSession() {
   const [phase, setPhase] = useState<'base' | 'offer' | 'extra' | 'saving'>('base')
   const skill = SKILLS[skillIdx]
   const totalItems = SKILLS.reduce((a, s) => a + ITEMS_PER_SKILL[s], 0)
-  const answeredCount = SKILLS.reduce((a, s) => a + responses[s].length, 0)
+  const answeredCount = excluded + SKILLS.reduce((a, s) => a + responses[s].length, 0)
 
   // Pick next item adaptively
   useEffect(() => {
     if (!started || !skill || result || phase !== 'base') return
     const rs = responses[skill]
     const bank = banks[skill]
-    const idx = rs.length < ITEMS_PER_SKILL[skill]
+    const idx = rs.length + (skill === 'listening' ? excluded : 0) < ITEMS_PER_SKILL[skill]
       ? nextItemIndex(bank, used.current[skill], estimate(rs).theta) : null
     if (idx == null) {
       if (skillIdx < SKILLS.length - 1) setSkillIdx(skillIdx + 1)
@@ -54,7 +55,7 @@ export function PlacementSession() {
     const item = bank[idx] as BankItem
     const q = item.make()
     if (q) setCurrent({ q, item })
-  }, [started, skillIdx, responses, phase]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [started, skillIdx, responses, phase, excluded]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const extraIndex = answeredCount - totalItems
   useEffect(() => {
@@ -67,7 +68,7 @@ export function PlacementSession() {
       const e = estimate(responses[s])
       return [s, { level: thetaToLevel(e.theta), theta: e.theta, se: e.se, answered: responses[s].length, correct: responses[s].filter((r) => r.correct).length }]
     })) as Record<Skill, PlacementSkillResult>
-    const overall = overallLevel(SKILLS.map((s) => ({ skill: s, level: res[s].level, theta: res[s].theta })))
+    const overall = overallLevel(SKILLS.filter(s => res[s].answered > 0).map((s) => ({ skill: s, level: res[s].level, theta: res[s].theta })))
     void save.run(async () => {
       await savePlacement(p.id, { overall, skills: res })
       setResult(res)
@@ -125,6 +126,10 @@ export function PlacementSession() {
       {save.notice}
       {active && section && phase !== 'saving' && (
         <QuestionView key={active.q.uid} q={active.q} feedback={false} blocked={save.blocked}
+          onUnavailable={() => {
+            setCurrent(null)
+            setExcluded(n => n + 1)
+          }}
           onAnswer={r => void save.run(async () => {
             await recordAnswer(p.id, active.q, r, 'placement')
             setResponses(prev => ({ ...prev, [section]: [...prev[section], { b: active.item.b, correct: r.correct, guess: active.item.guess }] }))
@@ -137,7 +142,7 @@ export function PlacementSession() {
 
 function PlacementResultView({ result, onDone }: { result: Record<Skill, PlacementSkillResult>; onDone: () => void }) {
   const t = useT()
-  const summaries = SKILLS.map((s) => ({ skill: s, level: result[s].level, theta: result[s].theta }))
+  const summaries = SKILLS.filter(s => result[s].answered > 0).map((s) => ({ skill: s, level: result[s].level, theta: result[s].theta }))
   const overall = overallLevel(summaries)
   const { strengths, weaknesses } = strengthsAndWeaknesses(summaries)
   const focus = weaknesses[0]
@@ -151,6 +156,9 @@ function PlacementResultView({ result, onDone }: { result: Record<Skill, Placeme
         </div>
         <div className="card stack">
           {SKILLS.map((s) => {
+            if (!result[s].answered) return (
+              <div key={s} className="row-between"><span>{t(`skill.${s}`)}</span><span>{t('audio.untested')}</span></div>
+            )
             const lv = result[s].level
             const frac = Math.max(0, Math.min(1, (result[s].theta - 0.5) / 6))
             return (

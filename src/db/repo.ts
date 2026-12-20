@@ -248,9 +248,10 @@ export async function savePlacement(profileId: string, result: Omit<PlacementRes
   const rec: PlacementResult = { ...result, id: uid(), profileId, at: now, updatedAt: now }
   await db.transaction('rw', db.placements, db.profiles, async () => {
     await db.placements.add(rec)
-    const levels: Record<Skill, Cefr> = {
+    const levels: Record<Skill, Cefr | null> = {
       vocabulary: result.skills.vocabulary.level, grammar: result.skills.grammar.level,
-      reading: result.skills.reading.level, listening: result.skills.listening.level,
+      reading: result.skills.reading.level,
+      listening: result.skills.listening.answered ? result.skills.listening.level : (await db.profiles.get(profileId))?.level.listening ?? null,
     }
     await updateProfile(profileId, { level: { overall: result.overall, ...levels }, placementAt: now })
   })

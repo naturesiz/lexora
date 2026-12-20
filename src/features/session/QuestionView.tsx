@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import type { Playback } from '../../lib/speech'
 import { Check, X, Lightbulb } from 'lucide-react'
 import type { AnswerResult, Question } from '../../engine/questions/types'
 import { checkTyped } from '../../engine/text'
@@ -10,8 +11,10 @@ import { useActiveProfile, useT } from '../../state/hooks'
  * Renders any Question (choice / typed / match / order) and reports the answer once.
  * `feedback=false` (placement) skips explanations and continues immediately.
  */
-export function QuestionView({ q, onAnswer, onContinue, blocked = false, feedback = true, allowSkip = true }: {
+export function QuestionView({ q, onAnswer, onContinue, onUnavailable, onHeard, blocked = false, feedback = true, allowSkip = true }: {
   q: Question
+  onUnavailable?: () => void
+  onHeard?: () => void
   onAnswer: (r: AnswerResult) => void
   onContinue: () => void
   blocked?: boolean
@@ -20,12 +23,16 @@ export function QuestionView({ q, onAnswer, onContinue, blocked = false, feedbac
 }) {
   const t = useT()
   const p = useActiveProfile()
+  const [audio, setAudio] = useState<Playback>('waiting')
+  const [heard, setHeard] = useState(false)
+  const ready = !q.audioOnly || heard
+  const failed = audio === 'failed' || audio === 'interrupted'
   const started = useRef(performance.now())
   const [result, setResult] = useState<AnswerResult | null>(null)
   useEffect(() => { started.current = performance.now(); setResult(null) }, [q.uid])
 
   const submit = (chosen: string, correct: boolean, typo = false) => {
-    if (result) return
+    if (result || !ready || blocked) return
     const r: AnswerResult = { chosen, correct, typo, ms: performance.now() - started.current }
     setResult(r)
     onAnswer(r)
@@ -47,7 +54,23 @@ export function QuestionView({ q, onAnswer, onContinue, blocked = false, feedbac
     <div className="stack-lg fade-in" key={q.uid}>
       <div className="stack">
         <div className="q-instruction">{q.instruction}</div>
-        {q.audioOnly && q.audio && <SpeakButton text={q.audio} big autoPlay={autoPlay} />}
+        {q.audioOnly && q.audio && (
+          <>
+            <SpeakButton text={q.audio} big autoPlay={autoPlay} label={failed ? t('audio.retry') : t('common.listen')}
+              onState={state => {
+                setAudio(state)
+                if (state === 'completed' && !heard) {
+                  started.current = performance.now()
+                  setHeard(true)
+                  onHeard?.()
+                }
+              }} />
+            {!ready && <p role="status" className="muted">{failed ? t(audio === 'interrupted' ? 'audio.interrupted' : 'audio.failed') : t('audio.wait')}</p>}
+            {!ready && failed && onUnavailable && (
+              <button className="btn btn-secondary" disabled={blocked} onClick={onUnavailable}>{t('audio.skip')}</button>
+            )}
+          </>
+        )}
         {q.context && (
           <div className={`q-context${q.kind === 'reading' ? ' q-context-passage' : ''}`}>
             {q.contextTitle && <div className="eyebrow" style={{ marginBottom: 8 }}>{q.contextTitle}</div>}
@@ -62,12 +85,12 @@ export function QuestionView({ q, onAnswer, onContinue, blocked = false, feedbac
         )}
       </div>
 
-      {q.format === 'choice' && <ChoiceInput q={q} result={result} onSubmit={submit} />}
+      {ready && q.format === 'choice' && <ChoiceInput q={q} result={result} onSubmit={submit} />}
       {q.format === 'typed' && <TypedInput q={q} result={result} onSubmit={submit} />}
       {q.format === 'match' && <MatchInput q={q} result={result} onSubmit={submit} />}
       {q.format === 'order' && <OrderInput q={q} result={result} onSubmit={submit} />}
 
-      {!result && allowSkip && (
+      {ready && !result && allowSkip && (
         <button className="btn btn-ghost btn-sm" style={{ alignSelf: 'center' }} onClick={() => submit('', false)}>{t('common.skip')}</button>
       )}
 

@@ -1,5 +1,5 @@
 import { afterEach, expect, it, vi } from 'vitest'
-import { pickVoice, speak } from './speech'
+import { pickVoice, speak, stopSpeaking } from './speech'
 
 function setup(online = true) {
   const voice = (name: string, voiceURI: string, localService = true, lang = 'en_US') =>
@@ -12,7 +12,7 @@ function setup(online = true) {
   vi.stubGlobal('speechSynthesis', { getVoices: () => list, cancel: vi.fn(), speak: play })
   return play
 }
-afterEach(() => vi.unstubAllGlobals())
+afterEach(() => { stopSpeaking(); vi.unstubAllGlobals() })
 
 it('recognises quality in Apple identifiers and respects explicit choices', () => {
   setup()
@@ -31,4 +31,61 @@ it('keeps sentence rhythm and retries a failed online voice locally once', () =>
   expect(u.text).toBe('The rain stopped, so we left.')
   u.onerror?.({ error: 'network' } as SpeechSynthesisErrorEvent)
   expect(play.mock.calls[1]?.[0]).toMatchObject({ voice: { name: 'Sam' } })
+})
+
+it('requires playback to start and finish and ignores late cancellation callbacks', () => {
+  const play = setup()
+  const onState = vi.fn()
+  const options = { accent: 'en-US' as const, rate: 1, onState }
+  speak('One', options)
+  const first = play.mock.calls[0]?.[0] as SpeechSynthesisUtterance
+  speak('Two', options)
+  first.onend?.({} as SpeechSynthesisEvent)
+  const second = play.mock.calls[1]?.[0] as SpeechSynthesisUtterance
+  second.onstart?.({} as SpeechSynthesisEvent)
+  second.onend?.({} as SpeechSynthesisEvent)
+  expect(onState.mock.calls.flat()).toEqual(['waiting', 'interrupted', 'waiting', 'playing', 'completed'])
+})
+
+it('reports missing support, no English voices and failed starts without success', () => {
+  const onState = vi.fn()
+  const options = { accent: 'en-US' as const, rate: 1, onState }
+  vi.stubGlobal('speechSynthesis', undefined)
+  speak('Missing', options)
+  const play = setup()
+  vi.stubGlobal('speechSynthesis', { getVoices: () => [], cancel: vi.fn(), speak: play })
+  speak('Empty', options)
+  expect(play).not.toHaveBeenCalled()
+  const retry = setup()
+  speak('Try', options)
+  const u = retry.mock.calls[0]?.[0] as SpeechSynthesisUtterance
+  u.onend?.({} as SpeechSynthesisEvent)
+  expect(onState.mock.calls.flat()).toEqual(['failed', 'failed', 'waiting', 'failed'])
+})
+
+it('does not select a network-only voice while offline', () => {
+  const play = setup(false)
+  vi.stubGlobal('speechSynthesis', {
+    cancel: vi.fn(), speak: play,
+    getVoices: () => [{ name: 'Natural', lang: 'en-US', voiceURI: 'cloud', localService: false }],
+  })
+  const onState = vi.fn()
+  speak('Offline', { accent: 'en-US', rate: 1, onState })
+  expect(play).not.toHaveBeenCalled()
+  expect(onState).toHaveBeenCalledWith('failed')
+})
+
+it('unblocks a stalled engine and rejects a stale finish', () => {
+  vi.useFakeTimers()
+  try {
+    const play = setup()
+    const onState = vi.fn()
+    speak('Stalled', { accent: 'en-US', rate: 1, onState })
+    vi.advanceTimersByTime(6001)
+    const u = play.mock.calls[0]?.[0] as SpeechSynthesisUtterance
+    u.onend?.({} as SpeechSynthesisEvent)
+    expect(onState.mock.calls.flat()).toEqual(['waiting', 'failed'])
+  } finally {
+    vi.useRealTimers()
+  }
 })

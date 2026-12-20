@@ -23,6 +23,8 @@ export function QuizSession() {
   const [quiz, setQuiz] = useState<BuiltQuiz | null>(null)
   const [i, setI] = useState(0)
   const [lessonSeen, setLessonSeen] = useState(false)
+  const [excluded, setExcluded] = useState(0)
+  const [heardId, setHeardId] = useState<string>()
   const [log, setLog] = useState<Array<{ q: Question; r: AnswerResult }>>([])
   const [deadline, setDeadline] = useState<number | null>(null)
   const [now, setNow] = useState(() => Date.now())
@@ -42,7 +44,7 @@ export function QuizSession() {
   }, [p.id, params.toString()]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const timeUp = expired(deadline, now)
-  const complete = !!quiz && log.length === quiz.questions.length
+  const complete = !!quiz && log.length + excluded === quiz.questions.length
   useEffect(() => {
     if (!deadline || timeUp || complete) return
     const id = setTimeout(() => setNow(Date.now()), Math.min(1000, Math.max(0, deadline - Date.now())))
@@ -65,8 +67,10 @@ export function QuizSession() {
   const q = quiz.questions[i]
   if (!q || (timeUp && !complete && !save.blocked)) {
     const submitted = ctx === 'exam' ? log.filter(x => x.r.chosen !== '') : log
-    const result = examResult(quiz.questions.length, submitted.map(x => x.r.correct))
-    const lines = [`${result.correct} / ${result.total}`, t('session.summaryAccuracy', { n: result.score ?? 0 })]
+    const unheard = excluded + Number(!!q?.audioOnly && q.uid !== heardId && !log.some(x => x.q.uid === q.uid))
+    const result = examResult(quiz.questions.length - unheard, submitted.map(x => x.r.correct))
+    const lines = result.score === null ? [t('audio.untested')] : [`${result.correct} / ${result.total}`, t('session.summaryAccuracy', { n: result.score })]
+    if (unheard) lines.push(t('audio.excluded', { n: unheard }))
     if (ctx === 'exam') {
       lines.push(t('exam.completion', { n: result.answered, total: result.total }),
         t('exam.breakdown', { wrong: result.wrong, blank: result.blank }))
@@ -97,6 +101,11 @@ export function QuizSession() {
       {q.level && <div className="row-between"><span className="stage-tag"><span className="dot" style={{ background: `var(--c-${q.skill})` }} />{t(`skill.${q.skill}`)}</span><span className="badge badge-level">{q.level}</span></div>}
       {save.notice}
       <QuestionView key={q.uid} q={q} blocked={save.blocked}
+        onHeard={() => setHeardId(q.uid)}
+        onUnavailable={() => {
+          setExcluded(n => n + 1)
+          setI(n => n + 1)
+        }}
         onAnswer={r => {
           const submitted = Date.now()
           if (expired(deadline, submitted)) { setNow(submitted); return }

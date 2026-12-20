@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowLeft, Check } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 import { CATEGORIES } from '../../content/constants'
 import type { Category } from '../../content/schema'
@@ -8,7 +8,7 @@ import { createProfile } from '../../db/repo'
 import type { UiLang } from '../../db/types'
 import { makeT } from '../../i18n'
 import { useApp } from '../../state/app'
-import { Avatar, Segmented } from '../../components/ui'
+import { Avatar, ProfileColors, Segmented } from '../../components/ui'
 
 export function OnboardingScreen() {
   const navigate = useNavigate()
@@ -45,14 +45,7 @@ export function OnboardingScreen() {
           </label>
           <div className="field">
             <span className="field-label">{t('onboard.color')}</span>
-            <div className="row wrap">
-              {PROFILE_COLORS.map((c) => (
-                <button key={c} type="button" aria-label={c} aria-pressed={c === color} onClick={() => setColor(c)}
-                  style={{ width: 32, height: 32, borderRadius: 999, background: c, border: 0, display: 'grid', placeItems: 'center', color: '#fff', outline: c === color ? '2px solid var(--c-ink)' : undefined, outlineOffset: 2 }}>
-                  {c === color && <Check size={16} />}
-                </button>
-              ))}
-            </div>
+            <ProfileColors t={t} value={color} onChange={setColor} />
           </div>
           <div className="row-between wrap">
             <span className="field-label">{t('onboard.lang')}</span>
