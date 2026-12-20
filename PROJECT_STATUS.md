@@ -33,6 +33,9 @@ Local verification included 89 tests and 18 Chromium E2E cases. Counts in earlie
 - Daily exercises count same-skill answers outside placement. A grammar topic uses only its own answers. Reading uses four questions across two passages. A daily Radar session excludes due words.
 - Card summaries list self-ratings. Objective reviews use recorded correctness. Exam results use the full question count, including skipped and unreached questions. No historical attempts are rewritten.
 
+## Audit phase 13 · Shared profile (pending release)
+Settings, appearance, speech and translated labels share the selected profile. Three local React Profiler runs on Settings measured one profile get per mount and language change, down from nine. These are Dexie method calls, not disk I/O or device timings.
+
 ## Learning methods (v0.5.0)
 - Adaptive uses FSRS due cards first, then available time and the last 30 vocabulary answers within 30 days. Start at 3. After ten answers the daily suggestion is 1, 2, 3 or 5 based on accuracy thresholds of 65%, 80% and 90%. These are tunable heuristics.
 - Nature tests all active earlier Nature words once per local day before up to three new words. A wrong answer receives feedback and the Again rating. The estimate uses ten seconds per review and 75 seconds per new word.

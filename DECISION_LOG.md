@@ -9,6 +9,7 @@ Daily reminders stay informational until a scheduler exists. Preserve existing p
 | 2 | 2026-12-18 | PWA via vite-plugin-pwa (generateSW, `registerType: prompt`) | Installable without App Store; user confirms updates; IndexedDB untouched by SW updates |
 | 3 | 2026-12-18 | IndexedDB via Dexie 4 + dexie-react-hooks live queries | Offline, large quota, reactive UI without a custom cache layer |
 | D4 | 2026-12-20 | Reset learning rows and profile levels in one Dexie transaction | A failed final write must restore every deleted row |
+| K3 | 2026-12-20 | Share one selected-profile query above all routes and tag its result with the requested ID | Suppress stale results during switches. Remount guarded screen state by profile and use the browser locale without a selection. |
 | 4 | 2026-12-18 | zustand only for UI state | Learning data already reactive via live queries; avoids duplicated state |
 | 5 | 2026-12-18 | ts-fsrs for scheduling | Maintained reference implementation of FSRS |
 | Nature | 2026-12-20 | Store each Nature graduation and latest quick-test date on the corresponding profile word | Resume after interruptions, retain FSRS history and exclude prior adaptive-only words. No test cap or missed-day backlog. |

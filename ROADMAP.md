@@ -4,6 +4,8 @@ v0.5.0 brings Adaptive and Nature, voice selection, honest reminders and task-sp
 
 v0.4.0 combines contextual question fixes (E1/E2) and manual update checks (W1). Verify on physical iOS.
 
+K3 — Verify rapid profile switches and language changes on a physical iPad, including returning from the background.
+
 Personal vocabulary uses contextual examples for study. Further work includes feedback for unsupported forms at import.
 
 | Phase | Scope | Status |
