@@ -25,7 +25,8 @@ Graduation enters FSRS with rating by errors: 0 → Good, 1 → Hard, ≥2 → A
 
 ## Reviews
 - Flashcards: learner self-rates; FSRS schedules. Self-ratings do **not** change Word DNA (not objective evidence).
-- Active recall: question kind chosen from the weakest DNA channel; rating = wrong → Again, slow (>15 s) or typo → Hard, else Good.
+- Active recall (`reviewKinds`): asks for typed recall until the latest review of that word was correct, typed and unassisted. The next review then checks the weakest DNA channel. Rating = wrong → Again, typo → Hard, else Good, or Easy after two fast unaided answers at least a day apart (`recallPace.ts`).
+- Shadow rule (`gradeShadow.ts`): choices and assisted answers would earn Hard at most. Progress replays the learner's history under both rules on request and compares log loss on answers given at least one day after the previous review. It needs 30 such answers and never changes a schedule.
 
 ## FSRS settings
 request_retention 0.9, fuzz on, short-term learning steps on, max interval 10 years. Per-user parameter optimisation: roadmap.
@@ -49,4 +50,5 @@ Generated multiple-choice cloze questions show the target Turkish gloss alongsid
 
 Kinds: meaning-choice, reverse-choice, recall-typed, cloze, cloze-context, comprehension, listening-word, listening-sentence, synonym, antonym, true-false, word-formation, matching, ordering, grammar, error-correction, reading.
 Distractors: same part of speech, nearest CEFR level. Options use Fisher–Yates without excluding any answer position (including the authored order). Wrong-option explanations (`whyWrong`) come from content (`why` arrays) or are generated ("you chose X, which means Y").
-Typed answers: normalised; one edit allowed on words ≥6 letters (flagged as typo, rated Hard).
+Typing a synonym, or a word that shares the Turkish meaning, redirects the learner without recording an attempt (`nearWords`).
+Typed answers: normalised, with the Turkish ı read as i; one edit allowed on words ≥6 letters (flagged as typo, rated Hard).

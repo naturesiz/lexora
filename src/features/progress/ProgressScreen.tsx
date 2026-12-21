@@ -1,4 +1,5 @@
 import { NatureRetention } from './NatureRetentionCard'
+import { GradeShadow } from './GradeShadowCard'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
 import { content } from '../../content/study'
@@ -132,6 +133,8 @@ export default function ProgressScreen() {
           </div>
         ) : <NoData />}
       </section>
+
+      <GradeShadow key={p.id} profileId={p.id} />
     </div>
   )
 }
