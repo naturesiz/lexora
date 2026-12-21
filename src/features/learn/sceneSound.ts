@@ -8,7 +8,8 @@ const ticks = (days: number[]): Cue[] => days.map(i => [0.4 + 0.48 * i, 'wood', 
 const steps = (notes: number[], step = 0.38): Cue[] =>
   notes.map((hz, i) => [0.75 + i * step, 'soft', hz, 0.42])
 
-export const cues: Record<SceneId, Cue[]> = {
+/** Only these scenes have an effect. The others play silently. */
+export const cues: Partial<Record<SceneId, Cue[]>> = {
   dungeon: [[1.32, 'metal', 339, 0.86], [2.4, 'metal', 775, 1.28]],
   cheap: [[1.65, 'metal', 960, 0.34], [2.3, 'bell', 1320, 0.56]],
   buy: [[1.6, 'metal', 850, 0.28], [2.4, 'wood', 360, 0.18], [2.65, 'hiss', 1800, 0.53]],
@@ -54,7 +55,7 @@ export const sampleRate = 22050
 export function renderScene(id: SceneId) {
   const samples = new Float32Array(4 * sampleRate)
   let seed = 17
-  for (const [time, type, hz, duration] of cues[id]) {
+  for (const [time, type, hz, duration] of cues[id] ?? []) {
     const start = Math.round(time * sampleRate)
     let noise = 0
     for (let i = 0; i < duration * sampleRate; i++) {

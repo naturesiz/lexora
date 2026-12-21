@@ -1,12 +1,13 @@
 import { ScenePlayer } from './ScenePlayer'
-import { sceneFor } from './scenes'
+import { sceneFor, sceneText } from './scenes'
 import { useState } from 'react'
 import { SpeakButton } from '../../components/ui'
 import type { Word } from '../../content/schema'
-import { useT } from '../../state/hooks'
+import { useLang, useT } from '../../state/hooks'
 
 export function MemoryScene({ word }: { word: Word }) {
   const t = useT()
+  const lang = useLang()
   const [shown, setShown] = useState(true)
   const scene = sceneFor(word)
   if (!scene) return null
@@ -24,7 +25,7 @@ export function MemoryScene({ word }: { word: Word }) {
           <SpeakButton text={word.word} label={t('scene.listen')} />
         </div>
         {scene.cue && <div>{t('scene.sound')} · <strong>{t(scene.cue)}</strong></div>}
-        <p>{t(`scene.${scene.id}`)}</p>
+        <p>{sceneText(scene.id, lang)}</p>
         {scene.cue && <p className="muted">{t('scene.note')}</p>}
       </>}
     </section>
