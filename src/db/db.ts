@@ -49,10 +49,13 @@ export class LexoraDB extends Dexie {
     this.version(5).stores({}).upgrade(() => {
       // Words started earlier have no record of how they were taught. Leave technique unset.
     })
+    this.version(6).stores({}).upgrade(() => {
+      // natureStreak starts with the next review. Guessing it from old answers could hide a word too early.
+    })
   }
 }
 
-export const DB_SCHEMA_VERSION = 5
+export const DB_SCHEMA_VERSION = 6
 
 export let db = new LexoraDB()
 

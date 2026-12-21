@@ -2,7 +2,7 @@ import { GuidedPractice } from './GuidedPractice'
 import { PlanPractice } from './PlanPractice'
 import { planText } from './planText'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { naturePlan } from '../../engine/studyMode'
+import { naturePlan, natureRest } from '../../engine/studyMode'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import type { Word } from '../../content/schema'
 import { allWordsFor, getStates, graduateWord, markIntroduced, recordAnswer } from '../../db/repo'
@@ -46,7 +46,7 @@ export function LearnSession() {
       const stateMap = new Map(states.map((s) => [s.wordId, s]))
       const byId = new Map(pool.map((w) => [w.id, w]))
       const focusId = params.get('word')
-      const schedule = nature ? naturePlan(states, byId, dateKey(), pool.length) : null
+      const schedule = nature ? naturePlan(states, byId, dateKey(), pool.length, natureRest(p.settings)) : null
       const requested = Math.floor(Number(params.get('n'))) || 3
       const batch = Math.min(schedule?.remaining ?? 6, Math.max(1, requested))
       const resume = resumeWords(states, byId, batch, focusId)

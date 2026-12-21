@@ -227,3 +227,13 @@ Corrected the translation of substantial, a wrong synonym of weather and an exam
 All 1,603 texts and the voice sample have recordings in both accents, about 17 MB per accent. Downloading them stays optional and per accent.
 
 The texts have not been reviewed by a bilingual editor. Physical iPad behavior is unverified.
+
+## Durability (v0.13.0)
+
+Today asks for a backup when ten words are learned and the last file from this device is two weeks old, or one week when the browser has not promised to keep the data. Settings shows the date. The app can only know that a file was handed over, not that it was kept.
+
+Progress stores totals of answers older than 35 days in `meta`. With 43,800 answers and a processor slowed four times in Chromium, the first visit took 3.8 s and later visits 0.4 to 0.6 s. A reset or restore changes the number of old answers, and the totals are counted again.
+
+Nature has an optional spaced review (off by default). A word written without help on three days in a row waits for its FSRS date; help or a mistake brings it back daily. In a simulated year with every answer right, day 365 asks 1,092 words with the daily default and 18 with spacing. Schema 6 adds the optional `natureStreak`.
+
+Physical iPad behavior and the effect of spacing on retention remain unverified.

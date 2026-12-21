@@ -18,6 +18,8 @@ export interface ProfileSettings {
   fontScale: number
   speechRate: number
   learningMode?: 'adaptive' | 'nature'
+  /** Nature only. 'spaced' lets words written unaided three days in a row wait for their FSRS date. Default: every word daily. */
+  natureReview?: 'daily' | 'spaced'
   /** Chosen speech voice (voiceURI); empty = best available voice for the accent */
   voiceURI?: string
   /** Show the Turkish translation under example sentences on tap */
@@ -79,6 +81,8 @@ export interface WordState {
   wordId: string
   natureDay?: string
   natureTestDay?: string
+  /** Days in a row the word was written without help in the Nature review. Absent before v0.13. */
+  natureStreak?: number
   /** How the word was first taught. Absent for words started before v0.10. */
   technique?: 'standard' | 'plan-1'
   status: WordStatus

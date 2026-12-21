@@ -31,8 +31,9 @@ export async function updateProfile(id: string, patch: Partial<Omit<Profile, 'id
 
 /** Deletes a profile and ALL of its data. Other profiles are untouched. */
 export async function deleteProfile(id: string) {
-  await db.transaction('rw', [db.profiles, db.wordStates, db.attempts, db.reviewLogs, db.dailyStats, db.placements, db.customWords], async () => {
+  await db.transaction('rw', [db.profiles, db.wordStates, db.attempts, db.reviewLogs, db.dailyStats, db.placements, db.customWords, db.meta], async () => {
     await removeLearningRows(id)
+    await db.meta.bulkDelete(['backup:' + id, 'progress:' + id])
     await db.profiles.delete(id)
   })
 }
@@ -247,14 +248,18 @@ export async function markIntroduced(profileId: string, wordId: string, stage: n
 }
 
 /** Spaced review of a graduated word. */
-export async function reviewWord(profileId: string, wordId: string, rating: ReviewRating, ms: number, nature = false): Promise<WordState> {
+export async function reviewWord(profileId: string, wordId: string, rating: ReviewRating, ms: number, nature = false, unaided = false): Promise<WordState> {
   const now = Date.now()
   return db.transaction('rw', db.wordStates, db.reviewLogs, db.dailyStats, async () => {
     const s = await getState(profileId, wordId)
     const before = s.card ?? newCard(now)
     const card = fsrsReview(before, rating, now)
     const next: WordState = { ...s, status: 'review', card, due: card.due, introducedAt: s.introducedAt ?? now, updatedAt: now }
-    if (nature && s.natureDay) next.natureTestDay = dateKey(now)
+    if (nature && s.natureDay) {
+      next.natureTestDay = dateKey(now)
+      // A help or a mistake starts the count again. Reviewing twice in a day counts once.
+      next.natureStreak = !unaided ? 0 : (s.natureStreak ?? 0) + (s.natureTestDay === next.natureTestDay ? 0 : 1)
+    }
     if (!s.card) next.stage = 7
     await db.wordStates.put(next)
     const entry: ReviewLogEntry = { id: uid(), profileId, wordId, at: now, rating, ms: Math.round(ms), stateBefore: before.state, retrievability: retrievability(before, now), updatedAt: now }

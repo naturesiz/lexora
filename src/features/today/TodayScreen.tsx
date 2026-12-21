@@ -8,6 +8,7 @@ import { planRoute, useDashboard } from './useDashboard'
 import { SKILLS } from '../../db/types'
 import { CEFR_LEVELS } from '../../content/schema'
 import { content } from '../../content/study'
+import { BackupReminder } from './BackupReminder'
 import type { TFn } from '../../i18n'
 
 const PLAN_ICON = { review: RotateCcw, learn: BookOpen, radar: Radar, skill: Target, mistakes: Wrench, placement: Gauge }
@@ -76,6 +77,8 @@ export function TodayScreen() {
           )}
         </div>
       </section>
+
+      <BackupReminder p={p} states={d.states} />
 
       <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', alignItems: 'start' }}>
         {/* Daily plan */}

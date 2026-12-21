@@ -1,11 +1,18 @@
-import type { WordState } from '../db/types'
+import type { ProfileSettings, WordState } from '../db/types'
+import { startOfDay } from '../lib/date'
 import type { PlanItem } from './dailyPlan'
 
 export const natureRoute = '/session/review?source=nature&mode=quiz'
 
-export function naturePlan(states: WordState[], available: ReadonlyMap<string, unknown>, today: string, fresh: number) {
+/** Unaided days in a row after which a word may wait, when the learner chose spaced reviews. */
+export const REST_AFTER = 3
+
+/** `restUntil` is the end of today. Pass it only when the learner chose spaced reviews. */
+export function naturePlan(states: WordState[], available: ReadonlyMap<string, unknown>, today: string, fresh: number, restUntil?: number) {
+  const resting = (s: WordState) => restUntil !== undefined && s.natureTestDay !== today &&
+    (s.natureStreak ?? 0) >= REST_AFTER && s.due >= restUntil
   const earlier = states.filter(s => s.natureDay && s.natureDay < today && s.card &&
-    s.status !== 'suspended' && available.has(s.wordId))
+    s.status !== 'suspended' && available.has(s.wordId) && !resting(s))
   const pending = earlier.filter(s => s.natureTestDay !== today)
     .sort((a, b) => a.natureDay!.localeCompare(b.natureDay!) || a.wordId.localeCompare(b.wordId))
   const learned = states.filter(s => s.natureDay === today).length
@@ -16,6 +23,10 @@ export function naturePlan(states: WordState[], available: ReadonlyMap<string, u
   if (earlier.length) plan.push({ kind: 'review', reason: 'natureReview', count: earlier.length,
     done: earlier.length - pending.length, minutes: Math.ceil(pending.length / 6) })
   return { pending, remaining, plan }
+}
+
+export function natureRest(settings: ProfileSettings, now = Date.now()): number | undefined {
+  return settings.natureReview === 'spaced' ? startOfDay(startOfDay(now) + 36 * 3_600_000) : undefined
 }
 
 // Conservative cold start. Accuracy thresholds are product heuristics, not FSRS parameters.

@@ -22,7 +22,7 @@ const profile = z.object({
     dailyMinutes: z.int().positive(), newWordsPerDay: count,
     fontScale: z.number().min(0.5).max(3), speechRate: z.number().min(0.1).max(10),
     // These preferences were introduced after the first schema-v1 exports.
-    learningMode: z.enum(['adaptive', 'nature']).optional(),
+    learningMode: z.enum(['adaptive', 'nature']).optional(), natureReview: z.enum(['daily', 'spaced']).optional(),
     voiceURI: z.string().optional(), showTranslations: z.boolean().optional(),
     autoPlayAudio: z.boolean(), reminders: z.boolean(), reduceMotion: z.boolean(),
     focusCategories: z.array(categorySchema),
@@ -39,7 +39,7 @@ const card = z.object({
   state: cardState, last_review: timestamp.nullable(),
 })
 const wordState = z.object({
-  natureDay: z.iso.date().optional(), natureTestDay: z.iso.date().optional(),
+  natureDay: z.iso.date().optional(), natureTestDay: z.iso.date().optional(), natureStreak: count.optional(),
   technique: z.enum(['standard', 'plan-1']).optional(),
   ...owned, wordId: id, status: z.enum(['new', 'learning', 'review', 'suspended']),
   stage: count.max(7), card: card.nullable(), due: timestamp,
@@ -81,7 +81,7 @@ const custom = z.object({
 
 // Pin the wire schema. A database version bump must not silently accept a new backup shape.
 export const backupSchema = z.object({
-  app: z.literal('lexora'), format: z.literal(BACKUP_FORMAT), schemaVersion: z.literal([1, 2, 3, 4, 5]), exportedAt: timestamp,
+  app: z.literal('lexora'), format: z.literal(BACKUP_FORMAT), schemaVersion: z.literal([1, 2, 3, 4, 5, 6]), exportedAt: timestamp,
   profiles: z.array(profile), wordStates: z.array(wordState), attempts: z.array(attempt),
   reviewLogs: z.array(review), dailyStats: z.array(daily), placements: z.array(placement), customWords: z.array(custom),
 })

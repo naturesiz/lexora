@@ -29,10 +29,11 @@ export function retentionRate(logs: ReviewLogEntry[], now = Date.now()): number 
   return xs.filter((l) => l.rating > 1).length / xs.length
 }
 
-export function answerAccuracy(attempts: Attempt[]): number | null {
+export function answerAccuracy(attempts: Attempt[], earlier = { answered: 0, correct: 0 }): number | null {
   const xs = attempts.filter((a) => a.context !== 'placement')
-  if (xs.length < MIN.accuracy) return null
-  return xs.filter((a) => a.correct).length / xs.length
+  const answered = earlier.answered + xs.length
+  if (answered < MIN.accuracy) return null
+  return (earlier.correct + xs.filter((a) => a.correct).length) / answered
 }
 
 export function vocabularyGrowth(states: WordState[], days = 30, now = Date.now()) {
