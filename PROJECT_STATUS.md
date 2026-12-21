@@ -151,3 +151,9 @@ Four original offline SVG illustrations accompany Nature introductions and dicti
 Nature introductions and the dictionary now share 30 original scenes covering all 20 A1 words, nine A2 words and dungeon. Filter the dictionary by Memory scenes. Play or replay a silent four-second animation on demand. The English pronunciation control is independent. The profile or system reduced-motion preference keeps static illustrations. No additional scored steps or review changes.
 
 In a Turkish 820 × 1180 touch Chromium simulation, all 30 illustrations decoded during offline playback. Physical iPadOS and delayed recall have not been measured.
+
+## Phase 17 · Voice comparison and scene effects (unreleased)
+
+Settings shows voice quality labels when supplied by the speech engine. Compare the saved and candidate voices on the same English sample before applying a selection. Normal speech retains explicit preference and offline fallback. Voice availability and perceived quality still depend on the device.
+
+The 30 animated scenes have a separate opt-in effects button. Silent replay and pronunciation remain separate. In a Turkish 820 × 1180 touch Chromium simulation, dungeon, morning and buy started offline and their Web Audio contexts closed on pronunciation. Actual iPad audio routing and installed voices remain unverified.

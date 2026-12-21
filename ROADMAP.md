@@ -73,3 +73,7 @@ Compare the dungeon, cheap, buy and morning scenes on an installed iPad in portr
 ## Phase 16 follow-up
 
 Test the Memory scenes dictionary filter, playback, replay and motion settings on an installed iPad after updating offline assets. Compare later unassisted recall against static practice before expanding coverage. Check natural speech and optional effects separately from the silent scene pilot.
+
+## Phase 17 follow-up
+
+On iPad, compare available local voices with the same word and sentence, save one and test offline after reopening. Check speaker and Bluetooth sync on dungeon, spoken interruptions and switching apps. Confirm scene effects do not interfere with listening or recall before changing defaults.

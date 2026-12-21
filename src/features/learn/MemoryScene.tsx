@@ -18,7 +18,7 @@ export function MemoryScene({ word }: { word: Word }) {
           onClick={() => setShown(!shown)}>{t(shown ? 'scene.hide' : 'scene.show')}</button>
       </div>
       {shown && <>
-        <ScenePlayer key={scene.id} src={`${import.meta.env.BASE_URL}scenes/${scene.id}.svg`} />
+        <ScenePlayer key={scene.id} id={scene.id} />
         <div className="row-between">
           <strong>{word.word} · {word.tr}</strong>
           <SpeakButton text={word.word} label={t('scene.listen')} />

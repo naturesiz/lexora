@@ -550,3 +550,64 @@ test('filter scenes, play and replay offline, respect motion preferences', async
   await expect(img).toBeVisible()
   await expect(button(page, 'Play scene')).toHaveCount(0)
 })
+
+test('compare two English voices without saving until explicitly applied', async ({ page }) => {
+  await page.addInitScript(() => {
+    const voices = ['compact', 'enhanced'].map(voiceURI =>
+      ({ name: 'Daniel', lang: 'en-GB', localService: true, voiceURI, default: false }))
+    speechSynthesis.getVoices = () => voices
+    const speak = speechSynthesis.speak.bind(speechSynthesis)
+    speechSynthesis.speak = u => {
+      document.title = u.voice?.voiceURI + '/' + u.text
+      speak(u)
+    }
+  })
+  await page.reload()
+  await page.getByText("Today's plan").first().waitFor()
+  await page.goto('/#/settings')
+  const select = page.getByRole('combobox', { name: 'Voice', exact: true })
+  await expect(select.locator('option').first()).toContainText('Enhanced')
+  await select.selectOption('compact')
+  await expect(page).toHaveTitle(/^compact\/Morning\./)
+  await button(page, 'Hear saved voice').click()
+  await expect(page).toHaveTitle(/^enhanced\/Morning\./)
+  await button(page, 'Preview new voice').click()
+  await expect(page).toHaveTitle(/^compact\/Morning\./)
+  await page.reload()
+  await expect(select).toHaveValue('')
+  await select.selectOption('compact')
+  await button(page, 'Use this voice').click()
+  await expect(select).toHaveValue('compact')
+  await page.reload()
+  await expect(select).toHaveValue('compact')
+})
+
+test('scene audio is opt-in offline and stops for spoken English', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' })
+  await page.evaluate(async () => { await navigator.serviceWorker.ready })
+  await page.reload()
+  await page.getByText("Today's plan").first().waitFor()
+  await page.context().setOffline(true)
+  await page.evaluate(() => {
+    const start = AudioBufferSourceNode.prototype.start
+    AudioBufferSourceNode.prototype.start = function (...params) {
+      document.title = 'effect ' + this.buffer?.duration
+      this.context.addEventListener('statechange', () => {
+        if (this.context.state === 'closed') document.title = 'closed'
+      })
+      return start.apply(this, params)
+    }
+  })
+  await page.goto('/#/words/dungeon')
+  await button(page, 'Play scene').click()
+  await expect(button(page, 'Replay scene')).toBeVisible()
+  await expect(page).not.toHaveTitle(/^effect/)
+  await button(page, 'Play with effects').click()
+  await expect(page).toHaveTitle('effect 4')
+  await button(page, 'Listen to the English pronunciation').click()
+  await expect(page).toHaveTitle('closed')
+  await page.evaluate(() => { Object.defineProperty(window, 'AudioContext', { value: undefined }) })
+  await button(page, 'Play with effects').click()
+  await expect(page.getByText(/Sound effects are unavailable/)).toBeVisible()
+  await expect(page.locator('.memory-scene')).toHaveAttribute('src', /^blob:/)
+})

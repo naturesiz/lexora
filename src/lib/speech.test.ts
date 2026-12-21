@@ -89,3 +89,26 @@ it('unblocks a stalled engine and rejects a stale finish', () => {
     vi.useRealTimers()
   }
 })
+
+it('prefers a local enhanced regional variant and refreshes after a voice download', () => {
+  setup()
+  const list = [{ name: 'Daniel', voiceURI: 'compact', lang: 'en_GB', localService: true }]
+  vi.stubGlobal('speechSynthesis', { getVoices: () => list, cancel: vi.fn() })
+  expect(pickVoice('en-GB')?.voiceURI).toBe('compact')
+  list.push({ name: 'Daniel', voiceURI: 'enhanced', lang: 'en-GB-x-local', localService: true })
+  expect(pickVoice('en-GB')?.voiceURI).toBe('enhanced')
+  expect(pickVoice('en-GB', 'compact')?.voiceURI).toBe('compact')
+})
+
+it('never substitutes another voice during a comparison', () => {
+  const play = setup()
+  const onState = vi.fn()
+  const options = { accent: 'en-US' as const, rate: 1, preview: true, onState }
+  speak('Sample', { ...options, voiceURI: 'missing' })
+  expect(play).not.toHaveBeenCalled()
+  speak('Sample', { ...options, voiceURI: 'cloud' })
+  const u = play.mock.calls[0]?.[0] as SpeechSynthesisUtterance
+  u.onerror?.({ error: 'network' } as SpeechSynthesisErrorEvent)
+  expect(play).toHaveBeenCalledTimes(1)
+  expect(onState.mock.calls.flat()).toEqual(['failed', 'waiting', 'failed'])
+})

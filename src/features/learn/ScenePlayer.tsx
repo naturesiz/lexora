@@ -1,5 +1,9 @@
-import { useEffect, useState, useSyncExternalStore } from 'react'
-import { Play, RotateCcw } from 'lucide-react'
+import { prepareEffect } from '../../lib/effectPlayback'
+import { stopSpeaking } from '../../lib/speech'
+import type { SceneId } from './scenes'
+import { renderScene, sampleRate } from './sceneSound'
+import { useEffect, useState, useRef, useSyncExternalStore } from 'react'
+import { Play, RotateCcw, Volume2 } from 'lucide-react'
 import { useProfile, useT } from '../../state/hooks'
 
 const motionQuery = '(prefers-reduced-motion: reduce)'
@@ -10,19 +14,34 @@ function subscribe(notify: () => void) {
 }
 const reducedMotion = () => window.matchMedia(motionQuery).matches
 
-export function ScenePlayer({ src }: { src: string }) {
+export function ScenePlayer({ id }: { id: SceneId }) {
+  const src = `${import.meta.env.BASE_URL}scenes/${id}.svg`
   const systemReduced = useSyncExternalStore(subscribe, reducedMotion)
   const profile = useProfile()
   return systemReduced || profile.settings.reduceMotion
     ? <img className="memory-scene" src={src} alt="" />
-    : <PlayableScene src={src} />
+    : <PlayableScene id={id} src={src} />
 }
 
-function PlayableScene({ src }: { src: string }) {
+function PlayableScene({ src, id }: { src: string; id: SceneId }) {
   const t = useT()
   const [play, setPlay] = useState(0)
   const [image, setImage] = useState<string>()
   const [failed, setFailed] = useState(false)
+
+  const [soundFailed, setSoundFailed] = useState(false)
+  const audio = useRef<ReturnType<typeof prepareEffect>>(undefined)
+  useEffect(() => () => audio.current?.stop(), [])
+
+  function replay(withSound: boolean) {
+    audio.current?.stop()
+    setSoundFailed(false)
+    setFailed(false)
+    if (withSound) stopSpeaking()
+    audio.current = withSound ? prepareEffect(() => setSoundFailed(true)) : undefined
+    setImage(undefined)
+    setPlay(n => n + 1)
+  }
 
   useEffect(() => {
     if (!play) return
@@ -41,7 +60,10 @@ function PlayableScene({ src }: { src: string }) {
         url = URL.createObjectURL(new Blob([animated], { type: 'image/svg+xml' }))
         setImage(url)
       } catch {
-        if (!controller.signal.aborted) setFailed(true)
+        if (!controller.signal.aborted) {
+          audio.current?.stop()
+          setFailed(true)
+        }
       }
     })()
     return () => {
@@ -51,15 +73,22 @@ function PlayableScene({ src }: { src: string }) {
   }, [src, play])
 
   return <>
-    <img className="memory-scene" src={image ?? src} alt="" onError={() => {
-      if (image) { setImage(undefined); setFailed(true) }
+    <img className="memory-scene" src={image ?? src} alt="" onLoad={event => {
+      if (image && event.currentTarget.src === image && audio.current) {
+        audio.current.start(renderScene(id), sampleRate)
+      }
+    }} onError={() => {
+      if (image) { audio.current?.stop(); setImage(undefined); setFailed(true) }
     }} />
-    <button type="button" className="btn btn-secondary" onClick={() => {
-      setFailed(false)
-      setPlay(n => n + 1)
-    }}>
-      {image ? <RotateCcw /> : <Play />} {t(image ? 'scene.replay' : 'scene.play')}
-    </button>
+    <div className="row wrap">
+      <button type="button" className="btn btn-secondary" onClick={() => replay(false)}>
+        {image ? <RotateCcw /> : <Play />} {t(image ? 'scene.replay' : 'scene.play')}
+      </button>
+      <button type="button" className="btn btn-secondary" onClick={() => replay(true)}>
+        <Volume2 /> {t('scene.withSound')}
+      </button>
+    </div>
     {failed && <p role="status">{t('scene.failed')}</p>}
+    {soundFailed && <p role="status">{t('scene.soundFailed')}</p>}
   </>
 }

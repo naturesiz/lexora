@@ -37,3 +37,4 @@ export const scenes = [
 export function sceneFor(word: Word) {
   return scenes.find(s => s.id === word.id && s.id === word.word)
 }
+export type SceneId = typeof scenes[number]["id"]

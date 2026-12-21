@@ -86,3 +86,7 @@ Use a fixed list of illustrated words and localized captions. No content-derived
 ## 2026-12-21 · Opt-in scene motion
 
 Each allowlisted SVG contains a static illustration and scoped CSS keyframes. The player enables keyframes on a separate image blob only after a tap. It never inserts SVG markup into the page. Revoke the URL on replay, hiding, switching words or enabling reduced motion. The original URL remains available from the existing offline precache. No new dependencies or profile fields.
+
+## 2026-12-21 · Local scene audio and explicit voice comparison
+
+Use four-second procedural mono buffers synthesized on demand. Start the audio context on the user gesture and the buffer on image load. Stop effects on playback replacement, pronunciation, hiding or leaving the page. No microphone, external audio files or additional service. Automatic speech selection prefers installed voices, then dialect and reported tier. Comparison previews must fail visibly instead of silently substituting a different voice. No profile schema change.

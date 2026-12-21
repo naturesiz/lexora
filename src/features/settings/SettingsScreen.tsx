@@ -12,7 +12,7 @@ import { clearProfileData, deleteProfile, updateProfile } from '../../db/repo'
 import type { ProfileSettings } from '../../db/types'
 import { ConfirmDialog, PageHeader, Segmented, Switch } from '../../components/ui'
 import { downloadText } from '../../lib/download'
-import { hasEnglishVoice, rankedVoices, speak, speechSupported } from '../../lib/speech'
+import { rankedVoices, speak, speechSupported, stopSpeaking, voiceTier } from '../../lib/speech'
 import { useApp } from '../../state/app'
 import { useProfile, useT } from '../../state/hooks'
 
@@ -54,25 +54,43 @@ export default function SettingsScreen() {
   const [confirm, setConfirm] = useState<'reset' | 'delete' | null>(null)
   const [persisted, setPersisted] = useState<boolean | null>(null)
   const swActive = useUpdates(s => s.ready)
-  const [voice, setVoice] = useState(true)
+  const [candidate, setCandidate] = useState<string>()
+  const [previewFailed, setPreviewFailed] = useState(false)
   const [voiceList, setVoiceList] = useState<SpeechSynthesisVoice[]>([])
   const standalone = typeof window !== 'undefined' && (window.matchMedia?.('(display-mode: standalone)').matches || (navigator as unknown as { standalone?: boolean }).standalone === true)
 
   useEffect(() => {
     void navigator.storage?.persisted?.().then(setPersisted).catch(() => setPersisted(false))
-    const load = () => { setVoice(speechSupported() && hasEnglishVoice()); setVoiceList(rankedVoices(p.settings.accent)) }
+    const load = () => setVoiceList(speechSupported() ? rankedVoices(p.settings.accent) : [])
     load()
     window.addEventListener('online', load)
     window.addEventListener('offline', load)
     window.addEventListener('focus', load)
     if (speechSupported()) speechSynthesis.addEventListener?.('voiceschanged', load)
     return () => {
+      stopSpeaking()
       window.removeEventListener('online', load)
       window.removeEventListener('offline', load)
       window.removeEventListener('focus', load)
       if (speechSupported()) speechSynthesis.removeEventListener?.('voiceschanged', load)
     }
   }, [p.settings.accent])
+
+  const saved = voiceList.find(v => v.voiceURI === s.voiceURI)?.voiceURI ?? ''
+  const unavailable = !!s.voiceURI && !saved
+  const selected = candidate ?? saved
+  const pending = candidate !== undefined && candidate !== s.voiceURI
+  const missing = !!selected && !voiceList.some(v => v.voiceURI === selected)
+  function preview(voiceURI: string) {
+    setPreviewFailed(false)
+    speak(t('settings.voiceSample'), { accent: s.accent, rate: s.speechRate, voiceURI, preview: true,
+      onState: state => { if (state === 'failed') setPreviewFailed(true) } })
+  }
+  function voiceLabel(v: SpeechSynthesisVoice) {
+    const tier = voiceTier(v)
+    const quality = tier === 'standard' ? '' : ' · ' + t(`voice.${tier}`)
+    return v.name + quality + ' · ' + v.lang + ' · ' + t(v.localService ? 'settings.localVoice' : 'settings.networkVoice')
+  }
 
   return (
     <div className="page page-narrow rise-in">
@@ -116,19 +134,42 @@ export default function SettingsScreen() {
       <Section title={t('settings.audio')}>
         <Row label={t('settings.accent')}><Segmented value={s.accent} onChange={(v) => set({ accent: v })} options={[{ value: 'en-GB', label: 'British' }, { value: 'en-US', label: 'American' }]} /></Row>
         <Row label={t('settings.voice')} hint={t('settings.voiceHelp')}>
-          <select className="select" style={{ maxWidth: 260 }} value={voiceList.find(v => v.voiceURI === s.voiceURI)?.voiceURI ?? ''} onChange={(e) => { set({ voiceURI: e.target.value }); const v = voiceList.find((x) => x.voiceURI === e.target.value); speak(t('settings.voiceSample'), { accent: s.accent, rate: s.speechRate, voiceURI: v?.voiceURI }) }} aria-label={t('settings.voice')}>
-            <option value="">{t('settings.voiceAuto')} {voiceList[0]?.name}</option>
-            {voiceList.map((v) => <option key={v.voiceURI} value={v.voiceURI}>{v.name} · {v.lang} · {t(v.localService ? 'settings.localVoice' : 'settings.networkVoice')}</option>)}
+          <select className="select voice-options" value={missing ? '' : selected} onChange={e => {
+            const uri = e.target.value
+            setCandidate(uri)
+            preview(uri)
+          }} aria-label={t('settings.voice')}>
+            <option value="">{t('settings.voiceAuto')} {voiceList[0] && voiceLabel(voiceList[0])}</option>
+            {voiceList.map(v => <option key={v.voiceURI} value={v.voiceURI}>{voiceLabel(v)}</option>)}
           </select>
         </Row>
+        {unavailable && <p className="muted" role="status">{t('voice.fallback')}</p>}
+        {pending && <div className="stack-sm">
+          <p className="muted">{t('voice.compare')}</p>
+          <div className="row wrap">
+            <button className="btn btn-secondary" onClick={() => preview(saved)}>{t('voice.saved')}</button>
+            <button className="btn btn-secondary" disabled={missing} onClick={() => preview(selected)}>{t('voice.try')}</button>
+            <button className="btn btn-primary" disabled={missing} onClick={() => {
+              set({ voiceURI: selected })
+              setCandidate(undefined)
+              setPreviewFailed(false)
+            }}>{t('voice.apply')}</button>
+            <button className="btn btn-ghost" onClick={() => {
+              stopSpeaking()
+              setCandidate(undefined)
+              setPreviewFailed(false)
+            }}>{t('common.cancel')}</button>
+          </div>
+        </div>}
+        {(previewFailed || missing) && <p role="status">{t('voice.failed')}</p>}
         <Row label={t('settings.translations')} hint={t('settings.translationsHint')}><Switch checked={s.showTranslations !== false} onChange={(v) => set({ showTranslations: v })} label={t('settings.translations')} /></Row>
         <Row label={t('settings.speechRate')}>
           <input className="range" style={{ maxWidth: 200 }} type="range" min={0.6} max={1.2} step={0.05} value={s.speechRate} onChange={(e) => set({ speechRate: Number(e.target.value) })} aria-label={t('settings.speechRate')} />
         </Row>
         <Row label={t('settings.autoplay')}><Switch checked={s.autoPlayAudio} onChange={(v) => set({ autoPlayAudio: v })} label={t('settings.autoplay')} /></Row>
-        <Row label={t('settings.testVoice')} hint={voice ? undefined : t('settings.noVoice')}>
-          <button className="btn btn-secondary btn-sm" onClick={() => speak(t('settings.voiceSample'), { accent: s.accent, rate: s.speechRate, voiceURI: s.voiceURI })}><Volume2 /> {t('common.listen')}</button>
-        </Row>
+        {!pending && <Row label={t('settings.testVoice')} hint={voiceList.length ? undefined : t('settings.noVoice')}>
+          <button className="btn btn-secondary btn-sm" onClick={() => preview(saved)}><Volume2 /> {t('common.listen')}</button>
+        </Row>}
       </Section>
 
       <Section title={t('settings.reminders')}>
