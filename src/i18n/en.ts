@@ -1,4 +1,13 @@
 export const en = {
+  'writing.title': 'Nature · Write a story',
+  'writing.empty': 'Finish a Nature word today to start writing.',
+  'writing.prompt': 'Change a detail. Write one to three English sentences using all the words above.',
+  'writing.limit': 'Checks word use only. Grammar is not graded. Your draft disappears when you leave.',
+  'writing.missing': 'Still missing — {words}',
+  'writing.compare': 'Compare your version with the example below. What changed?',
+  'writing.context': 'Add a detail about who did what.',
+  'writing.retry': 'Read it again and try another answer.',
+  'writing.start': 'Hide the example and write',
   'app.tagline': 'Your personal English learning system',
   'nav.today': 'Today', 'nav.learn': 'Learn', 'nav.practice': 'Practice', 'nav.progress': 'Progress', 'nav.words': 'Words', 'nav.settings': 'Settings',
   'nav.library': 'Library', 'nav.switchProfile': 'Switch profile',

@@ -1,6 +1,15 @@
 import type { StringKey } from './en'
 
 export const tr: Record<StringKey, string> = {
+  'writing.title': 'Nature · Hikâye yaz',
+  'writing.empty': 'Yazmaya başlamak için bugün Nature’da bir kelime tamamla.',
+  'writing.prompt': 'Bir ayrıntıyı değiştir. Yukarıdaki tüm kelimeleri kullanarak İngilizce bir ile üç cümle yaz.',
+  'writing.limit': 'Yalnızca kelime kullanımı kontrol edilir. Dil bilgisi puanlanmaz. Sayfadan çıkınca taslağın silinir.',
+  'writing.missing': 'Eksik kelimeler — {words}',
+  'writing.compare': 'Yazdıklarını aşağıdaki örnekle karşılaştır. Neyi değiştirdin?',
+  'writing.context': 'Kimin ne yaptığını anlatan bir ayrıntı ekle.',
+  'writing.retry': 'Metni tekrar oku ve başka bir yanıt dene.',
+  'writing.start': 'Örneği gizle ve yaz',
   'app.tagline': 'Kişisel İngilizce öğrenme sistemin',
   'nav.today': 'Bugün', 'nav.learn': 'Öğren', 'nav.practice': 'Pratik', 'nav.progress': 'Gelişim', 'nav.words': 'Sözlük', 'nav.settings': 'Ayarlar',
   'nav.library': 'Kitaplık', 'nav.switchProfile': 'Profil değiştir',

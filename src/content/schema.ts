@@ -130,6 +130,7 @@ export const listeningPackSchema = z.object({
 })
 
 export const storySchema = z.object({
+  writingPrompt: z.object({ en: z.string().min(1), tr: z.string().min(1) }).optional(),
   id: z.string(),
   level: cefrSchema,
   title: z.string(),

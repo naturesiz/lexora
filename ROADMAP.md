@@ -81,3 +81,7 @@ On iPad, compare available local voices with the same word and sentence, save on
 ## Phase 18 follow-up
 
 Measure daily review duration as Nature accumulates words. The planner still estimates ten seconds per review. Compare actual typed and choice durations on iPad, aided and unaided recall after one and seven days, and the effect of the bounded history window on large collections before adjusting thresholds.
+
+## Phase 19 follow-up
+
+Check the writing flow with the physical iPad keyboard and Turkish interface. Ask learners to retell a story with a different ending and check how often the targets fit that change naturally. For phase 20, measure delayed unaided recall separately from assisted practice. Keep the writing drafts private.

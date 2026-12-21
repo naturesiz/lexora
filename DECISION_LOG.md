@@ -96,3 +96,7 @@ Use four-second procedural mono buffers synthesized on demand. Start the audio c
 Read up to 600 recent profile attempts over 90 days once per Nature review session. Use the two most recent reviews per word, including quiz and Radar reviews. Compare fast typed recall against up to 100 recent typed reviews with the existing lower-quartile rule, excluding the word itself. Require at least eight valid samples from four other words, two correct unassisted responses at least 24 hours apart, and valid timing on both. A miss restores a choice on the next review. Insufficient evidence keeps optional hints available. No fixed response deadline.
 
 The existing unassisted field excludes guesses with invalid timing from speed-based promotion in combination with the duration checks. The hint-used flag is session-only for the summary. Legacy answers with unknown assistance cannot promote the learner.
+
+## Phase 19 · Writing after Nature
+
+Use an optional writing prompt on a story so the story, translation, quiz and writing task travel together. Select the largest overlap with active Nature cards completed today in the current profile. Pack order breaks ties. Use examples for uncovered targets, including custom words. A separate lazy session protects the draft from automatic service worker reloads. Never store, speak or transmit the draft through the app. A vocabulary check can identify listed forms and request context, but cannot establish correctness or recall. It therefore awards no points and changes no review intervals.

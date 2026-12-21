@@ -1,0 +1,1308 @@
+{
+  "kind": "stories",
+  "id": "nature-stories",
+  "title": "Nature",
+  "license": "Original LEXORA content, CC BY 4.0",
+  "version": 1,
+  "stories": [
+    {
+      "id": "nature-family",
+      "level": "A1",
+      "title": "An extra plate",
+      "words": [
+        "family",
+        "morning",
+        "hungry"
+      ],
+      "paragraphs": [
+        "Every morning my family eats in the garden. Today a hungry cat comes to our table. Dad gives it some fish."
+      ],
+      "paragraphsTr": [
+        "Ailem her sabah bahçede yemek yer. Bugün aç bir kedi masamıza geliyor. Babam ona biraz balık veriyor."
+      ],
+      "questions": [
+        {
+          "q": "What does Dad give the cat?",
+          "options": [
+            "Fish",
+            "Bread",
+            "Milk"
+          ],
+          "explanation": "Every morning my family eats in the garden. Today a hungry cat comes to our table. Dad gives it some fish."
+        }
+      ],
+      "writingPrompt": {
+        "en": "Who else comes for breakfast?",
+        "tr": "Kahvaltıya başka kim geliyor?"
+      }
+    },
+    {
+      "id": "nature-cheap",
+      "level": "A1",
+      "title": "A day out",
+      "words": [
+        "cheap",
+        "expensive",
+        "ticket"
+      ],
+      "paragraphs": [
+        "The train is expensive. I buy a cheap bus ticket and take the bus to the beach."
+      ],
+      "paragraphsTr": [
+        "Tren pahalı. Ucuz bir otobüs bileti alıp otobüsle plaja gidiyorum."
+      ],
+      "questions": [
+        {
+          "q": "How do I get to the beach?",
+          "options": [
+            "By bus",
+            "By train",
+            "By car"
+          ],
+          "explanation": "The train is expensive. I buy a cheap bus ticket and take the bus to the beach."
+        }
+      ],
+      "writingPrompt": {
+        "en": "Where do you go instead of the beach?",
+        "tr": "Plaj yerine nereye gidiyorsun?"
+      }
+    },
+    {
+      "id": "nature-always",
+      "level": "A1",
+      "title": "Rain at the park",
+      "words": [
+        "always",
+        "busy",
+        "weather"
+      ],
+      "paragraphs": [
+        "Our park is always busy in good weather. Today it rains and I see just one boy with a red ball."
+      ],
+      "paragraphsTr": [
+        "Hava güzelken parkımız hep kalabalık olur. Bugün yağmur yağıyor ve kırmızı toplu tek bir çocuk görüyorum."
+      ],
+      "questions": [
+        {
+          "q": "What colour is the ball?",
+          "options": [
+            "Red",
+            "Blue",
+            "Green"
+          ],
+          "explanation": "Our park is always busy in good weather. Today it rains and I see just one boy with a red ball."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What happens when the sun comes out?",
+        "tr": "Güneş açınca ne oluyor?"
+      }
+    },
+    {
+      "id": "nature-kitchen",
+      "level": "A1",
+      "title": "A tiny cook",
+      "words": [
+        "kitchen",
+        "quiet",
+        "early"
+      ],
+      "paragraphs": [
+        "I get up early. The kitchen is quiet. Then I see a mouse on my bread!"
+      ],
+      "paragraphsTr": [
+        "Erken kalkıyorum. Mutfak sessiz. Sonra ekmeğimin üzerinde bir fare görüyorum!"
+      ],
+      "questions": [
+        {
+          "q": "Where is the mouse?",
+          "options": [
+            "On the bread",
+            "Under a chair",
+            "In a cup"
+          ],
+          "explanation": "I get up early. The kitchen is quiet. Then I see a mouse on my bread!"
+        }
+      ],
+      "writingPrompt": {
+        "en": "What does the mouse do next?",
+        "tr": "Fare sonra ne yapıyor?"
+      }
+    },
+    {
+      "id": "nature-buy",
+      "level": "A1",
+      "title": "A small key",
+      "words": [
+        "buy",
+        "open",
+        "easy"
+      ],
+      "paragraphs": [
+        "I buy a little box. It is easy to open with the key. Inside I find a photo of a dog."
+      ],
+      "paragraphsTr": [
+        "Küçük bir kutu alıyorum. Anahtarla açmak kolay. İçinde bir köpek fotoğrafı buluyorum."
+      ],
+      "questions": [
+        {
+          "q": "What is in the photo?",
+          "options": [
+            "A dog",
+            "A horse",
+            "A bird"
+          ],
+          "explanation": "I buy a little box. It is easy to open with the key. Inside I find a photo of a dog."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What do you find in a second box?",
+        "tr": "İkinci kutuda ne buluyorsun?"
+      }
+    },
+    {
+      "id": "nature-tired",
+      "level": "A1",
+      "title": "The bench",
+      "words": [
+        "tired",
+        "friend",
+        "often"
+      ],
+      "paragraphs": [
+        "My friend and I often walk home. Today I am tired, so we sit on a green bench."
+      ],
+      "paragraphsTr": [
+        "Arkadaşımla sık sık eve yürürüz. Bugün yorgunum, bu yüzden yeşil bir banka oturuyoruz."
+      ],
+      "questions": [
+        {
+          "q": "What colour is the bench?",
+          "options": [
+            "Green",
+            "White",
+            "Black"
+          ],
+          "explanation": "My friend and I often walk home. Today I am tired, so we sit on a green bench."
+        }
+      ],
+      "writingPrompt": {
+        "en": "Where can you rest if the bench is wet?",
+        "tr": "Bank ıslaksa nerede dinlenebilirsin?"
+      }
+    },
+    {
+      "id": "nature-slow",
+      "level": "A1",
+      "title": "Race day",
+      "words": [
+        "slow",
+        "wash"
+      ],
+      "paragraphs": [
+        "My bike is slow. I wash it and Dad looks at the wheels. One wheel is very small!"
+      ],
+      "paragraphsTr": [
+        "Bisikletim yavaş. Ben onu yıkıyorum, babam da tekerleklere bakıyor. Tekerleklerden biri çok küçük!"
+      ],
+      "questions": [
+        {
+          "q": "What does Dad look at?",
+          "options": [
+            "The wheels",
+            "The seat",
+            "The lights"
+          ],
+          "explanation": "My bike is slow. I wash it and Dad looks at the wheels. One wheel is very small!"
+        }
+      ],
+      "writingPrompt": {
+        "en": "How do you fix the bike?",
+        "tr": "Bisikleti nasıl tamir ediyorsun?"
+      }
+    },
+    {
+      "id": "nature-borrow",
+      "level": "A2",
+      "title": "A safe place",
+      "words": [
+        "borrow",
+        "dangerous",
+        "invite"
+      ],
+      "paragraphs": [
+        "I want to invite my friends to a picnic. The river is dangerous after the rain, so I borrow a ball and we play in the park instead."
+      ],
+      "paragraphsTr": [
+        "Arkadaşlarımı pikniğe davet etmek istiyorum. Yağmurdan sonra nehir tehlikeli olduğu için ödünç bir top alıyorum ve onun yerine parkta oynuyoruz."
+      ],
+      "questions": [
+        {
+          "q": "Where do we play?",
+          "options": [
+            "In the park",
+            "By the river",
+            "At school"
+          ],
+          "explanation": "I want to invite my friends to a picnic. The river is dangerous after the rain, so I borrow a ball and we play in the park instead."
+        }
+      ],
+      "writingPrompt": {
+        "en": "Where could you play on a rainy day?",
+        "tr": "Yağmurlu bir günde nerede oynayabilirsiniz?"
+      }
+    },
+    {
+      "id": "nature-improve",
+      "level": "A2",
+      "title": "The long ride",
+      "words": [
+        "improve",
+        "journey",
+        "decide"
+      ],
+      "paragraphs": [
+        "On our journey home, we decide to improve our English. We name things outside the train window. My sister spots a castle first."
+      ],
+      "paragraphsTr": [
+        "Eve dönerken İngilizcemizi geliştirmeye karar veriyoruz. Tren penceresinden gördüklerimizin adlarını söylüyoruz. Kaleyi ilk kız kardeşim fark ediyor."
+      ],
+      "questions": [
+        {
+          "q": "Who sees the castle first?",
+          "options": [
+            "My sister",
+            "The driver",
+            "My brother"
+          ],
+          "explanation": "On our journey home, we decide to improve our English. We name things outside the train window. My sister spots a castle first."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What could you learn on a boat trip?",
+        "tr": "Tekne yolculuğunda ne öğrenebilirsin?"
+      }
+    },
+    {
+      "id": "nature-careful",
+      "level": "A2",
+      "title": "Two alarms",
+      "words": [
+        "careful",
+        "rarely",
+        "appointment"
+      ],
+      "paragraphs": [
+        "I rarely use an alarm, but I have a dentist’s appointment tomorrow. I set two alarms to be careful. Both wake me at six."
+      ],
+      "paragraphsTr": [
+        "Nadiren alarm kurarım ama yarın diş hekimi randevum var. Tedbirli olmak için iki alarm kuruyorum. İkisi de beni altıda uyandırıyor."
+      ],
+      "questions": [
+        {
+          "q": "When do the alarms ring?",
+          "options": [
+            "At six",
+            "At seven",
+            "At eight"
+          ],
+          "explanation": "I rarely use an alarm, but I have a dentist’s appointment tomorrow. I set two alarms to be careful. Both wake me at six."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What if neither alarm rings?",
+        "tr": "İki alarm da çalmazsa ne olur?"
+      }
+    },
+    {
+      "id": "nature-receipt",
+      "level": "A2",
+      "title": "A table for two",
+      "words": [
+        "receipt",
+        "crowded",
+        "enjoy"
+      ],
+      "paragraphs": [
+        "The café is crowded, but we enjoy our meal by the window. On the back of the receipt, the waiter draws us a map."
+      ],
+      "paragraphsTr": [
+        "Kafe kalabalık ama pencere kenarında keyifle yemek yiyoruz. Garson fişin arkasına bizim için bir harita çiziyor."
+      ],
+      "questions": [
+        {
+          "q": "What does the waiter draw?",
+          "options": [
+            "A map",
+            "A flower",
+            "A face"
+          ],
+          "explanation": "The café is crowded, but we enjoy our meal by the window. On the back of the receipt, the waiter draws us a map."
+        }
+      ],
+      "writingPrompt": {
+        "en": "Where does the map take you?",
+        "tr": "Harita seni nereye götürüyor?"
+      }
+    },
+    {
+      "id": "nature-forget",
+      "level": "A2",
+      "title": "The perfect gift",
+      "words": [
+        "forget",
+        "prefer",
+        "ordinary"
+      ],
+      "paragraphs": [
+        "I prefer an ordinary notebook to a fancy phone. When I forget a name, I can find it on the last page."
+      ],
+      "paragraphsTr": [
+        "Süslü bir telefon yerine sıradan bir defteri tercih ederim. Bir ismi unuttuğumda son sayfada bulabilirim."
+      ],
+      "questions": [
+        {
+          "q": "Where are the names?",
+          "options": [
+            "On the last page",
+            "On the cover",
+            "On the first page"
+          ],
+          "explanation": "I prefer an ordinary notebook to a fancy phone. When I forget a name, I can find it on the last page."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What do you keep on the first page?",
+        "tr": "İlk sayfada ne saklıyorsun?"
+      }
+    },
+    {
+      "id": "nature-healthy",
+      "level": "A2",
+      "title": "The fruit box",
+      "words": [
+        "healthy",
+        "arrive",
+        "advice"
+      ],
+      "paragraphs": [
+        "Our coach gives us some advice about healthy snacks. When we arrive at the pool, a box of pears is waiting for us."
+      ],
+      "paragraphsTr": [
+        "Antrenörümüz sağlıklı atıştırmalıklar konusunda bize tavsiye veriyor. Havuza vardığımızda bizi bir kutu armut bekliyor."
+      ],
+      "questions": [
+        {
+          "q": "What fruit is in the box?",
+          "options": [
+            "Pears",
+            "Apples",
+            "Plums"
+          ],
+          "explanation": "Our coach gives us some advice about healthy snacks. When we arrive at the pool, a box of pears is waiting for us."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What snack would you bring for the team?",
+        "tr": "Takıma hangi atıştırmalığı getirirdin?"
+      }
+    },
+    {
+      "id": "nature-pleasant",
+      "level": "A2",
+      "title": "A letter home",
+      "words": [
+        "pleasant",
+        "describe"
+      ],
+      "paragraphs": [
+        "I try to describe the pleasant smell of the bakery in a letter to my aunt. In the end I send her a cake too."
+      ],
+      "paragraphsTr": [
+        "Fırının güzel kokusunu teyzeme yazdığım mektupta anlatmaya çalışıyorum. Sonunda ona bir de kek gönderiyorum."
+      ],
+      "questions": [
+        {
+          "q": "Who gets the cake?",
+          "options": [
+            "My aunt",
+            "My neighbour",
+            "My teacher"
+          ],
+          "explanation": "I try to describe the pleasant smell of the bakery in a letter to my aunt. In the end I send her a cake too."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How would you tell a friend about a favourite place?",
+        "tr": "Sevdiğin bir yeri arkadaşına nasıl anlatırsın?"
+      }
+    },
+    {
+      "id": "nature-achieve",
+      "level": "B1",
+      "title": "A quiet mile",
+      "words": [
+        "achieve",
+        "avoid",
+        "opportunity"
+      ],
+      "paragraphs": [
+        "To achieve my goal of running a mile, I need to avoid the midday heat. An early start gives me the opportunity to run before breakfast."
+      ],
+      "paragraphsTr": [
+        "Bir mil koşma hedefime ulaşmak için öğle sıcağından kaçınmam gerek. Erken kalkınca kahvaltıdan önce koşma fırsatı buluyorum."
+      ],
+      "questions": [
+        {
+          "q": "What does the runner want to avoid?",
+          "options": [
+            "Midday heat",
+            "Morning fog",
+            "Evening traffic"
+          ],
+          "explanation": "To achieve my goal of running a mile, I need to avoid the midday heat. An early start gives me the opportunity to run before breakfast."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What other goal could you work on before breakfast?",
+        "tr": "Kahvaltıdan önce başka hangi hedef için çalışabilirsin?"
+      }
+    },
+    {
+      "id": "nature-reliable",
+      "level": "B1",
+      "title": "The last bus",
+      "words": [
+        "reliable",
+        "suggest",
+        "consider"
+      ],
+      "paragraphs": [
+        "We need a reliable way home after the concert. I suggest a taxi, but when we consider the price, we choose the last bus."
+      ],
+      "paragraphsTr": [
+        "Konserden sonra eve güvenle dönebilmemiz gerekiyor. Taksi öneriyorum ama fiyatı düşününce son otobüsü seçiyoruz."
+      ],
+      "questions": [
+        {
+          "q": "Why do we change our plan?",
+          "options": [
+            "The price",
+            "A storm",
+            "A flat tyre"
+          ],
+          "explanation": "We need a reliable way home after the concert. I suggest a taxi, but when we consider the price, we choose the last bus."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What if the last bus has already left?",
+        "tr": "Ya son otobüs çoktan kalkmışsa?"
+      }
+    },
+    {
+      "id": "nature-require",
+      "level": "B1",
+      "title": "The lunch rush",
+      "words": [
+        "require",
+        "confident",
+        "efficient"
+      ],
+      "paragraphs": [
+        "Large orders require an efficient system. We mark each bag with a number. By noon even the new cook feels confident."
+      ],
+      "paragraphsTr": [
+        "Büyük siparişler verimli bir sistem gerektiriyor. Her poşete bir numara yazıyoruz. Öğleye doğru yeni aşçı bile kendine güveniyor."
+      ],
+      "questions": [
+        {
+          "q": "What goes on each bag?",
+          "options": [
+            "A number",
+            "A photo",
+            "A name"
+          ],
+          "explanation": "Large orders require an efficient system. We mark each bag with a number. By noon even the new cook feels confident."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How would you organise a busy café?",
+        "tr": "Kalabalık bir kafede işleri nasıl düzenlerdin?"
+      }
+    },
+    {
+      "id": "nature-gradually",
+      "level": "B1",
+      "title": "The school paper",
+      "words": [
+        "gradually",
+        "deadline",
+        "persuade"
+      ],
+      "paragraphs": [
+        "With the deadline only hours away, I persuade Leo to help. As he works, a picture of the school gradually appears on the cover."
+      ],
+      "paragraphsTr": [
+        "Teslime birkaç saat kala Leo’yu yardıma ikna ediyorum. O çalıştıkça kapakta yavaş yavaş okulun resmi beliriyor."
+      ],
+      "questions": [
+        {
+          "q": "What does Leo put on the cover?",
+          "options": [
+            "The school",
+            "A stadium",
+            "A forest"
+          ],
+          "explanation": "With the deadline only hours away, I persuade Leo to help. As he works, a picture of the school gradually appears on the cover."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What if Leo refuses to help at first?",
+        "tr": "Leo başta yardım etmeyi reddederse ne olur?"
+      }
+    },
+    {
+      "id": "nature-struggle",
+      "level": "B1",
+      "title": "A new lock",
+      "words": [
+        "struggle",
+        "previous",
+        "obvious"
+      ],
+      "paragraphs": [
+        "After a long struggle with the front door, the reason becomes obvious. I am still using the key to my previous flat."
+      ],
+      "paragraphsTr": [
+        "Kapıyla uzun süre uğraştıktan sonra neden açılmadığı anlaşılıyor. Hâlâ eski dairemin anahtarını kullanıyorum."
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with the key?",
+          "options": [
+            "It belongs to another flat",
+            "It is broken",
+            "It is bent"
+          ],
+          "explanation": "After a long struggle with the front door, the reason becomes obvious. I am still using the key to my previous flat."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What else might stop the door from opening?",
+        "tr": "Kapının açılmasını başka ne engelleyebilir?"
+      }
+    },
+    {
+      "id": "nature-rely",
+      "level": "B1",
+      "title": "The muddy path",
+      "words": [
+        "rely",
+        "attitude",
+        "complain"
+      ],
+      "paragraphs": [
+        "We used to rely on the council and complain about the mud. Our attitude changed when a neighbour brought a shovel. We all joined in."
+      ],
+      "paragraphsTr": [
+        "Eskiden belediyeye bel bağlar, çamurdan şikâyet ederdik. Bir komşumuz kürek getirince tutumumuz değişti. Hepimiz işe koyulduk."
+      ],
+      "questions": [
+        {
+          "q": "What did the neighbour bring?",
+          "options": [
+            "A shovel",
+            "A broom",
+            "A bucket"
+          ],
+          "explanation": "We used to rely on the council and complain about the mud. Our attitude changed when a neighbour brought a shovel. We all joined in."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How would the neighbours deal with snow?",
+        "tr": "Komşular karla nasıl başa çıkardı?"
+      }
+    },
+    {
+      "id": "nature-involve",
+      "level": "B1",
+      "title": "The garden vote",
+      "words": [
+        "involve",
+        "convenient"
+      ],
+      "paragraphs": [
+        "To involve more parents, we chose a convenient time for the vote. Everyone could stop by at the school gate just after class."
+      ],
+      "paragraphsTr": [
+        "Daha fazla veliyi sürece katmak için oylamaya uygun bir saat seçtik. Herkes ders biter bitmez okul kapısına uğrayabilirdi."
+      ],
+      "questions": [
+        {
+          "q": "Where was the vote held?",
+          "options": [
+            "At the school gate",
+            "In the library",
+            "At the town hall"
+          ],
+          "explanation": "To involve more parents, we chose a convenient time for the vote. Everyone could stop by at the school gate just after class."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How could parents vote from home?",
+        "tr": "Veliler evden nasıl oy verebilir?"
+      }
+    },
+    {
+      "id": "nature-reluctant",
+      "level": "B2",
+      "title": "The cracked bell",
+      "words": [
+        "reluctant",
+        "thorough",
+        "inevitable"
+      ],
+      "paragraphs": [
+        "The mayor was reluctant to close the tower. A thorough inspection revealed a crack in the bell, making closure inevitable."
+      ],
+      "paragraphsTr": [
+        "Belediye başkanı kuleyi kapatmaya isteksizdi. Kapsamlı bir incelemede çanda bir çatlak bulununca kapatma kaçınılmaz oldu."
+      ],
+      "questions": [
+        {
+          "q": "What was cracked?",
+          "options": [
+            "The bell",
+            "The roof",
+            "The staircase"
+          ],
+          "explanation": "The mayor was reluctant to close the tower. A thorough inspection revealed a crack in the bell, making closure inevitable."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How would the mayor explain the decision?",
+        "tr": "Belediye başkanı kararını nasıl açıklardı?"
+      }
+    },
+    {
+      "id": "nature-substantial",
+      "level": "B2",
+      "title": "A small sign",
+      "words": [
+        "substantial",
+        "undermine",
+        "deliberately"
+      ],
+      "paragraphs": [
+        "A substantial donation saved the theatre. The donor deliberately kept her name off the sign because she feared the publicity might undermine the community effort."
+      ],
+      "paragraphsTr": [
+        "Yüklü bir bağış tiyatroyu kurtardı. Bağışçı, tanıtımın halkın ortak çabasına gölge düşüreceğinden çekindiği için adını bilerek tabelaya yazdırmadı."
+      ],
+      "questions": [
+        {
+          "q": "What did the donor leave off the sign?",
+          "options": [
+            "Her name",
+            "The theatre’s name",
+            "The opening date"
+          ],
+          "explanation": "A substantial donation saved the theatre. The donor deliberately kept her name off the sign because she feared the publicity might undermine the community effort."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What if the donor wanted public recognition?",
+        "tr": "Bağışçı adının duyulmasını isteseydi ne olurdu?"
+      }
+    },
+    {
+      "id": "nature-coherent",
+      "level": "B2",
+      "title": "The river map",
+      "words": [
+        "coherent",
+        "vulnerable",
+        "compelling"
+      ],
+      "paragraphs": [
+        "The residents made a compelling case for a new wall. A single map turned dozens of reports into a coherent picture of the streets most vulnerable to flooding."
+      ],
+      "paragraphsTr": [
+        "Mahalle sakinleri yeni bir duvar için ikna edici gerekçeler sundu. Tek bir harita, onlarca raporu bir araya getirerek selden en çok etkilenebilecek sokakları açıkça gösterdi."
+      ],
+      "questions": [
+        {
+          "q": "What brought the reports together?",
+          "options": [
+            "A map",
+            "A film",
+            "A speech"
+          ],
+          "explanation": "The residents made a compelling case for a new wall. A single map turned dozens of reports into a coherent picture of the streets most vulnerable to flooding."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What else could the residents show the council?",
+        "tr": "Mahalle sakinleri belediyeye başka ne gösterebilir?"
+      }
+    },
+    {
+      "id": "nature-bias",
+      "level": "B2",
+      "title": "The iron bars",
+      "words": [
+        "bias",
+        "outcome",
+        "dungeon"
+      ],
+      "paragraphs": [
+        "To remove any bias, the judge heard two recordings without seeing the actors. The outcome surprised us. A spoon against a gate sounded more like a dungeon than the real thing."
+      ],
+      "paragraphsTr": [
+        "Yargıç, önyargıyı önlemek için oyuncuları görmeden iki kayıt dinledi. Sonuç bizi şaşırttı. Demir kapıya vurulan kaşığın sesi, gerçek zindan kaydından daha çok zindanı andırıyordu."
+      ],
+      "questions": [
+        {
+          "q": "What hit the gate?",
+          "options": [
+            "A spoon",
+            "A key",
+            "A hammer"
+          ],
+          "explanation": "To remove any bias, the judge heard two recordings without seeing the actors. The outcome surprised us. A spoon against a gate sounded more like a dungeon than the real thing."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What sound could you make with a chain?",
+        "tr": "Bir zincirle nasıl bir ses çıkarabilirsin?"
+      }
+    },
+    {
+      "id": "nature-acknowledge",
+      "level": "B2",
+      "title": "The green label",
+      "words": [
+        "acknowledge",
+        "sustainable",
+        "ambiguous"
+      ],
+      "paragraphs": [
+        "The shop had to acknowledge that its “sustainable” label was ambiguous. From Monday each tag will state exactly how much recycled cotton the shirt contains."
+      ],
+      "paragraphsTr": [
+        "Mağaza, “sürdürülebilir” etiketinin belirsiz olduğunu kabul etmek zorunda kaldı. Pazartesiden itibaren her etikette gömleğin ne kadar geri dönüştürülmüş pamuk içerdiği açıkça yazacak."
+      ],
+      "questions": [
+        {
+          "q": "Which material will the tag mention?",
+          "options": [
+            "Cotton",
+            "Silk",
+            "Wool"
+          ],
+          "explanation": "The shop had to acknowledge that its “sustainable” label was ambiguous. From Monday each tag will state exactly how much recycled cotton the shirt contains."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What information would you put on a food label?",
+        "tr": "Bir gıda etiketine hangi bilgileri yazardın?"
+      }
+    },
+    {
+      "id": "nature-feasible",
+      "level": "B2",
+      "title": "A night service",
+      "words": [
+        "feasible",
+        "notion",
+        "consistent"
+      ],
+      "paragraphs": [
+        "The notion of a midnight bus seemed far from feasible. Then a survey revealed consistent demand among hospital staff, and the town agreed to a trial."
+      ],
+      "paragraphsTr": [
+        "Gece yarısı otobüs seferi fikri pek uygulanabilir görünmüyordu. Sonra bir anket hastane çalışanları arasında düzenli talep olduğunu gösterince belediye deneme seferlerini kabul etti."
+      ],
+      "questions": [
+        {
+          "q": "Who wanted the service?",
+          "options": [
+            "Hospital staff",
+            "School pupils",
+            "Hotel guests"
+          ],
+          "explanation": "The notion of a midnight bus seemed far from feasible. Then a survey revealed consistent demand among hospital staff, and the town agreed to a trial."
+        }
+      ],
+      "writingPrompt": {
+        "en": "Could a ferry work instead of a bus?",
+        "tr": "Otobüs yerine vapur işe yarar mıydı?"
+      }
+    },
+    {
+      "id": "nature-assess",
+      "level": "B2",
+      "title": "The echo",
+      "words": [
+        "assess",
+        "implement",
+        "diminish"
+      ],
+      "paragraphs": [
+        "Before we implement the architect’s plan, we need to assess the acoustics. We hang curtains to see if the echo will diminish."
+      ],
+      "paragraphsTr": [
+        "Mimarın planını uygulamadan önce akustiği değerlendirmeliyiz. Yankı azalacak mı diye perde asıyoruz."
+      ],
+      "questions": [
+        {
+          "q": "What do we hang up?",
+          "options": [
+            "Curtains",
+            "Lamps",
+            "Paintings"
+          ],
+          "explanation": "Before we implement the architect’s plan, we need to assess the acoustics. We hang curtains to see if the echo will diminish."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How would you test a different solution?",
+        "tr": "Farklı bir çözümü nasıl sınardın?"
+      }
+    },
+    {
+      "id": "nature-meticulous",
+      "level": "C1",
+      "title": "The missing coins",
+      "words": [
+        "meticulous",
+        "pervasive",
+        "scrutiny"
+      ],
+      "paragraphs": [
+        "Suspicion was pervasive until the accounts came under scrutiny. A meticulous clerk traced the missing coins to a broken drawer."
+      ],
+      "paragraphsTr": [
+        "Hesaplar mercek altına alınana kadar herkes birbirinden şüpheleniyordu. Titiz bir görevli, kayıp paraların izini kırık bir çekmeceye kadar sürdü."
+      ],
+      "questions": [
+        {
+          "q": "Where did the trail lead?",
+          "options": [
+            "A broken drawer",
+            "A locked safe",
+            "A coat pocket"
+          ],
+          "explanation": "Suspicion was pervasive until the accounts came under scrutiny. A meticulous clerk traced the missing coins to a broken drawer."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What if the drawer was empty?",
+        "tr": "Çekmece boş çıksaydı ne olurdu?"
+      }
+    },
+    {
+      "id": "nature-alleviate",
+      "level": "C1",
+      "title": "Shade on wheels",
+      "words": [
+        "alleviate",
+        "unprecedented",
+        "resilient"
+      ],
+      "paragraphs": [
+        "An unprecedented heatwave tested even the most resilient gardeners. To alleviate the strain on seedlings, they wheeled the pots into a tunnel."
+      ],
+      "paragraphsTr": [
+        "Görülmemiş bir sıcak hava dalgası en dayanıklı bahçıvanları bile zorladı. Fidelerin sıcaktan daha az etkilenmesi için saksıları tekerlekli arabalarla bir tünele taşıdılar."
+      ],
+      "questions": [
+        {
+          "q": "Where were the seedlings moved?",
+          "options": [
+            "Into a tunnel",
+            "Onto a roof",
+            "Beside a pond"
+          ],
+          "explanation": "An unprecedented heatwave tested even the most resilient gardeners. To alleviate the strain on seedlings, they wheeled the pots into a tunnel."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How would you protect a garden during a drought?",
+        "tr": "Kuraklıkta bir bahçeyi nasıl korurdun?"
+      }
+    },
+    {
+      "id": "nature-nuance",
+      "level": "C1",
+      "title": "One small word",
+      "words": [
+        "nuance",
+        "contentious",
+        "discrepancy"
+      ],
+      "paragraphs": [
+        "A discrepancy between two transcripts made the vote contentious. The recording restored a crucial nuance. The chair had said “may”, not “must”."
+      ],
+      "paragraphsTr": [
+        "İki tutanak arasındaki tutarsızlık oylamayı tartışmalı hâle getirdi. Ses kaydı önemli bir anlam farkını ortaya çıkardı. Başkan zorunluluktan değil, olasılıktan söz etmişti."
+      ],
+      "questions": [
+        {
+          "q": "What settled the wording?",
+          "options": [
+            "A recording",
+            "A newspaper",
+            "A handwritten note"
+          ],
+          "explanation": "A discrepancy between two transcripts made the vote contentious. The recording restored a crucial nuance. The chair had said “may”, not “must”."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How might a translation alter a vote?",
+        "tr": "Bir çeviri oylamanın sonucunu nasıl değiştirebilir?"
+      }
+    },
+    {
+      "id": "nature-mitigate",
+      "level": "C1",
+      "title": "The cliff walk",
+      "words": [
+        "mitigate",
+        "tentative",
+        "inherent"
+      ],
+      "paragraphs": [
+        "To mitigate the risks inherent in a cliff walk, our guide proposed a tentative route. A gust of wind soon sent us inland."
+      ],
+      "paragraphsTr": [
+        "Rehberimiz uçurum kenarında yürümenin doğasında olan riskleri azaltmak için geçici bir rota önerdi. Ani bir rüzgâr bizi çok geçmeden iç kesimlere yöneltti."
+      ],
+      "questions": [
+        {
+          "q": "What prompted the change of route?",
+          "options": [
+            "A gust of wind",
+            "A missing sign",
+            "A rockfall"
+          ],
+          "explanation": "To mitigate the risks inherent in a cliff walk, our guide proposed a tentative route. A gust of wind soon sent us inland."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How would you plan a winter walk?",
+        "tr": "Bir kış yürüyüşünü nasıl planlardın?"
+      }
+    },
+    {
+      "id": "nature-pragmatic",
+      "level": "C1",
+      "title": "A spare chair",
+      "words": [
+        "pragmatic",
+        "advocate",
+        "profound"
+      ],
+      "paragraphs": [
+        "A pragmatic advocate of inclusion put a spare chair at every table. The effect was profound. For the first time, newcomers stayed for dinner."
+      ],
+      "paragraphsTr": [
+        "Kapsayıcılığı savunan pratik düşünceli bir kişi her masaya fazladan bir sandalye koydu. Etkisi derin oldu. Yeni gelenler ilk kez yemeğe kaldı."
+      ],
+      "questions": [
+        {
+          "q": "What was added to each table?",
+          "options": [
+            "A chair",
+            "A menu",
+            "A candle"
+          ],
+          "explanation": "A pragmatic advocate of inclusion put a spare chair at every table. The effect was profound. For the first time, newcomers stayed for dinner."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What small change could make a school more welcoming?",
+        "tr": "Hangi küçük değişiklik bir okulu daha davetkâr kılabilir?"
+      }
+    },
+    {
+      "id": "nature-deteriorate",
+      "level": "C1",
+      "title": "Fading colours",
+      "words": [
+        "deteriorate",
+        "elaborate",
+        "convey"
+      ],
+      "paragraphs": [
+        "As the tapestries began to deteriorate, the curator devised an elaborate lighting scheme to convey their original colours without touching the fabric."
+      ],
+      "paragraphsTr": [
+        "Duvar halıları bozulmaya başlayınca küratör, kumaşa dokunmadan özgün renkleri yansıtmak için ayrıntılı bir aydınlatma planı hazırladı."
+      ],
+      "questions": [
+        {
+          "q": "What did the curator adjust in the plan?",
+          "options": [
+            "The lighting",
+            "The fabric",
+            "The room temperature"
+          ],
+          "explanation": "As the tapestries began to deteriorate, the curator devised an elaborate lighting scheme to convey their original colours without touching the fabric."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How could a museum preserve a fading photograph?",
+        "tr": "Bir müze solan bir fotoğrafı nasıl koruyabilir?"
+      }
+    },
+    {
+      "id": "nature-plausible",
+      "level": "C1",
+      "title": "The lost sketch",
+      "words": [
+        "plausible",
+        "endorse"
+      ],
+      "paragraphs": [
+        "The dealer’s account sounded plausible, yet the museum declined to endorse it. The signature on the sketch bore a date ten years after the artist’s death."
+      ],
+      "paragraphsTr": [
+        "Satıcının anlattıkları akla yatkın geliyordu ama müze bunları doğrulamayı reddetti. Eskizdeki imzanın tarihi sanatçının ölümünden on yıl sonrasına aitti."
+      ],
+      "questions": [
+        {
+          "q": "What raised doubts?",
+          "options": [
+            "The date",
+            "The frame",
+            "The paper colour"
+          ],
+          "explanation": "The dealer’s account sounded plausible, yet the museum declined to endorse it. The signature on the sketch bore a date ten years after the artist’s death."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What evidence could change the museum’s mind?",
+        "tr": "Hangi kanıt müzenin fikrini değiştirebilir?"
+      }
+    },
+    {
+      "id": "nature-ubiquitous",
+      "level": "C2",
+      "title": "After the festival",
+      "words": [
+        "ubiquitous",
+        "ephemeral",
+        "equivocal"
+      ],
+      "paragraphs": [
+        "The blue ribbons were ubiquitous, yet their fame proved ephemeral. By Monday the streets were bare. Asked if the festival would return, the organiser gave an equivocal “perhaps”."
+      ],
+      "paragraphsTr": [
+        "Mavi kurdeleler her yerdeydi ama şöhretleri kısa sürdü. Pazartesiye sokaklarda hiçbiri kalmamıştı. Festivalin tekrarlanıp tekrarlanmayacağı sorulunca organizatör muğlak bir “belki” yanıtı verdi."
+      ],
+      "questions": [
+        {
+          "q": "What did the organiser say?",
+          "options": [
+            "Perhaps",
+            "Definitely",
+            "Never"
+          ],
+          "explanation": "The blue ribbons were ubiquitous, yet their fame proved ephemeral. By Monday the streets were bare. Asked if the festival would return, the organiser gave an equivocal “perhaps”."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How might the next festival be remembered?",
+        "tr": "Bir sonraki festival nasıl hatırlanabilir?"
+      }
+    },
+    {
+      "id": "nature-obfuscate",
+      "level": "C2",
+      "title": "The second draft",
+      "words": [
+        "obfuscate",
+        "perfunctory",
+        "cogent"
+      ],
+      "paragraphs": [
+        "The board gave the proposal a perfunctory glance. Rather than obfuscate the costs with charts, Mira returned with a cogent argument on a single postcard. This time they read every word."
+      ],
+      "paragraphsTr": [
+        "Kurul teklife üstünkörü baktı. Mira, maliyetleri grafiklerle anlaşılmaz hâle getirmek yerine tek bir kartpostala yazdığı ikna edici bir gerekçeyle geri döndü. Bu kez her kelimeyi okudular."
+      ],
+      "questions": [
+        {
+          "q": "Where did Mira put her argument?",
+          "options": [
+            "On a postcard",
+            "On a chart",
+            "In a booklet"
+          ],
+          "explanation": "The board gave the proposal a perfunctory glance. Rather than obfuscate the costs with charts, Mira returned with a cogent argument on a single postcard. This time they read every word."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How would you present a difficult idea to the board?",
+        "tr": "Zor bir fikri kurula nasıl sunardın?"
+      }
+    },
+    {
+      "id": "nature-intransigent",
+      "level": "C2",
+      "title": "The last tile",
+      "words": [
+        "intransigent",
+        "sanguine",
+        "quintessential"
+      ],
+      "paragraphs": [
+        "The architect remained sanguine despite an intransigent supplier who refused to make another tile. In a quintessential act of thrift, she turned a broken plate into the missing piece."
+      ],
+      "paragraphsTr": [
+        "Bir karo daha üretmeyi reddeden uzlaşmaz tedarikçiye rağmen mimar iyimserliğini korudu. Tam bir tutumluluk örneği sergileyerek kırık bir tabaktan eksik parçayı yaptı."
+      ],
+      "questions": [
+        {
+          "q": "What supplied the missing piece?",
+          "options": [
+            "A broken plate",
+            "A mirror",
+            "A roof tile"
+          ],
+          "explanation": "The architect remained sanguine despite an intransigent supplier who refused to make another tile. In a quintessential act of thrift, she turned a broken plate into the missing piece."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What would you do with a broken window and no spare glass?",
+        "tr": "Yedek camın olmasa kırık bir pencereye nasıl çözüm bulurdun?"
+      }
+    },
+    {
+      "id": "nature-recalcitrant",
+      "level": "C2",
+      "title": "The stubborn clock",
+      "words": [
+        "recalcitrant",
+        "esoteric",
+        "exacerbate"
+      ],
+      "paragraphs": [
+        "The apprentice feared that an esoteric repair technique would exacerbate the fault. She simply dusted the recalcitrant clock, and it chimed at noon."
+      ],
+      "paragraphsTr": [
+        "Çırak, az kişinin bildiği bir onarım tekniğinin arızayı daha da kötüleştireceğinden korktu. İnatçı saatin sadece tozunu aldı ve saat öğle vakti çaldı."
+      ],
+      "questions": [
+        {
+          "q": "What did the apprentice do?",
+          "options": [
+            "Removed dust",
+            "Replaced the spring",
+            "Oiled the gears"
+          ],
+          "explanation": "The apprentice feared that an esoteric repair technique would exacerbate the fault. She simply dusted the recalcitrant clock, and it chimed at noon."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What if the clock stayed silent?",
+        "tr": "Saat sessiz kalsaydı ne olurdu?"
+      }
+    },
+    {
+      "id": "nature-magnanimous",
+      "level": "C2",
+      "title": "The second violin",
+      "words": [
+        "magnanimous",
+        "vicarious",
+        "impetus"
+      ],
+      "paragraphs": [
+        "A magnanimous rival lent Eva a violin. The vicarious thrill of hearing it win first prize gave him the impetus to start teaching."
+      ],
+      "paragraphsTr": [
+        "Cömert bir rakibi Eva’ya keman ödünç verdi. Kemanının Eva’nın elinde birincilik kazanmasının verdiği dolaylı heyecan onu ders vermeye yöneltti."
+      ],
+      "questions": [
+        {
+          "q": "What did the lender decide to do?",
+          "options": [
+            "Teach",
+            "Sell the violin",
+            "Quit music"
+          ],
+          "explanation": "A magnanimous rival lent Eva a violin. The vicarious thrill of hearing it win first prize gave him the impetus to start teaching."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How might a rival help an athlete?",
+        "tr": "Bir rakip bir sporcuya nasıl yardım edebilir?"
+      }
+    },
+    {
+      "id": "nature-juxtapose",
+      "level": "C2",
+      "title": "Two photographs",
+      "words": [
+        "juxtapose",
+        "pernicious",
+        "laconic"
+      ],
+      "paragraphs": [
+        "The editor chose to juxtapose a glossy advertisement with a photograph of the polluted stream. Her laconic caption exposed the pernicious effects of the dye in two words, “Further downstream”."
+      ],
+      "paragraphsTr": [
+        "Editör parlak bir reklamla kirlenmiş derenin fotoğrafını yan yana koydu. “Akıntının aşağısında” yazan iki kelimelik kısa açıklaması boyanın zararlı etkilerini gözler önüne serdi."
+      ],
+      "questions": [
+        {
+          "q": "How long was the caption?",
+          "options": [
+            "Two words",
+            "One paragraph",
+            "Three sentences"
+          ],
+          "explanation": "The editor chose to juxtapose a glossy advertisement with a photograph of the polluted stream. Her laconic caption exposed the pernicious effects of the dye in two words, “Further downstream”."
+        }
+      ],
+      "writingPrompt": {
+        "en": "What would you show in two photos of a city?",
+        "tr": "Bir şehri iki fotoğrafla anlatsan ne gösterirdin?"
+      }
+    },
+    {
+      "id": "nature-conundrum",
+      "level": "C2",
+      "title": "A narrow square",
+      "words": [
+        "conundrum",
+        "ameliorate",
+        "constraint",
+        "reconcile"
+      ],
+      "paragraphs": [
+        "The council faced a conundrum. How could it reconcile the need for shade with the constraint of a narrow square? Retractable awnings would ameliorate the heat without blocking deliveries."
+      ],
+      "paragraphsTr": [
+        "Belediye meclisi zor bir sorunla karşılaştı. Gölge ihtiyacıyla meydanın dar olmasını nasıl bağdaştırabilirdi? Açılır kapanır tenteler teslimatları engellemeden sıcağı hafifletebilirdi."
+      ],
+      "questions": [
+        {
+          "q": "What solution was proposed?",
+          "options": [
+            "Retractable awnings",
+            "A line of trees",
+            "A permanent roof"
+          ],
+          "explanation": "The council faced a conundrum. How could it reconcile the need for shade with the constraint of a narrow square? Retractable awnings would ameliorate the heat without blocking deliveries."
+        }
+      ],
+      "writingPrompt": {
+        "en": "How could a school make room for trees and games?",
+        "tr": "Bir okul hem ağaçlara hem oyunlara nasıl yer açabilir?"
+      }
+    }
+  ]
+}

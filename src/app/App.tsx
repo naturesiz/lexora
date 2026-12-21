@@ -15,6 +15,7 @@ const OnboardingScreen = lazy(() => import('../features/profiles/OnboardingScree
 const WelcomeScreen = lazy(() => import('../features/profiles/WelcomeScreen').then(m => ({ default: m.WelcomeScreen })))
 const TodayScreen = lazy(() => import('../features/today/TodayScreen').then(m => ({ default: m.TodayScreen })))
 const LearnScreen = lazy(() => import('../features/learn/LearnScreen').then(m => ({ default: m.LearnScreen })))
+const NatureWriting = lazy(() => import('../features/learn/NatureWriting'))
 const LearnSession = lazy(() => import('../features/learn/LearnSession').then(m => ({ default: m.LearnSession })))
 const ReviewSession = lazy(() => import('../features/learn/ReviewSession').then(m => ({ default: m.ReviewSession })))
 const PlacementSession = lazy(() => import('../features/placement/PlacementSession').then(m => ({ default: m.PlacementSession })))
@@ -68,6 +69,7 @@ export function App() {
               <Route element={<RequireProfile />}>
                 <Route path="/welcome" element={<WelcomeScreen />} />
                 <Route path="/placement" element={<PlacementSession />} />
+                <Route path="/session/writing" element={<NatureWriting />} />
                 <Route path="/session/learn" element={<LearnSession />} />
                 <Route path="/session/review" element={<ReviewSession />} />
                 <Route path="/session/quiz" element={<QuizSession />} />

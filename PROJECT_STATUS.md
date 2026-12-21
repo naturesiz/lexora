@@ -163,3 +163,9 @@ The 30 animated scenes have a separate opt-in effects button. Silent replay and 
 Nature starts typed recall with a Turkish prompt. Students can request the English definition and then a letter cue when available. The closing learning round stays unaided. Daily reviews return to recognition after a miss and remove hints after corroborated fast typing. The review summary separates correct unaided writing from questions with hint use. Adaptive, FSRS grades, daily quotas and the backup schema remain unchanged.
 
 A local offline Chromium touch simulation at 820 × 1180 used a synthetic profile with three different histories. One unaided written answer, one answer using two hints and one recognition answer gave three correct answers, one independent written recall and one hinted question. Physical iPadOS and retention effects remain unverified.
+
+## Phase 19 · Nature story writing (unreleased)
+
+An optional workshop opens from the Nature learning summary or Learn. The 42 bilingual stories span all 123 bundled vocabulary IDs across A1–C2. Each has a comprehension check and a writing prompt. The model disappears while the learner writes. Missing targets and bare lists prompt revision. Once the word check passes, the model returns for comparison. The check recognises headwords and marked example forms, not every possible inflection. It cannot judge grammar, originality or meaning.
+
+Local Chromium touch simulation at 820 × 1180 completed the 27-step family/morning/hungry lesson offline. Verified the missing-word prompt, reopening via Learn in Turkish with an empty draft, bare-list feedback, comparison and translation. Speech was mocked. Physical iPadOS and retention impact remain unverified. Compared with phase 18, the local PWA precache grew from 1457.25 to 1494.52 KiB. The shared registry includes the stories and grew from 39.81 to 49.77 kB gzip.

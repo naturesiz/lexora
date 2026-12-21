@@ -103,6 +103,7 @@ export function LearnSession() {
             return w ? <div key={id} className="list-row"><strong className="grow">{w.word}</strong><span className="muted">{w.tr}</span></div> : null
           })}
         </div>
+        {nature && graduated.length > 0 && <button className="btn btn-secondary btn-block" onClick={() => navigate('/session/writing', { replace: true })}>{t('writing.title')}</button>}
       </SessionSummary>
     )
   }
