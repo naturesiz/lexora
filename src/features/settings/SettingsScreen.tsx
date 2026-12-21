@@ -51,7 +51,7 @@ export default function SettingsScreen() {
   const s = p.settings
   const set = (patch: Partial<ProfileSettings>) => void updateProfile(p.id, { settings: patch })
   const [name, setName] = useState(p.name)
-  const [confirm, setConfirm] = useState<'reset' | 'delete' | null>(null)
+  const [confirm, setConfirm] = useState<'reset' | 'placement' | 'delete' | null>(null)
   const [persisted, setPersisted] = useState<boolean | null>(null)
   const swActive = useUpdates(s => s.ready)
   const [candidate, setCandidate] = useState<string>()
@@ -189,6 +189,9 @@ export default function SettingsScreen() {
           <RestoreBackup key={p.id} />
         </Row>
         <Row label={t('settings.privacy')} hint={t('settings.privacyText')}><span /></Row>
+        <Row label={t('settings.resetPlacement')} hint={t('settings.resetPlacementText')}>
+          <button className="btn btn-danger btn-sm" onClick={() => setConfirm('placement')}>{t('settings.resetPlacement')}</button>
+        </Row>
         <Row label={t('settings.reset')} hint={t('settings.resetText')}><button className="btn btn-danger btn-sm" onClick={() => setConfirm('reset')}>{t('settings.reset')}</button></Row>
         <Row label={t('settings.deleteProfile')} hint={t('settings.deleteText')}><button className="btn btn-danger btn-sm" onClick={() => setConfirm('delete')}>{t('settings.deleteProfile')}</button></Row>
       </Section>
@@ -213,8 +216,10 @@ export default function SettingsScreen() {
         </Row>
       </Section>
 
+      <ConfirmDialog open={confirm === 'placement'} onClose={() => setConfirm(null)} danger title={t('settings.resetPlacement')} body={t('settings.resetPlacementText')} confirmLabel={t('settings.resetPlacement')}
+        onConfirm={() => void clearProfileData(p.id, 'placement').then(() => useApp.getState().toast(t('settings.levelCleared'))).catch(() => useApp.getState().toast(t('settings.resetFailed')))} />
       <ConfirmDialog open={confirm === 'reset'} onClose={() => setConfirm(null)} danger title={t('settings.reset')} body={t('settings.resetText')} confirmLabel={t('settings.reset')}
-        onConfirm={() => void clearProfileData(p.id).catch(() => useApp.getState().toast(t('settings.resetFailed')))} />
+        onConfirm={() => void clearProfileData(p.id).then(() => useApp.getState().toast(t('settings.progressCleared'))).catch(() => useApp.getState().toast(t('settings.resetFailed')))} />
       <ConfirmDialog open={confirm === 'delete'} onClose={() => setConfirm(null)} danger title={t('settings.deleteProfile')} body={t('settings.deleteText')} confirmLabel={t('common.delete')}
         onConfirm={() => { const id = p.id; setActive(null); navigate('/profiles'); void deleteProfile(id) }} />
     </div>

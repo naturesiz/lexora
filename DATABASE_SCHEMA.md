@@ -41,3 +41,7 @@ Add compound attempt indexes for per-profile type and word history. IndexedDB bu
 ## Version 4
 
 Keep stores and indexes unchanged. Nature quick review attempts now carry optional `natureReview` with local ISO calendar keys `learned` and `reviewed` and a boolean `hintUsed`. The original graduation date and local save date travel with the answer across time zones. Older records remain untouched. Other reviews and the optional writing workshop do not create a Nature measurement. Export schema 4 and accept schemas 1–4. Earlier clients cannot import version 4 backups.
+
+## Settings resets
+
+Learning reset clears word states (including favourites), review logs, daily totals and non-placement attempts. It keeps placement attempts, results and profile level. Placement reset clears only placement attempts, placement results, level fields and placement date. Both operations retain custom words and settings. Deleting a profile still removes all its rows.

@@ -20,7 +20,7 @@ import { RATING, type ReviewRating } from './fsrs'
  */
 
 /** `attempt` makes every re-queued step a new object, so the UI always sees a new step. */
-export type LoopStep = { wordId: string; stage: number; attempt?: number }
+export type LoopStep = { wordId: string; stage: number; recap?: boolean; attempt?: number }
 
 export const STAGES: Array<{ key: string; kinds: string[] }> = [
   { key: 'present', kinds: [] },
@@ -38,7 +38,10 @@ export function buildLoopQueue(wordIds: string[], fromStage: Record<string, numb
   const queue: LoopStep[] = []
   for (let stage = 0; stage <= lastStage; stage++) {
     for (const wordId of wordIds) {
-      if (stage >= Math.min(lastStage, fromStage[wordId] ?? 0)) queue.push({ wordId, stage })
+      const checkpoint = Math.min(lastStage, fromStage[wordId] ?? 0)
+      // A new session always opens with teaching cards, even after a reload.
+      if (stage === 0 && checkpoint > 0) queue.push({ wordId, stage, recap: true })
+      else if (stage >= checkpoint) queue.push({ wordId, stage })
     }
   }
   return queue

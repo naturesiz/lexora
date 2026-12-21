@@ -11,10 +11,10 @@ export function naturePlan(states: WordState[], available: ReadonlyMap<string, u
   const learned = states.filter(s => s.natureDay === today).length
   const remaining = Math.min(fresh, Math.max(0, 3 - learned))
   const plan: PlanItem[] = []
-  if (earlier.length) plan.push({ kind: 'review', reason: 'natureReview', count: earlier.length,
-    done: earlier.length - pending.length, minutes: Math.ceil(pending.length / 6) })
   if (remaining || learned) plan.push({ kind: 'learn', reason: 'natureLearn', count: learned + remaining,
     done: learned, minutes: Math.ceil(remaining * 75 / 60) })
+  if (earlier.length) plan.push({ kind: 'review', reason: 'natureReview', count: earlier.length,
+    done: earlier.length - pending.length, minutes: Math.ceil(pending.length / 6) })
   return { pending, remaining, plan }
 }
 

@@ -18,3 +18,9 @@ it.each([1, 2, 6])('preserves all prerequisites after repeated errors with %i wo
     }
   }
 })
+
+it('shows each card once before questions without losing a saved spelling checkpoint', () => {
+  const steps = buildLoopQueue(['old', 'new'], { old: 4 })
+  expect(steps.slice(0, 2)).toEqual([{ wordId: 'old', stage: 0, recap: true }, { wordId: 'new', stage: 0 }])
+  expect(steps.filter(s => s.wordId === 'old').map(s => s.stage)).toEqual([0, 4, 5, 6])
+})

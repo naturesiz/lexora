@@ -1,6 +1,6 @@
 import { MemoryScene } from './MemoryScene'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { naturePlan, natureRoute } from '../../engine/studyMode'
+import { naturePlan } from '../../engine/studyMode'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import type { Word } from '../../content/schema'
 import { allWordsFor, getStates, graduateWord, markIntroduced, recordAnswer } from '../../db/repo'
@@ -45,10 +45,6 @@ export function LearnSession() {
       const byId = new Map(pool.map((w) => [w.id, w]))
       const focusId = params.get('word')
       const schedule = nature ? naturePlan(states, byId, dateKey(), pool.length) : null
-      if (schedule?.pending.length) {
-        if (!cancelled) navigate(natureRoute, { replace: true })
-        return
-      }
       const requested = Math.floor(Number(params.get('n'))) || 3
       const batch = Math.min(schedule?.remaining ?? 6, Math.max(1, requested))
       const resume = states.filter((s) => isUnfinished(s) && byId.has(s.wordId)).slice(0, batch)
@@ -108,7 +104,7 @@ export function LearnSession() {
     )
   }
 
-  const link = nature && !step.stage ? memoryLink(word) : null
+  const link = !step.stage ? memoryLink(word) : null
   const stageKey = step.stage === LINK_STAGE ? 'nature.link' : step.stage === NATURE_LAST ? 'nature.final' :
     `stage.${STAGES[step.stage]?.key ?? 'present'}` as StringKey
   return (
@@ -120,15 +116,15 @@ export function LearnSession() {
       </div>
       {step.stage === 0 ? (
         <div className="present fade-in" key={`p-${word.id}`}>
-          <WordHeading w={word} focus={nature} autoPlay={p.settings.autoPlayAudio} />
-          {nature && <MemoryScene word={word} />}
+          <WordHeading w={word} focus autoPlay={p.settings.autoPlayAudio} />
+          <MemoryScene word={word} />
           {link && <div className="card card-pad-lg stack-sm">
             <strong>{t('nature.link')}</strong>
             <div>{t(`nature.${link.kind}`, { text: link.text })}</div>
           </div>}
           <div className="card card-pad-lg"><WordDetails w={word} /></div>
-          <button className="btn btn-primary btn-lg btn-block" autoFocus={!nature} disabled={save.blocked} onClick={() => void save.run(async () => {
-            await markIntroduced(p.id, step.wordId, 1)
+          <button className="btn btn-primary btn-lg btn-block" disabled={save.blocked} onClick={() => void save.run(async () => {
+            if (!step.recap) await markIntroduced(p.id, step.wordId, 1)
             advance(true)
           })}>{t('session.gotIt')}</button>
         </div>

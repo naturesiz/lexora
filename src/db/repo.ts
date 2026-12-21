@@ -34,18 +34,26 @@ export async function deleteProfile(id: string) {
   })
 }
 
-/** Removes learning data but keeps the profile and settings. */
-export async function clearProfileData(id: string) {
-  await db.transaction('rw', [db.profiles, db.wordStates, db.attempts, db.reviewLogs, db.dailyStats, db.placements, db.customWords], async () => {
-    await removeLearningRows(id)
-    await updateProfile(id, {
-      placementAt: null,
-      level: { overall: null, vocabulary: null, grammar: null, reading: null, listening: null },
-    })
+// Personal dictionary entries belong to the profile and survive either reset.
+export async function clearProfileData(id: string, scope: 'learning' | 'placement' = 'learning') {
+  await db.transaction('rw', [db.profiles, db.wordStates, db.attempts, db.reviewLogs, db.dailyStats, db.placements], async () => {
+    const placement = scope === 'placement'
+    await db.attempts.where('profileId').equals(id).filter(a => (a.context === 'placement') === placement).delete()
+    if (placement) {
+      await db.placements.where('profileId').equals(id).delete()
+      await updateProfile(id, {
+        placementAt: null,
+        level: { overall: null, vocabulary: null, grammar: null, reading: null, listening: null },
+      })
+    } else {
+      await db.wordStates.where('profileId').equals(id).delete()
+      await db.reviewLogs.where('profileId').equals(id).delete()
+      await db.dailyStats.where('profileId').equals(id).delete()
+      await updateProfile(id, {})
+    }
   })
 }
 
-// Both callers include the profile mutation in the same transaction as these deletes.
 async function removeLearningRows(id: string) {
   await Promise.all([
     db.wordStates.where('profileId').equals(id).delete(),

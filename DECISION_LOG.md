@@ -110,3 +110,9 @@ For each checkpoint, divide correct unaided written responses by all first writt
 ## v0.7.0 release
 
 Ship phases 14–20 together from the tested Nature stack. Preserve the individual commits and use the Pages workflow after a release PR merge. The new features warrant a minor version increase. Keep the existing service worker update safeguards.
+
+## Teach first and separate reset scopes
+
+The original Nature flow redirected learning to a cumulative quiz. Keep its daily queue intact and make review an explicit action while new study is available. Show a recap on re-entry without a stage write. Replaying a checkpoint must neither reset accumulated errors nor count as successful retrieval.
+
+Clear learning history and assessment records independently in profile-scoped transactions. Daily statistics are shared aggregates, so clearing learning removes those totals while clearing placement leaves totals unchanged. Full profile deletion remains the only reset-related action that removes the personal dictionary. No schema migration.
