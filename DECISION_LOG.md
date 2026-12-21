@@ -90,3 +90,9 @@ Each allowlisted SVG contains a static illustration and scoped CSS keyframes. Th
 ## 2026-12-21 · Local scene audio and explicit voice comparison
 
 Use four-second procedural mono buffers synthesized on demand. Start the audio context on the user gesture and the buffer on image load. Stop effects on playback replacement, pronunciation, hiding or leaving the page. No microphone, external audio files or additional service. Automatic speech selection prefers installed voices, then dialect and reported tier. Comparison previews must fail visibly instead of silently substituting a different voice. No profile schema change.
+
+## 2026-12-21 · Nature support from local review evidence
+
+Read up to 600 recent profile attempts over 90 days once per Nature review session. Use the two most recent reviews per word, including quiz and Radar reviews. Compare fast typed recall against up to 100 recent typed reviews with the existing lower-quartile rule, excluding the word itself. Require at least eight valid samples from four other words, two correct unassisted responses at least 24 hours apart, and valid timing on both. A miss restores a choice on the next review. Insufficient evidence keeps optional hints available. No fixed response deadline.
+
+The existing unassisted field excludes guesses with invalid timing from speed-based promotion in combination with the duration checks. The hint-used flag is session-only for the summary. Legacy answers with unknown assistance cannot promote the learner.

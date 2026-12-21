@@ -33,6 +33,7 @@ export interface Question {
   /** Ordering tokens (already shuffled) */
   tokens?: string[]
   /** Hint shown on request (typed) */
+  meaningHint?: string
   hint?: string
   exactSpelling?: boolean
   /** Always shown after answering */
@@ -47,6 +48,7 @@ export interface AnswerResult {
   correct: boolean
   /** typed answers with a small typo */
   typo?: boolean
+  hintUsed?: boolean
   unassisted?: boolean
   chosen: string
   ms: number

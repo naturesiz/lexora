@@ -157,3 +157,9 @@ In a Turkish 820 × 1180 touch Chromium simulation, all 30 illustrations decoded
 Settings shows voice quality labels when supplied by the speech engine. Compare the saved and candidate voices on the same English sample before applying a selection. Normal speech retains explicit preference and offline fallback. Voice availability and perceived quality still depend on the device.
 
 The 30 animated scenes have a separate opt-in effects button. Silent replay and pronunciation remain separate. In a Turkish 820 × 1180 touch Chromium simulation, dungeon, morning and buy started offline and their Web Audio contexts closed on pronunciation. Actual iPad audio routing and installed voices remain unverified.
+
+## Phase 18 · Nature recall support (unreleased)
+
+Nature starts typed recall with a Turkish prompt. Students can request the English definition and then a letter cue when available. The closing learning round stays unaided. Daily reviews return to recognition after a miss and remove hints after corroborated fast typing. The review summary separates correct unaided writing from questions with hint use. Adaptive, FSRS grades, daily quotas and the backup schema remain unchanged.
+
+A local offline Chromium touch simulation at 820 × 1180 used a synthetic profile with three different histories. One unaided written answer, one answer using two hints and one recognition answer gave three correct answers, one independent written recall and one hinted question. Physical iPadOS and retention effects remain unverified.

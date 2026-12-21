@@ -77,3 +77,7 @@ Test the Memory scenes dictionary filter, playback, replay and motion settings o
 ## Phase 17 follow-up
 
 On iPad, compare available local voices with the same word and sentence, save one and test offline after reopening. Check speaker and Bluetooth sync on dungeon, spoken interruptions and switching apps. Confirm scene effects do not interfere with listening or recall before changing defaults.
+
+## Phase 18 follow-up
+
+Measure daily review duration as Nature accumulates words. The planner still estimates ten seconds per review. Compare actual typed and choice durations on iPad, aided and unaided recall after one and seven days, and the effect of the bounded history window on large collections before adjusting thresholds.

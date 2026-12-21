@@ -3,6 +3,7 @@ import { makeT } from '../i18n'
 import { LAST_STAGE, questionForStep } from './learningLoop'
 import { ordering, recallTyped, type GenContext } from './questions/generate'
 import type { Question } from './questions/types'
+import { natureRecall } from './natureReview'
 import { tokenize } from './text'
 
 export const LINK_STAGE = LAST_STAGE + 1
@@ -32,6 +33,7 @@ export function memoryLink(w: Word) {
 }
 
 export function natureQuestion(w: Word, stage: number, ctx: GenContext): Question | null {
+  if (stage === 4) return natureRecall(w, ctx)
   if (stage <= LAST_STAGE) return questionForStep(w, stage, ctx)
   const t = makeT(ctx.lang)
   const q = recallTyped(w, ctx)
