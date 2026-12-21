@@ -164,3 +164,9 @@ Store backup dates per device. A restored file does not prove that the new devic
 ## v0.14.0 · Settings are a layer, not a page
 
 Navigating to Settings unmounted the lesson. Open the same screen in a modal dialog over the route and keep the route for links. Hide the actions that would replace or erase the data the open lesson writes to, instead of handling every combination.
+
+## v0.15.0 · Draw every word except the comparison group
+
+A scene is part of what the trial compares, so its nine comparison words without a scene get none until the results are in. A test fails if one is added by accident.
+
+Draw scenes from shared figures and props in code instead of generated images. They stay small, share one style, work offline and can be corrected by hand.

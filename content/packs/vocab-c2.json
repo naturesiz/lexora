@@ -408,7 +408,7 @@
         "Fish and chips is the {quintessential} British meal.",
         "He was the {quintessential} gentleman.",
         "A yellow raincoat is the {quintessential} image of a rainy childhood.",
-        "Istanbul's ferries are {quintessential} to life in the city."
+        "The ferry is a {quintessential} part of life in Istanbul."
       ],
       "synonyms": [
         "typical",
@@ -437,7 +437,7 @@
         "Fish and chips, İngiliz mutfağının en tipik yemeğidir.",
         "O, tam anlamıyla bir beyefendiydi.",
         "Sarı bir yağmurluk, yağmurlu bir çocukluğun en tipik simgesidir.",
-        "İstanbul'un vapurları şehirdeki yaşamın özünü yansıtır."
+        "Vapur, İstanbul'daki yaşamın en tipik parçalarından biridir."
       ]
     },
     {
@@ -926,7 +926,7 @@
       "examples": [
         "The charity works to {ameliorate} living conditions in poor areas.",
         "Steps were taken to {ameliorate} the situation.",
-        "A shorter working day {ameliorated} the workers' health.",
+        "A shorter working day {ameliorated} conditions in the factory.",
         "No apology can {ameliorate} the harm he caused."
       ],
       "synonyms": [
@@ -955,7 +955,7 @@
       "examplesTr": [
         "Yardım kuruluşu yoksul bölgelerdeki yaşam koşullarını iyileştirmek için çalışıyor.",
         "Durumu iyileştirmek için adımlar atıldı.",
-        "Daha kısa bir iş günü işçilerin sağlığını iyileştirdi.",
+        "Daha kısa bir iş günü fabrikadaki koşulları iyileştirdi.",
         "Hiçbir özür onun verdiği zararı hafifletemez."
       ]
     },
@@ -980,7 +980,7 @@
       "examplesTr": [
         "Sergiyi en çok sınırlayan etken tavanın yüksekliğiydi.",
         "Dar bir bütçenin yaratıcılığı sınırlaması gerekmez.",
-        "Zaman kısıtları son bölümü atlamamıza yol açtı.",
+        "Zaman kısıtları yüzünden son bölümü atlamak zorunda kaldık.",
         "Sözleşme nerede çalışacağına hiçbir kısıt getirmiyor."
       ],
       "synonyms": [
@@ -1028,7 +1028,7 @@
         "Mina tanığın ifadesini video kaydıyla bağdaştırmakta zorlandı.",
         "Konut talebiyle yeşil alan ihtiyacını uzlaştırmamız gerekiyor.",
         "İnançlarını işiyle bağdaştırmakta zorlandı.",
-        "Muhasebeci iki listeyi satır satır uzlaştırdı."
+        "Muhasebeci iki listeyi satır satır karşılaştırıp denkleştirdi."
       ],
       "synonyms": [
         "harmonise"
@@ -1601,7 +1601,7 @@
       "examplesTr": [
         "Keşif, fizikte bir paradigma değişikliğine yol açtı.",
         "Okul, kapsayıcı eğitim için örnek bir model oldu.",
-        "Uzaktan çalışma, geleneksel ofis anlayışını sorguladı.",
+        "Uzaktan çalışma, geleneksel ofis anlayışını sarstı.",
         "Eski paradigmada hastalar yalnızca doktorlarının sözünü dinlerdi."
       ],
       "synonyms": [

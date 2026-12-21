@@ -7,7 +7,7 @@ import { stripBraces } from '../../engine/text'
 import { useProfile, useT } from '../../state/hooks'
 import { planText } from './planText'
 import { ScenePlayer } from './ScenePlayer'
-import { sceneFor } from './scenes'
+import { sceneFor, sceneText } from './scenes'
 import { SentenceBuilder } from './SentenceBuilder'
 import { WordDetails, WordHeading } from './WordFace'
 import './guidedPractice.css'
@@ -36,7 +36,7 @@ export function PlanPractice({ word, plan, recap, blocked, finish }: {
       : <WordHeading key={phase} w={word} focus autoPlay={phase === 'word' && profile.settings.autoPlayAudio} />}
     {(phase === 'scene' || phase === 'word') && scene && <section className="stack-sm" aria-label={t('scene.title')}>
       <ScenePlayer id={scene.id} />
-      {phase === 'word' && <p>{t(`scene.${scene.id}`)}</p>}
+      {phase === 'word' && <p>{sceneText(scene.id, profile.settings.uiLang)}</p>}
     </section>}
     {phase === 'scene' && <>
       <p className="flash-meaning">{text.look}</p>

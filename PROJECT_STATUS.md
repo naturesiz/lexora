@@ -241,3 +241,9 @@ Physical iPad behavior and the effect of spacing on retention remain unverified.
 ## Settings from every screen (v0.14.0)
 
 Settings open over the current screen, lessons, reviews, tests and stories included, and closing them returns to the same step. Below 900 px there was no way to reach Settings at all; every screen now has a button. During a lesson or test the panel hides profile switching, resets, restore, deletion and updates. A new learning method applies from the next lesson, a new language from the next question. The answer clock stops while the panel is open and the answer still counts as unaided. An exam deadline keeps running.
+
+## Scenes for every word (v0.15.0)
+
+294 of the 303 words have an original four-second scene. The other nine are comparison words of the teaching trial and stay as they are until the trial ends. `scripts/scenes/words.mjs` draws the 255 new scenes from the parts in `kit.mjs`. Captions moved out of the main bundle to `src/i18n/teaching/scenes.*.ts`. The 39 older scenes keep their optional effect; new scenes are silent and show no effect button.
+
+All example sentences and Turkish lines were read again. Two English sentences were replaced and recorded again, and thirteen Turkish lines were reworded. This was not a review by a bilingual editor. The effect of the scenes on recall is not measured.

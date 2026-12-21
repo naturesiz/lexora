@@ -1,43 +1,8 @@
 // Draws the teaching-trial scenes into public/scenes. Run: node scripts/scenes/draw.mjs
 // Self-contained SVG, no text, no infinite motion. Without .play each file shows its final frame.
 import { writeFileSync } from 'node:fs'
+import { A, arm, B, bubble, C, cross, move, person, stroke, tick } from './kit.mjs'
 
-const INK = '#1d1a22'
-const arm = (d, c, x, y, skin) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><circle cx="${x}" cy="${y}" r="12" fill="${skin}"/>`
-const faces = {
-  worry: ['M-20-239l13-7M20-239l-13-7', 'M-9-204q9-8 18 0'],
-  flat: ['M-20-243h13M20-243h-13', 'M-9-206h18'],
-  joy: ['M-21-247q7-6 14 0M21-247q-7-6-14 0', 'M-14-212q14 20 28 0z'],
-  smile: ['M-20-245h13M20-245h-13', 'M-11-209q11 10 22 0'],
-  effort: ['M-20-240l13 5M20-240l-13 5', 'M-11-208h22v7h-22z'],
-}
-const hairs = {
-  short: 'M-38-232q-4-44 38-44 42 0 38 44-8-22-22-24-28 6-46-4-6 12-8 28z',
-  bun: 'M-38-226q-6-50 38-50 44 0 38 50-6-26-20-30-24 8-40 2-12 8-16 28zM-14-272a15 15 0 1 1 28 0z',
-  curl: 'M-40-222q-12-14 0-26-4-20 16-22 8-14 26-6 22-6 28 12 18 8 10 24 8 12-2 20-4-22-18-26-22 8-38 0-16 4-22 24z',
-  long: 'M-40-170q-10-108 40-106 50-2 40 106l-14 2q4-60-10-84-22 10-36 0-12 26-6 84z',
-}
-/** One person, feet at (x, y), about 275 units tall at scale 1. */
-function person(x, y, s, o) {
-  const f = faces[o.face], g = o.gaze ?? 0, l = o.left ?? -17, r = o.right ?? 17
-  return `<g transform="translate(${x} ${y}) scale(${o.flip ? -s : s} ${s})">
-<path d="M-15-96L${l}-8M15-96L${r}-8" stroke="${o.pants ?? '#26313f'}" stroke-width="25" stroke-linecap="round"/>
-<path d="M${l - 13}-1q2-16 18-13l12 13zM${r - 11}-1q2-16 18-13l12 13z" fill="#151b24"/>
-<path d="M-40-172Q-34-187 0-188 34-187 40-172L35-86Q0-78-35-86Z" fill="${o.top}"/><path d="M-11-204h22v18q-11 9-22 0z" fill="${o.skin}"/>
-${o.hair === 'long' ? `<path d="${hairs.long}" fill="${o.hc}"/>` : ''}<ellipse cy="-230" rx="34" ry="38" fill="${o.skin}"/><circle cx="-35" cy="-227" r="7" fill="${o.skin}"/><circle cx="35" cy="-227" r="7" fill="${o.skin}"/>
-<path d="${hairs[o.hair === 'long' ? 'short' : o.hair]}" fill="${o.hc}"/>
-<g transform="translate(${g} 0)"><ellipse cx="-13" cy="-229" rx="4" ry="5" fill="${INK}"/><ellipse cx="13" cy="-229" rx="4" ry="5" fill="${INK}"/>
-<path d="${f[0]}" stroke="${INK}" stroke-width="4" stroke-linecap="round" fill="none"/><path d="${f[1]}" stroke="#5a2222" stroke-width="3.5" fill="${/z$/.test(f[1]) ? '#7c2a2a' : 'none'}" stroke-linecap="round"/></g>${o.arms ?? ''}</g>`
-}
-const bubble = (x, y, w, h, body, dots) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="16" fill="#fff"/>${dots.map(([a, b, r]) => `<circle cx="${a}" cy="${b}" r="${r}" fill="#fff"/>`).join('')}${body}`
-const tick = (x, y, s = 1) => `<path d="M${x - 12 * s} ${y}l${9 * s} ${10 * s} ${17 * s}-${21 * s}" fill="none" stroke="#1d7a52" stroke-width="${7 * s}" stroke-linecap="round" stroke-linejoin="round"/>`
-const cross = (x, y, s = 1) => `<path d="M${x - 10 * s} ${y - 10 * s}l${20 * s} ${20 * s}m0-${20 * s}l-${20 * s} ${20 * s}" stroke="#c0392b" stroke-width="${7 * s}" stroke-linecap="round"/>`
-const stroke = (d, c, w, extra = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`
-const move = (name, frames, origin = '0 0', ease = 'ease-in-out') => `@keyframes ${name}{${frames}}.play .${name}{transform-origin:${origin};animation:${name} 4s ${ease} both}`
-
-const A = { skin: '#f0c39f', top: '#d8503f', hair: 'long', hc: '#3a2218' }
-const B = { skin: '#b87850', top: '#2a7d5f', hair: 'curl', hc: '#241716', pants: '#1c3d63' }
-const C = { skin: '#e2a87f', top: '#23395b', hair: 'short', hc: '#6b3b1f' }
 const out = {}
 const scene = (id, css, body) => { out[id] = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240"><style>${css}</style>${body}</svg>\n` }
 

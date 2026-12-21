@@ -1,7 +1,7 @@
 import { prepareEffect } from '../../lib/effectPlayback'
 import { stopSpeaking } from '../../lib/speech'
 import type { SceneId } from './scenes'
-import { renderScene, sampleRate } from './sceneSound'
+import { cues, renderScene, sampleRate } from './sceneSound'
 import { useEffect, useState, useRef, useSyncExternalStore } from 'react'
 import { Play, RotateCcw, Volume2 } from 'lucide-react'
 import { useProfile, useT } from '../../state/hooks'
@@ -84,9 +84,9 @@ function PlayableScene({ src, id }: { src: string; id: SceneId }) {
       <button type="button" className="btn btn-secondary" onClick={() => replay(false)}>
         {image ? <RotateCcw /> : <Play />} {t(image ? 'scene.replay' : 'scene.play')}
       </button>
-      <button type="button" className="btn btn-secondary" onClick={() => replay(true)}>
+      {cues[id] && <button type="button" className="btn btn-secondary" onClick={() => replay(true)}>
         <Volume2 /> {t('scene.withSound')}
-      </button>
+      </button>}
     </div>
     {failed && <p role="status">{t('scene.failed')}</p>}
     {soundFailed && <p role="status">{t('scene.soundFailed')}</p>}
