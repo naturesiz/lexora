@@ -2,7 +2,8 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { db } from '../../db/db'
 import { lastWordKinds } from '../../engine/lastWordKinds'
 import { naturePlan } from '../../engine/studyMode'
-import { dateKey } from '../../lib/date'
+import { natureRecall, natureSupport, type Support } from '../../engine/natureReview'
+import { DAY_MS, dateKey } from '../../lib/date'
 import { Link, useSearchParams } from 'react-router-dom'
 import type { Word } from '../../content/schema'
 import { allWordsFor, dueStates, getStates, recordAnswer, reviewWord } from '../../db/repo'
@@ -45,13 +46,13 @@ export function ReviewSession() {
   const limit = Math.min(MAX_PER_SESSION, Math.max(1, Math.floor(Number(params.get('n'))) || MAX_PER_SESSION))
   const mode = nature || params.get('mode') === 'quiz' ? 'quiz' : 'cards'
   const source = params.get('source') === 'radar' ? 'radar' : 'due'
-  const [items, setItems] = useState<Array<{ s: WordState; w: Word; previous?: QuestionKind }> | null>(null)
+  const [items, setItems] = useState<Array<{ s: WordState; w: Word; previous?: QuestionKind; support?: Support }> | null>(null)
   const [pool, setPool] = useState<Word[]>([])
   const [excluded, setExcluded] = useState(0)
   const [i, setI] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [question, setQuestion] = useState<Question | null>(null)
-  const [stats, setStats] = useState({ correct: 0, counts: { 1: 0, 2: 0, 3: 0, 4: 0 } })
+  const [stats, setStats] = useState({ correct: 0, independent: 0, hints: 0, counts: { 1: 0, 2: 0, 3: 0, 4: 0 } })
   const objective = mode === 'quiz' || source === 'radar'
   const timer = useActiveTimer(items?.[i]?.s.wordId)
   const answer = useRef<AnswerResult | null>(null)
@@ -81,13 +82,16 @@ export function ReviewSession() {
         // light shuffle within chunks of 5 so order is not predictable but overdue still comes first
         states = states.reduce<WordState[][]>((acc, s, k) => { (acc[Math.floor(k / 5)] ??= []).push(s); return acc }, []).flatMap((c) => shuffle(c))
       }
+      const now = Date.now()
+      const support = nature && states.length ? natureSupport(p.id, await db.attempts.where('[profileId+at]')
+        .between([p.id, now - 90 * DAY_MS], [p.id, now], true, true).reverse().limit(600).toArray(), now) : null
       const recent = objective && !nature ? lastWordKinds(await db.attempts.where('[profileId+at]')
         .between([p.id, 0], [p.id, Infinity], true).reverse().limit(120).toArray()) : null
       if (cancelled) return
       setPool(words)
       setItems(states.flatMap(s => {
         const w = byId.get(s.wordId)
-        return w ? [{ s, w, previous: recent?.get(s.wordId) }] : []
+        return w ? [{ s, w, previous: recent?.get(s.wordId), support: support?.get(s.wordId) }] : []
       }))
     })()
     return () => { cancelled = true }
@@ -96,7 +100,8 @@ export function ReviewSession() {
   const cur = items?.[i]
   useEffect(() => {
     setFlipped(false)
-    if (cur && objective) setQuestion(firstAvailable(cur.w, nature ? ['reverse-choice', 'meaning-choice', 'recall-typed'] : adaptiveReviewKinds(cur.s.dna, Math.random, cur.previous), { pool, lang }))
+    if (cur && nature) setQuestion(natureRecall(cur.w, { pool, lang }, cur.support))
+    else if (cur && objective) setQuestion(firstAvailable(cur.w, adaptiveReviewKinds(cur.s.dna, Math.random, cur.previous), { pool, lang }))
     else setQuestion(null)
   }, [cur?.s.wordId, i, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -110,12 +115,14 @@ export function ReviewSession() {
         if (!question) return
         rating = await reviewGrade(p.id, question, value)
         await recordAnswer(p.id, question, value, 'review',
-          () => reviewWord(p.id, cur.s.wordId, rating, elapsed, nature))
+          () => reviewWord(p.id, cur.s.wordId, rating, elapsed, nature), nature ? cur.s.natureDay : undefined)
       } else {
         rating = value
         await reviewWord(p.id, cur.s.wordId, rating, elapsed, nature)
       }
       setStats(s => ({
+        independent: s.independent + Number(question?.kind === 'recall-typed' && response?.correct && response.unassisted === true),
+        hints: s.hints + Number(response?.hintUsed === true),
         correct: s.correct + Number(response?.correct ?? false),
         counts: { ...s.counts, [rating]: s.counts[rating] + 1 },
       }))
@@ -144,6 +151,7 @@ export function ReviewSession() {
     const lines = [t('session.summaryReviewed', { n: scored })]
     if (excluded) lines.push(t('audio.excluded', { n: excluded }))
     if (objective && scored) lines.push(t('session.summaryAccuracy', { n: Math.round(stats.correct / scored * 100) }))
+    if (nature && scored) lines.push(t('nature.recallSummary', { n: stats.independent, hints: stats.hints }))
     if (!objective) lines.push(t('session.selfRating'), ...ratings.map(({ key, r }) => `${t(`flash.${key}`)} · ${stats.counts[r]}`))
     return <SessionSummary title={t('session.summary')} lines={lines}>
       {nature && newCount > 0 && <Link className="btn btn-secondary btn-block" to="/session/learn">{t('learn.startNew', { n: newCount })}</Link>}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes insert{0%,5%{transform:translate(-185px,0px)}60%,100%{transform:none}}
+    .play .insert{transform-origin:0 0;animation:insert 4s ease-in-out both}
+    @keyframes valid{0%,63%{transform:scale(0)}75%{transform:scale(1.16)}82%,100%{transform:scale(1)}}
+    .play .valid{transform-origin:405px 75px;animation:valid 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#4569a3"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#283951"/><rect x="322" y="19" width="168" height="209" rx="16" fill="#262840"/><rect x="338" y="39" width="135" height="70" rx="7" fill="#157574"/><rect x="303" y="123" width="201" height="48" rx="9" fill="#fff3d7"/><rect x="311" y="135" width="185" height="24" rx="6" fill="#262840"/><g class="insert"><g transform="translate(212 106) scale(1)"><rect x="0" y="0" width="180" height="83" rx="11" fill="#ffca52"/><path d="M126 5V78" stroke="#262840" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="136" y="13" width="3" height="57" rx="0" fill="#262840"/><rect x="142" y="13" width="3" height="57" rx="0" fill="#262840"/><rect x="148" y="13" width="3" height="57" rx="0" fill="#262840"/><rect x="154" y="13" width="3" height="57" rx="0" fill="#262840"/><rect x="160" y="13" width="3" height="57" rx="0" fill="#262840"/><rect x="166" y="13" width="3" height="57" rx="0" fill="#262840"/><path d="M50 9l10 20 23 3-17 16 4 21-20-10-19 10 4-21-17-16 23-3Z" fill="#f1674e"/></g>
+  </g>
+  <rect x="317" y="135" width="178" height="24" rx="6" fill="#262840"/><g class="valid"><path d="M393 75l9 9 17-21" stroke="#fffdf4" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

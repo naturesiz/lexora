@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes steam0{0%,20%{opacity:0;transform:translateY(28px)}70%,100%{opacity:1}}
+    .play .steam0{transform-origin:0 0;animation:steam0 4s ease-in-out both}
+    @keyframes steam1{0%,30%{opacity:0;transform:translateY(28px)}70%,100%{opacity:1}}
+    .play .steam1{transform-origin:0 0;animation:steam1 4s ease-in-out both}
+    @keyframes steam2{0%,40%{opacity:0;transform:translateY(28px)}70%,100%{opacity:1}}
+    .play .steam2{transform-origin:0 0;animation:steam2 4s ease-in-out both}
+    @keyframes lid{0%,20%{transform:translate(0px,-60px)}78%,100%{transform:none}}
+    .play .lid{transform-origin:0 0;animation:lid 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#ffdba1"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#b46753"/><rect x="0" y="156" width="600" height="30" rx="0" fill="#262840"/><rect x="58" y="25" width="132" height="115" rx="6" fill="#4569a3"/><path d="M124 29v107M62 83h124" stroke="#fff3d7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="247" y="85" width="166" height="75" rx="18" fill="#157574"/><rect x="220" y="94" width="220" height="13" rx="6" fill="#262840"/><g class="steam0"><path d="M283 75q-12-10 0-21t0-24" stroke="#fffdf4" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="steam1"><path d="M329 75q-12-10 0-21t0-24" stroke="#fffdf4" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="steam2"><path d="M375 75q-12-10 0-21t0-24" stroke="#fffdf4" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="lid"><rect x="242" y="76" width="176" height="14" rx="7" fill="#262840"/><rect x="310" y="65" width="40" height="16" rx="6" fill="#262840"/></g>
+  <g transform="translate(503 134) scale(0.55)"><path d="M0-18q-1-24 10-32" stroke="#262840" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5-36q8-30 38-17-10 22-38 17" fill="#157574"/><path d="M0-27C-58-58-57 29-18 40Q0 36 18 40C57 29 58-58 0-27" fill="#f1674e"/><path d="M-22-16q-7 3-7 12" stroke="#fff3d7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

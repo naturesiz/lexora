@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes shush{0%,10%{transform:translate(0px,60px)}54%,100%{transform:none}}
+    .play .shush{transform-origin:0 0;animation:shush 4s ease-in-out both}
+    @keyframes silence{0%,20%{opacity:1}53%,100%{opacity:0}}
+    .play .silence{transform-origin:0 0;animation:silence 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#35375e"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#262840"/><circle cx="490" cy="56" r="37" fill="#fff3d7"/><circle cx="506" cy="45" r="36" fill="#35375e"/><g transform="translate(242 124) scale(1.26)"><path d="M-64 90Q-61 27 0 28Q61 27 64 90Z" fill="#8263ac"/><circle cx="0" cy="0" r="45" fill="#ffbf89"/><path d="M-46 6Q-60-49 0-52Q51-54 46 6L28-22Q-21-3-32-17Z" fill="#262840"/><path d="M-23 4q8 7 14 0M9 4q8 7 14 0" stroke="#262840" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="22" r="7" fill="#262840"/></g>
+  <rect x="90" y="175" width="307" height="65" rx="26" fill="#a6dded"/><rect x="94" y="189" width="302" height="51" rx="19" fill="#4569a3"/><g class="shush"><path d="M244 180v-34" stroke="#ffbf89" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="silence"><path d="M351 95q26 21 0 43M370 76q46 39 0 77" stroke="#fff3d7" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(99 47) scale(0.6)"><path d="M0-24 6-6 24 0 6 6 0 24-6 6-24 0-6-6Z" fill="#fff3d7"/></g>
+</svg>

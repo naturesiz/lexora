@@ -1,3 +1,4 @@
+import { NatureRetention } from './NatureRetentionCard'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
 import { content } from '../../content/study'
@@ -49,6 +50,9 @@ export default function ProgressScreen() {
           <div><div className="stat-value">{p.level.overall ?? '—'}</div><div className="stat-label">{t('progress.level')}</div></div>
         </div>
       </section>
+
+      {(p.settings.learningMode === 'nature' || data.states.some(s => s.natureDay)) &&
+        <NatureRetention data={data.nature} />}
 
       <div className="grid grid-2">
         <section className="card">

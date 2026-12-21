@@ -36,7 +36,7 @@ export function QuestionView({ q, onAnswer, onContinue, onUnavailable, onHeard, 
   const submit = (chosen: string, correct: boolean, typo = false) => {
     if (result || !ready || blocked) return
     const { ms, interrupted } = timer.current.read(performance.now())
-    const r: AnswerResult = { chosen, correct, typo, ms, unassisted: !interrupted && !hinted.current && !typo }
+    const r: AnswerResult = { chosen, correct, typo, ms, hintUsed: hinted.current, unassisted: !interrupted && !hinted.current && !typo }
     setResult(r)
     onAnswer(r)
     if (!feedback) onContinue()
@@ -161,11 +161,12 @@ function ChoiceInput({ q, result, onSubmit }: { q: Question; result: AnswerResul
 function TypedInput({ q, result, onSubmit, onHint }: { onHint: () => void; q: Question; result: AnswerResult | null; onSubmit: (c: string, ok: boolean, typo?: boolean) => void }) {
   const t = useT()
   const [value, setValue] = useState('')
+  const [meaning, setMeaning] = useState(false)
   const [hint, setHint] = useState(false)
-  useEffect(() => { setValue(''); setHint(false) }, [q.uid])
+  useEffect(() => { setValue(''); setHint(false); setMeaning(false) }, [q.uid])
   const check = () => {
     const v = checkTyped(value, q.accept ?? [q.answer])
-    onSubmit(value, v !== 'wrong', v === 'typo')
+    onSubmit(value, v === 'correct' || (v === 'typo' && !q.exactSpelling), v === 'typo' && !q.exactSpelling)
   }
   const state = result ? (result.correct ? ' correct' : ' wrong') : ''
   return (
@@ -175,9 +176,16 @@ function TypedInput({ q, result, onSubmit, onHint }: { onHint: () => void; q: Qu
           autoFocus autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} lang="en" aria-label={q.instruction} />
         {!result && <button type="submit" className="btn btn-primary" style={{ height: 56 }} disabled={!value.trim()}>{t('common.check')}</button>}
       </form>
-      {!result && q.hint && (
+      {!result && q.meaningHint && (
+        meaning ? <p role="status" className="muted">{q.meaningHint}</p>
+          : <button type="button" className="btn btn-ghost btn-sm" onClick={() => {
+            onHint()
+            setMeaning(true)
+          }}><Lightbulb /> {t('nature.showMeaning')}</button>
+      )}
+      {!result && q.hint && (!q.meaningHint || meaning) && (
         hint ? <div className="subtle num" style={{ letterSpacing: '0.12em' }}>{q.hint}</div>
-          : <button className="btn btn-ghost btn-sm" style={{ alignSelf: 'flex-start' }} onClick={() => { onHint(); setHint(true) }}><Lightbulb /> {t('common.hint')}</button>
+          : <button className="btn btn-ghost btn-sm" style={{ alignSelf: 'flex-start' }} onClick={() => { onHint(); setHint(true) }}><Lightbulb /> {t(q.meaningHint ? 'nature.showLetter' : 'common.hint')}</button>
       )}
     </div>
   )

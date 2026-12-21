@@ -1,3 +1,5 @@
+import { writingTargets } from '../../engine/natureWriting'
+import { dateKey } from '../../lib/date'
 import { Link, useNavigate } from 'react-router-dom'
 import { BookOpen, Layers, Zap } from 'lucide-react'
 import { CATEGORIES, CEFR_LEVELS } from '../../content/schema'
@@ -20,6 +22,8 @@ export function LearnScreen() {
   return (
     <div className="page rise-in">
       <PageHeader title={t('learn.title')} subtitle={t('learn.subtitle')} />
+      {p.settings.learningMode === 'nature' && writingTargets(words.words, states, dateKey()).length > 0 &&
+        <Link className="btn btn-secondary btn-block" to="/session/writing">{t('writing.title')}</Link>}
       <div className="grid grid-2">
         <section className="card card-pad-lg stack">
           <div className="row"><BookOpen size={20} strokeWidth={1.7} /><h2 className="section-title">{t('today.newWords')}</h2></div>

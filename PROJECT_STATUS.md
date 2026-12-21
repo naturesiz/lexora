@@ -137,3 +137,41 @@ Automatic playback ranks device voices by accent and quality tier. Settings iden
 
 ## Personal recall pace · v0.6.0
 Question latency counts foreground time until submission. Listening starts after successful playback. Quiz, Radar and Nature reviews can earn Easy for repeated fast, correct, unassisted vocabulary recall. Manual flashcards, first graduation and Nature’s three-word quota stay unchanged.
+
+## Phase 14 · Nature practice (v0.7.0)
+
+Nature interleaves nine steps per new word. The 122 bundled entries select 56 adjective contrasts, 39 sentence reconstructions and 27 phrase completions. A definition prompt covers sparse entries. The final Turkish-to-English round hides optional hints and does not accept one-edit typos. Only a correct final response moves a new Nature word into spaced review. Three new words per day, cumulative review and Adaptive's seven stages remain in place. A local offline touch simulation (820 × 1180) completed all 27 steps with simulated speech. Real iPadOS, retention and lesson duration remain unverified.
+
+## Phase 15 · Memory scenes (v0.7.0)
+
+Four original offline SVG illustrations accompany Nature introductions and dictionary entries. Dungeon, buy and cheap use Turkish sound associations. Morning uses a visual cue only. The new B2 dungeon entry brings the bundled total to 123. Its level is an editorial estimate. Scene controls are absent during scored questions. Check real iPad speech and delayed recall before expanding the pilot.
+
+## Phase 16 · 30-scene pilot (v0.7.0)
+
+Nature introductions and the dictionary now share 30 original scenes covering all 20 A1 words, nine A2 words and dungeon. Filter the dictionary by Memory scenes. Play or replay a silent four-second animation on demand. The English pronunciation control is independent. The profile or system reduced-motion preference keeps static illustrations. No additional scored steps or review changes.
+
+In a Turkish 820 × 1180 touch Chromium simulation, all 30 illustrations decoded during offline playback. Physical iPadOS and delayed recall have not been measured.
+
+## Phase 17 · Voice comparison and scene effects (v0.7.0)
+
+Settings shows voice quality labels when supplied by the speech engine. Compare the saved and candidate voices on the same English sample before applying a selection. Normal speech retains explicit preference and offline fallback. Voice availability and perceived quality still depend on the device.
+
+The 30 animated scenes have a separate opt-in effects button. Silent replay and pronunciation remain separate. In a Turkish 820 × 1180 touch Chromium simulation, dungeon, morning and buy started offline and their Web Audio contexts closed on pronunciation. Actual iPad audio routing and installed voices remain unverified.
+
+## Phase 18 · Nature recall support (v0.7.0)
+
+Nature starts typed recall with a Turkish prompt. Students can request the English definition and then a letter cue when available. The closing learning round stays unaided. Daily reviews return to recognition after a miss and remove hints after corroborated fast typing. The review summary separates correct unaided writing from questions with hint use. Adaptive, FSRS grades, daily quotas and the backup schema remain unchanged.
+
+A local offline Chromium touch simulation at 820 × 1180 used a synthetic profile with three different histories. One unaided written answer, one answer using two hints and one recognition answer gave three correct answers, one independent written recall and one hinted question. Physical iPadOS and retention effects remain unverified.
+
+## Phase 19 · Nature story writing (v0.7.0)
+
+An optional workshop opens from the Nature learning summary or Learn. The 42 bilingual stories span all 123 bundled vocabulary IDs across A1–C2. Each has a comprehension check and a writing prompt. The model disappears while the learner writes. Missing targets and bare lists prompt revision. Once the word check passes, the model returns for comparison. The check recognises headwords and marked example forms, not every possible inflection. It cannot judge grammar, originality or meaning.
+
+Local Chromium touch simulation at 820 × 1180 completed the 27-step family/morning/hungry lesson offline. Verified the missing-word prompt, reopening via Learn in Turkish with an empty draft, bare-list feedback, comparison and translation. Speech was mocked. Physical iPadOS and retention impact remain unverified. Compared with phase 18, the local PWA precache grew from 1457.25 to 1494.52 KiB. The shared registry includes the stories and grew from 39.81 to 49.77 kB gzip.
+
+## Phase 20 · Nature recall after one and seven days (v0.7.0)
+
+Progress reports unassisted correct answers out of written Nature quick reviews on each exact local calendar checkpoint. It lists hints and choice questions separately, and compares words written at both checkpoints. A new optional source marker on attempts prevents older reviews and unrelated quizzes from entering these counts. Backup schema 4 reads versions 1–4.
+
+Verified offline in Chromium touch emulation (820 × 1180) with a synthetic profile, mocked speech and simulated calendar. Day 1 yielded one independent success in two written tests plus a choice. Day 7 yielded three in three. The paired comparison included only the two common written targets and showed one then two independent successes after a Turkish offline reload. These are test fixtures. Physical iPad behavior and actual learning outcomes remain unverified.

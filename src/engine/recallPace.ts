@@ -13,15 +13,20 @@ export function recallRating(
 ): ReviewRating {
   if (!answer.correct) return RATING.again
   if (answer.typo) return RATING.hard
-  if (!answer.unassisted || !usableTime(answer.ms) || !previous?.correct || !previous.unassisted ||
-      previous.context !== 'review' || !usableTime(previous.ms) || now - previous.at < DAY_MS) return RATING.good
+  return fastRecallPair(answer, previous, peers, now) ? RATING.easy : RATING.good
+}
+
+export function fastRecallPair(answer: Pick<AnswerResult, 'correct' | 'unassisted' | 'ms'>,
+  previous: Attempt | undefined, peers: Attempt[], now: number) {
+  if (!answer.correct || !answer.unassisted || !usableTime(answer.ms) || !previous?.correct || !previous.unassisted ||
+      previous.context !== 'review' || !usableTime(previous.ms) || now - previous.at < DAY_MS) return false
 
   const samples = peers.filter(a => a.wordId && a.wordId !== previous.wordId && a.kind === previous.kind &&
     a.profileId === previous.profileId && a.context === 'review' && a.correct && a.unassisted && usableTime(a.ms))
-  if (samples.length < 8 || new Set(samples.map(a => a.wordId)).size < 4) return RATING.good
+  if (samples.length < 8 || new Set(samples.map(a => a.wordId)).size < 4) return false
 
   // Empirical lower quartile, recalculated as the learner's pace changes. Ties are neutral.
   const times = samples.map(a => a.ms).sort((a, b) => a - b)
   const fast = times[Math.floor(times.length / 4)]!
-  return Math.max(previous.ms, answer.ms) < fast ? RATING.easy : RATING.good
+  return Math.max(previous.ms, answer.ms) < fast
 }

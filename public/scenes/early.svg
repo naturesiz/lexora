@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes rise{0%,34%{transform:translate(0px,111px)}96%,100%{transform:none}}
+    .play .rise{transform-origin:0 0;animation:rise 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#494779"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#283951"/><path d="M0 165Q230 145 600 176V240H0Z" fill="#262840"/><g transform="translate(184 121) scale(1.16)"><circle cx="0" cy="0" r="78" fill="#262840"/><circle cx="0" cy="0" r="71" fill="#fff3d7"/><path d="M0-62v7M0 62v-7M62 0h-7M-62 0h7" stroke="#262840" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0l17 30" stroke="#262840" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0V-48" stroke="#f1674e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="0" r="7" fill="#f1674e"/></g>
+  <g class="rise"><circle cx="444" cy="139" r="47" fill="#ffca52"/><g transform="translate(444 139) scale(1)"><g transform="rotate(0)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(444 139) scale(1)"><g transform="rotate(45)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(444 139) scale(1)"><g transform="rotate(90)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(444 139) scale(1)"><g transform="rotate(135)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(444 139) scale(1)"><g transform="rotate(180)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(444 139) scale(1)"><g transform="rotate(225)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(444 139) scale(1)"><g transform="rotate(270)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(444 139) scale(1)"><g transform="rotate(315)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  </g>
+  <path d="M310 164H600V240H310Z" fill="#262840"/><g transform="translate(87 38) scale(0.6)"><path d="M0-24 6-6 24 0 6 6 0 24-6 6-24 0-6-6Z" fill="#fff3d7"/></g>
+  <g transform="translate(535 38) scale(0.5)"><path d="M0-24 6-6 24 0 6 6 0 24-6 6-24 0-6-6Z" fill="#fff3d7"/></g>
+</svg>

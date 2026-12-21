@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes grow0{0%,0%{transform:scaleY(.04)}30%,100%{transform:none}}
+    .play .grow0{transform-origin:0 204px;animation:grow0 4s ease-in-out both}
+    @keyframes grow1{0%,16%{transform:scaleY(.04)}46%,100%{transform:none}}
+    .play .grow1{transform-origin:0 204px;animation:grow1 4s ease-in-out both}
+    @keyframes grow2{0%,32%{transform:scaleY(.04)}62%,100%{transform:none}}
+    .play .grow2{transform-origin:0 204px;animation:grow2 4s ease-in-out both}
+    @keyframes grow3{0%,48%{transform:scaleY(.04)}78%,100%{transform:none}}
+    .play .grow3{transform-origin:0 204px;animation:grow3 4s ease-in-out both}
+    @keyframes up{0%,66%{opacity:0}74%,100%{opacity:1}}
+    .play .up{transform-origin:0 0;animation:up 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#314461"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#262840"/><g class="grow0"><rect x="110" y="160" width="67" height="44" rx="7" fill="#f1674e"/></g>
+  <g class="grow1"><rect x="206" y="117" width="67" height="87" rx="7" fill="#ffca52"/></g>
+  <g class="grow2"><rect x="302" y="74" width="67" height="130" rx="7" fill="#85d6bd"/></g>
+  <g class="grow3"><rect x="398" y="31" width="67" height="173" rx="7" fill="#157574"/></g>
+  <g class="up"><path d="M101 123l101-49 49 2 85-52m-35-2 35 2-10 32" stroke="#fffdf4" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

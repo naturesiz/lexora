@@ -61,3 +61,35 @@ Phase 10 follow-up — On a home-screen iPad, check VoiceOver announcements, ext
 
 ## Recall calibration
 Compare delayed recall after Easy versus Good by question type before changing thresholds. Check backgrounding, audio interruptions, offline upgrades and typed responses on physical iPads. No new telemetry.
+
+## Nature · Phase 14 follow-up
+
+On an installed iPad, compare recall without hints after one and seven days, total study time and retry counts. The 75-second planning estimate per new word is inherited and needs measurement. Check Turkish cues, keyboard visibility and resuming the closing rounds. Curated images and phonetic associations are separate follow-up work.
+
+## Phase 15 follow-up
+
+Compare the dungeon, cheap, buy and morning scenes on an installed iPad in portrait and landscape, with and without audio. Check that users can recall the English word after the scene disappears. Review sound cues with Turkish learners before scaling to the proposed 30-word pilot.
+
+## Phase 16 follow-up
+
+Test the Memory scenes dictionary filter, playback, replay and motion settings on an installed iPad after updating offline assets. Compare later unassisted recall against static practice before expanding coverage. Check natural speech and optional effects separately from the silent scene pilot.
+
+## Phase 17 follow-up
+
+On iPad, compare available local voices with the same word and sentence, save one and test offline after reopening. Check speaker and Bluetooth sync on dungeon, spoken interruptions and switching apps. Confirm scene effects do not interfere with listening or recall before changing defaults.
+
+## Phase 18 follow-up
+
+Measure daily review duration as Nature accumulates words. The planner still estimates ten seconds per review. Compare actual typed and choice durations on iPad, aided and unaided recall after one and seven days, and the effect of the bounded history window on large collections before adjusting thresholds.
+
+## Phase 19 follow-up
+
+Check the writing flow with the physical iPad keyboard and Turkish interface. Ask learners to retell a story with a different ending and check how often the targets fit that change naturally. For phase 20, measure delayed unaided recall separately from assisted practice. Keep the writing drafts private.
+
+## Phase 20 follow-up
+
+On a physical iPad, verify that day 1 and day 7 Quick Review results survive offline restart and backup restore. Check the device calendar after time-zone changes. Compare recognition coverage with written coverage before using the results to adjust any learning policy. A comparison of teaching techniques would additionally require logging actual exposure to each technique.
+
+## v0.7.0 device evaluation
+
+Use the same Nature profile on iPad for at least eight calendar dates to include the seventh day after the first lesson. Check voice selection, story writing, offline relaunch and the matched day-one and day-seven counts. Export a backup before upgrading.

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes fit{0%,10%{transform:translate(171px,0px)}62%,100%{transform:none}}
+    .play .fit{transform-origin:0 0;animation:fit 4s ease-in-out both}
+    @keyframes done{0%,67%{transform:scale(0)}79%{transform:scale(1.16)}86%,100%{transform:scale(1)}}
+    .play .done{transform-origin:438px 57px;animation:done 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#157574"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#114649"/><rect x="140" y="40" width="296" height="162" rx="19" fill="#fff3d7"/><rect x="155" y="55" width="127" height="132" rx="10" fill="#f1674e"/><circle cx="280" cy="120" r="23" fill="#f1674e"/><path d="M297 55h124v132H297v-41q51-25 0-52Z" fill="#262840"/><g class="fit"><path d="M297 55h124v132H297v-41q51-25 0-52Z" fill="#ffca52"/></g>
+  <g class="done"><circle cx="438" cy="57" r="32" fill="#157574"/><path d="M426 57l9 9 17-21" stroke="#fffdf4" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

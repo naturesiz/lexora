@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes meet{0%,0%{transform:translate(-117px,0px)}60%,100%{transform:none}}
+    .play .meet{transform-origin:0 0;animation:meet 4s ease-in-out both}
+    @keyframes greet{0%,0%{transform:translate(117px,0px)}60%,100%{transform:none}}
+    .play .greet{transform-origin:0 0;animation:greet 4s ease-in-out both}
+    @keyframes heart{0%,65%{transform:scale(0)}77%{transform:scale(1.16)}84%,100%{transform:scale(1)}}
+    .play .heart{transform-origin:300px 50px;animation:heart 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#ffda90"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#d98c55"/><g class="meet"><g transform="translate(224 122) scale(1)"><path d="M-64 90Q-61 27 0 28Q61 27 64 90Z" fill="#4569a3"/><circle cx="0" cy="0" r="45" fill="#ffbf89"/><path d="M-46 6Q-60-49 0-52Q51-54 46 6L28-22Q-21-3-32-17Z" fill="#262840"/><circle cx="-16" cy="1" r="4" fill="#262840"/><circle cx="16" cy="1" r="4" fill="#262840"/><path d="M-12 19q12 12 24 0" stroke="#262840" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g class="greet"><g transform="translate(376 122) scale(1)"><path d="M-64 90Q-61 27 0 28Q61 27 64 90Z" fill="#157574"/><circle cx="0" cy="0" r="45" fill="#ffbf89"/><path d="M-46 6Q-60-49 0-52Q51-54 46 6L28-22Q-21-3-32-17Z" fill="#262840"/><circle cx="-16" cy="1" r="4" fill="#262840"/><circle cx="16" cy="1" r="4" fill="#262840"/><path d="M-12 19q12 12 24 0" stroke="#262840" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g class="heart"><g transform="translate(300 53) scale(1)"><path d="M0 18C-65-23-13-43 0-20C13-43 65-23 0 18" fill="#f1674e"/></g>
+  </g>
+</svg>

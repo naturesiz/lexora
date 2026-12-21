@@ -37,12 +37,18 @@ export function WordDetails({ w, compact }: { w: Word; compact?: boolean }) {
   )
 }
 
-export function WordHeading({ w, autoPlay }: { w: Word; autoPlay?: boolean }) {
+function startAtHeading(node: HTMLHeadingElement | null) {
+  if (!node) return
+  node.focus({ preventScroll: true })
+  window.scrollTo(0, 0)
+}
+
+export function WordHeading({ w, autoPlay, focus }: { w: Word; autoPlay?: boolean; focus?: boolean }) {
   const t = useT()
   return (
     <div className="stack-sm">
       <div className="row">
-        <h2 className="present-word">{w.word}</h2>
+        <h2 className="present-word" tabIndex={focus ? -1 : undefined} ref={focus ? startAtHeading : undefined}>{w.word}</h2>
         <SpeakButton text={w.word} autoPlay={autoPlay} />
       </div>
       <div className="flash-meta">

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes task0{0%,0%{transform:translate(0px,-205px)}20%,100%{transform:none}}
+    .play .task0{transform-origin:0 0;animation:task0 4s ease-in-out both}
+    @keyframes task1{0%,10%{transform:translate(0px,-205px)}30%,100%{transform:none}}
+    .play .task1{transform-origin:0 0;animation:task1 4s ease-in-out both}
+    @keyframes task2{0%,20%{transform:translate(0px,-205px)}40%,100%{transform:none}}
+    .play .task2{transform-origin:0 0;animation:task2 4s ease-in-out both}
+    @keyframes task3{0%,30%{transform:translate(0px,-205px)}50%,100%{transform:none}}
+    .play .task3{transform-origin:0 0;animation:task3 4s ease-in-out both}
+    @keyframes task4{0%,40%{transform:translate(0px,-205px)}60%,100%{transform:none}}
+    .play .task4{transform-origin:0 0;animation:task4 4s ease-in-out both}
+    @keyframes task5{0%,50%{transform:translate(0px,-205px)}70%,100%{transform:none}}
+    .play .task5{transform-origin:0 0;animation:task5 4s ease-in-out both}
+    @keyframes buzz{0%,50%,80%{opacity:0}35%,65%,100%{opacity:1}}
+    .play .buzz{transform-origin:0 0;animation:buzz 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#f0cfa4"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#a75c45"/><g transform="translate(290 95) scale(1.23)"><path d="M-64 90Q-61 27 0 28Q61 27 64 90Z" fill="#4569a3"/><circle cx="0" cy="0" r="45" fill="#ffbf89"/><path d="M-46 6Q-60-49 0-52Q51-54 46 6L28-22Q-21-3-32-17Z" fill="#262840"/><circle cx="-16" cy="1" r="4" fill="#262840"/><circle cx="16" cy="1" r="4" fill="#262840"/><path d="M-12 19q12 12 24 0" stroke="#262840" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(487 77) scale(0.74)"><circle cx="0" cy="0" r="78" fill="#262840"/><circle cx="0" cy="0" r="71" fill="#fff3d7"/><path d="M0-62v7M0 62v-7M62 0h-7M-62 0h7" stroke="#262840" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0l-29-16" stroke="#262840" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0V-48" stroke="#f1674e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="0" r="7" fill="#f1674e"/></g>
+  <rect x="0" y="184" width="600" height="56" rx="0" fill="#91503c"/><rect x="207" y="121" width="175" height="82" rx="9" fill="#262840"/><circle cx="295" cy="160" r="10" fill="#fffdf4"/><g class="task0"><rect x="74" y="174" width="96" height="21" rx="5" fill="#f1674e"/><rect x="83" y="179" width="87" height="11" rx="3" fill="#fff3d7"/></g>
+  <g class="task1"><rect x="74" y="153" width="96" height="21" rx="5" fill="#157574"/><rect x="83" y="158" width="87" height="11" rx="3" fill="#fff3d7"/></g>
+  <g class="task2"><rect x="74" y="132" width="96" height="21" rx="5" fill="#ffca52"/><rect x="83" y="137" width="87" height="11" rx="3" fill="#fff3d7"/></g>
+  <g class="task3"><rect x="74" y="111" width="96" height="21" rx="5" fill="#f1674e"/><rect x="83" y="116" width="87" height="11" rx="3" fill="#fff3d7"/></g>
+  <g class="task4"><rect x="74" y="90" width="96" height="21" rx="5" fill="#157574"/><rect x="83" y="95" width="87" height="11" rx="3" fill="#fff3d7"/></g>
+  <g class="task5"><rect x="74" y="69" width="96" height="21" rx="5" fill="#ffca52"/><rect x="83" y="74" width="87" height="11" rx="3" fill="#fff3d7"/></g>
+  <g class="buzz"><path d="M433 180l-13-9 8-8-17-12m144 21 13-9-8-8 17-12" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

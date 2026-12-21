@@ -1,3 +1,4 @@
+import { sceneFor } from '../learn/scenes'
 import { useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Download, Plus, Search, Star, Upload } from 'lucide-react'
@@ -14,7 +15,7 @@ import { type ImportIssue, readWordRows, wordsToCsv } from './wordImport'
 
 const PAGE_SIZE = 300
 
-type Filter = 'all' | 'favorites' | 'mine' | 'learning'
+type Filter = 'scenes' | 'all' | 'favorites' | 'mine' | 'learning'
 
 export default function WordsScreen() {
   const t = useT()
@@ -24,7 +25,7 @@ export default function WordsScreen() {
   const states = useWordStates(p.id)
   const [params, setParams] = useSearchParams()
   const [q, setQ] = useState('')
-  const [filter, setFilter] = useState<Filter>('all')
+  const [otherFilter, setFilter] = useState<Filter>('all')
   const [issues, setIssues] = useState<ImportIssue[]>([])
   const [importing, setImporting] = useState(false)
   const [adding, setAdding] = useState(false)
@@ -33,6 +34,7 @@ export default function WordsScreen() {
   const cat = (params.get('cat') as Category | null) ?? null
   const setParam = (k: string, v: string | null) => { const n = new URLSearchParams(params); if (v) n.set(k, v); else n.delete(k); setParams(n, { replace: true }) }
 
+  const filter = params.get('scenes') === '1' ? 'scenes' : otherFilter
   const key = JSON.stringify([p.id, q, filter, level, cat])
   const [page, setPage] = useState({ key, limit: PAGE_SIZE })
   if (page.key !== key) setPage({ key, limit: PAGE_SIZE })
@@ -42,6 +44,7 @@ export default function WordsScreen() {
     if (!words || !states) return []
     const nq = normalizeAnswer(q)
     return words.words.filter((w) => {
+      if (filter === 'scenes' && !sceneFor(w)) return false
       if (level && w.level !== level) return false
       if (cat && !w.categories.includes(cat)) return false
       const s = states.get(w.id)
@@ -103,9 +106,12 @@ export default function WordsScreen() {
           <input className="input" style={{ paddingLeft: 42 }} placeholder={t('words.search')} value={q} onChange={(e) => setQ(e.target.value)} aria-label={t('words.search')} type="search" />
         </div>
         <div className="row wrap" style={{ gap: 6 }}>
-          {(['all', 'favorites', 'learning', 'mine'] as Filter[]).map((f) => (
-            <button key={f} className="chip" aria-pressed={filter === f} onClick={() => setFilter(f)}>
-              {f === 'all' ? t('common.all') : f === 'favorites' ? t('words.favorites') : f === 'mine' ? t('words.mine') : t('words.learning')}
+          {(['all', 'scenes', 'favorites', 'learning', 'mine'] as const).map((f) => (
+            <button key={f} className="chip" aria-pressed={filter === f} onClick={() => {
+              if (f !== 'scenes') setFilter(f)
+              if (f === 'scenes' || filter === 'scenes') setParam('scenes', f === 'scenes' ? '1' : null)
+            }}>
+              {f === 'all' ? t('common.all') : f === 'scenes' ? t('scene.filter') : t(`words.${f}`)}
             </button>
           ))}
           <select className="select" style={{ width: 'auto', minHeight: 32, height: 32, padding: '0 10px', fontSize: 14, borderRadius: 999 }} value={level ?? ''} onChange={(e) => setParam('level', e.target.value || null)} aria-label={t('common.level')}>

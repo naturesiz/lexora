@@ -74,3 +74,39 @@ Use a moving personal distribution for meaning, reverse and typed recall separat
 
 ## v0.6.0
 Integrate #24–31 together through one release PR. Keep the build-only Workbox override isolated and validate the update from the previous client, including offline reopening. Avoid intermediate deployments.
+
+## 2026-12-21 · Nature closing rounds
+
+Select memory cues from authored word data without external services. Keep the existing v3 backup range. An unfinished word without a card at checkpoint 7 repeats the association round before the unaided test after reopening. Switching to Adaptive resumes at its last transfer step. This may repeat a prompt but cannot skip the last required answer. A successful same-day response is practice evidence only.
+
+## 2026-12-21 · Curated scenes
+
+Use a fixed list of illustrated words and localized captions. No content-derived URLs, new storage, generated pronunciations or network requests to external services. Only the English headword goes to speech synthesis. Preserve the ordinary practice route for unillustrated words. Focus the new Nature heading to avoid scrolling past the scene on small displays.
+
+## 2026-12-21 · Opt-in scene motion
+
+Each allowlisted SVG contains a static illustration and scoped CSS keyframes. The player enables keyframes on a separate image blob only after a tap. It never inserts SVG markup into the page. Revoke the URL on replay, hiding, switching words or enabling reduced motion. The original URL remains available from the existing offline precache. No new dependencies or profile fields.
+
+## 2026-12-21 · Local scene audio and explicit voice comparison
+
+Use four-second procedural mono buffers synthesized on demand. Start the audio context on the user gesture and the buffer on image load. Stop effects on playback replacement, pronunciation, hiding or leaving the page. No microphone, external audio files or additional service. Automatic speech selection prefers installed voices, then dialect and reported tier. Comparison previews must fail visibly instead of silently substituting a different voice. No profile schema change.
+
+## 2026-12-21 · Nature support from local review evidence
+
+Read up to 600 recent profile attempts over 90 days once per Nature review session. Use the two most recent reviews per word, including quiz and Radar reviews. Compare fast typed recall against up to 100 recent typed reviews with the existing lower-quartile rule, excluding the word itself. Require at least eight valid samples from four other words, two correct unassisted responses at least 24 hours apart, and valid timing on both. A miss restores a choice on the next review. Insufficient evidence keeps optional hints available. No fixed response deadline.
+
+The existing unassisted field excludes guesses with invalid timing from speed-based promotion in combination with the duration checks. The hint-used flag is session-only for the summary. Legacy answers with unknown assistance cannot promote the learner.
+
+## Phase 19 · Writing after Nature
+
+Use an optional writing prompt on a story so the story, translation, quiz and writing task travel together. Select the largest overlap with active Nature cards completed today in the current profile. Pack order breaks ties. Use examples for uncovered targets, including custom words. A separate lazy session protects the draft from automatic service worker reloads. Never store, speak or transmit the draft through the app. A vocabulary check can identify listed forms and request context, but cannot establish correctness or recall. It therefore awards no points and changes no review intervals.
+
+## Phase 20 · Observed Nature recall
+
+Use the local dates of Nature graduation and quick review, counting calendar boundaries rather than elapsed hours. Limit each measurement to the earliest quick review per profile, learning date, word and checkpoint. A retry cannot replace the initial result. A missed date yields no sample. Historical review attempts cannot distinguish Nature from other modes, so the migration leaves their origin unknown.
+
+For each checkpoint, divide correct unaided written responses by all first written tests, including hinted responses in the denominator. Show counts immediately and apply the existing ten-review threshold independently to each percentage. Keep recognition separate. Compare counts for the intersection of written tests at both checkpoints to avoid comparing different sets of words. Intervening practice and adaptive choice questions affect the sample. These descriptive counts cannot establish which learning technique caused an improvement. Reuse the profile-scoped Progress query and leave FSRS unchanged.
+
+## v0.7.0 release
+
+Ship phases 14–20 together from the tested Nature stack. Preserve the individual commits and use the Pages workflow after a release PR merge. The new features warrant a minor version increase. Keep the existing service worker update safeguards.

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes stop{0%{transform:translateX(-452px)}68%,100%{transform:none}}
+    .play .stop{transform-origin:0 0;animation:stop 4s ease-in-out both}
+    @keyframes here{0%,72%{transform:scale(0)}84%{transform:scale(1.16)}91%,100%{transform:scale(1)}}
+    .play .here{transform-origin:518px 142px;animation:here 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#f5cb89"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#ad7350"/><rect x="294" y="41" width="261" height="151" rx="0" fill="#fff3d7"/><rect x="346" y="105" width="146" height="87" rx="0" fill="#157574"/><rect x="276" y="29" width="295" height="25" rx="6" fill="#f1674e"/><g transform="translate(423 69) scale(0.37)"><circle cx="0" cy="0" r="78" fill="#262840"/><circle cx="0" cy="0" r="71" fill="#fff3d7"/><path d="M0-62v7M0 62v-7M62 0h-7M-62 0h7" stroke="#262840" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0l-29-16" stroke="#262840" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0V-48" stroke="#f1674e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="0" r="7" fill="#f1674e"/></g>
+  <path d="M0 200H600" stroke="#262840" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g class="stop"><g transform="translate(251 112) scale(1)"><rect x="0" y="0" width="193" height="70" rx="18" fill="#f1674e"/><rect x="0" y="45" width="193" height="13" rx="0" fill="#fff3d7"/><rect x="10" y="10" width="34" height="27" rx="5" fill="#283951"/><rect x="56" y="10" width="34" height="27" rx="5" fill="#283951"/><rect x="102" y="10" width="34" height="27" rx="5" fill="#283951"/><rect x="148" y="10" width="34" height="27" rx="5" fill="#283951"/><circle cx="30" cy="70" r="14" fill="#262840"/><circle cx="30" cy="70" r="6" fill="#fff3d7"/><circle cx="95" cy="70" r="14" fill="#262840"/><circle cx="95" cy="70" r="6" fill="#fff3d7"/><circle cx="160" cy="70" r="14" fill="#262840"/><circle cx="160" cy="70" r="6" fill="#fff3d7"/></g>
+  </g>
+  <g class="here"><circle cx="518" cy="142" r="28" fill="#157574"/><path d="M506 142l9 9 17-21" stroke="#fffdf4" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
