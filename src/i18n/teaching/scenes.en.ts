@@ -291,7 +291,7 @@ export const sceneEn = {
   spurious: 'The certificate is a fake. Its seal falls off.',
   draconian: 'He only picked a flower, and the punishment is a huge cage. The law is draconian.',
   insidious: 'The leak is tiny and silent, but the wall is slowly rotting from inside.',
-  ostensibly: 'He carries a work bag, but it is full of beach things. The trip is only ostensibly for work.',
+  ostensibly: 'He carries a work bag. What he really has in mind is a holiday: sun, a beach umbrella, a ball.',
   inexorably: 'The roller moves slowly, and nothing can stop it.',
   tacitly: 'Nobody says anything. By staying silent, they accept the plan.',
 }
