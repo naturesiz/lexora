@@ -165,7 +165,7 @@ function TypedInput({ q, result, onSubmit, onHint }: { onHint: () => void; q: Qu
   useEffect(() => { setValue(''); setHint(false) }, [q.uid])
   const check = () => {
     const v = checkTyped(value, q.accept ?? [q.answer])
-    onSubmit(value, v !== 'wrong', v === 'typo')
+    onSubmit(value, v === 'correct' || (v === 'typo' && !q.exactSpelling), v === 'typo' && !q.exactSpelling)
   }
   const state = result ? (result.correct ? ' correct' : ' wrong') : ''
   return (

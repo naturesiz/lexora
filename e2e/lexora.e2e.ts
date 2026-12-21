@@ -206,7 +206,8 @@ test('refuse a newer backup version without offering to merge', async ({ page })
   await expect(page.getByRole('textbox')).toHaveValue('Mira')
 })
 
-async function graduateFamily(page: Page) {
+async function graduateFamily(page: Page, nature = false) {
+  const end = nature ? 8 : 6
   await page.goto('/#/session/learn?word=family&n=1')
   await button(page, 'Got it').click()
   async function advance(feedback = 'Correct') {
@@ -226,17 +227,36 @@ async function graduateFamily(page: Page) {
   await choose('family')
   await typeAnswer('family')
   await advance()
-  await expect(page.getByText(/· 5\/6/)).toBeVisible()
+  await expect(page.getByText(`· 5/${end}`)).toBeVisible()
   await button(page, "I don't know").click()
   await advance('No problem — here it is')
-  await expect(page.getByText(/· 5\/6/)).toBeVisible()
+  await expect(page.getByText(`· 5/${end}`)).toBeVisible()
   await choose('family')
-  await expect(page.getByText(/· 6\/6/)).toBeVisible()
+  await expect(page.getByText(`· 6/${end}`)).toBeVisible()
   await typeAnswer('garden')
   await advance('Not quite')
   await expect(page.getByRole('textbox')).toHaveValue('')
   await typeAnswer('family')
   await advance()
+  if (nature) {
+    await expect(page.getByText('big _____')).toBeVisible()
+    await typeAnswer('family')
+    await advance()
+    await expect(page.getByText('Recall without hints · 8/8')).toBeVisible()
+    await expect(button(page, 'Hint')).toHaveCount(0)
+    await typeAnswer('famliy')
+    await advance('Not quite')
+    await page.reload()
+    await expect(page.getByText('big _____')).toBeVisible()
+    await typeAnswer('family')
+    await advance()
+    await typeAnswer('familx')
+    await advance('Not quite')
+    await expect(page.getByText('Recall without hints · 8/8')).toBeVisible()
+    await typeAnswer('family')
+    await advance()
+    await expect(page.getByText(/Tomorrow you’ll check/)).toBeVisible()
+  }
   await expect(page.getByText('Session complete')).toBeVisible()
   await expect(page.getByText('1 words entered spaced repetition')).toBeVisible()
 }
@@ -245,7 +265,7 @@ test('Nature checks yesterday before new words and saves a failed quick test', a
   await page.goto('/#/settings')
   await button(page, 'Nature').click()
   await expect(button(page, 'Nature')).toHaveAttribute('aria-pressed', 'true')
-  await graduateFamily(page)
+  await graduateFamily(page, true)
   await page.clock.setFixedTime(new Date(Date.now() + 86400000))
   await button(page, 'Back to Today').click()
   await expect(page.getByText('Nature · Quick review').first()).toBeVisible()
@@ -444,3 +464,17 @@ async function firstAttempt(page: Page) {
     } finally { db.close() }
   })
 }
+
+test('Nature presents word-specific cues on a tablet and stays within the screen', async ({ page }) => {
+  await page.setViewportSize({ width: 820, height: 1180 })
+  await page.goto('/#/settings')
+  await button(page, 'Nature').click()
+  await expect(button(page, 'Nature')).toHaveAttribute('aria-pressed', 'true')
+  for (const [id, cue] of [['quiet', /its opposite, “noisy”/], ['buy', /I need to buy some bread/], ['family', /say this phrase aloud/]] as const) {
+    await page.goto('/#/session/learn?word=' + id + '&n=3')
+    await expect(page.getByText('0/27', { exact: true })).toBeVisible()
+    await expect(page.getByText(cue).first()).toBeVisible()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+    await page.goto('/#/settings')
+  }
+})

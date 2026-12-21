@@ -137,3 +137,7 @@ Automatic playback ranks device voices by accent and quality tier. Settings iden
 
 ## Personal recall pace · v0.6.0
 Question latency counts foreground time until submission. Listening starts after successful playback. Quiz, Radar and Nature reviews can earn Easy for repeated fast, correct, unassisted vocabulary recall. Manual flashcards, first graduation and Nature’s three-word quota stay unchanged.
+
+## Phase 14 · Nature practice (unreleased)
+
+Nature interleaves nine steps per new word. The 122 bundled entries select 56 adjective contrasts, 39 sentence reconstructions and 27 phrase completions. A definition prompt covers sparse entries. The final Turkish-to-English round hides optional hints and does not accept one-edit typos. Only a correct final response moves a new Nature word into spaced review. Three new words per day, cumulative review and Adaptive's seven stages remain in place. A local offline touch simulation (820 × 1180) completed all 27 steps with simulated speech. Real iPadOS, retention and lesson duration remain unverified.

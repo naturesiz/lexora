@@ -34,6 +34,7 @@ export interface Question {
   tokens?: string[]
   /** Hint shown on request (typed) */
   hint?: string
+  exactSpelling?: boolean
   /** Always shown after answering */
   explanation: string
   /** Turkish translation of the sentence; shown only after answering */

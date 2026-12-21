@@ -61,3 +61,7 @@ Phase 10 follow-up — On a home-screen iPad, check VoiceOver announcements, ext
 
 ## Recall calibration
 Compare delayed recall after Easy versus Good by question type before changing thresholds. Check backgrounding, audio interruptions, offline upgrades and typed responses on physical iPads. No new telemetry.
+
+## Nature · Phase 14 follow-up
+
+On an installed iPad, compare recall without hints after one and seven days, total study time and retry counts. The 75-second planning estimate per new word is inherited and needs measurement. Check Turkish cues, keyboard visibility and resuming the closing rounds. Curated images and phonetic associations are separate follow-up work.

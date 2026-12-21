@@ -74,3 +74,7 @@ Use a moving personal distribution for meaning, reverse and typed recall separat
 
 ## v0.6.0
 Integrate #24–31 together through one release PR. Keep the build-only Workbox override isolated and validate the update from the previous client, including offline reopening. Avoid intermediate deployments.
+
+## 2026-12-21 · Nature closing rounds
+
+Select memory cues from authored word data without external services. Keep the existing v3 backup range. An unfinished word without a card at checkpoint 7 repeats the association round before the unaided test after reopening. Switching to Adaptive resumes at its last transfer step. This may repeat a prompt but cannot skip the last required answer. A successful same-day response is practice evidence only.

@@ -34,11 +34,11 @@ export const STAGES: Array<{ key: string; kinds: string[] }> = [
 export const LAST_STAGE = STAGES.length - 1
 
 /** Interleave: present w1, present w2, stage1 w1, stage1 w2 … — keeps a gap between steps of the same word. */
-export function buildLoopQueue(wordIds: string[], fromStage: Record<string, number> = {}): LoopStep[] {
+export function buildLoopQueue(wordIds: string[], fromStage: Record<string, number> = {}, lastStage = LAST_STAGE): LoopStep[] {
   const queue: LoopStep[] = []
-  for (let stage = 0; stage <= LAST_STAGE; stage++) {
+  for (let stage = 0; stage <= lastStage; stage++) {
     for (const wordId of wordIds) {
-      if (stage >= (fromStage[wordId] ?? 0)) queue.push({ wordId, stage })
+      if (stage >= Math.min(lastStage, fromStage[wordId] ?? 0)) queue.push({ wordId, stage })
     }
   }
   return queue
