@@ -53,11 +53,11 @@ export function planQuestion(w: Word, stage: number, ctx: GenContext, situation:
   switch (PLAN_STAGES[stage]) {
     case 'support': return { ...typed, support: skeleton(w.word) }
     case 'understand': return comprehension(w, ctx)
-    case 'hear': return listeningSentence(w, ctx) ?? listeningWord(w, ctx)
+    case 'hear': return listeningSentence(w, { ...ctx, example: 0 }) ?? listeningWord(w, ctx)
     case 'recall': return typed
     case 'transfer': {
       const parts = w.transfer && splitCloze(w.transfer.text)
-      const q = clozeContext(w, ctx)
+      const q = clozeContext(w, { ...ctx, example: 1 })
       if (!w.transfer || !parts || !q) return q
       // No Turkish gloss: with it on screen the sentence would not need to be understood.
       return { ...q, prompt: blankOut(w.transfer.text), context: undefined, answer: parts.target, accept: [parts.target],

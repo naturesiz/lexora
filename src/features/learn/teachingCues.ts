@@ -26,7 +26,12 @@ const OTHER_ORDERS: Record<string, string[]> = {
 }
 const OPENERS = new Set(['a', 'an', 'the', 'he', 'she', 'it', 'we', 'they', 'you', 'my', 'your', 'his', 'her', 'our', 'their',
   'this', 'that', 'these', 'those', 'there', 'in', 'on', 'at', 'after', 'before', 'if', 'when', 'please', 'can', 'could', 'do', 'does', 'did', 'is',
-  'some', 'many', 'both', 'how', 'keep', 'leave', 'older', 'doctors', 'children', 'teachers'])
+  'some', 'many', 'both', 'how', 'keep', 'leave', 'older', 'doctors', 'children', 'teachers',
+  "it's", "don't", "we're", "he's", "she's", "what's", "there's", 'all', 'always', 'are', 'be', 'beneath', 'biting', 'breakfast', 'by', 'call', 'climate',
+  'coffee', 'constant', 'cutting', 'cycling', 'despite', 'elephants', 'experts', 'fame', 'families', 'fish', 'good', 'heavy', 'high', 'hurry',
+  'immigration', 'investors', 'luckily', 'misinformation', 'new', 'one', 'passengers', 'photos', 'planting', 'plastic', 'prices', 'put', 'raise',
+  'scientists', 'short', 'smartphones', 'solar', 'someone', 'talks', 'taxis', 'technology', 'thousands', 'translators', 'travel', 'two',
+  'vegetables', 'voters', 'wear', 'what', 'young'])
 
 function chunks(words: string[], size: number) {
   const out: string[] = []

@@ -4,9 +4,13 @@ import { splitCloze } from '../../engine/text'
 import { checkOrder, examplePieces, teachingCues, tileOrder } from './teachingCues'
 
 it.each(['tr', 'en'] as const)('provides a visual cue for every bundled word in %s', lang => {
+  // Words added in v0.12.0 teach with sentences in four contexts. Symbol strips are not extended to them.
+  const illustrated = content.words.filter(w => sceneFor(w) || teachingCues(w, lang).frames.length)
+  expect(illustrated.length).toBeGreaterThanOrEqual(123)
   for (const word of content.words) {
     const { frames, contrasts } = teachingCues(word, lang)
-    if (!sceneFor(word)) {
+    if (!illustrated.includes(word)) expect(word.examples.length, word.id).toBeGreaterThanOrEqual(4)
+    else if (!sceneFor(word)) {
       expect(frames, word.id).toHaveLength(3)
       for (const frame of frames) expect(frame).toMatch(/^\S+ .+/)
     }

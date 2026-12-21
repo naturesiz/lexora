@@ -29,7 +29,7 @@ it('matches case and inflection and keeps feedback tied to the displayed form', 
 
 it('keeps the marked answer and a unique option set across all levels and both examples', () => {
   for (const w of pool) for (const [i, example] of w.examples.entries()) {
-    const q = cloze(w, { pool, rng: mulberry32(31 + i), lang: 'en' }, i)!
+    const q = cloze(w, { pool, rng: mulberry32(31 + i), lang: 'en', example: i })!
     expect(q.answer).toBe(splitCloze(example)!.target)
     expect(q.context).toBe(w.tr)
     if (q.format === 'typed') continue

@@ -2,7 +2,7 @@
   "id": "core-vocab-b1",
   "kind": "vocabulary",
   "title": "Core Vocabulary B1",
-  "version": 1,
+  "version": 2,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -114,7 +114,9 @@
       "definition": "a situation in which it is possible to do something you want to do",
       "examples": [
         "This job is a great {opportunity} to travel.",
-        "Don't miss the {opportunity} to ask questions."
+        "Don't miss the {opportunity} to ask questions.",
+        "She used the {opportunity} to thank her team.",
+        "The course gives students an {opportunity} to work in a real hospital."
       ],
       "synonyms": [
         "chance"
@@ -139,7 +141,9 @@
       },
       "examplesTr": [
         "Bu iş, seyahat etmek için harika bir fırsat.",
-        "Soru sorma fırsatını kaçırma."
+        "Soru sorma fırsatını kaçırma.",
+        "Bu fırsatı ekibine teşekkür etmek için kullandı.",
+        "Kurs, öğrencilere gerçek bir hastanede çalışma fırsatı veriyor."
       ]
     },
     {
@@ -157,7 +161,9 @@
       "definition": "able to be trusted to do what is expected",
       "examples": [
         "My old car is still very {reliable}.",
-        "We need a {reliable} source of information."
+        "We need a {reliable} source of information.",
+        "The buses here aren't {reliable}, so I cycle to work.",
+        "Ask Selin. She's the most {reliable} person I know."
       ],
       "synonyms": [
         "dependable",
@@ -185,7 +191,9 @@
       },
       "examplesTr": [
         "Eski arabam hâlâ çok güvenilir.",
-        "Güvenilir bir bilgi kaynağına ihtiyacımız var."
+        "Güvenilir bir bilgi kaynağına ihtiyacımız var.",
+        "Buradaki otobüsler güvenilir değil, bu yüzden işe bisikletle gidiyorum.",
+        "Selin'e sor. Tanıdığım en güvenilir kişidir."
       ]
     },
     {
@@ -245,7 +253,9 @@
       "definition": "to think carefully about something before making a decision",
       "examples": [
         "We are {considering} moving to Izmir.",
-        "Please {consider} the cost before you buy it."
+        "Please {consider} the cost before you buy it.",
+        "Have you ever {considered} working abroad?",
+        "The judge will {consider} his age before deciding."
       ],
       "synonyms": [
         "think about",
@@ -273,7 +283,9 @@
       },
       "examplesTr": [
         "İzmir'e taşınmayı düşünüyoruz.",
-        "Satın almadan önce lütfen maliyeti göz önünde bulundur."
+        "Satın almadan önce lütfen maliyeti göz önünde bulundur.",
+        "Yurt dışında çalışmayı hiç düşündün mü?",
+        "Hâkim karar vermeden önce onun yaşını göz önünde bulunduracak."
       ]
     },
     {
@@ -290,7 +302,9 @@
       "definition": "to need something, or to make something necessary",
       "examples": [
         "This job {requires} good communication skills.",
-        "Visitors are {required} to show their ID."
+        "Visitors are {required} to show their ID.",
+        "This plant {requires} very little water.",
+        "The repair {required} a part from Germany."
       ],
       "synonyms": [
         "need",
@@ -310,13 +324,15 @@
         "options": [
           "Show an identity document",
           "Pay a fee",
-          "Wear a uniform"
+          "Wear a uniform and a badge"
         ],
         "ex": 1
       },
       "examplesTr": [
         "Bu iş iyi iletişim becerileri gerektirir.",
-        "Ziyaretçilerin kimliklerini göstermeleri gerekmektedir."
+        "Ziyaretçilerin kimliklerini göstermeleri gerekmektedir.",
+        "Bu bitki çok az su ister.",
+        "Onarım için Almanya'dan bir parça gerekti."
       ]
     },
     {
@@ -332,7 +348,9 @@
       "definition": "feeling sure about your own abilities or that something will happen",
       "examples": [
         "She felt {confident} before the interview.",
-        "I'm {confident} that we will win."
+        "I'm {confident} that we will win.",
+        "He speaks slowly but in a {confident} voice.",
+        "After ten lessons she was {confident} enough to drive alone."
       ],
       "synonyms": [
         "self-assured",
@@ -355,12 +373,14 @@
         "options": [
           "Sure of herself",
           "Very nervous",
-          "Ill"
+          "Tired after a bad night"
         ]
       },
       "examplesTr": [
         "Mülakattan önce kendinden emin hissediyordu.",
-        "Kazanacağımızdan eminim."
+        "Kazanacağımızdan eminim.",
+        "Yavaş ama kendinden emin bir sesle konuşur.",
+        "On dersten sonra tek başına araba kullanacak kadar kendinden emindi."
       ]
     },
     {
@@ -377,7 +397,9 @@
       "definition": "working well without wasting time, money or energy",
       "examples": [
         "The new system is more {efficient} than the old one.",
-        "She's an {efficient} manager."
+        "She's an {efficient} manager.",
+        "An {efficient} heater can halve your electricity bill.",
+        "The nurses were {efficient}, and nobody waited long."
       ],
       "synonyms": [
         "productive",
@@ -405,7 +427,9 @@
       },
       "examplesTr": [
         "Yeni sistem eskisinden daha verimli.",
-        "O verimli bir yönetici."
+        "O verimli bir yönetici.",
+        "Verimli bir ısıtıcı elektrik faturanı yarıya indirebilir.",
+        "Hemşireler verimli çalışıyordu ve kimse uzun beklemedi."
       ]
     },
     {
@@ -465,7 +489,9 @@
       "definition": "a time or day by which something must be done",
       "examples": [
         "The {deadline} for the report is Friday.",
-        "We worked late to meet the {deadline}."
+        "We worked late to meet the {deadline}.",
+        "She asked for a new {deadline} because she was ill.",
+        "If we miss the {deadline}, we'll lose the contract."
       ],
       "synonyms": [
         "due date",
@@ -483,13 +509,15 @@
         "options": [
           "To finish before the time limit",
           "Because they arrived late",
-          "To get extra money"
+          "Because their manager was on holiday"
         ],
         "ex": 1
       },
       "examplesTr": [
         "Raporun son teslim tarihi cuma.",
-        "Teslim tarihine yetişmek için geç saate kadar çalıştık."
+        "Teslim tarihine yetişmek için geç saate kadar çalıştık.",
+        "Hasta olduğu için yeni bir son teslim tarihi istedi.",
+        "Son tarihi kaçırırsak sözleşmeyi kaybederiz."
       ]
     },
     {
@@ -600,7 +628,9 @@
       "definition": "happening or existing before the one you are talking about",
       "examples": [
         "In my {previous} job, I worked in sales.",
-        "See the {previous} page for details."
+        "See the {previous} page for details.",
+        "The {previous} owner painted every room green.",
+        "We had met on two {previous} occasions."
       ],
       "synonyms": [
         "earlier",
@@ -622,12 +652,14 @@
         "options": [
           "Before their current job",
           "In their current job",
-          "Never"
+          "During their time at university"
         ]
       },
       "examplesTr": [
         "Önceki işimde satışta çalışıyordum.",
-        "Ayrıntılar için önceki sayfaya bakın."
+        "Ayrıntılar için önceki sayfaya bakın.",
+        "Önceki sahibi bütün odaları yeşile boyamış.",
+        "Daha önce iki kez karşılaşmıştık."
       ]
     },
     {
@@ -643,7 +675,9 @@
       "definition": "easy to see or understand",
       "examples": [
         "It was {obvious} that he was tired.",
-        "The answer seems {obvious} now."
+        "The answer seems {obvious} now.",
+        "She gave the {obvious} answer, but it was wrong.",
+        "There was no {obvious} reason for the delay."
       ],
       "synonyms": [
         "clear",
@@ -670,7 +704,9 @@
       },
       "examplesTr": [
         "Yorgun olduğu belliydi.",
-        "Cevap şimdi apaçık görünüyor."
+        "Cevap şimdi apaçık görünüyor.",
+        "Bariz cevabı verdi ama yanlıştı.",
+        "Gecikmenin belli bir nedeni yoktu."
       ]
     },
     {
@@ -687,7 +723,9 @@
       "definition": "to need or trust someone or something to do what you expect",
       "examples": [
         "You can {rely} on me.",
-        "Many farmers {rely} on rain for their crops."
+        "Many farmers {rely} on rain for their crops.",
+        "The island {relies} on tourism for most of its income.",
+        "He {relied} on his notes during the speech."
       ],
       "synonyms": [
         "depend",
@@ -713,7 +751,9 @@
       },
       "examplesTr": [
         "Bana güvenebilirsin.",
-        "Birçok çiftçi ekinleri için yağmura bağımlıdır."
+        "Birçok çiftçi ekinleri için yağmura bağımlıdır.",
+        "Ada, gelirinin çoğu için turizme bel bağlıyor.",
+        "Konuşma sırasında notlarına güvendi."
       ]
     },
     {
@@ -730,7 +770,9 @@
       "definition": "the way you think or feel about something, shown in your behaviour",
       "examples": [
         "She has a positive {attitude} to work.",
-        "His {attitude} towards customers is unacceptable."
+        "His {attitude} towards customers is unacceptable.",
+        "A change of {attitude} helped the team win again.",
+        "I don't like his {attitude}. He never says sorry."
       ],
       "synonyms": [
         "outlook",
@@ -749,12 +791,14 @@
         "options": [
           "Positive",
           "Bored",
-          "Angry"
+          "Worried about money"
         ]
       },
       "examplesTr": [
         "İşe karşı olumlu bir tutumu var.",
-        "Müşterilere karşı tavrı kabul edilemez."
+        "Müşterilere karşı tavrı kabul edilemez.",
+        "Tutum değişikliği takımın yeniden kazanmasına yardım etti.",
+        "Tavrını beğenmiyorum. Hiç özür dilemiyor."
       ]
     },
     {
@@ -816,7 +860,9 @@
       "definition": "to include something as a necessary part; to make someone take part",
       "examples": [
         "The job {involves} a lot of travelling.",
-        "Try to {involve} everyone in the discussion."
+        "Try to {involve} everyone in the discussion.",
+        "The accident {involved} three cars and a bus.",
+        "The recipe {involves} leaving the dough overnight."
       ],
       "synonyms": [
         "include",
@@ -843,7 +889,9 @@
       },
       "examplesTr": [
         "Bu iş çok fazla seyahat içeriyor.",
-        "Herkesi tartışmaya dahil etmeye çalış."
+        "Herkesi tartışmaya dahil etmeye çalış.",
+        "Kazaya üç araba ve bir otobüs karıştı.",
+        "Tarif, hamuru bir gece bekletmeyi gerektiriyor."
       ]
     },
     {
@@ -861,7 +909,9 @@
       "definition": "easy to use or suitable for your plans",
       "examples": [
         "Is 3 o'clock {convenient} for you?",
-        "The hotel is in a {convenient} location near the station."
+        "The hotel is in a {convenient} location near the station.",
+        "Online banking is {convenient}, but I still visit the branch.",
+        "Let's find a {convenient} time for everyone."
       ],
       "synonyms": [
         "suitable",
@@ -883,14 +933,1440 @@
         "options": [
           "It is close to the station",
           "It is cheap",
-          "It has a pool"
+          "It has a large pool and a garden"
         ],
         "ex": 1
       },
       "examplesTr": [
         "Saat 3 senin için uygun mu?",
-        "Otel, istasyonun yakınında elverişli bir konumda."
+        "Otel, istasyonun yakınında elverişli bir konumda.",
+        "İnternet bankacılığı kullanışlı ama ben yine de şubeye gidiyorum.",
+        "Herkese uygun bir zaman bulalım."
       ]
+    },
+    {
+      "id": "recommend",
+      "word": "recommend",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general",
+        "travel"
+      ],
+      "ipa": "/ˌrekəˈmend/",
+      "tr": "tavsiye etmek, önermek",
+      "definition": "to say that someone or something is good or suitable",
+      "examples": [
+        "Can you {recommend} a good dentist?",
+        "The doctor {recommended} that I walk for thirty minutes a day.",
+        "I wouldn't {recommend} that hotel. The rooms were dirty.",
+        "This book was {recommended} by my doctor."
+      ],
+      "examplesTr": [
+        "İyi bir diş hekimi önerebilir misin?",
+        "Doktor günde otuz dakika yürümemi tavsiye etti.",
+        "O oteli tavsiye etmem. Odalar kirliydi.",
+        "Bu kitabı doktorum tavsiye etti."
+      ],
+      "synonyms": [
+        "suggest",
+        "advise"
+      ],
+      "antonyms": [],
+      "family": [
+        "recommendation (n)"
+      ],
+      "collocations": [
+        "highly recommend",
+        "strongly recommend",
+        "recommend that"
+      ],
+      "check": {
+        "q": "Why does the speaker advise against the hotel?",
+        "options": [
+          "The rooms were not clean",
+          "It was too expensive",
+          "It was far from the beach"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "manage",
+      "word": "manage",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/ˈmænɪdʒ/",
+      "tr": "başarmak; yönetmek",
+      "definition": "to succeed in doing something difficult; to be in charge of people or work",
+      "examples": [
+        "Despite the snow, we {managed} to get home safely.",
+        "She {manages} a small team of designers.",
+        "I can't {manage} all this work on my own.",
+        "He {managed} to repair the clock without any tools."
+      ],
+      "examplesTr": [
+        "Kara rağmen eve sağ salim varmayı başardık.",
+        "Küçük bir tasarımcı ekibini yönetiyor.",
+        "Bütün bu işin altından tek başıma kalkamam.",
+        "Saati hiçbir alet kullanmadan tamir etmeyi başardı."
+      ],
+      "synonyms": [
+        "run",
+        "cope"
+      ],
+      "antonyms": [
+        "fail"
+      ],
+      "family": [
+        "manager (n)",
+        "management (n)",
+        "manageable (adj)"
+      ],
+      "collocations": [
+        "manage to do",
+        "manage a team",
+        "manage money"
+      ],
+      "check": {
+        "q": "What happened in spite of the snow?",
+        "options": [
+          "They got home without problems",
+          "They stayed at a hotel",
+          "Their car broke down"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "deliver",
+      "word": "deliver",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "business",
+        "daily"
+      ],
+      "ipa": "/dɪˈlɪvə(r)/",
+      "tr": "teslim etmek, getirmek",
+      "definition": "to take goods, letters or parcels to a place",
+      "examples": [
+        "The shop {delivers} free if you spend over 500 lira.",
+        "Our new sofa will be {delivered} on Thursday morning.",
+        "The postman {delivered} the letter to the wrong house.",
+        "They {deliver} fresh milk to the hotel every morning."
+      ],
+      "examplesTr": [
+        "Mağaza, 500 liranın üzerinde alışveriş yaparsan ücretsiz teslimat yapıyor.",
+        "Yeni kanepemiz perşembe sabahı teslim edilecek.",
+        "Postacı mektubu yanlış eve bıraktı.",
+        "Otele her sabah taze süt getirirler."
+      ],
+      "synonyms": [
+        "bring",
+        "drop off"
+      ],
+      "antonyms": [],
+      "family": [
+        "delivery (n)"
+      ],
+      "collocations": [
+        "deliver a parcel",
+        "deliver on time",
+        "home delivery"
+      ],
+      "check": {
+        "q": "What went wrong with the letter?",
+        "options": [
+          "It went to another address",
+          "It was lost",
+          "It arrived two weeks late"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "reduce",
+      "word": "reduce",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general",
+        "science"
+      ],
+      "ipa": "/rɪˈdjuːs/",
+      "tr": "azaltmak",
+      "definition": "to make something smaller or less",
+      "examples": [
+        "Cycling to work {reduces} pollution in the city.",
+        "The shop has {reduced} the price of winter coats by 40 percent.",
+        "Try to {reduce} the amount of salt in your food.",
+        "The doctor told him to {reduce} his working hours."
+      ],
+      "examplesTr": [
+        "İşe bisikletle gitmek şehirdeki kirliliği azaltır.",
+        "Mağaza kışlık montların fiyatını yüzde 40 indirdi.",
+        "Yemeklerindeki tuz miktarını azaltmaya çalış.",
+        "Doktor ona çalışma saatlerini azaltmasını söyledi."
+      ],
+      "synonyms": [
+        "decrease",
+        "cut"
+      ],
+      "antonyms": [
+        "increase"
+      ],
+      "family": [
+        "reduction (n)",
+        "reduced (adj)"
+      ],
+      "collocations": [
+        "reduce costs",
+        "reduce the risk",
+        "greatly reduce"
+      ],
+      "check": {
+        "q": "What is cheaper in the shop now?",
+        "options": [
+          "Winter coats",
+          "Summer clothes",
+          "Shoes"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "prepare",
+      "word": "prepare",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/prɪˈpeə(r)/",
+      "tr": "hazırlamak, hazırlanmak",
+      "definition": "to make something or someone ready",
+      "examples": [
+        "It took me two weeks to {prepare} for the interview.",
+        "The chef {prepares} all the vegetables early in the morning.",
+        "Nobody had {prepared} us for such a long, difficult climb.",
+        "We are {preparing} the house for the winter."
+      ],
+      "examplesTr": [
+        "Mülakata hazırlanmak iki haftamı aldı.",
+        "Şef bütün sebzeleri sabah erkenden hazırlar.",
+        "Kimse bizi böyle uzun ve zorlu bir tırmanışa hazırlamamıştı.",
+        "Evi kışa hazırlıyoruz."
+      ],
+      "synonyms": [
+        "get ready"
+      ],
+      "antonyms": [],
+      "family": [
+        "preparation (n)",
+        "prepared (adj)"
+      ],
+      "collocations": [
+        "prepare for",
+        "prepare a meal",
+        "well prepared"
+      ],
+      "check": {
+        "q": "How did they feel about the climb?",
+        "options": [
+          "It was harder than they expected",
+          "It was shorter than they expected",
+          "It was boring"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "apply",
+      "word": "apply",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "business",
+        "academic"
+      ],
+      "ipa": "/əˈplaɪ/",
+      "tr": "başvurmak",
+      "definition": "to make a formal request for a job, a place at a school, etc.",
+      "examples": [
+        "She {applied} for a job at the airport.",
+        "You can {apply} online until the end of the month.",
+        "He {applied} to three universities and was accepted by two.",
+        "Hundreds of people {apply} for this course each year."
+      ],
+      "examplesTr": [
+        "Havalimanındaki bir işe başvurdu.",
+        "Ay sonuna kadar internetten başvurabilirsin.",
+        "Üç üniversiteye başvurdu ve ikisine kabul edildi.",
+        "Her yıl yüzlerce kişi bu kursa başvuruyor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "application (n)",
+        "applicant (n)"
+      ],
+      "collocations": [
+        "apply for a job",
+        "apply to a university",
+        "apply online"
+      ],
+      "check": {
+        "q": "How many universities accepted him?",
+        "options": [
+          "Two",
+          "Three",
+          "None"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "recognise",
+      "word": "recognise",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈrekəɡnaɪz/",
+      "tr": "tanımak",
+      "definition": "to know someone or something because you have seen or heard them before",
+      "examples": [
+        "I didn't {recognise} you with short hair!",
+        "Would you {recognise} the thief if you saw him again?",
+        "The dog {recognised} my voice and ran to the door.",
+        "I {recognised} the song after two notes."
+      ],
+      "examplesTr": [
+        "Seni kısa saçla tanıyamadım!",
+        "Hırsızı tekrar görsen tanır mısın?",
+        "Köpek sesimi tanıdı ve kapıya koştu.",
+        "Şarkıyı iki notadan sonra tanıdım."
+      ],
+      "synonyms": [
+        "identify"
+      ],
+      "antonyms": [],
+      "family": [
+        "recognition (n)",
+        "recognisable (adj)"
+      ],
+      "collocations": [
+        "recognise someone",
+        "instantly recognise"
+      ],
+      "check": {
+        "q": "How did the dog know who was there?",
+        "options": [
+          "It heard a familiar voice",
+          "It saw a photo",
+          "Someone called its name twice"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "protect",
+      "word": "protect",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general",
+        "science"
+      ],
+      "ipa": "/prəˈtekt/",
+      "tr": "korumak",
+      "definition": "to keep someone or something safe from harm",
+      "examples": [
+        "Wear sunglasses to {protect} your eyes.",
+        "The new law {protects} workers who lose their jobs.",
+        "Farmers put nets over the trees to {protect} the fruit from birds.",
+        "A thick coat {protects} the bear from the cold."
+      ],
+      "examplesTr": [
+        "Gözlerini korumak için güneş gözlüğü tak.",
+        "Yeni yasa işini kaybeden çalışanları koruyor.",
+        "Çiftçiler meyveleri kuşlardan korumak için ağaçların üzerine ağ geriyor.",
+        "Kalın kürkü ayıyı soğuktan korur."
+      ],
+      "synonyms": [
+        "guard",
+        "defend"
+      ],
+      "antonyms": [
+        "harm",
+        "endanger"
+      ],
+      "family": [
+        "protection (n)",
+        "protective (adj)"
+      ],
+      "collocations": [
+        "protect from",
+        "protect the environment",
+        "protect yourself"
+      ],
+      "check": {
+        "q": "Why do the farmers put nets over the trees?",
+        "options": [
+          "To stop birds eating the fruit",
+          "To keep the trees warm",
+          "To make the trees grow faster"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "compare",
+      "word": "compare",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/kəmˈpeə(r)/",
+      "tr": "karşılaştırmak",
+      "definition": "to look at two or more things to see how they are similar or different",
+      "examples": [
+        "Always {compare} prices before you buy a phone.",
+        "{Compared} to Istanbul, our town is very quiet.",
+        "The teacher {compared} the two essays and gave them the same mark.",
+        "If you {compare} the two photos, you'll see the difference."
+      ],
+      "examplesTr": [
+        "Telefon almadan önce her zaman fiyatları karşılaştır.",
+        "İstanbul'la karşılaştırıldığında kasabamız çok sakin.",
+        "Öğretmen iki kompozisyonu karşılaştırdı ve ikisine de aynı notu verdi.",
+        "İki fotoğrafı karşılaştırırsan farkı görürsün."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "comparison (n)",
+        "comparative (adj)"
+      ],
+      "collocations": [
+        "compare prices",
+        "compare with",
+        "compared to"
+      ],
+      "check": {
+        "q": "What is the town like next to Istanbul?",
+        "options": [
+          "Much calmer",
+          "Much busier",
+          "Much bigger"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "mention",
+      "word": "mention",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈmenʃn/",
+      "tr": "bahsetmek",
+      "definition": "to speak or write about something briefly",
+      "examples": [
+        "Did she {mention} what time the party starts?",
+        "He {mentioned} that he was moving to Antalya.",
+        "Don't {mention} the accident. She's still upset about it.",
+        "Nobody {mentioned} the price until the end."
+      ],
+      "examplesTr": [
+        "Partinin ne zaman başladığından bahsetti mi?",
+        "Antalya'ya taşınacağından bahsetti.",
+        "Kazadan bahsetme. Hâlâ bunun için üzgün.",
+        "Sona kadar kimse fiyattan bahsetmedi."
+      ],
+      "synonyms": [
+        "refer to"
+      ],
+      "antonyms": [],
+      "family": [
+        "mention (n)"
+      ],
+      "collocations": [
+        "mention briefly",
+        "not to mention",
+        "be mentioned in"
+      ],
+      "check": {
+        "q": "Why shouldn't you talk about the accident?",
+        "options": [
+          "She is still sad about it",
+          "It was her fault",
+          "She has already told everyone about it"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "experience",
+      "word": "experience",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/ɪkˈspɪəriəns/",
+      "tr": "deneyim",
+      "definition": "knowledge or skill you get from doing something; something that happens to you",
+      "examples": [
+        "Do you have any {experience} of working with children?",
+        "Swimming with dolphins was an amazing {experience}.",
+        "She got the job because of her ten years of {experience}.",
+        "Losing the election was a painful {experience}."
+      ],
+      "examplesTr": [
+        "Çocuklarla çalışma konusunda deneyimin var mı?",
+        "Yunuslarla yüzmek inanılmaz bir deneyimdi.",
+        "On yıllık deneyimi sayesinde işi aldı.",
+        "Seçimi kaybetmek acı bir deneyimdi."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "experienced (adj)",
+        "experience (v)"
+      ],
+      "collocations": [
+        "work experience",
+        "gain experience",
+        "from experience"
+      ],
+      "check": {
+        "q": "Why was she chosen for the job?",
+        "options": [
+          "She had worked for ten years",
+          "She knew the manager",
+          "She asked for the lowest salary"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "advantage",
+      "word": "advantage",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general",
+        "business"
+      ],
+      "ipa": "/ədˈvɑːntɪdʒ/",
+      "tr": "avantaj",
+      "definition": "something that helps you or makes you more successful",
+      "examples": [
+        "One {advantage} of living here is the fresh air.",
+        "Speaking English is a big {advantage} in tourism.",
+        "Our team had the {advantage} of playing at home.",
+        "The {advantage} of a small car is that it's easy to park."
+      ],
+      "examplesTr": [
+        "Burada yaşamanın bir avantajı temiz hava.",
+        "İngilizce konuşmak turizmde büyük bir avantaj.",
+        "Takımımızın kendi sahasında oynama avantajı vardı.",
+        "Küçük arabanın avantajı, kolay park edilmesidir."
+      ],
+      "synonyms": [
+        "benefit"
+      ],
+      "antonyms": [
+        "disadvantage"
+      ],
+      "family": [
+        "advantageous (adj)"
+      ],
+      "collocations": [
+        "take advantage of",
+        "big advantage",
+        "advantages and disadvantages"
+      ],
+      "check": {
+        "q": "Why is English useful in tourism?",
+        "options": [
+          "It helps you do better in that job",
+          "It is the only language there",
+          "You can get a visa more easily if you speak it"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "environment",
+      "word": "environment",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "science",
+        "general"
+      ],
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "tr": "çevre; ortam",
+      "definition": "the natural world of air, water, land, plants and animals; the conditions around you",
+      "examples": [
+        "Plastic bags are bad for the {environment}.",
+        "We should look after the {environment} for our children.",
+        "A quiet {environment} helps me study.",
+        "Fish cannot live in such a dirty {environment}."
+      ],
+      "examplesTr": [
+        "Plastik poşetler çevre için zararlıdır.",
+        "Çevreye çocuklarımız için sahip çıkmalıyız.",
+        "Sessiz bir ortam ders çalışmama yardımcı oluyor.",
+        "Balıklar bu kadar kirli bir ortamda yaşayamaz."
+      ],
+      "synonyms": [
+        "nature",
+        "surroundings"
+      ],
+      "antonyms": [],
+      "family": [
+        "environmental (adj)",
+        "environmentally (adv)"
+      ],
+      "collocations": [
+        "protect the environment",
+        "work environment",
+        "natural environment"
+      ],
+      "check": {
+        "q": "What kind of place helps the speaker to study?",
+        "options": [
+          "A place without noise",
+          "A busy café",
+          "A place with music"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "competition",
+      "word": "competition",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general",
+        "business"
+      ],
+      "ipa": "/ˌkɒmpəˈtɪʃn/",
+      "tr": "yarışma; rekabet",
+      "definition": "an event in which people try to win; the situation when people try to be more successful than others",
+      "examples": [
+        "He won a photography {competition} last year.",
+        "There is a lot of {competition} for jobs in this city.",
+        "Over two hundred children entered the singing {competition}.",
+        "The {competition} between the two bakeries keeps prices low."
+      ],
+      "examplesTr": [
+        "Geçen yıl bir fotoğraf yarışması kazandı.",
+        "Bu şehirde iş için büyük bir rekabet var.",
+        "Şarkı yarışmasına iki yüzden fazla çocuk katıldı.",
+        "İki fırın arasındaki rekabet fiyatları düşük tutuyor."
+      ],
+      "synonyms": [
+        "contest"
+      ],
+      "antonyms": [],
+      "family": [
+        "compete (v)",
+        "competitive (adj)",
+        "competitor (n)"
+      ],
+      "collocations": [
+        "win a competition",
+        "enter a competition",
+        "strong competition"
+      ],
+      "check": {
+        "q": "Why is it hard to find work in this city?",
+        "options": [
+          "Many people want the same jobs",
+          "There are no companies",
+          "Most of the companies closed last year"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "solution",
+      "word": "solution",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/səˈluːʃn/",
+      "tr": "çözüm",
+      "definition": "a way of solving a problem",
+      "examples": [
+        "We need to find a {solution} to the parking problem.",
+        "The only {solution} was to take a taxi.",
+        "There's no easy {solution}, but we'll keep trying.",
+        "Her {solution} was simple: turn the table around."
+      ],
+      "examplesTr": [
+        "Park sorununa bir çözüm bulmamız gerekiyor.",
+        "Tek çözüm taksiye binmekti.",
+        "Kolay bir çözüm yok ama denemeye devam edeceğiz.",
+        "Çözümü basitti: Masayı çevirmek."
+      ],
+      "synonyms": [
+        "answer"
+      ],
+      "antonyms": [
+        "problem"
+      ],
+      "family": [
+        "solve (v)"
+      ],
+      "collocations": [
+        "find a solution",
+        "simple solution",
+        "solution to"
+      ],
+      "check": {
+        "q": "What problem do they need to solve?",
+        "options": [
+          "Parking",
+          "Noise",
+          "Traffic lights"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "habit",
+      "word": "habit",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "daily",
+        "general"
+      ],
+      "ipa": "/ˈhæbɪt/",
+      "tr": "alışkanlık",
+      "definition": "something you do often and regularly, often without thinking",
+      "examples": [
+        "Biting your nails is a bad {habit}.",
+        "I'm trying to get into the {habit} of going to bed early.",
+        "Out of {habit}, he still sets his alarm for six on Sundays.",
+        "She has a {habit} of humming while she works."
+      ],
+      "examplesTr": [
+        "Tırnak yemek kötü bir alışkanlık.",
+        "Erken yatma alışkanlığı kazanmaya çalışıyorum.",
+        "Alışkanlıktan, pazar günleri bile alarmını altıya kuruyor.",
+        "Çalışırken mırıldanma alışkanlığı var."
+      ],
+      "synonyms": [
+        "routine"
+      ],
+      "antonyms": [],
+      "family": [
+        "habitual (adj)",
+        "habitually (adv)"
+      ],
+      "collocations": [
+        "bad habit",
+        "break a habit",
+        "get into the habit of"
+      ],
+      "check": {
+        "q": "Why does he wake up at six on Sundays?",
+        "options": [
+          "He does it automatically, without thinking",
+          "He works on Sundays",
+          "His children make a lot of noise early in the morning"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "purpose",
+      "word": "purpose",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈpɜːpəs/",
+      "tr": "amaç",
+      "definition": "the reason why you do something",
+      "examples": [
+        "What is the {purpose} of your visit?",
+        "The {purpose} of the meeting is to choose a new logo.",
+        "He broke the window on {purpose}, not by accident.",
+        "This button has no {purpose} at all."
+      ],
+      "examplesTr": [
+        "Ziyaretinizin amacı nedir?",
+        "Toplantının amacı yeni bir logo seçmek.",
+        "Camı kazara değil, bilerek kırdı.",
+        "Bu düğmenin hiçbir işlevi yok."
+      ],
+      "synonyms": [
+        "aim",
+        "reason"
+      ],
+      "antonyms": [],
+      "family": [
+        "purposeful (adj)",
+        "purposely (adv)"
+      ],
+      "collocations": [
+        "on purpose",
+        "main purpose",
+        "serve a purpose"
+      ],
+      "check": {
+        "q": "How did the window break?",
+        "options": [
+          "He broke it intentionally",
+          "The wind blew it",
+          "A ball hit it"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "agreement",
+      "word": "agreement",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/əˈɡriːmənt/",
+      "tr": "anlaşma",
+      "definition": "a promise or decision made by two or more people",
+      "examples": [
+        "The two companies signed an {agreement} last week.",
+        "We reached an {agreement} about who would pay for dinner.",
+        "Are we all in {agreement}? Then let's start.",
+        "Under the {agreement}, the workers get longer holidays."
+      ],
+      "examplesTr": [
+        "İki şirket geçen hafta bir anlaşma imzaladı.",
+        "Akşam yemeği parasını kimin ödeyeceği konusunda anlaştık.",
+        "Hepimiz hemfikir miyiz? O zaman başlayalım.",
+        "Anlaşmaya göre işçiler daha uzun tatil yapacak."
+      ],
+      "synonyms": [
+        "deal"
+      ],
+      "antonyms": [
+        "disagreement"
+      ],
+      "family": [
+        "agree (v)",
+        "disagreement (n)"
+      ],
+      "collocations": [
+        "sign an agreement",
+        "reach an agreement",
+        "in agreement"
+      ],
+      "check": {
+        "q": "What did they decide?",
+        "options": [
+          "Who would pay for dinner",
+          "Where to go on holiday",
+          "How they would get home that night"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "damage",
+      "word": "damage",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈdæmɪdʒ/",
+      "tr": "hasar, zarar",
+      "definition": "physical harm that makes something less useful or valuable",
+      "examples": [
+        "The storm caused serious {damage} to the roof.",
+        "Too much sun can cause {damage} to your skin.",
+        "Luckily, there was no {damage} to the car after the accident.",
+        "The scandal did a lot of {damage} to his career."
+      ],
+      "examplesTr": [
+        "Fırtına çatıda ciddi hasara yol açtı.",
+        "Çok fazla güneş cildine zarar verebilir.",
+        "Neyse ki kazadan sonra arabada hiç hasar yoktu.",
+        "Skandal, kariyerine büyük zarar verdi."
+      ],
+      "synonyms": [
+        "harm"
+      ],
+      "antonyms": [],
+      "family": [
+        "damage (v)",
+        "damaging (adj)"
+      ],
+      "collocations": [
+        "serious damage",
+        "cause damage",
+        "damage to"
+      ],
+      "check": {
+        "q": "What condition was the car in after the accident?",
+        "options": [
+          "It was fine",
+          "It was destroyed",
+          "It needed new tyres"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "schedule",
+      "word": "schedule",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "business",
+        "travel"
+      ],
+      "ipa": "/ˈʃedjuːl/",
+      "tr": "program, takvim",
+      "definition": "a plan of when things will happen",
+      "examples": [
+        "I have a very busy {schedule} this week.",
+        "The train left on {schedule}, at exactly 7:15.",
+        "Because of the rain, the match {schedule} changed.",
+        "My {schedule} is full, but I can see you on Tuesday."
+      ],
+      "examplesTr": [
+        "Bu hafta programım çok yoğun.",
+        "Tren zamanında, tam 7.15'te kalktı.",
+        "Yağmur yüzünden maç programı değişti.",
+        "Programım dolu ama seni salı günü görebilirim."
+      ],
+      "synonyms": [
+        "timetable",
+        "plan"
+      ],
+      "antonyms": [],
+      "family": [
+        "schedule (v)",
+        "scheduled (adj)"
+      ],
+      "collocations": [
+        "on schedule",
+        "behind schedule",
+        "busy schedule"
+      ],
+      "check": {
+        "q": "Why did the match times change?",
+        "options": [
+          "Because of the rain",
+          "A player was injured",
+          "The stadium was full"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "generous",
+      "word": "generous",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈdʒenərəs/",
+      "tr": "cömert",
+      "definition": "happy to give money, time or help",
+      "examples": [
+        "It was very {generous} of you to pay for everyone.",
+        "My uncle is {generous}. He always brings presents.",
+        "They made a {generous} donation to the hospital.",
+        "The cook gives {generous} portions to everyone."
+      ],
+      "examplesTr": [
+        "Herkesin hesabını ödemen çok cömertçeydi.",
+        "Amcam cömerttir. Her zaman hediye getirir.",
+        "Hastaneye cömert bir bağış yaptılar.",
+        "Aşçı herkese bol porsiyonlar verir."
+      ],
+      "synonyms": [
+        "kind"
+      ],
+      "antonyms": [
+        "mean",
+        "selfish"
+      ],
+      "family": [
+        "generosity (n)",
+        "generously (adv)"
+      ],
+      "collocations": [
+        "generous offer",
+        "generous gift",
+        "very generous"
+      ],
+      "check": {
+        "q": "What does the uncle always do?",
+        "options": [
+          "He brings gifts",
+          "He forgets birthdays",
+          "He arrives late"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "nervous",
+      "word": "nervous",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈnɜːvəs/",
+      "tr": "gergin",
+      "definition": "worried or a little afraid",
+      "examples": [
+        "I always feel {nervous} before an exam.",
+        "She was so {nervous} that her hands were shaking.",
+        "The horse gets {nervous} when there are fireworks.",
+        "He gave a {nervous} laugh and looked at the floor."
+      ],
+      "examplesTr": [
+        "Sınavdan önce hep gergin hissederim.",
+        "O kadar gergindi ki elleri titriyordu.",
+        "At, havai fişek patlatıldığında huzursuzlanır.",
+        "Gergin bir şekilde güldü ve yere baktı."
+      ],
+      "synonyms": [
+        "anxious",
+        "worried"
+      ],
+      "antonyms": [
+        "calm",
+        "relaxed"
+      ],
+      "family": [
+        "nervously (adv)",
+        "nervousness (n)",
+        "nerve (n)"
+      ],
+      "collocations": [
+        "feel nervous",
+        "nervous about",
+        "get nervous"
+      ],
+      "check": {
+        "q": "How could others see that she was afraid?",
+        "options": [
+          "Her hands were shaking",
+          "She was crying",
+          "She told everyone about it"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "honest",
+      "word": "honest",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈɒnɪst/",
+      "tr": "dürüst",
+      "definition": "always telling the truth",
+      "examples": [
+        "Please be {honest}. Do you like my new haircut?",
+        "An {honest} man found my wallet and gave it back.",
+        "To be {honest}, I didn't enjoy the film.",
+        "He made an {honest} mistake, so nobody was angry."
+      ],
+      "examplesTr": [
+        "Lütfen dürüst ol. Yeni saç kesimimi beğendin mi?",
+        "Dürüst bir adam cüzdanımı buldu ve geri verdi.",
+        "Dürüst olmak gerekirse filmi beğenmedim.",
+        "İyi niyetli bir hata yaptı, bu yüzden kimse kızmadı."
+      ],
+      "synonyms": [
+        "truthful"
+      ],
+      "antonyms": [
+        "dishonest"
+      ],
+      "family": [
+        "honesty (n)",
+        "honestly (adv)",
+        "dishonest (adj)"
+      ],
+      "collocations": [
+        "to be honest",
+        "honest answer",
+        "completely honest"
+      ],
+      "check": {
+        "q": "What did the man do with the wallet?",
+        "options": [
+          "He returned it",
+          "He kept the money",
+          "He threw it away"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "curious",
+      "word": "curious",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈkjʊəriəs/",
+      "tr": "meraklı",
+      "definition": "wanting to know or learn about something",
+      "examples": [
+        "Children are {curious} about everything.",
+        "I was {curious} to see what was inside the box.",
+        "The cat is very {curious} and opens every cupboard.",
+        "A {curious} crowd gathered around the strange machine."
+      ],
+      "examplesTr": [
+        "Çocuklar her şeyi merak eder.",
+        "Kutunun içinde ne olduğunu görmeyi çok merak ediyordum.",
+        "Kedi çok meraklı ve her dolabı açıyor.",
+        "Tuhaf makinenin etrafında meraklı bir kalabalık toplandı."
+      ],
+      "synonyms": [
+        "inquisitive"
+      ],
+      "antonyms": [
+        "uninterested"
+      ],
+      "family": [
+        "curiosity (n)",
+        "curiously (adv)"
+      ],
+      "collocations": [
+        "curious about",
+        "curious to know"
+      ],
+      "check": {
+        "q": "What does the cat do?",
+        "options": [
+          "It opens every cupboard",
+          "It sleeps all day",
+          "It hides under the bed"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "patient",
+      "word": "patient",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈpeɪʃnt/",
+      "tr": "sabırlı",
+      "definition": "able to wait calmly without getting angry",
+      "examples": [
+        "Be {patient}. The doctor will see you soon.",
+        "She's very {patient} with her young students.",
+        "You need to be {patient} when you learn a language.",
+        "He waited, {patient} and silent, until the bird came back."
+      ],
+      "examplesTr": [
+        "Sabırlı ol. Doktor yakında seni görecek.",
+        "Küçük öğrencilerine karşı çok sabırlı.",
+        "Bir dil öğrenirken sabırlı olman gerekir.",
+        "Kuş dönene kadar sabırlı ve sessiz bir şekilde bekledi."
+      ],
+      "synonyms": [
+        "calm"
+      ],
+      "antonyms": [
+        "impatient"
+      ],
+      "family": [
+        "patience (n)",
+        "patiently (adv)",
+        "impatient (adj)"
+      ],
+      "collocations": [
+        "be patient",
+        "patient with"
+      ],
+      "check": {
+        "q": "What should you do while waiting for the doctor?",
+        "options": [
+          "Wait calmly",
+          "Go home",
+          "Call another doctor"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "local",
+      "word": "local",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general",
+        "daily"
+      ],
+      "ipa": "/ˈləʊkl/",
+      "tr": "yerel",
+      "definition": "relating to the area where you live",
+      "examples": [
+        "We buy vegetables from the {local} market.",
+        "The {local} people were very friendly to tourists.",
+        "Our {local} hospital is only five minutes away.",
+        "The story was in the {local} newspaper."
+      ],
+      "examplesTr": [
+        "Sebzeleri yerel pazardan alırız.",
+        "Yerel halk turistlere karşı çok cana yakındı.",
+        "Bölgemizdeki hastane sadece beş dakika uzaklıkta.",
+        "Haber yerel gazetede çıktı."
+      ],
+      "synonyms": [
+        "nearby"
+      ],
+      "antonyms": [
+        "foreign"
+      ],
+      "family": [
+        "locally (adv)",
+        "locals (n, plural)"
+      ],
+      "collocations": [
+        "local market",
+        "local people",
+        "local time"
+      ],
+      "check": {
+        "q": "How far away is the hospital?",
+        "options": [
+          "Five minutes",
+          "An hour",
+          "In another city"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "disappointed",
+      "word": "disappointed",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+      "tr": "hayal kırıklığına uğramış",
+      "definition": "sad because something was not as good as you hoped",
+      "examples": [
+        "I was {disappointed} with my exam results.",
+        "The fans were {disappointed} when the concert was cancelled.",
+        "She looked {disappointed} when there was no cake left.",
+        "Don't be {disappointed} if you lose the first game."
+      ],
+      "examplesTr": [
+        "Sınav sonuçlarım yüzünden hayal kırıklığına uğradım.",
+        "Konser iptal edildiğinde hayranlar hayal kırıklığına uğradı.",
+        "Hiç pasta kalmadığını görünce hayal kırıklığına uğramış görünüyordu.",
+        "İlk maçı kaybedersen hayal kırıklığına uğrama."
+      ],
+      "synonyms": [
+        "let down"
+      ],
+      "antonyms": [
+        "pleased",
+        "satisfied"
+      ],
+      "family": [
+        "disappoint (v)",
+        "disappointment (n)",
+        "disappointing (adj)"
+      ],
+      "collocations": [
+        "disappointed with",
+        "deeply disappointed"
+      ],
+      "check": {
+        "q": "Why were the fans unhappy?",
+        "options": [
+          "The concert didn't happen",
+          "The tickets were expensive",
+          "The band played badly"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "eventually",
+      "word": "eventually",
+      "pos": "adverb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ɪˈventʃuəli/",
+      "tr": "sonunda",
+      "definition": "in the end, after a long time",
+      "examples": [
+        "We waited for two hours, and the bus {eventually} arrived.",
+        "He {eventually} found a job after months of searching.",
+        "Don't give up. You'll {eventually} get used to the cold.",
+        "The noise {eventually} stopped, and we fell asleep."
+      ],
+      "examplesTr": [
+        "İki saat bekledik ve otobüs sonunda geldi.",
+        "Aylarca aradıktan sonra sonunda bir iş buldu.",
+        "Pes etme. Sonunda soğuğa alışacaksın.",
+        "Gürültü sonunda kesildi ve uyuyakaldık."
+      ],
+      "synonyms": [
+        "finally",
+        "in the end"
+      ],
+      "antonyms": [],
+      "family": [
+        "eventual (adj)"
+      ],
+      "collocations": [
+        "eventually decide",
+        "eventually arrive"
+      ],
+      "check": {
+        "q": "How long did they wait for the bus?",
+        "options": [
+          "Two hours",
+          "Ten minutes",
+          "All day"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "immediately",
+      "word": "immediately",
+      "pos": "adverb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ɪˈmiːdiətli/",
+      "tr": "hemen",
+      "definition": "now, without waiting",
+      "examples": [
+        "Call me {immediately} if you hear any news.",
+        "The fire alarm rang, and everyone left the building {immediately}.",
+        "I knew {immediately} that something was wrong.",
+        "The ice cream melted {immediately} in the sun."
+      ],
+      "examplesTr": [
+        "Bir haber alırsan hemen beni ara.",
+        "Yangın alarmı çaldı ve herkes binayı hemen terk etti.",
+        "Bir şeylerin ters gittiğini hemen anladım.",
+        "Dondurma güneşte hemen eridi."
+      ],
+      "synonyms": [
+        "at once",
+        "right away"
+      ],
+      "antonyms": [
+        "later"
+      ],
+      "family": [
+        "immediate (adj)"
+      ],
+      "collocations": [
+        "immediately after",
+        "leave immediately"
+      ],
+      "check": {
+        "q": "What did people do when the alarm rang?",
+        "options": [
+          "They left the building at once",
+          "They called the police",
+          "They waited for someone to give them instructions"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "especially",
+      "word": "especially",
+      "pos": "adverb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ɪˈspeʃəli/",
+      "tr": "özellikle",
+      "definition": "more than usual or more than others",
+      "examples": [
+        "I love fruit, {especially} strawberries.",
+        "The roads are dangerous, {especially} at night.",
+        "This cake is {especially} for you.",
+        "She is good at sport, {especially} tennis."
+      ],
+      "examplesTr": [
+        "Meyveyi severim, özellikle çileği.",
+        "Yollar tehlikelidir, özellikle geceleri.",
+        "Bu pasta özellikle senin için.",
+        "Sporda, özellikle teniste iyidir."
+      ],
+      "synonyms": [
+        "particularly"
+      ],
+      "antonyms": [],
+      "family": [
+        "special (adj)",
+        "specially (adv)"
+      ],
+      "collocations": [
+        "especially when",
+        "especially for"
+      ],
+      "check": {
+        "q": "When are the roads most dangerous?",
+        "options": [
+          "At night",
+          "In the morning",
+          "At lunchtime"
+        ],
+        "ex": 1
+      }
     }
   ]
 }

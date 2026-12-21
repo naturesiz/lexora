@@ -77,6 +77,26 @@ export interface GenContext {
   pool: Word[]
   lang: Lang
   rng?: Rng
+  /** Example a lesson step must use. Reviews leave it out and get any of them. */
+  example?: number
+}
+
+/**
+ * Give each lesson step its own sentence, so an answer cannot be read off the previous step.
+ * The teaching card shows example 0 and the comprehension check has a fixed one.
+ * Words with fewer than four examples keep the original order.
+ */
+export function lessonExample(w: Word, step: 'use' | 'hear' | 'transfer'): number {
+  if (w.examples.length < 4) return step === 'transfer' ? 1 : 0
+  const free = w.examples.map((_, i) => i).filter(i => i !== 0 && i !== (w.check?.ex ?? 0))
+  return { use: free[0]!, transfer: free[1]!, hear: free[2] ?? 0 }[step]
+}
+
+/** Personal words can have a single example. */
+function exampleIndex(w: Word, ctx: GenContext): number {
+  const fixed = ctx.example
+  if (fixed !== undefined) return w.examples[fixed] ? fixed : 0
+  return Math.floor((ctx.rng ?? Math.random)() * w.examples.length)
 }
 
 const levelIdx = (l: Cefr) => CEFR_LEVELS.indexOf(l)
@@ -183,8 +203,9 @@ function clozeOptions(w: Word, target: string, ctx: GenContext) {
   return distractorWords(w, [...forms.keys()], 3, ctx.rng).map(word => ({ word, form: forms.get(word)! }))
 }
 
-export function cloze(w: Word, ctx: GenContext, exampleIndex = 0): Question | null {
-  const ex = w.examples[exampleIndex]
+export function cloze(w: Word, ctx: GenContext): Question | null {
+  const idx = exampleIndex(w, ctx)
+  const ex = w.examples[idx]
   const parts = ex ? splitCloze(ex) : null
   if (!ex || !parts) return null
   const t = L[ctx.lang]
@@ -192,7 +213,7 @@ export function cloze(w: Word, ctx: GenContext, exampleIndex = 0): Question | nu
   const common = {
     prompt: blankOut(ex), context: w.tr, answer: parts.target,
     explanation: `${t.correctForm(parts.target)} ${t.means(w.word, w.tr)}`,
-    audio: stripBraces(ex), translation: w.examplesTr?.[exampleIndex],
+    audio: stripBraces(ex), translation: w.examplesTr?.[idx],
   }
   if (ds.length < 2) {
     return base(w, 'cloze', {
@@ -209,7 +230,7 @@ export function cloze(w: Word, ctx: GenContext, exampleIndex = 0): Question | nu
 
 /** Second context: typed cloze with first-letter hint, using a different example sentence. */
 export function clozeContext(w: Word, ctx: GenContext): Question | null {
-  const idx = w.examples.length > 1 ? 1 : 0
+  const idx = exampleIndex(w, ctx)
   const ex = w.examples[idx]
   const parts = ex ? splitCloze(ex) : null
   if (!ex || !parts) return null
@@ -248,7 +269,8 @@ export function listeningWord(w: Word, ctx: GenContext): Question {
 }
 
 export function listeningSentence(w: Word, ctx: GenContext): Question | null {
-  const ex = w.examples[0]
+  const idx = exampleIndex(w, ctx)
+  const ex = w.examples[idx]
   const parts = ex ? splitCloze(ex) : null
   if (!ex || !parts) return null
   const t = L[ctx.lang]
@@ -258,7 +280,7 @@ export function listeningSentence(w: Word, ctx: GenContext): Question | null {
     context: blankOut(ex),
     options: shuffleOptions([...new Set([parts.target, ...ds.map((d) => d.form)])], ctx.rng), answer: parts.target,
     explanation: `“${stripBraces(ex)}” — ${t.means(w.word, w.tr)}`,
-    translation: w.examplesTr?.[0],
+    translation: w.examplesTr?.[idx],
   })
 }
 
@@ -346,7 +368,9 @@ export function matching(words: Word[], ctx: GenContext): Question | null {
 }
 
 export function ordering(w: Word, ctx: GenContext): Question | null {
-  const ex = w.examples.find((e) => tokenize(e).length >= 4 && tokenize(e).length <= 12)
+  const fits = w.examples.filter((e) => tokenize(e).length >= 4 && tokenize(e).length <= 12)
+  const wanted = w.examples[exampleIndex(w, ctx)]
+  const ex = wanted && fits.includes(wanted) ? wanted : fits[0]
   if (!ex) return null
   const tokens = tokenize(ex)
   const t = L[ctx.lang]
@@ -399,7 +423,7 @@ export const GENERATORS: Record<string, WordGenerator> = {
   'meaning-choice': meaningChoice,
   'reverse-choice': reverseChoice,
   'recall-typed': recallTyped,
-  cloze: (w, c) => cloze(w, c, 0),
+  cloze,
   'cloze-context': clozeContext,
   comprehension,
   'listening-word': listeningWord,

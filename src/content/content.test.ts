@@ -1,3 +1,4 @@
+import { PAIRS } from '../engine/teachingTrial'
 import { content } from './index'
 
 describe('content translations', () => {
@@ -64,4 +65,34 @@ it('keeps adjective examples and their Turkish lines paired with the right conte
     expect(word.examples[0]).toContain('{' + id + '}')
     expect(word.examplesTr?.[0]).toContain(phrase)
   }
+})
+
+describe('answer options do not give the answer away', () => {
+  // Three options: chance is one in three. Before v0.12.0 the longest option was right in 77% of the word checks.
+  const share = (sets: string[][]) => sets.filter(([right = '', ...wrong]) => wrong.every(o => o.length < right.length)).length / sets.length
+  it.each([
+    ['word checks', () => content.words.flatMap(w => w.check ? [w.check.options] : [])],
+    ['reading', () => content.passages.flatMap(p => p.questions.map(q => q.options))],
+    ['listening', () => content.listening.map(x => x.options)],
+    ['stories', () => content.stories.flatMap(s => s.questions.map(q => q.options))],
+  ] as const)('the longest option is about as often right as chance: %s', (_, sets) => {
+    expect(share(sets())).toBeGreaterThan(0.2)
+    expect(share(sets())).toBeLessThan(0.42)
+  })
+  it('never repeats an option', () => {
+    for (const w of content.words) if (w.check) expect(new Set(w.check.options).size, w.id).toBe(w.check.options.length)
+  })
+  it('no wrong option only extends another one ("Bored" / "Bored and tired")', () => {
+    const sets = [...content.words.flatMap(w => w.check ? [w.check.options] : []), ...content.passages.flatMap(p => p.questions.map(q => q.options)), ...content.listening.map(x => x.options)]
+    expect(sets.filter(([, ...wrong]) => wrong.some(a => wrong.some(b => a !== b && b.startsWith(`${a} `))))).toEqual([])
+  })
+})
+
+it('every word outside the teaching trial has four contexts, each used once in the whole bank', () => {
+  const frozen = new Set(PAIRS.flat() as string[])
+  for (const w of content.words) if (!frozen.has(w.id)) expect(w.examples.length, w.id).toBeGreaterThanOrEqual(4)
+  const all = content.words.flatMap(w => [...w.examples, ...(w.transfer ? [w.transfer.text] : [])]).map(e => e.replace(/[{}]/g, ''))
+  expect(new Set(all).size).toBe(all.length)
+  // The words of the trial must not change while it runs.
+  for (const id of frozen) expect(content.wordById.get(id)!.examples, id).toHaveLength(2)
 })

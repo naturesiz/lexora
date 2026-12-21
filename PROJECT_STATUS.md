@@ -215,3 +215,15 @@ Recordings are the default. A device voice chosen earlier in Settings stays in u
 About 6.7 MB per accent. The precache stays at 1624 KiB.
 
 Verified: a test requires a file for every text in both accents, and Chromium E2E plays a real recording offline and falls back to the device voice when the accent is not stored. Not verified: how each word sounds to a person, and playback on physical iPadOS.
+
+## Content and lesson contexts (v0.12.0)
+
+The bank has 303 words: 180 reviewed words from PR #1 joined the 123. Every word outside the teaching trial has four example sentences with Turkish lines. The lesson uses a different sentence for understanding, use, listening and transfer, and reviews pick any of them. The twenty trial words are unchanged until the trial ends.
+
+The longest option was right in 77% of word checks and 70% of reading questions. It is now right in 28% and 35% (chance is 33%), and a test keeps every question set between 20% and 42%.
+
+Corrected the translation of substantial, a wrong synonym of weather and an example of vicarious that asked for the adverb. New B2 words have meaning contrasts. New words have no symbol strip.
+
+All 1,603 texts and the voice sample have recordings in both accents, about 17 MB per accent. Downloading them stays optional and per accent.
+
+The texts have not been reviewed by a bilingual editor. Physical iPad behavior is unverified.

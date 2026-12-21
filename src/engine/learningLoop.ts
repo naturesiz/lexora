@@ -1,7 +1,7 @@
 import type { Word } from '../content/schema'
 import type { DnaKey, QuestionKind, WordDna } from '../db/types'
 import { channelStrength, DNA_KEYS } from './dna'
-import { firstAvailable, type GenContext } from './questions/generate'
+import { firstAvailable, lessonExample, type GenContext } from './questions/generate'
 import type { Question } from './questions/types'
 import { shuffle, type Rng } from './random'
 import { RATING, type ReviewRating } from './fsrs'
@@ -50,7 +50,8 @@ export function buildLoopQueue(wordIds: string[], fromStage: Record<string, numb
 export function questionForStep(w: Word, stage: number, ctx: GenContext): Question | null {
   const def = STAGES[stage]
   if (!def || def.kinds.length === 0) return null
-  return firstAvailable(w, def.kinds, ctx)
+  const step = def.key === 'use' || def.key === 'hear' || def.key === 'transfer' ? def.key : undefined
+  return firstAvailable(w, def.kinds, { ...ctx, example: step ? lessonExample(w, step) : 0 })
 }
 
 /** Space retries with other words only. Never pass the next stage of this word. */
