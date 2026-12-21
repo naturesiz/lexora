@@ -1,7 +1,7 @@
 import type { TFn } from '../i18n'
 import { PROFILE_COLORS } from '../db/defaults'
 import { useLayoutEffect, useEffect, useRef, useState, type ReactNode } from 'react'
-import { Check, Volume2 } from 'lucide-react'
+import { Check, Settings, Volume2, X } from 'lucide-react'
 import type { Cefr } from '../content/schema'
 import { speak, stopSpeaking, type Playback } from '../lib/speech'
 import { useActiveProfile, useT } from '../state/hooks'
@@ -82,6 +82,13 @@ export function PageHeader({ title, subtitle, actions, eyebrow }: { title: React
   )
 }
 
+/** Opens Settings over the current screen. */
+export function SettingsButton({ className = 'icon-btn' }: { className?: string }) {
+  const t = useT()
+  const open = useApp(s => s.openSettings)
+  return <button className={className} aria-label={t('nav.settings')} onClick={() => open(true)}><Settings /></button>
+}
+
 export function Segmented<T extends string | number>({ value, options, onChange, label }: { value: T; options: Array<{ value: T; label: string }>; onChange: (v: T) => void; label?: string }) {
   return (
     <div className="segmented" role="group" aria-label={label}>
@@ -96,7 +103,8 @@ export function Switch({ checked, onChange, label }: { checked: boolean; onChang
   return <button type="button" role="switch" aria-checked={checked} aria-label={label} className="switch" onClick={() => onChange(!checked)}><span /></button>
 }
 
-export function Dialog({ open, onClose, title, children }: { open: boolean; onClose: () => void; title: string; children: ReactNode }) {
+export function Dialog({ open, onClose, title, children, page }: { open: boolean; onClose: () => void; title: string; children: ReactNode; page?: boolean }) {
+  const t = useT()
   const ref = useRef<HTMLDialogElement>(null)
   useLayoutEffect(() => {
     const dialog = ref.current
@@ -126,8 +134,13 @@ export function Dialog({ open, onClose, title, children }: { open: boolean; onCl
         }
       }}
       onMouseDown={e => { if (e.target === e.currentTarget) onClose() }}>
-      <div className="dialog">
-        <h2 className="section-title">{title}</h2>
+      <div className={page ? 'dialog dialog-page' : 'dialog'}>
+        {page
+          ? <div className="dialog-head">
+              <h2 className="page-title">{title}</h2>
+              <button className="icon-btn" aria-label={t('common.close')} onClick={onClose}><X /></button>
+            </div>
+          : <h2 className="section-title">{title}</h2>}
         {children}
       </div>
     </dialog>

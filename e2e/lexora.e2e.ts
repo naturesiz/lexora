@@ -924,3 +924,54 @@ test('Today asks for a backup, records it and lets the learner postpone it', asy
   await page.goto('/#/settings')
   await expect(page.getByText(/^Last backup on this device: /)).toBeVisible()
 })
+
+test('settings open over a lesson and return to the same step', async ({ page }) => {
+  await page.goto('/#/session/learn?word=family&n=1')
+  await buildExample(page)
+  const pick = (answer: string) => page.getByRole('group').getByText(answer, { exact: true }).click()
+  for (const answer of ['aile', 'In a small town near the sea', 'family']) {
+    await pick(answer)
+    await button(page, 'Continue').click()
+  }
+  await page.getByRole('textbox').fill('fam')
+  const count = await page.locator('.session-count').innerText()
+
+  await button(page, 'Settings').click()
+  const settings = page.getByRole('dialog')
+  await expect(settings.getByText(/Your lesson is waiting/)).toBeVisible()
+  await expect(settings.getByRole('button', { name: /Reset|Delete|Switch profile|Check for updates/ })).toHaveCount(0)
+  await settings.getByRole('button', { name: 'Nature', exact: true }).click()
+  await settings.getByRole('button', { name: 'Dark', exact: true }).click()
+  await settings.getByRole('button', { name: 'Türkçe', exact: true }).click()
+  await page.getByRole('dialog', { name: 'Ayarlar' }).getByRole('button', { name: 'Kapat', exact: true }).click()
+
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page.locator('.session-count')).toHaveText(count)
+  await expect(page.getByRole('textbox')).toHaveValue('fam')
+  await page.getByRole('textbox').fill('family')
+  await button(page, 'Kontrol et').click()
+  await expect(page.getByText('Doğru', { exact: true })).toBeVisible()
+  await button(page, 'Devam et').click()
+  await expect(page.getByText('· 5/6')).toBeVisible()
+})
+
+test('settings are one tap away on every main screen and keep it open', async ({ page }) => {
+  for (const path of ['', 'learn', 'practice', 'practice/stories', 'progress', 'words', 'words/family']) {
+    await page.goto('/#/' + path)
+    await button(page, 'Settings').click()
+    const settings = page.getByRole('dialog', { name: 'Settings' })
+    await expect(settings.getByRole('button', { name: 'Reset learning data' })).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(settings).toHaveCount(0)
+    expect(new URL(page.url()).hash).toBe('#/' + path)
+  }
+  // Messages must be readable above the panel, and leaving the profile closes it.
+  await button(page, 'Settings').click()
+  await button(page, 'Reset level').click()
+  await page.getByRole('dialog', { name: 'Reset level' }).getByRole('button', { name: 'Reset level' }).click()
+  await expect(page.getByRole('dialog').locator('.toast')).toBeVisible()
+  await button(page, 'Switch profile').click()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page.getByText('Add profile')).toBeVisible()
+})

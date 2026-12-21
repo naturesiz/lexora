@@ -272,6 +272,7 @@ export const en = {
   'words.scoreExplain': 'Recent answers carry more weight. Each skill reaches its full weighting after 3 attempts. Matching rounds do not affect Word DNA. The stability component reaches full credit at 60 days of memory stability. FSRS estimates your current recall probability separately.',
 
   'settings.title': 'Settings', 'settings.profile': 'Profile', 'settings.learning': 'Learning', 'settings.appearance': 'Appearance', 'settings.audio': 'Audio & pronunciation', 'settings.data': 'Data & privacy', 'settings.about': 'About',
+  'settings.duringSession': 'Your lesson is waiting where you left it. The learning method changes with the next lesson. Profile, reset, restore and update options are available after it.',
   'settings.uiLang': 'Interface language', 'settings.accent': 'English variety', 'settings.dailyMinutes': 'Daily study time', 'settings.newWords': 'New words per day',
   'settings.theme': 'Theme', 'settings.theme.system': 'System', 'settings.theme.light': 'Light', 'settings.theme.dark': 'Dark', 'settings.fontSize': 'Text size', 'settings.reduceMotion': 'Reduce motion',
   'settings.speechRate': 'Speech rate', 'settings.autoplay': 'Play pronunciation automatically', 'settings.testVoice': 'Test voice', 'settings.noVoice': 'No English voice found on this device. Your own words cannot be read aloud; built-in content is not affected.',

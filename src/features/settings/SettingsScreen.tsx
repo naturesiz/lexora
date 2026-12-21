@@ -46,7 +46,8 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   )
 }
 
-export default function SettingsScreen() {
+/** During a lesson or test, hide what would replace the profile, erase its data or reload the app underneath. */
+export default function SettingsScreen({ panel, duringSession }: { panel?: boolean; duringSession?: boolean }) {
   const t = useT()
   const p = useProfile()
   const navigate = useNavigate()
@@ -100,8 +101,9 @@ export default function SettingsScreen() {
   }
 
   return (
-    <div className="page page-narrow rise-in">
-      <PageHeader title={t('settings.title')} />
+    <div className={panel ? 'stack-lg' : 'page page-narrow rise-in'}>
+      {!panel && <PageHeader title={t('settings.title')} />}
+      {duringSession && <p className="muted">{t('settings.duringSession')}</p>}
 
       <Section title={t('settings.profile')}>
         <Row label={t('onboard.name')}>
@@ -110,7 +112,7 @@ export default function SettingsScreen() {
         <Row label={t('onboard.color')}>
           <ProfileColors t={t} value={p.color} onChange={color => void updateProfile(p.id, { color })} />
         </Row>
-        <Row label={t('nav.switchProfile')}><button className="btn btn-secondary btn-sm" onClick={() => { setActive(null); navigate('/profiles') }}>{t('nav.switchProfile')}</button></Row>
+        {!duringSession && <Row label={t('nav.switchProfile')}><button className="btn btn-secondary btn-sm" onClick={() => { setActive(null); navigate('/profiles') }}>{t('nav.switchProfile')}</button></Row>}
       </Section>
 
       <Section title={t('settings.learning')}>
@@ -130,9 +132,9 @@ export default function SettingsScreen() {
             ))}
           </div>
         </Row>
-        <Row label={t('placement.title')} hint={p.level.overall ? `${p.level.overall} · ${t(`level.${p.level.overall}`)}` : t('today.levelUnknown')}>
+        {!duringSession && <Row label={t('placement.title')} hint={p.level.overall ? `${p.level.overall} · ${t(`level.${p.level.overall}`)}` : t('today.levelUnknown')}>
           <button className="btn btn-secondary btn-sm" onClick={() => navigate('/placement')}>{p.placementAt ? t('placement.retake') : t('onboard.takeTest')}</button>
-        </Row>
+        </Row>}
       </Section>
 
       <Section title={t('settings.appearance')}>
@@ -200,18 +202,20 @@ export default function SettingsScreen() {
             <button className="btn btn-secondary btn-sm" onClick={() => void saveBackupFile()}><Download /> {t('common.all')}</button>
           </div>
         </Row>
-        <Row label={t('settings.restore')}>
+        {!duringSession && <Row label={t('settings.restore')}>
           <RestoreBackup key={p.id} />
-        </Row>
+        </Row>}
         <Row label={t('settings.privacy')} hint={t('settings.privacyText')}><span /></Row>
-        <Row label={t('settings.resetPlacement')} hint={t('settings.resetPlacementText')}>
-          <button className="btn btn-danger btn-sm" onClick={() => setConfirm('placement')}>{t('settings.resetPlacement')}</button>
-        </Row>
-        <Row label={t('settings.reset')} hint={t('settings.resetText')}><button className="btn btn-danger btn-sm" onClick={() => setConfirm('reset')}>{t('settings.reset')}</button></Row>
-        <Row label={t('settings.deleteProfile')} hint={t('settings.deleteText')}><button className="btn btn-danger btn-sm" onClick={() => setConfirm('delete')}>{t('settings.deleteProfile')}</button></Row>
+        {!duringSession && <>
+          <Row label={t('settings.resetPlacement')} hint={t('settings.resetPlacementText')}>
+            <button className="btn btn-danger btn-sm" onClick={() => setConfirm('placement')}>{t('settings.resetPlacement')}</button>
+          </Row>
+          <Row label={t('settings.reset')} hint={t('settings.resetText')}><button className="btn btn-danger btn-sm" onClick={() => setConfirm('reset')}>{t('settings.reset')}</button></Row>
+          <Row label={t('settings.deleteProfile')} hint={t('settings.deleteText')}><button className="btn btn-danger btn-sm" onClick={() => setConfirm('delete')}>{t('settings.deleteProfile')}</button></Row>
+        </>}
       </Section>
 
-      <Section title={t('settings.install')}>
+      {!duringSession && <Section title={t('settings.install')}>
         {standalone ? <Row label={t('install.installed')}><span className="badge badge-success">✓</span></Row> : (
           <>
             {deferredInstall && <Row label={t('install.title')}><button className="btn btn-primary btn-sm" onClick={() => void deferredInstall?.prompt()}><Smartphone /> {t('install.button')}</button></Row>}
@@ -221,11 +225,11 @@ export default function SettingsScreen() {
             <Row label="Windows" hint={t('install.windows')}><span /></Row>
           </>
         )}
-      </Section>
+      </Section>}
 
       <Section title={t('settings.about')}>
         <Row label={t('settings.version')}><span className="num muted">{__APP_VERSION__}</span></Row>
-        <UpdateControls />
+        {!duringSession && <UpdateControls />}
         <Row label={t('settings.content')} hint={content.packs.map((x) => x.license).filter((v, i, a) => a.indexOf(v) === i).join(' · ')}>
           <span className="muted num" style={{ fontSize: 'var(--text-sm)' }}>{t('settings.contentPacks', { n: content.packs.length, w: content.words.length })}</span>
         </Row>

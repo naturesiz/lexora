@@ -237,3 +237,7 @@ Progress stores totals of answers older than 35 days in `meta`. With 43,800 answ
 Nature has an optional spaced review (off by default). A word written without help on three days in a row waits for its FSRS date; help or a mistake brings it back daily. In a simulated year with every answer right, day 365 asks 1,092 words with the daily default and 18 with spacing. Schema 6 adds the optional `natureStreak`.
 
 Physical iPad behavior and the effect of spacing on retention remain unverified.
+
+## Settings from every screen (v0.14.0)
+
+Settings open over the current screen, lessons, reviews, tests and stories included, and closing them returns to the same step. Below 900 px there was no way to reach Settings at all; every screen now has a button. During a lesson or test the panel hides profile switching, resets, restore, deletion and updates. A new learning method applies from the next lesson, a new language from the next question. The answer clock stops while the panel is open and the answer still counts as unaided. An exam deadline keeps running.

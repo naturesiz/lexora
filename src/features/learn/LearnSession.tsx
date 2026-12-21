@@ -26,7 +26,8 @@ export function LearnSession() {
   const lang = useLang()
   const p = useProfile()
   const navigate = useNavigate()
-  const nature = p.settings.learningMode === 'nature'
+  // Settings can change during the lesson. The method applies to the next one, the language to the next question.
+  const [nature] = useState(p.settings.learningMode === 'nature')
   const [params] = useSearchParams()
   const [data, setData] = useState<Loaded | null>(null)
   const [queue, setQueue] = useState<LoopStep[]>([])
@@ -80,7 +81,7 @@ export function LearnSession() {
     // Nature keeps its own two closing rounds.
     if (plan && step.stage <= LAST_STAGE) return planQuestion(word, step.stage, { pool: data.pool, lang }, planText(plan, lang).later)
     return (nature ? natureQuestion : questionForStep)(word, step.stage, { pool: data.pool, lang })
-  }, [step, word, data, lang, nature, plan])
+  }, [step, word, data, nature, plan]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const total = useMemo(() => (data ? data.queue.length : 1), [data])
 

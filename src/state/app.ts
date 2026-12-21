@@ -12,6 +12,9 @@ export interface Toast { id: number; text: string; action?: { label: string; run
 interface AppState {
   activeProfileId: string | null
   toasts: Toast[]
+  /** Settings lie over the current screen, so a lesson underneath keeps its step. */
+  settingsOpen: boolean
+  openSettings: (open: boolean) => void
   setActiveProfile: (id: string | null) => void
   toast: (text: string, action?: Toast['action'], ttl?: number) => void
   dismissToast: (id: number) => void
@@ -26,6 +29,8 @@ let toastSeq = 0
 export const useApp = create<AppState>((set, get) => ({
   activeProfileId: readActive(),
   toasts: [],
+  settingsOpen: false,
+  openSettings: (settingsOpen) => set({ settingsOpen }),
   setActiveProfile: (id) => {
     try { if (id) localStorage.setItem(ACTIVE_KEY, id); else localStorage.removeItem(ACTIVE_KEY) } catch { /* private mode */ }
     set({ activeProfileId: id })

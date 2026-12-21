@@ -41,7 +41,9 @@ export function ReviewSession() {
   const lang = useLang()
   const p = useProfile()
   const [params] = useSearchParams()
-  const nature = p.settings.learningMode === 'nature' && params.get('source') === 'nature'
+  // Settings can change during the review. The method applies to the next one.
+  const [natureMode] = useState(p.settings.learningMode === 'nature')
+  const nature = natureMode && params.get('source') === 'nature'
   const [newCount, setNewCount] = useState(0)
   const planned = params.has('n')
   const limit = Math.min(MAX_PER_SESSION, Math.max(1, Math.floor(Number(params.get('n'))) || MAX_PER_SESSION))
