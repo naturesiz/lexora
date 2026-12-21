@@ -98,4 +98,6 @@ Use the same Nature profile on iPad for at least eight calendar dates to include
 
 On iPad, resume a lesson at spelling with yesterday’s review pending. Check that the first screen shows the word and its memory cue, then explicitly start Quick review. Verify both reset confirmations with a disposable profile. Monitor whether learners still choose cumulative review after completing new words.
 
+## v0.8.0 guided practice follow-up
+
 Validate guided practice on iPad in portrait and landscape, including a resumed B2 session offline. Compare delayed unaided recall and abandonment before extending the situation contrasts beyond B2. Prioritize bespoke illustrations where symbol sequences are ambiguous.

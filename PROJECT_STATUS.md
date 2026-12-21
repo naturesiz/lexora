@@ -184,7 +184,7 @@ Verified offline with a synthetic Turkish profile in Chromium touch emulation (8
 
 Learning and placement resets have separate confirmations. Both keep personal dictionary entries, settings and other profiles. Scope isolation and transaction rollback are covered in the database tests.
 
-## Guided word practice (pending release)
+## Guided word practice (v0.8.0)
 
 Both learning modes now require rebuilding an example before leaving a new or resumed teaching card. Of the 123 bundled words, 30 have existing animated scenes and 93 have three captioned symbol panels. The 21 B2 words include an extra meaning contrast. For deliberately, two phones show how missing a message differs from consciously ignoring it. These activities do not count as independent recall.
 
