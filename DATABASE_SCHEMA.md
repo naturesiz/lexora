@@ -1,4 +1,4 @@
-# Database Schema (IndexedDB via Dexie) — version 3
+# Database Schema (IndexedDB via Dexie) — version 4
 
 DB name `lexora`. Defined in `src/db/db.ts`, types in `src/db/types.ts`.
 
@@ -37,3 +37,7 @@ Keep all stores and indexes. Default legacy profiles to adaptive study without c
 
 ## Version 3
 Add compound attempt indexes for per-profile type and word history. IndexedDB builds them without rewriting answers. Optional unassisted records an uninterrupted answer without hint or typo. Missing values are unknown and never provide a speed bonus. Export schema 3 and accept 1–3. Older apps cannot import v3 files.
+
+## Version 4
+
+Keep stores and indexes unchanged. Nature quick review attempts now carry optional `natureReview` with local ISO calendar keys `learned` and `reviewed` and a boolean `hintUsed`. The original graduation date and local save date travel with the answer across time zones. Older records remain untouched. Other reviews and the optional writing workshop do not create a Nature measurement. Export schema 4 and accept schemas 1–4. Earlier clients cannot import version 4 backups.

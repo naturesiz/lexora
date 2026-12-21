@@ -169,3 +169,9 @@ A local offline Chromium touch simulation at 820 × 1180 used a synthetic profil
 An optional workshop opens from the Nature learning summary or Learn. The 42 bilingual stories span all 123 bundled vocabulary IDs across A1–C2. Each has a comprehension check and a writing prompt. The model disappears while the learner writes. Missing targets and bare lists prompt revision. Once the word check passes, the model returns for comparison. The check recognises headwords and marked example forms, not every possible inflection. It cannot judge grammar, originality or meaning.
 
 Local Chromium touch simulation at 820 × 1180 completed the 27-step family/morning/hungry lesson offline. Verified the missing-word prompt, reopening via Learn in Turkish with an empty draft, bare-list feedback, comparison and translation. Speech was mocked. Physical iPadOS and retention impact remain unverified. Compared with phase 18, the local PWA precache grew from 1457.25 to 1494.52 KiB. The shared registry includes the stories and grew from 39.81 to 49.77 kB gzip.
+
+## Phase 20 · Nature recall after one and seven days (unreleased)
+
+Progress reports unassisted correct answers out of written Nature quick reviews on each exact local calendar checkpoint. It lists hints and choice questions separately, and compares words written at both checkpoints. A new optional source marker on attempts prevents older reviews and unrelated quizzes from entering these counts. Backup schema 4 reads versions 1–4.
+
+Verified offline in Chromium touch emulation (820 × 1180) with a synthetic profile, mocked speech and simulated calendar. Day 1 yielded one independent success in two written tests plus a choice. Day 7 yielded three in three. The paired comparison included only the two common written targets and showed one then two independent successes after a Turkish offline reload. These are test fixtures. Physical iPad behavior and actual learning outcomes remain unverified.

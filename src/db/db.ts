@@ -43,10 +43,13 @@ export class LexoraDB extends Dexie {
     this.version(3).stores({
       attempts: 'id, profileId, [profileId+at], [profileId+skill], [profileId+topic], updatedAt, [profileId+kind+at], [profileId+wordId+at]',
     }).upgrade(() => { /* No existing row can prove that a hint was not used. */ })
+    this.version(4).stores({}).upgrade(() => {
+      // Older reviews have no reliable source or local review date. Do not backfill.
+    })
   }
 }
 
-export const DB_SCHEMA_VERSION = 3
+export const DB_SCHEMA_VERSION = 4
 
 export let db = new LexoraDB()
 

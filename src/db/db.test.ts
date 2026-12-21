@@ -151,3 +151,33 @@ it('indexes v2 history without fabricating timing quality and grades only this p
     expect(parseBackup(JSON.stringify({ ...backup, schemaVersion: 2, attempts: [row] })).ok).toBe(true)
   } finally { await db.delete() }
 })
+
+it('preserves v3 history and round trips only explicitly tagged Nature quick reviews', async () => {
+  const old = new Dexie('nature-v4')
+  old.version(3).stores({ attempts: 'id, profileId, [profileId+at], [profileId+skill], [profileId+topic], updatedAt, [profileId+kind+at], [profileId+wordId+at]' })
+  const prior = { id: 'prior', profileId: 'p', wordId: 'family', itemId: 'family', kind: 'recall-typed',
+    context: 'review', skill: 'vocabulary', correct: true, unassisted: true, at: 100, updatedAt: 100, ms: 3000 }
+  await old.table('attempts').add(prior)
+  old.close()
+  __setDb(new LexoraDB('nature-v4'))
+  await db.open()
+  try {
+    expect(await db.attempts.get({ id: 'prior', profileId: 'p' })).toEqual(prior)
+    await db.profiles.add(newProfile('p', 'Mira', '#123'))
+    const backup = await exportBackup('p')
+    expect(parseBackup(JSON.stringify({ ...backup, schemaVersion: 3 })).ok).toBe(true)
+    const q = meaningChoice(content.wordById.get('family')!, { pool: content.words, lang: 'en' })
+    const answer = { chosen: q.answer, ms: 1200, correct: true, unassisted: true }
+    await repo.recordAnswer('p', q, answer, 'review', undefined, '2026-01-01')
+    await repo.recordAnswer('p', { ...q, uid: 'regular' }, answer, 'review')
+    const saved = await exportBackup('p')
+    expect(saved.schemaVersion).toBe(4)
+    const parsed = parseBackup(JSON.stringify(saved))
+    if (!parsed.ok) throw new Error(parsed.error)
+    const tagged = parsed.data.attempts.filter(a => a.natureReview)
+    expect(tagged).toHaveLength(1)
+    expect(tagged[0]?.natureReview).toEqual({ learned: '2026-01-01', reviewed: dateKey(tagged[0]!.at), hintUsed: false })
+    expect(parseBackup(JSON.stringify({ ...saved, attempts: [{ ...prior, natureReview: {
+      learned: 'invalid', reviewed: '2026-01-02', hintUsed: false } }] })).ok).toBe(false)
+  } finally { await db.delete() }
+})

@@ -85,3 +85,7 @@ Measure daily review duration as Nature accumulates words. The planner still est
 ## Phase 19 follow-up
 
 Check the writing flow with the physical iPad keyboard and Turkish interface. Ask learners to retell a story with a different ending and check how often the targets fit that change naturally. For phase 20, measure delayed unaided recall separately from assisted practice. Keep the writing drafts private.
+
+## Phase 20 follow-up
+
+On a physical iPad, verify that day 1 and day 7 Quick Review results survive offline restart and backup restore. Check the device calendar after time-zone changes. Compare recognition coverage with written coverage before using the results to adjust any learning policy. A comparison of teaching techniques would additionally require logging actual exposure to each technique.

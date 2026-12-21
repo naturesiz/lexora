@@ -115,7 +115,7 @@ export function ReviewSession() {
         if (!question) return
         rating = await reviewGrade(p.id, question, value)
         await recordAnswer(p.id, question, value, 'review',
-          () => reviewWord(p.id, cur.s.wordId, rating, elapsed, nature))
+          () => reviewWord(p.id, cur.s.wordId, rating, elapsed, nature), nature ? cur.s.natureDay : undefined)
       } else {
         rating = value
         await reviewWord(p.id, cur.s.wordId, rating, elapsed, nature)

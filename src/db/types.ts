@@ -98,6 +98,8 @@ export type QuestionKind =
   | 'grammar' | 'error-correction' | 'reading' | 'scenario'
 
 export interface Attempt {
+  /** Local calendar keys captured only for Nature quick reviews. */
+  natureReview?: { learned: string; reviewed: string; hintUsed: boolean }
   /** No hint, typo or interruption. Unknown for legacy answers. */
   unassisted?: boolean
   id: string
