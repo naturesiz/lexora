@@ -1,3 +1,4 @@
+import { MemoryScene } from '../learn/MemoryScene'
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { ArrowLeft, Pause, Play, Star, Trash2, Sparkles } from 'lucide-react'
@@ -45,6 +46,7 @@ export default function WordScreen() {
       </div>
 
       <WordHeading w={w} />
+      <MemoryScene key={w.id} word={w} />
       <section className="card card-pad-lg"><WordDetails w={w} /></section>
 
       <section className="card stack">

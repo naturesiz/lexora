@@ -105,3 +105,5 @@
 
 /* ---------- Summary ---------- */
 .summary-hero { text-align: center; display: flex; flex-direction: column; align-items: center; gap: var(--space-3); }
+
+.memory-scene { display: block; width: 100%; aspect-ratio: 5 / 2; border-radius: var(--radius-md); }

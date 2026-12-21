@@ -78,3 +78,7 @@ Integrate #24–31 together through one release PR. Keep the build-only Workbox 
 ## 2026-12-21 · Nature closing rounds
 
 Select memory cues from authored word data without external services. Keep the existing v3 backup range. An unfinished word without a card at checkpoint 7 repeats the association round before the unaided test after reopening. Switching to Adaptive resumes at its last transfer step. This may repeat a prompt but cannot skip the last required answer. A successful same-day response is practice evidence only.
+
+## 2026-12-21 · Curated scenes
+
+Use a fixed list of illustrated words and localized captions. No content-derived URLs, new storage, generated pronunciations or network requests to external services. Only the English headword goes to speech synthesis. Preserve the ordinary practice route for unillustrated words. Focus the new Nature heading to avoid scrolling past the scene on small displays.

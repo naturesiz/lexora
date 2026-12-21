@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <defs><pattern id="pins" width="24" height="18" patternUnits="userSpaceOnUse"><rect width="12" height="18" fill="#ffe08a"/></pattern></defs>
+  <path fill="#134848" d="M0 0H600V240H0Z"/>
+  <g fill="none" stroke="#27736a" stroke-width="6"><path d="M0 30h85l90 90m-175 80h78l75-75m-153 4h108m492-91H467l-50 50m183 115H493l-90-90M371 0v62"/></g>
+  <ellipse fill="#0a3036" cx="286" cy="213" rx="222" ry="14"/>
+  <g transform="rotate(-9 198 120)">
+    <path fill="url(#pins)" d="M120 18h156v200H120Z"/><path transform="rotate(90 198 118)" fill="url(#pins)" d="M120 18h156v200H120Z"/>
+    <rect x="118" y="38" width="160" height="160" rx="19" fill="#24223d" stroke="#88c6af" stroke-width="5"/>
+    <rect x="138" y="58" width="120" height="120" rx="12" fill="#394060"/>
+    <path d="M171 105v10m54-10v10m-44 17q17 21 34 0" fill="none" stroke="#a0ffe3" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="128" cy="52" r="4" fill="#ffe08a"/>
+  </g>
+  <path d="M271 63q98-63 116 25" fill="none" stroke="#fff8dd" stroke-width="5"/>
+  <g transform="rotate(13 418 118)">
+    <path fill="#ff7852" stroke="#552b3b" stroke-width="5" d="M313 113l55-61h151v132H368Z"/>
+    <circle cx="352" cy="115" r="9" fill="#143b40"/>
+    <circle cx="438" cy="118" r="49" fill="#ffc044" stroke="#9c4d2f" stroke-width="5"/>
+    <circle cx="438" cy="118" r="38" fill="#ffe29b"/>
+    <path d="M425 108l15-13v44m-14 0h28" fill="none" stroke="#ad5428" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <path fill="#fff6c7" d="M67 55l6 21 21 6-21 6-6 21-6-21-21-6 21-6Zm478-24 5 16 16 5-16 5-5 16-5-16-16-5 16-5Z"/>
+</svg>

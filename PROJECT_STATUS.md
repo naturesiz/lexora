@@ -141,3 +141,7 @@ Question latency counts foreground time until submission. Listening starts after
 ## Phase 14 · Nature practice (unreleased)
 
 Nature interleaves nine steps per new word. The 122 bundled entries select 56 adjective contrasts, 39 sentence reconstructions and 27 phrase completions. A definition prompt covers sparse entries. The final Turkish-to-English round hides optional hints and does not accept one-edit typos. Only a correct final response moves a new Nature word into spaced review. Three new words per day, cumulative review and Adaptive's seven stages remain in place. A local offline touch simulation (820 × 1180) completed all 27 steps with simulated speech. Real iPadOS, retention and lesson duration remain unverified.
+
+## Phase 15 · Memory scenes (unreleased)
+
+Four original offline SVG illustrations accompany Nature introductions and dictionary entries. Dungeon, buy and cheap use Turkish sound associations. Morning uses a visual cue only. The new B2 dungeon entry brings the bundled total to 123. Its level is an editorial estimate. Scene controls are absent during scored questions. Check real iPad speech and delayed recall before expanding the pilot.

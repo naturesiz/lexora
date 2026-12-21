@@ -35,7 +35,7 @@ async function createProfile(page: Page, name: string) {
 test.beforeEach(async ({ page }) => {
   // Chromium headless has no installed speech engine. Model successful playback by default.
   await page.addInitScript(() => {
-    Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class {} })
+    Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class { text: string; constructor(text: string) { this.text = text } } })
     const voice = { name: 'Test', lang: 'en-GB', localService: true, voiceURI: 'test' }
     const synth = Object.assign(new EventTarget(), {
       getVoices: () => [voice],
@@ -477,4 +477,41 @@ test('Nature presents word-specific cues on a tablet and stays within the screen
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
     await page.goto('/#/settings')
   }
+})
+
+test('memory scenes load offline, speak only English and disappear before testing', async ({ page }) => {
+  await page.evaluate(async () => { await navigator.serviceWorker.ready })
+  await page.reload()
+  await page.getByText("Today's plan").first().waitFor()
+  await page.context().setOffline(true)
+  const scene = page.getByRole('region', { name: 'Memory scene' })
+  for (const id of ['cheap', 'morning', 'buy', 'dungeon']) {
+    await page.goto('/#/words/' + id)
+    await expect(scene.locator('img')).toHaveAttribute('src', new RegExp(id + '.svg$'))
+    await expect.poll(() => scene.locator('img').evaluate(img => (img as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
+  }
+  await expect(scene.getByText('DAN · CIN')).toBeVisible()
+  await page.evaluate(() => {
+    const speak = window.speechSynthesis.speak.bind(window.speechSynthesis)
+    window.speechSynthesis.speak = u => { document.title = u.text; speak(u) }
+  })
+  await button(page, 'Listen to the English pronunciation').click()
+  await expect(page).toHaveTitle('dungeon')
+  await button(page, 'Hide scene').click()
+  await expect(scene.locator('img')).toHaveCount(0)
+  await button(page, 'Show scene').click()
+  await expect(scene.locator('img')).toBeVisible()
+  await page.goto('/#/session/learn?word=dungeon&n=1')
+  await expect(button(page, 'Got it')).toBeVisible()
+  await expect(scene).toHaveCount(0)
+  await page.goto('/#/settings')
+  await button(page, 'Nature').click()
+  await expect(button(page, 'Nature')).toHaveAttribute('aria-pressed', 'true')
+  await page.goto('/#/session/learn?word=dungeon&n=1')
+  await expect(scene).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'dungeon' })).toBeInViewport()
+  await expect(scene.locator('img')).toBeInViewport({ ratio: 0.95 })
+  await button(page, 'Got it').click()
+  await expect(page.getByRole('group')).toBeVisible()
+  await expect(scene).toHaveCount(0)
 })

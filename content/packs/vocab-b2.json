@@ -892,6 +892,48 @@
         "Toplantının sonucunu bekliyoruz.",
         "Seçimin sonucunu kimse tahmin edemez."
       ]
+    },
+    {
+      "id": "dungeon",
+      "word": "dungeon",
+      "pos": "noun",
+      "level": "B2",
+      "categories": [
+        "general",
+        "travel"
+      ],
+      "ipa": "/ˈdʌn.dʒən/",
+      "tr": "zindan",
+      "definition": "a dark prison room, often below a castle",
+      "examples": [
+        "The guard heard two knocks from the {dungeon} below the castle.",
+        "Our guide unlocked the {dungeon} with a heavy iron key."
+      ],
+      "examplesTr": [
+        "Muhafız, kalenin altındaki zindandan iki tıkırtı duydu.",
+        "Rehberimiz ağır bir demir anahtarla zindanın kilidini açtı."
+      ],
+      "synonyms": [
+        "prison cell"
+      ],
+      "antonyms": [],
+      "family": [
+        "dungeons (n, plural)"
+      ],
+      "collocations": [
+        "dark dungeon",
+        "castle dungeon",
+        "dungeon door"
+      ],
+      "check": {
+        "q": "What did the guard hear?",
+        "options": [
+          "Two knocks",
+          "A bell ringing",
+          "Footsteps on the stairs"
+        ],
+        "ex": 0
+      }
     }
   ]
 }

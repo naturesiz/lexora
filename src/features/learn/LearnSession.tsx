@@ -1,3 +1,4 @@
+import { MemoryScene } from './MemoryScene'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { naturePlan, natureRoute } from '../../engine/studyMode'
 import { useNavigate, useSearchParams } from 'react-router-dom'
@@ -118,13 +119,14 @@ export function LearnSession() {
       </div>
       {step.stage === 0 ? (
         <div className="present fade-in" key={`p-${word.id}`}>
-          <WordHeading w={word} autoPlay={p.settings.autoPlayAudio} />
+          <WordHeading w={word} focus={nature} autoPlay={p.settings.autoPlayAudio} />
+          {nature && <MemoryScene word={word} />}
           {link && <div className="card card-pad-lg stack-sm">
             <strong>{t('nature.link')}</strong>
             <div>{t(`nature.${link.kind}`, { text: link.text })}</div>
           </div>}
           <div className="card card-pad-lg"><WordDetails w={word} /></div>
-          <button className="btn btn-primary btn-lg btn-block" autoFocus disabled={save.blocked} onClick={() => void save.run(async () => {
+          <button className="btn btn-primary btn-lg btn-block" autoFocus={!nature} disabled={save.blocked} onClick={() => void save.run(async () => {
             await markIntroduced(p.id, step.wordId, 1)
             advance(true)
           })}>{t('session.gotIt')}</button>

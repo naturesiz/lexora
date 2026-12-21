@@ -65,3 +65,7 @@ Compare delayed recall after Easy versus Good by question type before changing t
 ## Nature · Phase 14 follow-up
 
 On an installed iPad, compare recall without hints after one and seven days, total study time and retry counts. The 75-second planning estimate per new word is inherited and needs measurement. Check Turkish cues, keyboard visibility and resuming the closing rounds. Curated images and phonetic associations are separate follow-up work.
+
+## Phase 15 follow-up
+
+Compare the dungeon, cheap, buy and morning scenes on an installed iPad in portrait and landscape, with and without audio. Check that users can recall the English word after the scene disappears. Review sound cues with Turkish learners before scaling to the proposed 30-word pilot.

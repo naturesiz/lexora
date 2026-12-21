@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <defs><pattern id="awning" width="76" height="55" patternUnits="userSpaceOnUse"><path fill="#e86140" d="M0 0h38v29a19 19 0 0 1-38 0Z"/><path fill="#fff0cf" d="M38 0h38v29a19 19 0 0 1-38 0Z"/></pattern></defs>
+  <path fill="#91c9bf" d="M0 0H600V240H0Z"/><path fill="#276567" d="M318 0h282v240H318Z"/>
+  <path fill="url(#awning)" d="M304 0H600V54H304Z"/>
+  <g stroke="#31243a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#33607a" d="M70 240q5-79 81-84t84 84Z"/>
+    <path fill="#ffc387" d="M121 84h92v32l14 13-16 9q-7 42-58 30l-30-29Z"/>
+    <path fill="#472e3a" d="M118 131q-25-23-12-56h50l-8 46q-25-15-20 8ZM205 141q-15-14-29 5 20 10 29-5Z"/>
+    <path d="M191 112v5m-8-19 14 2"/>
+    <path fill="#353450" d="M72 84h182v9H72ZM100 83l16-60h81l19 60Z"/>
+    <path d="M108 66h100" stroke="#eb7450" stroke-width="13"/>
+    <path fill="#f27449" d="M137 171l28 12 24-13v27l-24-10-28 12Z"/>
+    <path fill="#33607a" d="M180 208q48 11 85-42l28 20q-35 58-76 62"/>
+    <path fill="#ffc387" d="M260 171q5-38 22-25l47-2q28 17-36 43Z"/>
+    <circle cx="298" cy="123" r="24" fill="#ffd35c"/><circle cx="298" cy="123" r="12" stroke="#df8a3c" stroke-width="4" fill="none"/>
+    <path fill="#d17e45" d="M330 180h270v60H330Z"/>
+    <g transform="rotate(33 448 122)">
+      <rect x="409" y="48" width="78" height="150" rx="39" fill="#eda242"/>
+      <path stroke="#ffe399" stroke-width="13" d="M416 93l36-21m-36 55 39-22m-38 56 39-22"/>
+    </g>
+    <path fill="#f5c98e" d="M372 112h122l-13 68h-97Z"/>
+  </g>
+  <path d="M264 110l-14-7m27-11-10-16m32 8V65" stroke="#fff7bd" stroke-width="7" stroke-linecap="round"/>
+</svg>
