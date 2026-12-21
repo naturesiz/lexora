@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { SpeakButton, TrReveal } from '../../components/ui'
+import { SettingsButton, SpeakButton, TrReveal } from '../../components/ui'
 import type { Word } from '../../content/schema'
 import { content } from '../../content/study'
 import { checkDraft, storyFor, writingTargets } from '../../engine/natureWriting'
@@ -18,7 +18,7 @@ export default function NatureWriting() {
   return (
     <div className="session">
       <main className="page page-narrow" style={{ width: '100%' }}>
-        <h1 className="page-title">{t('writing.title')}</h1>
+        <div className="row-between"><h1 className="page-title">{t('writing.title')}</h1><SettingsButton /></div>
         {p.settings.learningMode === 'nature' && targets.length
           ? <Workshop key={JSON.stringify([p.id, ...targets.map(w => w.id)])} words={targets} />
           : <p>{t('writing.empty')}</p>}

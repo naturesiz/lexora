@@ -1,8 +1,8 @@
-import { NavLink, Outlet, useNavigate } from 'react-router-dom'
+import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { BarChart3, BookOpen, Compass, Home, Library, Settings, Users } from 'lucide-react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useProfile, useT } from '../state/hooks'
-import { Avatar } from '../components/ui'
+import { Avatar, SettingsButton } from '../components/ui'
 import { db } from '../db/db'
 import { useApp } from '../state/app'
 
@@ -20,6 +20,8 @@ export function Shell() {
   const t = useT()
   const p = useProfile()
   const navigate = useNavigate()
+  const { pathname } = useLocation()
+  const openSettings = useApp(s => s.openSettings)
   const setActive = useApp((s) => s.setActiveProfile)
   const due = useLiveQuery(
     () => db.wordStates.where('[profileId+due]').between([p.id, 0], [p.id, Date.now()], true, true).filter((s) => s.status === 'review' || s.status === 'learning').count(),
@@ -42,7 +44,7 @@ export function Shell() {
               <Icon /> {label} {count ? <span className="count">{count}</span> : null}
             </NavLink>
           ))}
-          <NavLink to="/settings" className="nav-item"><Settings /> {t('nav.settings')}</NavLink>
+          <button className="nav-item" style={{ border: 0, background: 'transparent' }} onClick={() => openSettings(true)}><Settings /> {t('nav.settings')}</button>
         </nav>
         <div className="sidebar-footer">
           <button className="nav-item" style={{ width: '100%', border: 0, background: 'transparent' }}
@@ -54,6 +56,7 @@ export function Shell() {
         </div>
       </aside>
       <main className="main" id="main">
+        {pathname !== '/settings' && <SettingsButton className="icon-btn main-settings" />}
         <Outlet />
       </main>
       <nav className="tabbar" aria-label="Main">

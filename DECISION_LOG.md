@@ -160,3 +160,7 @@ The daily Nature review stays the default, because its cumulative check is the m
 Progress totals are a cache with one check, the number of old answers. Do not add them to backups. The answers remain the source.
 
 Store backup dates per device. A restored file does not prove that the new device has its own copy.
+
+## v0.14.0 · Settings are a layer, not a page
+
+Navigating to Settings unmounted the lesson. Open the same screen in a modal dialog over the route and keep the route for links. Hide the actions that would replace or erase the data the open lesson writes to, instead of handling every combination.

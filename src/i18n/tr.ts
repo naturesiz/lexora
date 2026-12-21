@@ -274,6 +274,7 @@ export const tr: Record<StringKey, string> = {
   'words.scoreExplain': 'Her beceride son yanıtların ağırlığı daha fazladır. Her beceri 3 denemeden sonra tam ağırlığıyla hesaba katılır. Eşleştirme turları Kelime DNA’sını etkilemez. Kalıcılık 60 günlük bellek istikrarında tam puana ulaşır. Hatırlama olasılığı, FSRS’in şu an için yaptığı ayrı bir tahmindir.',
 
   'settings.title': 'Ayarlar', 'settings.profile': 'Profil', 'settings.learning': 'Öğrenme', 'settings.appearance': 'Görünüm', 'settings.audio': 'Ses ve telaffuz', 'settings.data': 'Veri ve gizlilik', 'settings.about': 'Hakkında',
+  'settings.duringSession': 'Dersin kaldığın yerde bekliyor. Öğrenme yöntemi bir sonraki derste değişir. Profil, sıfırlama, geri yükleme ve güncelleme seçenekleri ders bitince açılır.',
   'settings.uiLang': 'Arayüz dili', 'settings.accent': 'İngilizce türü', 'settings.dailyMinutes': 'Günlük çalışma süresi', 'settings.newWords': 'Günlük yeni kelime',
   'settings.theme': 'Tema', 'settings.theme.system': 'Sistem', 'settings.theme.light': 'Açık', 'settings.theme.dark': 'Koyu', 'settings.fontSize': 'Yazı boyutu', 'settings.reduceMotion': 'Hareketi azalt',
   'settings.speechRate': 'Konuşma hızı', 'settings.autoplay': 'Telaffuzu otomatik çal', 'settings.testVoice': 'Sesi dene', 'settings.noVoice': 'Bu cihazda İngilizce ses bulunamadı. Kendi eklediğin kelimeler seslendirilemez, uygulamanın içeriği bundan etkilenmez.',

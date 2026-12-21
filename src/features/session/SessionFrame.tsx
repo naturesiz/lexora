@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react'
 import { X } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
-import { ProgressBar, ConfirmDialog } from '../../components/ui'
+import { ProgressBar, ConfirmDialog, SettingsButton } from '../../components/ui'
 import { useT } from '../../state/hooks'
 
 /** Distraction-free frame for learning sessions: close, progress, content. No navigation chrome. */
@@ -17,6 +17,7 @@ export function SessionFrame({ progress, count, children, footer, confirmExit = 
         <button className="icon-btn" aria-label={t('session.exit')} onClick={() => (confirmExit ? setAsk(true) : navigate(exitTo))}><X /></button>
         <ProgressBar value={progress} label={count} />
         <span className="session-count">{count}</span>
+        <SettingsButton />
       </div>
       <div className="session-stage">{children}</div>
       {footer && <div className="session-footer">{footer}</div>}

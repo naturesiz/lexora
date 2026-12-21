@@ -7,8 +7,8 @@ import { Shell } from './Shell'
 import { ErrorBoundary } from './ErrorBoundary'
 import { useAppearance } from './useAppearance'
 import { useRecordingDownload } from './useRecordingDownload'
+import { SettingsPanel } from './SettingsPanel'
 import { PwaPrompt } from './PwaPrompt'
-import { Toasts } from '../components/ui'
 import { db, requestPersistentStorage } from '../db/db'
 import { ProfilesScreen } from '../features/profiles/ProfilesScreen'
 
@@ -96,7 +96,7 @@ export function App() {
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </Suspense>
-          <Toasts />
+          <SettingsPanel />
         </HashRouter>
       </ActiveProfile>
     </ErrorBoundary>
