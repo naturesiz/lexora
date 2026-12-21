@@ -96,7 +96,7 @@ Settings, appearance, speech and translated labels share the selected profile. T
 - **Backup ownership** (v0.3.1) — incoming IDs owned by another profile are skipped even when newer. Four collision tests and a same-owner control cover this rule.
 - The content packs remain a starter collection. Reading, stories and scenarios still need more material.
 - **Placement**: item difficulties are author-assigned CEFR levels, not statistically calibrated. Treat results as a starting point.
-- **Listening** uses the device's speech synthesis; quality depends on installed voices (best on iOS/macOS). No recorded audio.
+- **Listening** plays bundled recordings since v0.11.0 (see Recorded voices). Personal words use the device voice.
 - **Reminders**: setting stored and permission requested, but no scheduled notifications are sent (needs push server).
 - **Story Mode / Simulator** use fixed authored content; they do not yet generate stories from *your* word list.
 - **Sync** between devices: not implemented; use Backup/Restore (JSON) to move data.
@@ -205,3 +205,13 @@ Ten words use a word-specific plan: scene without the word, key idea and pattern
 Nine new scenes are drawn by `scripts/scenes/draw.mjs`. The precache grew from 1542 to 1614 KiB.
 
 Verified with unit tests and Chromium E2E on desktop and phone sizes. Physical iPadOS, synthesized effect quality and the effect on retention remain unverified. The teaching texts have not been reviewed by a bilingual editor.
+
+## Recorded voices (v0.11.0)
+
+All 498 built-in texts (words, examples, unseen sentences, listening items, story paragraphs, dialogue lines) have a recording in a British voice (Emma) and an American voice (Bella). They are synthesized with Kokoro-82M (Apache-2.0) by `scripts/audio/`, not spoken by a person. The learner heard samples and approved the voices.
+
+Recordings are the default. A device voice chosen earlier in Settings stays in use. Personal words, and any recording that cannot load, use the device voice. The files are not precached: the app stores the selected accent in its own cache in the background, and Settings shows the exact count.
+
+About 6.7 MB per accent. The precache stays at 1624 KiB.
+
+Verified: a test requires a file for every text in both accents, and Chromium E2E plays a real recording offline and falls back to the device voice when the accent is not stored. Not verified: how each word sounds to a person, and playback on physical iPadOS.

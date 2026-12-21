@@ -136,3 +136,11 @@ Pair ten words with ten others of the same part of speech and similar level (`en
 A word keeps its technique until it graduates. In Nature mode the plan replaces questions 1–6 of a trial word. The three daily words, the cumulative review and the two closing rounds are unchanged.
 
 Show counts without percentages or a winner. Ten pairs from one learner cannot establish an effect, and the new lesson may also take longer.
+
+## v0.11.0 · Ship recordings instead of asking for a better device voice
+
+Safari does not offer the downloaded Premium voices to web apps, so the advice in Settings could not work. Generate every built-in text once and ship the files. No paid service and no runtime dependency.
+
+Name each file after a hash of its text (`content/spoken.ts`). Changed text can then never play an old recording, and a test fails until the new one exists. Keep the files out of the Workbox precache: an app update must not wait for them, and a learner needs one accent, not both. The service worker does not handle them. The app reads its own cache first, then the network, then the device voice.
+
+One audio element is reused and started inside the tap, because iPadOS refuses playback that begins after a download. Volume is normalized and the speech rate setting changes playback speed.

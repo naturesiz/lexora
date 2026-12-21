@@ -6,6 +6,7 @@ import { useApp } from '../state/app'
 import { Shell } from './Shell'
 import { ErrorBoundary } from './ErrorBoundary'
 import { useAppearance } from './useAppearance'
+import { useRecordingDownload } from './useRecordingDownload'
 import { PwaPrompt } from './PwaPrompt'
 import { Toasts } from '../components/ui'
 import { db, requestPersistentStorage } from '../db/db'
@@ -52,6 +53,7 @@ function ActiveProfile({ children }: { children: ReactNode }) {
   // A live query can retain its last result while the next profile loads.
   const profile = !id ? null : selection?.id === id ? selection.profile : undefined
   useAppearance(profile)
+  useRecordingDownload(profile)
   return <ProfileContext.Provider value={profile}>{children}</ProfileContext.Provider>
 }
 

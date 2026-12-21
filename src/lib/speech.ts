@@ -1,11 +1,14 @@
 /**
- * Pronunciation via the Web Speech API (free, on-device, works offline on iOS/macOS).
+ * Pronunciation. Built-in content plays its recording (see recordings.ts). The Web Speech API reads the
+ * learner's own words, takes over when a recording cannot play, and is used when a device voice is chosen.
  *
  * Why voices sounded robotic: iOS/macOS expose ~40 "novelty" voices (Albert, Zarvox, Bad News…) and low-quality
  * "compact" voices, and the first en-US voice in the list is often a novelty one. We rank voices instead:
  * user choice > Premium/Enhanced/Neural/Natural > known natural voices > others, and never pick novelty voices.
  */
 import { stopEffects } from './effectPlayback'
+import { spokenText } from '../content/spoken'
+import { hasRecording, playRecording } from './recordings'
 import type { Accent } from '../db/types'
 
 
@@ -65,7 +68,19 @@ let cancelActive: (() => void) | undefined
 export function speak(text: string, opts: SpeakOptions) {
   stopEffects()
   stopSpeaking()
-  const sentence = text.replace(/[{}]/g, '').replace(/\s+/g, ' ').trim()
+  const sentence = spokenText(text)
+  // A chosen device voice wins while it is installed. A preview must play exactly the voice it names.
+  const device = !!opts.voiceURI && (opts.preview || rankedVoices(opts.accent).some(v => v.voiceURI === opts.voiceURI))
+  if (device || !hasRecording(sentence)) { speakOnDevice(sentence, opts); return }
+  cancelActive = playRecording(sentence, opts.accent, opts.rate, state => {
+    if (state === 'waiting' || state === 'playing') { opts.onState?.(state); return }
+    cancelActive = undefined
+    if (state === 'failed' && !opts.preview) speakOnDevice(sentence, opts)
+    else opts.onState?.(state)
+  })
+}
+
+function speakOnDevice(sentence: string, opts: SpeakOptions) {
   if (!speechSupported() || !sentence) { opts.onState?.('failed'); return }
   let timer: ReturnType<typeof setTimeout>
   let active = true
@@ -106,7 +121,7 @@ export function speak(text: string, opts: SpeakOptions) {
         active = false
         clearTimeout(timer)
         cancelActive = undefined
-        speak(text, { ...opts, voiceURI: local.voiceURI })
+        speakOnDevice(sentence, { ...opts, voiceURI: local.voiceURI })
       } else finish(['canceled', 'interrupted'].includes(event.error) ? 'interrupted' : 'failed')
     }
     opts.onState?.('waiting')

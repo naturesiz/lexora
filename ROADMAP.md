@@ -109,3 +109,7 @@ After 30 delayed answers, compare both scheduling rules on Progress and decide w
 ## v0.10.0 follow-up
 
 Decide about extending the plans only after trial words have reached the 21 day window. Teaching time per word is not measured yet, so compare the time cost before phase 5. Have the plan texts reviewed by a bilingual editor.
+
+## v0.11.0 follow-up
+
+On iPad, check playback after the first tap, automatic playback on the next question, an offline lesson, the silent switch, Bluetooth and interruption by a call. Ask learners to report odd pronunciations and add a spelling override for those texts in `scripts/audio/make-audio.py`.
