@@ -6,7 +6,7 @@ import type { Profile, Skill, WordState, Attempt, DailyStat } from '../../db/typ
 import { SKILLS } from '../../db/types'
 import { CEFR_LEVELS } from '../../content/schema'
 import { memoryRadar, radarSummary, plannedRadar } from '../../engine/memoryRadar'
-import { adaptiveGoal, naturePlan, natureRoute } from '../../engine/studyMode'
+import { adaptiveGoal, naturePlan, natureRest, natureRoute } from '../../engine/studyMode'
 import { buildDailyPlan, type PlanItem } from '../../engine/dailyPlan'
 import { topicWeaknesses } from '../../engine/mistakes'
 import { freshWords, isUnfinished, rankFresh } from '../../engine/wordSelection'
@@ -76,7 +76,7 @@ export function useDashboard(p: Profile) {
 
     const nature = p.settings.learningMode === 'nature'
     const plan: PlanItem[] = nature
-      ? naturePlan(states, words.byId, dateKey(now), freshAvailable + inProgress).plan
+      ? naturePlan(states, words.byId, dateKey(now), freshAvailable + inProgress, natureRest(p.settings, now)).plan
       : buildDailyPlan({
         dueCount: due.length,
         fadingCount: fadingNotDue.length,

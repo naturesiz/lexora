@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { db } from '../../db/db'
 import { isUnaidedRecall } from '../../engine/gradeShadow'
 import { lastWordKinds } from '../../engine/lastWordKinds'
-import { naturePlan } from '../../engine/studyMode'
+import { naturePlan, natureRest } from '../../engine/studyMode'
 import { natureRecall, natureSupport, type Support } from '../../engine/natureReview'
 import { DAY_MS, dateKey } from '../../lib/date'
 import { Link, useSearchParams } from 'react-router-dom'
@@ -68,7 +68,7 @@ export function ReviewSession() {
       if (nature) {
         const all = await getStates(p.id)
         const seen = new Set(all.filter(s => s.card || s.status === 'suspended').map(s => s.wordId))
-        const schedule = naturePlan(all, byId, dateKey(), words.filter(w => !seen.has(w.id)).length)
+        const schedule = naturePlan(all, byId, dateKey(), words.filter(w => !seen.has(w.id)).length, natureRest(p.settings))
         states = schedule.pending
         setNewCount(schedule.remaining)
       } else if (source === 'radar') {
@@ -122,7 +122,8 @@ export function ReviewSession() {
         if (!question) return
         rating = await reviewGrade(p.id, question, value)
         await recordAnswer(p.id, question, value, 'review',
-          () => reviewWord(p.id, cur.s.wordId, rating, elapsed, nature), nature ? cur.s.natureDay : undefined)
+          () => reviewWord(p.id, cur.s.wordId, rating, elapsed, nature,
+            question.kind === 'recall-typed' && value.correct && value.unassisted === true), nature ? cur.s.natureDay : undefined)
       } else {
         rating = value
         await reviewWord(p.id, cur.s.wordId, rating, elapsed, nature)

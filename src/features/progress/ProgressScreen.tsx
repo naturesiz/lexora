@@ -2,10 +2,11 @@ import { NatureRetention } from './NatureRetentionCard'
 import { TeachingTrial } from './TeachingTrialCard'
 import { GradeShadow } from './GradeShadowCard'
 import { useLiveQuery } from 'dexie-react-hooks'
+import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { content } from '../../content/study'
 import { CATEGORIES, CEFR_LEVELS } from '../../content/schema'
-import { loadProgress } from './loadProgress'
+import { loadProgress, saveSummary } from './loadProgress'
 import { SKILLS } from '../../db/types'
 import { learningScore } from '../../engine/learningScore'
 import { BarChart, CalendarHeatmap, Distribution, Legend, LineChart, RadarChart } from '../../components/charts'
@@ -20,6 +21,9 @@ export default function ProgressScreen() {
   const p = useProfile()
   const words = useWords(p.id)
   const data = useLiveQuery(() => loadProgress(p.id), [p.id])
+  const unsaved = data?.unsaved
+  // Only a cache. If storing fails, the next visit counts again.
+  useEffect(() => { if (unsaved) void saveSummary(p.id, unsaved).catch(() => {}) }, [p.id, unsaved])
   if (!data || !words) return null
   const { now, accuracy, skillAcc, missedWords, missedTopics } = data
   const locale = p.settings.uiLang === 'tr' ? 'tr-TR' : 'en-GB'

@@ -49,3 +49,9 @@ Keep stores and indexes unchanged. Word states may carry optional `technique` (`
 ## Settings resets
 
 Learning reset clears word states (including favourites), review logs, daily totals and non-placement attempts. It keeps placement attempts, results and profile level. Placement reset clears only placement attempts, placement results, level fields and placement date. Both operations retain custom words and settings. Deleting a profile still removes all its rows.
+
+## Version 6
+
+Keep stores and indexes unchanged. Word states may carry optional `natureStreak`, the days in a row a word was written without help in the Nature review. It starts with the next review. Profile settings may carry optional `natureReview` (`daily` or `spaced`). Export schema 6 and accept schemas 1–6. Earlier clients cannot import version 6 backups.
+
+`meta` also holds `backup:<profileId>` (last backup and reminder dates of this device) and `progress:<profileId>` (cached totals). Neither is exported. Both are removed with the profile.

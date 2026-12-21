@@ -152,3 +152,11 @@ A blank in the sentence the learner has just built tests short-term memory of th
 Lengthen wrong options rather than shorten right ones, and leave a third untouched. A right answer that is never the longest would be a clue as well.
 
 Do not extend the emoji strips to new words. The teaching method for them waits for the trial result.
+
+## v0.13.0 · Keep a year of study usable
+
+The daily Nature review stays the default, because its cumulative check is the model. Spacing is a choice of the learner and uses the FSRS date the word already has, so there is no second scheduler. Count unaided days on the word state from now on and do not guess them from old answers.
+
+Progress totals are a cache with one check, the number of old answers. Do not add them to backups. The answers remain the source.
+
+Store backup dates per device. A restored file does not prove that the new device has its own copy.

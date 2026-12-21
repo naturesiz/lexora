@@ -5,13 +5,14 @@ import { useNavigate } from 'react-router-dom'
 import { Download, Smartphone, Volume2 } from 'lucide-react'
 import { content } from '../../content'
 import { CATEGORIES, type Category } from '../../content/schema'
-import { backupFileName, exportBackup } from '../../db/backup'
 import { RestoreBackup } from './RestoreBackup'
 import { ProfileColors } from '../../components/ui'
 import { clearProfileData, deleteProfile, updateProfile } from '../../db/repo'
 import type { ProfileSettings } from '../../db/types'
 import { ConfirmDialog, PageHeader, Segmented, Switch } from '../../components/ui'
-import { downloadText } from '../../lib/download'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { getBackupRecord } from '../../db/backupRecord'
+import { saveBackupFile } from './saveBackupFile'
 import { VOICE_SAMPLE } from '../../content/spoken'
 import { countRecordings, downloadRecordings, RECORDED_VOICE, useRecordings } from '../../lib/recordings'
 import { rankedVoices, speak, speechSupported, stopSpeaking, voiceTier } from '../../lib/speech'
@@ -79,6 +80,7 @@ export default function SettingsScreen() {
   }, [p.settings.accent])
 
   const recordings = useRecordings()
+  const lastBackup = useLiveQuery(() => getBackupRecord(p.id), [p.id])?.lastBackupAt
   useEffect(() => { void countRecordings(p.settings.accent) }, [p.settings.accent])
 
   const saved = voiceList.find(v => v.voiceURI === s.voiceURI)?.voiceURI ?? ''
@@ -117,6 +119,10 @@ export default function SettingsScreen() {
           <Segmented label={t('method.title')} value={s.learningMode ?? 'adaptive'} onChange={v => set({ learningMode: v })}
             options={[{ value: 'adaptive', label: t('method.adaptive') }, { value: 'nature', label: t('method.nature') }]} />
         </Row>
+        {s.learningMode === 'nature' && <Row label={t('method.review')} hint={t(s.natureReview === 'spaced' ? 'method.spacedHelp' : 'method.dailyHelp')}>
+          <Segmented label={t('method.review')} value={s.natureReview ?? 'daily'} onChange={v => set({ natureReview: v })}
+            options={[{ value: 'daily', label: t('method.daily') }, { value: 'spaced', label: t('method.spaced') }]} />
+        </Row>}
         <Row label={t('onboard.focus')}>
           <div className="row wrap" style={{ gap: 6 }}>
             {CATEGORIES.filter((c) => c !== 'grammar').map((c: Category) => (
@@ -188,10 +194,10 @@ export default function SettingsScreen() {
       <Section title={t('settings.data')}>
         <Row label={t('settings.offline')} hint={swActive ? t('settings.offlineReady') : t('settings.offlineNot')}><span className={`badge ${swActive ? 'badge-success' : ''}`}>{swActive ? 'ON' : 'OFF'}</span></Row>
         <Row label={t('settings.storage')} hint={persisted ? t('settings.storageOn') : t('settings.storageOff')}><span className={`badge ${persisted ? 'badge-success' : 'badge-warning'}`}>{persisted ? 'ON' : 'OFF'}</span></Row>
-        <Row label={t('settings.backup')}>
+        <Row label={t('settings.backup')} hint={lastBackup ? t('backup.last', { date: new Date(lastBackup).toLocaleDateString(s.uiLang === 'tr' ? 'tr-TR' : 'en-GB') }) : t('backup.none')}>
           <div className="row" style={{ gap: 6 }}>
-            <button className="btn btn-secondary btn-sm" onClick={async () => downloadText(backupFileName(), JSON.stringify(await exportBackup(p.id)))}><Download /> {p.name}</button>
-            <button className="btn btn-secondary btn-sm" onClick={async () => downloadText(backupFileName(), JSON.stringify(await exportBackup()))}><Download /> {t('common.all')}</button>
+            <button className="btn btn-secondary btn-sm" onClick={() => void saveBackupFile(p.id)}><Download /> {p.name}</button>
+            <button className="btn btn-secondary btn-sm" onClick={() => void saveBackupFile()}><Download /> {t('common.all')}</button>
           </div>
         </Row>
         <Row label={t('settings.restore')}>

@@ -117,3 +117,7 @@ On iPad, check playback after the first tap, automatic playback on the next ques
 ## v0.12.0 follow-up
 
 Have a bilingual editor read the new sentences. Extend the winning lesson of the teaching trial to all words only after the 21 day window (phase 5).
+
+## v0.13.0 follow-up
+
+On iPad, check that the backup file can be saved to Files from the installed app. Compare delayed recall of spaced and daily Nature words once both have 7-day results.

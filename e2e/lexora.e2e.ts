@@ -888,3 +888,39 @@ test('recorded voices download once, play offline and follow the accent', async 
   await button(page, 'Listen').first().click()
   await expect(page).toHaveTitle(/^recording [01]\.\d$/)
 })
+
+test('Today asks for a backup, records it and lets the learner postpone it', async ({ page }) => {
+  // Twelve words learned three weeks ago.
+  await page.evaluate(() => new Promise<void>((resolve, reject) => {
+    const open = indexedDB.open('lexora')
+    open.onerror = () => reject(open.error)
+    open.onsuccess = () => {
+      const tx = open.result.transaction(['profiles', 'wordStates'], 'readwrite')
+      const at = Date.now() - 21 * 86400000
+      const channel = { n: 0, correct: 0, ema: 0, lastAt: null }
+      tx.objectStore('profiles').getAll().onsuccess = event => {
+        const profileId = (event.target as IDBRequest<{ id: string }[]>).result[0]!.id
+        for (let i = 0; i < 12; i++) tx.objectStore('wordStates').put({
+          profileId, wordId: 'old-' + i, status: 'review', stage: 7, due: Date.now() + 86400000, favorite: false, introducedAt: at, updatedAt: at,
+          card: { due: Date.now() + 86400000, stability: 20, difficulty: 5, elapsed_days: 0, scheduled_days: 20, learning_steps: 0, reps: 3, lapses: 0, state: 2, last_review: at },
+          dna: { recognition: channel, recall: channel, listening: channel, usage: channel },
+        })
+      }
+      tx.oncomplete = () => { open.result.close(); resolve() }
+      tx.onerror = () => reject(tx.error)
+    }
+  }))
+  await page.reload()
+  const card = page.getByRole('region', { name: 'Time for a backup' })
+  await expect(card).toContainText('You have no backup yet.')
+  await button(page, 'Remind me in a week').click()
+  await expect(card).toHaveCount(0)
+  await page.clock.setFixedTime(new Date(Date.now() + 8 * 86400000))
+  await page.reload()
+  const download = page.waitForEvent('download')
+  await button(page, 'Back up now').click()
+  expect((await download).suggestedFilename()).toMatch(/^lexora-backup-.+\.json$/)
+  await expect(card).toHaveCount(0)
+  await page.goto('/#/settings')
+  await expect(page.getByText(/^Last backup on this device: /)).toBeVisible()
+})
