@@ -716,13 +716,63 @@ test('deliberately requires intent and context before practice, even after re-en
   await expect(button(page, 'Build the sentence')).toHaveCount(0)
   await button(page, 'She turned off the light to hide the surprise.').click()
   await button(page, 'Build the sentence').click()
-  await button(page, 'deliberately').click()
-  await expect(page.getByText(/That piece goes elsewhere/)).toBeVisible()
+  const place = async (...pieces: string[]) => { for (const piece of pieces) await button(page, piece).click() }
+  await place('message', 'he', 'deliberately', 'ignored')
+  await expect(button(page, 'Check')).toBeDisabled()
+  // No verdict per tap. Only the finished sentence is checked.
+  await expect(page.getByText(/The example has a different order/)).toHaveCount(0)
+  await place('my')
+  await button(page, 'Check').click()
+  await expect(page.getByText(/The example has a different order/)).toBeVisible()
   await expect(button(page, 'Continue practice')).toHaveCount(0)
-  for (const piece of ['He', 'deliberately', 'ignored my message.']) await button(page, piece).click()
+  await place('he', 'deliberately', 'my', 'ignored', 'message')
+  await button(page, 'Check').click()
+  await expect(page.getByText(/The first 2 pieces match/)).toBeVisible()
+  // A placed piece can be taken back, and a different grammatical order is accepted.
+  await place('deliberately', 'ignored', 'my', 'message', 'deliberately')
+  await button(page, 'Check').click()
+  await expect(page.getByText(/That order works too/)).toBeVisible()
   await button(page, 'Continue practice').click()
   await expect(page.getByRole('group')).toBeVisible()
   await page.reload()
   await expect(button(page, 'Spot the difference')).toBeVisible()
   await expect(page.getByRole('textbox')).toHaveCount(0)
+})
+
+test('an opened word keeps its stage while another word is unfinished, and a synonym is not an error', async ({ page }) => {
+  await page.goto('/#/session/learn?word=family&n=1')
+  await buildExample(page)
+  await expect(page.getByText('· 1/6')).toBeVisible()
+  // Put the opened word at typed recall, behind an older unfinished word.
+  await page.evaluate(() => new Promise<void>((resolve, reject) => {
+    const open = indexedDB.open('lexora')
+    open.onerror = () => reject(open.error)
+    open.onsuccess = () => {
+      const tx = open.result.transaction('wordStates', 'readwrite')
+      const store = tx.objectStore('wordStates')
+      const all = store.getAll()
+      all.onsuccess = () => {
+        const s = all.result.find((x: { wordId: string }) => x.wordId === 'family')
+        store.put({ ...s, wordId: 'reluctant', stage: 4 })
+      }
+      tx.oncomplete = () => { open.result.close(); resolve() }
+      tx.onerror = () => reject(tx.error)
+    }
+  }))
+  await page.goto('/#/session/learn?word=reluctant&n=1')
+  await button(page, 'Spot the difference').click()
+  await button(page, 'Invited, but not keen to go.').click()
+  await button(page, 'Build the sentence').click()
+  for (const piece of ['she', 'was', 'reluctant', 'to', 'accept', 'the', 'offer']) await button(page, piece).click()
+  await button(page, 'Check').click()
+  await button(page, 'Continue practice').click()
+  await expect(page.getByText('· 4/6')).toBeVisible()
+  await page.getByRole('textbox').fill('unwilling')
+  await button(page, 'Check').click()
+  await expect(page.getByText(/“unwilling” has a similar meaning/)).toBeVisible()
+  await expect(page.getByRole('textbox')).toHaveValue('')
+  await expect(button(page, 'Continue')).toHaveCount(0)
+  await page.getByRole('textbox').fill('reluctant')
+  await button(page, 'Check').click()
+  await expect(page.getByText('Correct', { exact: true })).toBeVisible()
 })

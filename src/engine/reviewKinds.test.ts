@@ -3,7 +3,7 @@ import { content } from '../content'
 import type { Attempt, DnaKey, QuestionKind } from '../db/types'
 import { DNA_KEYS, dnaKeyForKind, emptyDna } from './dna'
 import { lastWordKinds } from './lastWordKinds'
-import { adaptiveReviewKinds } from './learningLoop'
+import { adaptiveReviewKinds, reviewKinds } from './learningLoop'
 import { firstAvailable, wordFormation } from './questions/generate'
 import { mulberry32 } from './random'
 
@@ -73,4 +73,26 @@ it('falls back when a word form is ambiguous, identical or lacks plausible alter
     expect(q.options).not.toContain(w.word)
     expect(new Set(q.options).size).toBeGreaterThanOrEqual(3)
   }
+})
+
+it('asks for writing until it succeeds unaided, then checks other channels', () => {
+  const rng = mulberry32(7)
+  const ctx = { pool: content.words, lang: 'tr' as const, rng }
+  let typed = 0, other = 0
+  for (const word of content.words) {
+    expect(firstAvailable(word, reviewKinds(emptyDna(), false, rng, 'cloze-context'), ctx).kind).toBe('recall-typed')
+    let proven = false
+    let previous: QuestionKind | undefined
+    for (let i = 0; i < 6; i++) {
+      const { kind } = firstAvailable(word, reviewKinds(weakest('listening'), proven, rng, previous), ctx)
+      if (kind === 'recall-typed') typed++
+      else other++
+      proven = kind === 'recall-typed'
+      previous = kind
+    }
+  }
+  expect(typed / (typed + other)).toBeGreaterThanOrEqual(0.5)
+  expect(other).toBeGreaterThan(0)
+  const kinds = reviewKinds(weakest('usage'), false, rng)
+  expect(new Set(kinds).size).toBe(kinds.length)
 })

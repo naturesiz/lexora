@@ -7,6 +7,12 @@ export function isUnfinished(s: WordState) {
   return !s.card && (s.status === 'learning' || (s.status === 'new' && s.introducedAt != null))
 }
 
+/** Unfinished words for this session. The word the learner opened comes first, so its saved stage is kept. */
+export function resumeWords(states: WordState[], known: { has(id: string): boolean }, n: number, focusId?: string | null) {
+  return states.filter(s => isUnfinished(s) && known.has(s.wordId))
+    .sort((a, b) => Number(b.wordId === focusId) - Number(a.wordId === focusId)).slice(0, n)
+}
+
 /**
  * Choose which new words to introduce next.
  * Prefers the learner's vocabulary level, then one level above (i+1), then below;

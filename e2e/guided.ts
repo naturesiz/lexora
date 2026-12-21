@@ -9,8 +9,9 @@ export async function buildExample(page: Page, dungeon = false) {
   await tap('Build the sentence')
   await expect(page.getByRole('textbox')).toHaveCount(0)
   const pieces = dungeon
-    ? ['The guard heard two knocks from the', 'dungeon', 'below the castle.']
-    : ['My', 'family', 'lives in a small town near the sea.']
+    ? ['the guard', 'heard two', 'knocks from', 'the', 'dungeon', 'below the', 'castle']
+    : ['my', 'family', 'lives in', 'a small', 'town near', 'the sea']
   for (const piece of pieces) await tap(piece)
+  await tap('Check')
   await tap('Continue practice')
 }

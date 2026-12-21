@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { db } from '../../db/db'
+import { isUnaidedRecall } from '../../engine/gradeShadow'
 import { lastWordKinds } from '../../engine/lastWordKinds'
 import { naturePlan } from '../../engine/studyMode'
 import { natureRecall, natureSupport, type Support } from '../../engine/natureReview'
@@ -11,7 +12,7 @@ import type { QuestionKind, WordState } from '../../db/types'
 import { formatInterval, previewIntervals, type ReviewRating } from '../../engine/fsrs'
 import { reviewGrade } from '../../db/reviewGrade'
 import { useActiveTimer } from '../session/useActiveTimer'
-import { adaptiveReviewKinds } from '../../engine/learningLoop'
+import { reviewKinds } from '../../engine/learningLoop'
 import { memoryRadar, plannedRadar } from '../../engine/memoryRadar'
 import { firstAvailable } from '../../engine/questions/generate'
 import type { AnswerResult, Question } from '../../engine/questions/types'
@@ -46,7 +47,7 @@ export function ReviewSession() {
   const limit = Math.min(MAX_PER_SESSION, Math.max(1, Math.floor(Number(params.get('n'))) || MAX_PER_SESSION))
   const mode = nature || params.get('mode') === 'quiz' ? 'quiz' : 'cards'
   const source = params.get('source') === 'radar' ? 'radar' : 'due'
-  const [items, setItems] = useState<Array<{ s: WordState; w: Word; previous?: QuestionKind; support?: Support }> | null>(null)
+  const [items, setItems] = useState<Array<{ s: WordState; w: Word; previous?: QuestionKind; proven?: boolean; support?: Support }> | null>(null)
   const [pool, setPool] = useState<Word[]>([])
   const [excluded, setExcluded] = useState(0)
   const [i, setI] = useState(0)
@@ -87,11 +88,17 @@ export function ReviewSession() {
         .between([p.id, now - 90 * DAY_MS], [p.id, now], true, true).reverse().limit(600).toArray(), now) : null
       const recent = objective && !nature ? lastWordKinds(await db.attempts.where('[profileId+at]')
         .between([p.id, 0], [p.id, Infinity], true).reverse().limit(120).toArray()) : null
+      const proven = new Set<string>()
+      if (objective && !nature) await Promise.all(states.map(async s => {
+        const last = await db.attempts.where('[profileId+wordId+at]')
+          .between([p.id, s.wordId, 0], [p.id, s.wordId, Infinity], true).reverse().filter(a => a.context === 'review').first()
+        if (isUnaidedRecall(last)) proven.add(s.wordId)
+      }))
       if (cancelled) return
       setPool(words)
       setItems(states.flatMap(s => {
         const w = byId.get(s.wordId)
-        return w ? [{ s, w, previous: recent?.get(s.wordId), support: support?.get(s.wordId) }] : []
+        return w ? [{ s, w, previous: recent?.get(s.wordId), proven: proven.has(s.wordId), support: support?.get(s.wordId) }] : []
       }))
     })()
     return () => { cancelled = true }
@@ -101,7 +108,7 @@ export function ReviewSession() {
   useEffect(() => {
     setFlipped(false)
     if (cur && nature) setQuestion(natureRecall(cur.w, { pool, lang }, cur.support))
-    else if (cur && objective) setQuestion(firstAvailable(cur.w, adaptiveReviewKinds(cur.s.dna, Math.random, cur.previous), { pool, lang }))
+    else if (cur && objective) setQuestion(firstAvailable(cur.w, reviewKinds(cur.s.dna, !!cur.proven, Math.random, cur.previous), { pool, lang }))
     else setQuestion(null)
   }, [cur?.s.wordId, i, mode]) // eslint-disable-line react-hooks/exhaustive-deps
 

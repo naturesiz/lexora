@@ -102,6 +102,15 @@ export function distractorWords(target: Word, pool: Word[], n: number, rng: Rng 
   return sample(ranked.slice(0, Math.max(n * 3, n)), n, rng)
 }
 
+/** Words a learner could reasonably type for the same Turkish prompt. */
+export function nearWords(w: Word, pool: Word[]): string[] {
+  const senses = trSenses(w.tr)
+  const target = w.word.toLowerCase()
+  const shared = pool.filter(o => o.id !== w.id &&
+    (o.synonyms.some(s => s.toLowerCase() === target) || [...trSenses(o.tr)].some(x => senses.has(x))))
+  return [...new Set([...w.synonyms, ...shared.map(o => o.word)].map(x => x.toLowerCase()))].filter(x => x !== target)
+}
+
 function base(w: Word, kind: QuestionKind, partial: Omit<Question, 'uid' | 'kind' | 'skill' | 'itemId' | 'wordId' | 'level'>): Question {
   return { uid: uid(), kind, skill: kind.startsWith('listening') ? 'listening' : 'vocabulary', itemId: w.id, wordId: w.id, level: w.level, ...partial }
 }
@@ -134,7 +143,7 @@ export function recallTyped(w: Word, ctx: GenContext): Question {
   const t = L[ctx.lang]
   return base(w, 'recall-typed', {
     format: 'typed', instruction: t.typeWord, prompt: w.tr, context: w.definition,
-    answer: w.word, accept: [w.word],
+    answer: w.word, accept: [w.word], near: nearWords(w, ctx.pool),
     hint: `${w.word[0]}${'·'.repeat(Math.max(0, w.word.length - 1))} (${w.word.length})`,
     explanation: `${t.means(w.word, w.tr)}${w.examples[0] ? ` — ${stripBraces(w.examples[0])}` : ''}`,
   })
@@ -187,7 +196,7 @@ export function cloze(w: Word, ctx: GenContext, exampleIndex = 0): Question | nu
   }
   if (ds.length < 2) {
     return base(w, 'cloze', {
-      ...common, format: 'typed', instruction: t.fillBlankTyped, accept: [parts.target],
+      ...common, format: 'typed', instruction: t.fillBlankTyped, accept: [parts.target], near: nearWords(w, ctx.pool),
     })
   }
   const whyWrong: Record<string, string> = {}
@@ -207,7 +216,7 @@ export function clozeContext(w: Word, ctx: GenContext): Question | null {
   const t = L[ctx.lang]
   return base(w, 'cloze-context', {
     format: 'typed', instruction: t.fillBlankTyped, prompt: blankOut(ex), context: w.tr,
-    answer: parts.target, accept: [parts.target],
+    answer: parts.target, accept: [parts.target], near: nearWords(w, ctx.pool),
     hint: `${parts.target[0]}${'·'.repeat(Math.max(0, parts.target.length - 1))}`,
     explanation: `${t.correctForm(parts.target)} ${t.means(w.word, w.tr)}`, audio: stripBraces(ex),
     translation: w.examplesTr?.[idx],

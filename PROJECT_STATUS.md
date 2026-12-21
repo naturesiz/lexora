@@ -189,3 +189,11 @@ Learning and placement resets have separate confirmations. Both keep personal di
 Both learning modes now require rebuilding an example before leaving a new or resumed teaching card. Of the 123 bundled words, 30 have existing animated scenes and 93 have three captioned symbol panels. The 21 B2 words include an extra meaning contrast. For deliberately, two phones show how missing a message differs from consciously ignoring it. These activities do not count as independent recall.
 
 A synthetic Turkish offline session in Chromium touch emulation (715 × 1024, mocked speech) reproduced a 0/12 start with three interrupted B2 words. An incorrect meaning choice blocked progression. After rebuilding the example, the next teaching card appeared. Physical iPadOS behavior and retention effects remain unverified.
+
+## Evidence fixes (v0.9.0)
+
+Adaptive reviews ask for unaided writing first. Guided sentence practice uses four to seven pieces, gives no verdict per tap and checks only the finished sentence. A synonym redirects without an error, and a Turkish ı is read as i. Opening an unfinished word from the dictionary keeps its stage. Profile and word state writes are transactional.
+
+The stricter scheduling rule runs only as a comparison on Progress. FSRS ratings are unchanged. No schema or backup change.
+
+Verified with unit tests and Chromium E2E on desktop and phone sizes. The two concurrent write tests fail against the previous code. Physical iPadOS, two real browser tabs and the effect on retention remain unverified.

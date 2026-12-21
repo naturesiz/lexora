@@ -120,3 +120,11 @@ Clear learning history and assessment records independently in profile-scoped tr
 ## v0.8.0 · Guided practice before independent recall
 
 Keep guided work local to the teaching card. Only a completed reconstruction allows a new word to be introduced. A recap preserves the saved question stage. Hints, repeated tries and time spent reading do not feed accuracy, recall timing or scheduling. The bilingual word cues load with the precached learning route. No timer forces the learner to wait.
+
+## v0.9.0 · Evidence before recognition
+
+Recognising a word among options does not show that it can be recalled, so the adaptive review now asks for writing until the latest review supplied it unaided. Nature reviews keep their own support rules.
+
+Do not change FSRS ratings on argument alone. Replay past answers under the stricter rule and adopt it only if its prediction error is not higher on real data. Interrupted answers are stored as assisted, so the shadow rule treats them as such.
+
+Accept another word order only when it was checked by hand. Moving an adverb is not grammatical in every sentence. The message for other orders says that the example differs, not that the sentence is wrong.

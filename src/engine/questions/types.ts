@@ -28,6 +28,8 @@ export interface Question {
   /** Correct option text (choice) or canonical answer (typed / order) */
   answer: string
   accept?: string[]
+  /** Words with a similar meaning (typed). They redirect the learner and are never graded. */
+  near?: string[]
   /** Matching pairs: left → right */
   pairs?: Array<[string, string]>
   /** Ordering tokens (already shuffled) */

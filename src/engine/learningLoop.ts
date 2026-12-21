@@ -93,3 +93,12 @@ export function adaptiveReviewKinds(dna: WordDna, rng: Rng = Math.random, previo
   }
   return order.flatMap(k => byChannel[k])
 }
+
+/**
+ * Unaided writing is the evidence that matters, so ask for it until the latest review supplied it.
+ * Once it has, use the next review to check the weakest channel instead.
+ */
+export function reviewKinds(dna: WordDna, provenRecall: boolean, rng: Rng = Math.random, previous?: QuestionKind): QuestionKind[] {
+  const kinds = adaptiveReviewKinds(dna, rng, previous)
+  return provenRecall ? kinds : ['recall-typed', ...kinds.filter(k => k !== 'recall-typed')]
+}

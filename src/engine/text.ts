@@ -22,6 +22,8 @@ export function normalizeAnswer(s: string): string {
     .toLowerCase()
     .normalize('NFKD')
     .replace(/[\u0300-\u036f]/g, '')
+    // A Turkish keyboard types a dotless ı where English expects i.
+    .replace(/ı/g, 'i')
     .replace(/[’']/g, "'")
     .replace(/[^a-z0-9' -]/g, '')
     .replace(/\s+/g, ' ')

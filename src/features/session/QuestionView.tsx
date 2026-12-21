@@ -3,7 +3,7 @@ import { useActiveTimer } from './useActiveTimer'
 import type { Playback } from '../../lib/speech'
 import { Check, X, Lightbulb } from 'lucide-react'
 import type { AnswerResult, Question } from '../../engine/questions/types'
-import { checkTyped } from '../../engine/text'
+import { checkTyped, normalizeAnswer } from '../../engine/text'
 import { shuffle } from '../../engine/random'
 import { SpeakButton, TrReveal } from '../../components/ui'
 import { useActiveProfile, useT } from '../../state/hooks'
@@ -163,8 +163,16 @@ function TypedInput({ q, result, onSubmit, onHint }: { onHint: () => void; q: Qu
   const [value, setValue] = useState('')
   const [meaning, setMeaning] = useState(false)
   const [hint, setHint] = useState(false)
-  useEffect(() => { setValue(''); setHint(false); setMeaning(false) }, [q.uid])
+  const [near, setNear] = useState('')
+  useEffect(() => { setValue(''); setHint(false); setMeaning(false); setNear('') }, [q.uid])
   const check = () => {
+    const typed = normalizeAnswer(value)
+    // The learner knows a word with this meaning. Ask for the taught one without recording an error.
+    if (q.near?.some(w => normalizeAnswer(w) === typed) && checkTyped(value, q.accept ?? [q.answer]) !== 'correct') {
+      setNear(value.trim())
+      setValue('')
+      return
+    }
     const v = checkTyped(value, q.accept ?? [q.answer])
     onSubmit(value, v === 'correct' || (v === 'typo' && !q.exactSpelling), v === 'typo' && !q.exactSpelling)
   }
@@ -176,6 +184,7 @@ function TypedInput({ q, result, onSubmit, onHint }: { onHint: () => void; q: Qu
           autoFocus autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} lang="en" aria-label={q.instruction} />
         {!result && <button type="submit" className="btn btn-primary" style={{ height: 56 }} disabled={!value.trim()}>{t('common.check')}</button>}
       </form>
+      <div role="status" className="muted">{!result && near && t('question.near', { word: near, n: q.answer.length })}</div>
       {!result && q.meaningHint && (
         meaning ? <p role="status" className="muted">{q.meaningHint}</p>
           : <button type="button" className="btn btn-ghost btn-sm" onClick={() => {

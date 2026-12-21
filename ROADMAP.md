@@ -101,3 +101,7 @@ On iPad, resume a lesson at spelling with yesterday’s review pending. Check th
 ## v0.8.0 guided practice follow-up
 
 Validate guided practice on iPad in portrait and landscape, including a resumed B2 session offline. Compare delayed unaided recall and abandonment before extending the situation contrasts beyond B2. Prioritize bespoke illustrations where symbol sequences are ambiguous.
+
+## v0.9.0 follow-up
+
+After 30 delayed answers, compare both scheduling rules on Progress and decide whether to adopt the stricter one. Two-option contrasts and symbol strips for abstract words remain for the ten-word teaching pilot.

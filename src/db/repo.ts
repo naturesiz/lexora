@@ -19,11 +19,14 @@ export async function createProfile(name: string, color: string, settings?: Part
 }
 
 export async function updateProfile(id: string, patch: Partial<Omit<Profile, 'id' | 'settings'>> & { settings?: Partial<ProfileSettings> }) {
-  const p = await db.profiles.get(id)
-  if (!p) throw new Error('Profile not found')
-  const next: Profile = { ...p, ...patch, settings: { ...p.settings, ...(patch.settings ?? {}) }, updatedAt: Date.now() }
-  await db.profiles.put(next)
-  return next
+  // Read and write together so a second tab cannot overwrite a change it never saw.
+  return db.transaction('rw', db.profiles, async () => {
+    const p = await db.profiles.get(id)
+    if (!p) throw new Error('Profile not found')
+    const next: Profile = { ...p, ...patch, settings: { ...p.settings, ...(patch.settings ?? {}) }, updatedAt: Date.now() }
+    await db.profiles.put(next)
+    return next
+  })
 }
 
 /** Deletes a profile and ALL of its data. Other profiles are untouched. */
@@ -148,15 +151,22 @@ export async function getState(profileId: string, wordId: string): Promise<WordS
   return (await db.wordStates.get([profileId, wordId])) ?? newWordState(profileId, wordId)
 }
 
+/** Read and write one word state in a single transaction, so parallel changes cannot erase each other. */
+async function patchState(profileId: string, wordId: string, change: (s: WordState) => Partial<WordState>) {
+  await db.transaction('rw', db.wordStates, async () => {
+    const s = await getState(profileId, wordId)
+    await db.wordStates.put({ ...s, ...change(s), updatedAt: Date.now() })
+  })
+}
+
 export async function toggleFavorite(profileId: string, wordId: string) {
-  const s = await getState(profileId, wordId)
-  await db.wordStates.put({ ...s, favorite: !s.favorite, updatedAt: Date.now() })
+  await patchState(profileId, wordId, s => ({ favorite: !s.favorite }))
 }
 
 export async function setSuspended(profileId: string, wordId: string, suspended: boolean) {
-  const s = await getState(profileId, wordId)
-  const status = suspended ? 'suspended' : s.card ? 'review' : s.introducedAt != null ? 'learning' : 'new'
-  await db.wordStates.put({ ...s, status, updatedAt: Date.now() })
+  await patchState(profileId, wordId, s => ({
+    status: suspended ? 'suspended' : s.card ? 'review' : s.introducedAt != null ? 'learning' : 'new',
+  }))
 }
 
 export async function dueStates(profileId: string, until = Date.now()): Promise<WordState[]> {
@@ -229,9 +239,9 @@ export async function graduateWord(profileId: string, wordId: string, rating: Re
 }
 
 export async function markIntroduced(profileId: string, wordId: string, stage: number) {
-  const s = await getState(profileId, wordId)
-  const now = Date.now()
-  await db.wordStates.put({ ...s, status: s.card ? s.status : 'learning', stage, introducedAt: s.introducedAt ?? now, updatedAt: now })
+  await patchState(profileId, wordId, s => ({
+    status: s.card ? s.status : 'learning', stage, introducedAt: s.introducedAt ?? Date.now(),
+  }))
 }
 
 /** Spaced review of a graduated word. */
