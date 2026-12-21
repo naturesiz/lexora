@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes knock{0%,24%,51%{transform:rotate(-32deg)}33%,60%,100%{transform:none}40%,70%,92%{transform:rotate(-9deg)}}
+    .play .knock{transform-origin:209px 192px;animation:knock 4s ease-in-out both}
+    @keyframes clang{0%,31%,43%,58%,74%{opacity:0}33%,60%{opacity:1}100%{opacity:0}}
+    .play .clang{transform-origin:0 0;animation:clang 4s ease-in-out both}
+  </style>
   <defs>
     <linearGradient id="night" x2="0" y2="1"><stop stop-color="#17182e"/><stop offset="1" stop-color="#566492"/></linearGradient>
     <pattern id="brick" width="132" height="72" patternUnits="userSpaceOnUse"><path d="M0 0H132M0 36H132M66 0V36M0 36V72M132 36V72" stroke="#111532" stroke-width="5" opacity=".4"/></pattern>
@@ -16,12 +22,12 @@
     <path fill="#ffcb94" d="M162 77q22-55 76-28 24 13 21 50l11 12-14 8q-8 43-62 27-32-8-32-69Z"/>
     <path fill="#53344b" d="M166 115q-42-32-9-62-11-23 17-21 23-26 46-7 36-10 41 32-36 19-56 1l-10 39-18-5Z"/>
     <path d="M229 79l14-4m-5 18v7m-14 21q6 8 15 3" fill="none"/>
-    <path fill="#ef8240" d="M202 180q48 5 94-50l17 19q-30 56-94 58"/>
+    <g class="knock"><path fill="#ef8240" d="M202 180q48 5 94-50l17 19q-30 56-94 58"/>
     <path fill="#8697b7" d="M293 121l15-29 31 9 6 26-35 19Z"/>
     <path fill="#ffcb94" d="M291 139q-4-36 20-17 32 5 6 29Z"/>
-  </g>
+</g>  </g>
   <use href="#bar" x="355"/><use href="#bar" x="443"/><use href="#bar" x="531"/>
-  <path d="M327 73l-8-29m28 24 9-39m13 50 34-28m-20 48 34-2m-36 29 23 17" stroke="#ffd464" stroke-width="8" stroke-linecap="round"/>
+  <g class="clang"><path d="M327 73l-8-29m28 24 9-39m13 50 34-28m-20 48 34-2m-36 29 23 17" stroke="#ffd464" stroke-width="8" stroke-linecap="round"/>
   <path d="M345 78l11 21 23-10-11 21 13 14-23-2-8 21-5-25-19-7 20-9Z" fill="#fff2a8"/>
   <g fill="none" stroke="#ffe29a" stroke-width="5" stroke-linecap="round"><path d="M464 86q23 22 0 44m19-57q36 34 0 69m75-60q23 22 0 44"/></g>
-</svg>
+</g></svg>

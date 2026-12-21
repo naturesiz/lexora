@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes crawl{0%,0%{transform:translate(-86px,0px)}100%,100%{transform:none}}
+    .play .crawl{transform-origin:0 0;animation:crawl 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#a6dded"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#449577"/><g transform="translate(120 63) scale(1)"><circle cx="-30" cy="0" r="26" fill="#fffdf4"/><circle cx="2" cy="-12" r="36" fill="#fffdf4"/><circle cx="38" cy="0" r="26" fill="#fffdf4"/><rect x="-33" y="0" width="74" height="26" rx="0" fill="#fffdf4"/></g>
+  <circle cx="504" cy="59" r="34" fill="#ffca52"/><path d="M0 190Q112 120 284 180Q462 114 600 180V193H0Z" fill="#85d6bd"/><rect x="466" y="73" width="7" height="126" rx="0" fill="#262840"/><path d="M473 74h73l-18 22 18 22h-73Z" fill="#f1674e"/><g class="crawl"><g transform="translate(182 187) scale(1)"><path d="M0 0h91q24 0 25-36" stroke="#ffca52" stroke-width="21" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="117" cy="-37" r="17" fill="#ffca52"/><path d="M112-45l-8-22m19 19 9-20" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="104" cy="-70" r="6" fill="#262840"/><circle cx="132" cy="-70" r="6" fill="#262840"/><circle cx="50" cy="-39" r="50" fill="#9d5333"/><path d="M76-11c32-43-26-83-48-47s25 53 32 25q3-16-15-10" stroke="#ffbf89" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</svg>

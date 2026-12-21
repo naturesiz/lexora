@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes glass{0%,16%{transform:translate(-142px,0px)}94%,100%{transform:none}}
+    .play .glass{transform-origin:0 0;animation:glass 4s ease-in-out both}
+    @keyframes hand{0%,16%{transform:translate(-142px,0px)}94%,100%{transform:none}}
+    .play .hand{transform-origin:0 0;animation:hand 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#ffdea8"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#a46759"/><rect x="53" y="166" width="495" height="17" rx="7" fill="#262840"/><rect x="84" y="183" width="18" height="62" rx="0" fill="#262840"/><rect x="498" y="183" width="18" height="62" rx="0" fill="#262840"/><g class="glass"><path d="M211 26h166l-22 139H233Z" fill="#a6dded"/><path d="M225 63h138l-15 94H240Z" fill="#4569a3"/><path d="M211 26h166l-22 139H233Z" stroke="#fffdf4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M343 78l-7 51" stroke="#fffdf4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="hand"><path d="M-37 123h240" stroke="#ffbf89" stroke-width="32" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-37 123h150" stroke="#157574" stroke-width="58" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

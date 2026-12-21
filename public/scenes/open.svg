@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes door{0%,12%{transform:scaleX(1)}80%,100%{transform:scaleX(.19)}}
+    .play .door{transform-origin:218px 0;animation:door 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#e6b89a"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#915448"/><rect x="207" y="13" width="194" height="204" rx="7" fill="#262840"/><rect x="218" y="23" width="172" height="184" rx="0" fill="#a6dded"/><circle cx="306" cy="95" r="47" fill="#ffca52"/><g transform="translate(306 95) scale(1)"><g transform="rotate(0)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(306 95) scale(1)"><g transform="rotate(45)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(306 95) scale(1)"><g transform="rotate(90)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(306 95) scale(1)"><g transform="rotate(135)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(306 95) scale(1)"><g transform="rotate(180)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(306 95) scale(1)"><g transform="rotate(225)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(306 95) scale(1)"><g transform="rotate(270)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(306 95) scale(1)"><g transform="rotate(315)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <path d="M218 147q61-44 172-2v62H218Z" fill="#157574"/><g class="door"><rect x="218" y="23" width="172" height="184" rx="0" fill="#984c42"/><rect x="236" y="40" width="136" height="66" rx="6" fill="#bd6651"/><rect x="236" y="119" width="136" height="72" rx="6" fill="#bd6651"/><circle cx="367" cy="114" r="9" fill="#ffca52"/></g>
+</svg>

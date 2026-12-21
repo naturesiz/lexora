@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes overcast{0%,0%{transform:translate(275px,0px)}50%,100%{transform:none}}
+    .play .overcast{transform-origin:0 0;animation:overcast 4s ease-in-out both}
+    @keyframes rain0{0%,47%{opacity:0}60%,84%{transform:translateY(30px);opacity:1}72%,96%{transform:translateY(0);opacity:0}100%{opacity:1}}
+    .play .rain0{transform-origin:0 0;animation:rain0 4s ease-in-out both}
+    @keyframes rain1{0%,48%{opacity:0}60%,84%{transform:translateY(30px);opacity:1}72%,96%{transform:translateY(0);opacity:0}100%{opacity:1}}
+    .play .rain1{transform-origin:0 0;animation:rain1 4s ease-in-out both}
+    @keyframes rain2{0%,49%{opacity:0}60%,84%{transform:translateY(30px);opacity:1}72%,96%{transform:translateY(0);opacity:0}100%{opacity:1}}
+    .play .rain2{transform-origin:0 0;animation:rain2 4s ease-in-out both}
+    @keyframes rain3{0%,50%{opacity:0}60%,84%{transform:translateY(30px);opacity:1}72%,96%{transform:translateY(0);opacity:0}100%{opacity:1}}
+    .play .rain3{transform-origin:0 0;animation:rain3 4s ease-in-out both}
+    @keyframes rain4{0%,51%{opacity:0}60%,84%{transform:translateY(30px);opacity:1}72%,96%{transform:translateY(0);opacity:0}100%{opacity:1}}
+    .play .rain4{transform-origin:0 0;animation:rain4 4s ease-in-out both}
+    @keyframes rain5{0%,52%{opacity:0}60%,84%{transform:translateY(30px);opacity:1}72%,96%{transform:translateY(0);opacity:0}100%{opacity:1}}
+    .play .rain5{transform-origin:0 0;animation:rain5 4s ease-in-out both}
+    @keyframes rain6{0%,53%{opacity:0}60%,84%{transform:translateY(30px);opacity:1}72%,96%{transform:translateY(0);opacity:0}100%{opacity:1}}
+    .play .rain6{transform-origin:0 0;animation:rain6 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#a6dded"/><circle cx="316" cy="88" r="47" fill="#ffca52"/><g transform="translate(316 88) scale(1)"><g transform="rotate(0)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(316 88) scale(1)"><g transform="rotate(45)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(316 88) scale(1)"><g transform="rotate(90)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(316 88) scale(1)"><g transform="rotate(135)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(316 88) scale(1)"><g transform="rotate(180)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(316 88) scale(1)"><g transform="rotate(225)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(316 88) scale(1)"><g transform="rotate(270)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g transform="translate(316 88) scale(1)"><g transform="rotate(315)"><path d="M0-58V-69" stroke="#ffca52" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <path d="M0 188Q182 120 346 202Q500 142 600 154V240H0Z" fill="#157574"/><g class="overcast"><g transform="translate(344 95) scale(1.68)"><g transform="translate(0 0) scale(1)"><circle cx="-30" cy="0" r="26" fill="#fffdf4"/><circle cx="2" cy="-12" r="36" fill="#fffdf4"/><circle cx="38" cy="0" r="26" fill="#fffdf4"/><rect x="-33" y="0" width="74" height="26" rx="0" fill="#fffdf4"/></g>
+  </g>
+  </g>
+  <g class="rain0"><path d="M258 146l-6 18" stroke="#4569a3" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="rain1"><path d="M286 146l-6 18" stroke="#4569a3" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="rain2"><path d="M314 146l-6 18" stroke="#4569a3" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="rain3"><path d="M342 146l-6 18" stroke="#4569a3" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="rain4"><path d="M370 146l-6 18" stroke="#4569a3" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="rain5"><path d="M398 146l-6 18" stroke="#4569a3" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="rain6"><path d="M426 146l-6 18" stroke="#4569a3" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

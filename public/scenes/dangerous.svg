@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes fall{0%{transform:translateX(-110px)}48%{transform:none}82%,100%{transform:translate(52px,119px) rotate(82deg)}}
+    .play .fall{transform-origin:350px 100px;animation:fall 4s ease-in-out both}
+    @keyframes rush{0%,52%{opacity:0}60%,100%{opacity:1}}
+    .play .rush{transform-origin:0 0;animation:rush 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#a6dded"/><g transform="translate(461 51) scale(1)"><circle cx="-30" cy="0" r="26" fill="#fffdf4"/><circle cx="2" cy="-12" r="36" fill="#fffdf4"/><circle cx="38" cy="0" r="26" fill="#fffdf4"/><rect x="-33" y="0" width="74" height="26" rx="0" fill="#fffdf4"/></g>
+  <path d="M0 126H338L320 161 336 180 272 240H0Z" fill="#9b5747"/><rect x="0" y="118" width="338" height="15" rx="0" fill="#157574"/><rect x="149" y="74" width="11" height="50" rx="0" fill="#262840"/><path d="M154 10l-49 82h98Z" fill="#f1674e"/><path d="M154 40v23m0 12v1" stroke="#fff3d7" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g class="fall"><path d="M322 102l15-24 33 6 9 23-25 11Z" fill="#283951"/></g>
+  <g class="rush"><path d="M393 142l10 19m-28-4 12 20" stroke="#fffdf4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

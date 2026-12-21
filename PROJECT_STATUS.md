@@ -145,3 +145,9 @@ Nature interleaves nine steps per new word. The 122 bundled entries select 56 ad
 ## Phase 15 · Memory scenes (unreleased)
 
 Four original offline SVG illustrations accompany Nature introductions and dictionary entries. Dungeon, buy and cheap use Turkish sound associations. Morning uses a visual cue only. The new B2 dungeon entry brings the bundled total to 123. Its level is an editorial estimate. Scene controls are absent during scored questions. Check real iPad speech and delayed recall before expanding the pilot.
+
+## Phase 16 · 30-scene pilot (unreleased)
+
+Nature introductions and the dictionary now share 30 original scenes covering all 20 A1 words, nine A2 words and dungeon. Filter the dictionary by Memory scenes. Play or replay a silent four-second animation on demand. The English pronunciation control is independent. The profile or system reduced-motion preference keeps static illustrations. No additional scored steps or review changes.
+
+In a Turkish 820 × 1180 touch Chromium simulation, all 30 illustrations decoded during offline playback. Physical iPadOS and delayed recall have not been measured.

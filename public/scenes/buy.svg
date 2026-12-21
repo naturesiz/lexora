@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes pay{0%,20%{transform:none}40%{transform:translate(45px,-43px)}60%,100%{transform:translate(65px,31px)}}
+    .play .pay{transform-origin:0 0;animation:pay 4s ease-in-out both}
+    @keyframes loaf{0%,50%{transform:translate(92px,0px)}95%,100%{transform:none}}
+    .play .loaf{transform-origin:0 0;animation:loaf 4s ease-in-out both}
+    @keyframes shine{0%,18%{opacity:1}25%,100%{opacity:0}}
+    .play .shine{transform-origin:0 0;animation:shine 4s ease-in-out both}
+  </style>
   <defs><pattern id="awning" width="76" height="55" patternUnits="userSpaceOnUse"><path fill="#e86140" d="M0 0h38v29a19 19 0 0 1-38 0Z"/><path fill="#fff0cf" d="M38 0h38v29a19 19 0 0 1-38 0Z"/></pattern></defs>
   <path fill="#91c9bf" d="M0 0H600V240H0Z"/><path fill="#276567" d="M318 0h282v240H318Z"/>
   <path fill="url(#awning)" d="M304 0H600V54H304Z"/>
@@ -12,13 +20,13 @@
     <path fill="#f27449" d="M137 171l28 12 24-13v27l-24-10-28 12Z"/>
     <path fill="#33607a" d="M180 208q48 11 85-42l28 20q-35 58-76 62"/>
     <path fill="#ffc387" d="M260 171q5-38 22-25l47-2q28 17-36 43Z"/>
-    <circle cx="298" cy="123" r="24" fill="#ffd35c"/><circle cx="298" cy="123" r="12" stroke="#df8a3c" stroke-width="4" fill="none"/>
-    <path fill="#d17e45" d="M330 180h270v60H330Z"/>
-    <g transform="rotate(33 448 122)">
+    <g class="pay"><circle cx="298" cy="123" r="24" fill="#ffd35c"/><circle cx="298" cy="123" r="12" stroke="#df8a3c" stroke-width="4" fill="none"/>
+    </g><path fill="#d17e45" d="M330 180h270v60H330Z"/>
+    <g class="loaf"><g transform="rotate(33 448 122)">
       <rect x="409" y="48" width="78" height="150" rx="39" fill="#eda242"/>
       <path stroke="#ffe399" stroke-width="13" d="M416 93l36-21m-36 55 39-22m-38 56 39-22"/>
     </g>
     <path fill="#f5c98e" d="M372 112h122l-13 68h-97Z"/>
-  </g>
-  <path d="M264 110l-14-7m27-11-10-16m32 8V65" stroke="#fff7bd" stroke-width="7" stroke-linecap="round"/>
-</svg>
+</g>  </g>
+  <g class="shine"><path d="M264 110l-14-7m27-11-10-16m32 8V65" stroke="#fff7bd" stroke-width="7" stroke-linecap="round"/>
+</g></svg>

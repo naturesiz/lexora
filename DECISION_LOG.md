@@ -82,3 +82,7 @@ Select memory cues from authored word data without external services. Keep the e
 ## 2026-12-21 · Curated scenes
 
 Use a fixed list of illustrated words and localized captions. No content-derived URLs, new storage, generated pronunciations or network requests to external services. Only the English headword goes to speech synthesis. Preserve the ordinary practice route for unillustrated words. Focus the new Nature heading to avoid scrolling past the scene on small displays.
+
+## 2026-12-21 · Opt-in scene motion
+
+Each allowlisted SVG contains a static illustration and scoped CSS keyframes. The player enables keyframes on a separate image blob only after a tap. It never inserts SVG markup into the page. Revoke the URL on replay, hiding, switching words or enabling reduced motion. The original URL remains available from the existing offline precache. No new dependencies or profile fields.

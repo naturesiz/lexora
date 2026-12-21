@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes fruit{0%,0%{transform:translate(-210px,0px)}48%,100%{transform:none}}
+    .play .fruit{transform-origin:0 0;animation:fruit 4s ease-in-out both}
+    @keyframes veg{0%,18%{transform:translate(175px,0px)}61%,100%{transform:none}}
+    .play .veg{transform-origin:0 0;animation:veg 4s ease-in-out both}
+    @keyframes health{0%,73%{transform:scale(0)}85%{transform:scale(1.16)}92%,100%{transform:scale(1)}}
+    .play .health{transform-origin:300px 184px;animation:health 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#edd28d"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#cc8653"/><circle cx="300" cy="122" r="112" fill="#fffdf4"/><circle cx="300" cy="122" r="97" fill="#f3e7d5"/><g class="fruit"><g transform="translate(263 118) scale(0.94)"><path d="M0-18q-1-24 10-32" stroke="#262840" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5-36q8-30 38-17-10 22-38 17" fill="#157574"/><path d="M0-27C-58-58-57 29-18 40Q0 36 18 40C57 29 58-58 0-27" fill="#f1674e"/><path d="M-22-16q-7 3-7 12" stroke="#fff3d7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g class="veg"><g transform="rotate(21 363 112)"><path d="M338 84h53l-28 99Z" fill="#e27d38"/><path d="M365 87l-17-36m17 36 12-38m-12 38 27-23" stroke="#157574" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g class="health"><g transform="translate(300 184) scale(0.65)"><path d="M0 18C-65-23-13-43 0-20C13-43 65-23 0 18" fill="#f1674e"/></g>
+  </g>
+</svg>

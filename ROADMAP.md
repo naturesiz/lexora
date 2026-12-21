@@ -69,3 +69,7 @@ On an installed iPad, compare recall without hints after one and seven days, tot
 ## Phase 15 follow-up
 
 Compare the dungeon, cheap, buy and morning scenes on an installed iPad in portrait and landscape, with and without audio. Check that users can recall the English word after the scene disappears. Review sound cues with Turkish learners before scaling to the proposed 30-word pilot.
+
+## Phase 16 follow-up
+
+Test the Memory scenes dictionary filter, playback, replay and motion settings on an installed iPad after updating offline assets. Compare later unassisted recall against static practice before expanding coverage. Check natural speech and optional effects separately from the silent scene pilot.

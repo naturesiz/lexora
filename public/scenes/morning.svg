@@ -1,17 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes dawn{0%,0%{transform:translate(0px,95px)}75%,100%{transform:none}}
+    .play .dawn{transform-origin:0 0;animation:dawn 4s ease-in-out both}
+    @keyframes ring{55%,65%,75%,85%,100%{transform:none}60%,80%{transform:rotate(7deg)}70%,90%{transform:rotate(-7deg)}}
+    .play .ring{transform-origin:137px 205px;animation:ring 4s ease-in-out both}
+  </style>
   <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#7c70ad"/><stop offset=".52" stop-color="#ffa07e"/><stop offset="1" stop-color="#ffe5a3"/></linearGradient></defs>
   <path fill="url(#sky)" d="M0 0H600V240H0z"/>
-  <circle cx="364" cy="141" r="101" fill="#ffdb87" opacity=".36"/><circle cx="364" cy="141" r="65" fill="#fff1ae"/>
-  <path fill="#9c5976" d="M0 114Q112 45 270 152T600 110V240H0Z"/>
+  <g class="dawn"><circle cx="364" cy="141" r="101" fill="#ffdb87" opacity=".36"/><circle cx="364" cy="141" r="65" fill="#fff1ae"/>
+  </g><path fill="#9c5976" d="M0 114Q112 45 270 152T600 110V240H0Z"/>
   <path fill="#543c67" d="M0 167Q90 112 230 160T600 85V240H0Z"/>
   <path fill="#302942" d="M0 174Q126 133 276 189T600 125V240H0Z"/>
   <g fill="none" stroke="#392940" stroke-width="4" stroke-linecap="round"><path d="M239 52q12-4 18 5 5-13 16-14m-63 31q9-4 15 4 4-9 12-10"/></g>
   <path fill="#bb6352" d="M0 197H600V240H0Z"/><ellipse cx="136" cy="215" rx="88" ry="9" fill="#794153"/>
-  <g stroke="#452945" stroke-width="7" stroke-linecap="round">
+  <g class="ring"><g stroke="#452945" stroke-width="7" stroke-linecap="round">
     <path d="M117 91 97 69m70 20 23-20M98 184l-12 25m80-23 12 23"/>
     <path fill="#ff8355" d="M62 74q10-46 59-21L71 95Zm94-21q52-22 57 25l-11 16Z"/>
     <circle fill="#ff8355" cx="137" cy="138" r="67"/><circle fill="#fff1ce" cx="137" cy="138" r="52"/>
     <path d="M137 94v4m0 80v4m-44-44h4m80 0h4m-44-32v32l-15 24" fill="none"/>
   </g>
   <path stroke="#fff0b0" stroke-width="6" stroke-linecap="round" d="M47 53 34 42m36-6-8-17m36 7 1-13"/>
-</svg>
+</g></svg>

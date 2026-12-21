@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <style>
+    @keyframes food{0%,12%{transform:scale(0)}24%{transform:scale(1.16)}31%,100%{transform:scale(1)}}
+    .play .food{transform-origin:365px 95px;animation:food 4s ease-in-out both}
+    @keyframes rumble{0%,35%,62%,85%{opacity:0}26%,48%,75%,100%{opacity:1}}
+    .play .rumble{transform-origin:0 0;animation:rumble 4s ease-in-out both}
+  </style>
+  <rect x="0" y="0" width="600" height="240" rx="0" fill="#f8cf92"/><rect x="0" y="190" width="600" height="50" rx="0" fill="#c78252"/><g transform="translate(197 108) scale(1.44)"><path d="M-64 90Q-61 27 0 28Q61 27 64 90Z" fill="#157574"/><circle cx="0" cy="0" r="45" fill="#ffbf89"/><path d="M-46 6Q-60-49 0-52Q51-54 46 6L28-22Q-21-3-32-17Z" fill="#262840"/><path d="M-23 4q8 7 14 0M9 4q8 7 14 0" stroke="#262840" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="22" r="7" fill="#262840"/></g>
+  <rect x="0" y="194" width="600" height="46" rx="0" fill="#ad5744"/><circle cx="319" cy="103" r="7" fill="#fffdf4"/><circle cx="346" cy="83" r="11" fill="#fffdf4"/><g class="food"><circle cx="429" cy="84" r="68" fill="#fffdf4"/><g transform="translate(429 91) scale(1)"><path d="M0-18q-1-24 10-32" stroke="#262840" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5-36q8-30 38-17-10 22-38 17" fill="#157574"/><path d="M0-27C-58-58-57 29-18 40Q0 36 18 40C57 29 58-58 0-27" fill="#f1674e"/><path d="M-22-16q-7 3-7 12" stroke="#fff3d7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <path d="M105 196h192q-4 26-96 26t-96-26" fill="#fff3d7"/><path d="M130 197h140" stroke="#d39763" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g class="rumble"><path d="M135 160l-20-13 3 17-22-9M262 162l19-12-2 19 23-10" stroke="#262840" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
