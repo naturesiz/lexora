@@ -31,12 +31,13 @@ export function LearnScreen() {
             {STAGES.map((s, i) => <span key={s.key} className="badge">{i + 1}. {t(`stage.${s.key}` as 'stage.present')}</span>)}
           </div>
           <div className="muted" style={{ fontSize: 'var(--text-sm)' }}>{next.slice(0, 6).map((w) => w.word).join(' · ') || (batch ? '' : t('method.complete'))}</div>
-          <button className="btn btn-primary btn-block" disabled={!quick && !batch} onClick={() => navigate(quick ? natureRoute : '/session/learn?n=' + batch)}>
-            {quick ? t('plan.reason.natureReview') : batch ? t('learn.startNew', { n: batch }) : t('method.complete')}
+          <button className="btn btn-primary btn-block" disabled={!batch} onClick={() => navigate( '/session/learn?n=' + batch)}>
+            {batch ? t('learn.startNew', { n: batch }) : t('method.complete')}
           </button>
         </section>
         <section className="card card-pad-lg stack">
           <div className="row"><Layers size={20} strokeWidth={1.7} /><h2 className="section-title">{t('today.due')}</h2></div>
+          {quick && <Link className="btn btn-secondary btn-block" to={natureRoute}>{t('plan.reason.natureReview')}</Link>}
           <div className="stat-value">{due}</div>
           <div className="row">
             <button className="btn btn-primary grow" disabled={!due} onClick={() => navigate('/session/review')}><Layers /> {t('learn.flashcards')}</button>

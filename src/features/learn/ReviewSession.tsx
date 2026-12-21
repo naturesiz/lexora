@@ -165,6 +165,7 @@ export function ReviewSession() {
     return (
       <SessionFrame progress={progress} count={count}>
         {notice}
+        {nature && <div className="stage-tag">{t('nature.previous')}</div>}
         <QuestionView key={question.uid} q={question} blocked={blocked}
           onUnavailable={() => {
             setExcluded(n => n + 1)

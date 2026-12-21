@@ -175,3 +175,11 @@ Local Chromium touch simulation at 820 × 1180 completed the 27-step family/morn
 Progress reports unassisted correct answers out of written Nature quick reviews on each exact local calendar checkpoint. It lists hints and choice questions separately, and compares words written at both checkpoints. A new optional source marker on attempts prevents older reviews and unrelated quizzes from entering these counts. Backup schema 4 reads versions 1–4.
 
 Verified offline in Chromium touch emulation (820 × 1180) with a synthetic profile, mocked speech and simulated calendar. Day 1 yielded one independent success in two written tests plus a choice. Day 7 yielded three in three. The paired comparison included only the two common written targets and showed one then two independent successes after a Turkish offline reload. These are test fixtures. Physical iPad behavior and actual learning outcomes remain unverified.
+
+## Teaching cards and separate resets (v0.7.1)
+
+Today starts with an available learning block. Nature quick review remains available separately from Today and Learn. New and resumed sessions in both modes present the words and memory links before testing. The 30 illustrated words also show their scenes. Resuming a lesson preserves its saved question checkpoints.
+
+Verified offline with a synthetic Turkish profile in Chromium touch emulation (820 × 1180). With a pending prior-day review and three interrupted spelling prompts, Today presented family, hungry and morning before stage 4. Reload showed the teaching card again. Opening Quick review separately asked about cheap. Physical iPad behavior remains unverified.
+
+Learning and placement resets have separate confirmations. Both keep personal dictionary entries, settings and other profiles. Scope isolation and transaction rollback are covered in the database tests.

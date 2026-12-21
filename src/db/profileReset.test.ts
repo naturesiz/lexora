@@ -15,25 +15,35 @@ async function studiedProfile() {
   await repo.savePlacement(p.id, { overall: 'A2', skills: { vocabulary: skill, grammar: skill, reading: skill, listening: skill } })
   await repo.graduateWord(p.id, 'family', 3)
   await repo.addCustomWord(p.id, { word: 'note', tr: 'not', level: 'A1', pos: 'noun', definition: '', categories: [], examples: [], synonyms: [], antonyms: [] })
+  const row = { profileId: p.id, at: 1, updatedAt: 1, ms: 1000, correct: true, kind: 'meaning-choice', skill: 'vocabulary', itemId: 'family' } as const
+  await db.attempts.bulkAdd([{ ...row, id: p.id + 'a', context: 'placement' }, { ...row, id: p.id + 'b', context: 'learn' }])
   return p
 }
 
-it('clears learning and placement together while preserving settings and the other profile', async () => {
+it.each(['learning', 'placement'] as const)('resets only %s in the selected profile', async scope => {
   const p = await studiedProfile()
   const other = await studiedProfile()
-  const before = await exportBackup(other.id)
-  await repo.clearProfileData(p.id)
-  expect(await exportBackup(p.id)).toMatchObject({
-    profiles: [{ ...p, updatedAt: expect.any(Number) }],
-    customWords: [], attempts: [], wordStates: [], reviewLogs: [], dailyStats: [], placements: [],
+  const untouched = await exportBackup(other.id)
+  const before = await exportBackup(p.id)
+  if (scope === 'learning') await repo.clearProfileData(p.id)
+  else await repo.clearProfileData(p.id, scope)
+  const learning = scope === 'learning'
+  expect(await exportBackup(p.id)).toEqual({
+    ...before, exportedAt: expect.any(Number),
+    profiles: [{ ...(learning ? before.profiles[0] : p), updatedAt: expect.any(Number) }],
+    attempts: before.attempts.filter(a => (a.context === 'placement') === learning),
+    placements: learning ? before.placements : [],
+    wordStates: learning ? [] : before.wordStates,
+    reviewLogs: learning ? [] : before.reviewLogs,
+    dailyStats: learning ? [] : before.dailyStats,
   })
-  expect(await exportBackup(other.id)).toEqual({ ...before, exportedAt: expect.any(Number) })
+  expect(await exportBackup(other.id)).toEqual({ ...untouched, exportedAt: expect.any(Number) })
 })
 
-it('rolls back all table deletions if the final profile write fails', async () => {
+it.each(['learning', 'placement'] as const)('rolls back %s if the final profile write fails', async scope => {
   const { id } = await studiedProfile()
   const before = await exportBackup(id)
   vi.spyOn(db.profiles, 'put').mockImplementationOnce(() => { throw new Error('storage unavailable') })
-  await expect(repo.clearProfileData(id)).rejects.toThrow('storage unavailable')
+  await expect(repo.clearProfileData(id, scope)).rejects.toThrow('storage unavailable')
   expect(await exportBackup(id)).toEqual({ ...before, exportedAt: expect.any(Number) })
 })

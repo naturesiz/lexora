@@ -13,8 +13,8 @@ it('interleaves Nature, protects the final round and resumes after a mode change
   expect(queue.slice(-6).map(s => s.wordId)).toEqual([...ids, ...ids])
   const retry = requeueFailed(queue.slice(-5), queue.at(-6)!)
   expect(retry.filter(s => s.wordId === 'a').map(s => s.stage)).toEqual([LINK_STAGE, NATURE_LAST])
-  expect(buildLoopQueue(['a'], { a: LINK_STAGE })).toEqual([{ wordId: 'a', stage: LAST_STAGE }])
-  expect(buildLoopQueue(['a'], { a: LINK_STAGE }, NATURE_LAST).map(s => s.stage)).toEqual([7, 8])
+  expect(buildLoopQueue(['a'], { a: LINK_STAGE })).toEqual([{ wordId: 'a', stage: 0, recap: true }, { wordId: 'a', stage: LAST_STAGE }])
+  expect(buildLoopQueue(['a'], { a: LINK_STAGE }, NATURE_LAST).map(s => s.stage)).toEqual([0, 7, 8])
 })
 
 it('selects a real phrase, never a partial match, with a definition fallback', () => {

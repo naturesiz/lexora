@@ -32,7 +32,7 @@ export function TodayScreen() {
 
   const hour = new Date().getHours()
   const greeting = hour < 12 ? t('today.greeting.morning') : hour < 18 ? t('today.greeting.afternoon') : t('today.greeting.evening')
-  const next = d.plan.find((i) => i.done < i.count)
+  const next = d.plan.find(i => i.kind === 'learn' && i.done < i.count) ?? d.plan.find(i => i.done < i.count)
   const progress = planProgress(d.plan)
   const mins = planMinutes(d.plan)
   const today = d.today
