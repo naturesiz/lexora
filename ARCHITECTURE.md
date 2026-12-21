@@ -2,6 +2,7 @@
 
 ```
 content/packs/*.json      Learning content (vocabulary, grammar, reading, listening, stories, scenarios) — no code
+public/audio/{emma,bella}    Recordings of all built-in texts, named by text hash; made by scripts/audio (not precached)
 src/
   content/                zod schemas + registry (import.meta.glob → validated at startup, bad packs skipped)
   engine/                 PURE learning logic, no React, no DB — fully unit-tested

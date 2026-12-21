@@ -33,7 +33,10 @@ async function createProfile(page: Page, name: string) {
   await expect(page.getByText("Today's plan").first()).toBeVisible()
 }
 
-test.beforeEach(async ({ page }) => {
+test.beforeEach(async ({ page, context }) => {
+  // Without recordings the app must fall back to the device voice, which these tests observe.
+  // The recording tests below remove this route.
+  await context.route('**/audio/**', route => route.fulfill({ contentType: 'text/html', body: '' }))
   // Chromium headless has no installed speech engine. Model successful playback by default.
   await page.addInitScript(() => {
     Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class { text: string; constructor(text: string) { this.text = text } } })
@@ -630,7 +633,11 @@ test('compare two English voices without saving until explicitly applied', async
   await page.getByText("Today's plan").first().waitFor()
   await page.goto('/#/settings')
   const select = page.getByRole('combobox', { name: 'Voice', exact: true })
-  await expect(select.locator('option').first()).toContainText('Enhanced')
+  await expect(select.locator('option').first()).toContainText('Emma')
+  await select.selectOption('enhanced')
+  await expect(page).toHaveTitle(/^enhanced\/Morning\./)
+  await button(page, 'Use this voice').click()
+  await expect(select).toHaveValue('enhanced')
   await select.selectOption('compact')
   await expect(page).toHaveTitle(/^compact\/Morning\./)
   await button(page, 'Hear saved voice').click()
@@ -638,7 +645,7 @@ test('compare two English voices without saving until explicitly applied', async
   await button(page, 'Preview new voice').click()
   await expect(page).toHaveTitle(/^compact\/Morning\./)
   await page.reload()
-  await expect(select).toHaveValue('')
+  await expect(select).toHaveValue('enhanced')
   await select.selectOption('compact')
   await button(page, 'Use this voice').click()
   await expect(select).toHaveValue('compact')
@@ -838,4 +845,46 @@ test('a trial word is taught by scale, written unaided and used in an unseen sen
   await expect(card.getByText('1/10 words learned')).toBeVisible()
   await expect(card.getByText('Not tested yet')).toHaveCount(6)
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+})
+
+test('recorded voices download once, play offline and follow the accent', async ({ page, context }) => {
+  await context.unroute('**/audio/**')
+  await page.addInitScript(() => {
+    const speak = speechSynthesis.speak.bind(speechSynthesis)
+    speechSynthesis.speak = u => { document.title = 'device ' + u.text; speak(u) }
+    // Report what really finished in the browser's own player.
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function () {
+      this.addEventListener('ended', () => {
+        if (this.src.startsWith('blob:')) document.title = 'recording ' + this.duration.toFixed(1)
+      }, { once: true })
+      return play.call(this)
+    }
+  })
+  await page.evaluate(async () => { await navigator.serviceWorker.ready })
+  await page.reload()
+  await page.getByText("Today's plan").first().waitFor()
+  await page.goto('/#/settings')
+  await button(page, 'Download').click()
+  await expect(page.getByText(/^(\d+) of \1 recordings are stored/)).toBeVisible({ timeout: 45000 })
+  await expect(button(page, 'Download')).toHaveCount(0)
+
+  await context.setOffline(true)
+  await page.reload()
+  await page.getByRole('heading', { name: 'Settings' }).first().waitFor()
+  await page.goto('/#/words/dungeon')
+  await button(page, 'Listen').first().click()
+  await expect(page).toHaveTitle(/^recording [01]\.\d$/)
+
+  // The other accent is not stored yet: offline it falls back to the device voice instead of staying silent.
+  await page.goto('/#/settings')
+  await button(page, 'American').click()
+  await expect(page.getByText(/^0 of \d+ recordings are stored/)).toBeVisible()
+  await page.goto('/#/words/dungeon')
+  await button(page, 'Listen').first().click()
+  await expect(page).toHaveTitle('device dungeon')
+  await context.setOffline(false)
+  await page.goto('/#/words/family')
+  await button(page, 'Listen').first().click()
+  await expect(page).toHaveTitle(/^recording [01]\.\d$/)
 })

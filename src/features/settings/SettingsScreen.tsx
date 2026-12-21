@@ -12,6 +12,8 @@ import { clearProfileData, deleteProfile, updateProfile } from '../../db/repo'
 import type { ProfileSettings } from '../../db/types'
 import { ConfirmDialog, PageHeader, Segmented, Switch } from '../../components/ui'
 import { downloadText } from '../../lib/download'
+import { VOICE_SAMPLE } from '../../content/spoken'
+import { countRecordings, downloadRecordings, RECORDED_VOICE, useRecordings } from '../../lib/recordings'
 import { rankedVoices, speak, speechSupported, stopSpeaking, voiceTier } from '../../lib/speech'
 import { useApp } from '../../state/app'
 import { useProfile, useT } from '../../state/hooks'
@@ -76,6 +78,9 @@ export default function SettingsScreen() {
     }
   }, [p.settings.accent])
 
+  const recordings = useRecordings()
+  useEffect(() => { void countRecordings(p.settings.accent) }, [p.settings.accent])
+
   const saved = voiceList.find(v => v.voiceURI === s.voiceURI)?.voiceURI ?? ''
   const unavailable = !!s.voiceURI && !saved
   const selected = candidate ?? saved
@@ -83,7 +88,7 @@ export default function SettingsScreen() {
   const missing = !!selected && !voiceList.some(v => v.voiceURI === selected)
   function preview(voiceURI: string) {
     setPreviewFailed(false)
-    speak(t('settings.voiceSample'), { accent: s.accent, rate: s.speechRate, voiceURI, preview: true,
+    speak(VOICE_SAMPLE, { accent: s.accent, rate: s.speechRate, voiceURI, preview: true,
       onState: state => { if (state === 'failed') setPreviewFailed(true) } })
   }
   function voiceLabel(v: SpeechSynthesisVoice) {
@@ -139,7 +144,7 @@ export default function SettingsScreen() {
             setCandidate(uri)
             preview(uri)
           }} aria-label={t('settings.voice')}>
-            <option value="">{t('settings.voiceAuto')} {voiceList[0] && voiceLabel(voiceList[0])}</option>
+            <option value="">{t('settings.recordedVoice', { name: RECORDED_VOICE[s.accent].name })}</option>
             {voiceList.map(v => <option key={v.voiceURI} value={v.voiceURI}>{voiceLabel(v)}</option>)}
           </select>
         </Row>
@@ -167,6 +172,10 @@ export default function SettingsScreen() {
           <input className="range" style={{ maxWidth: 200 }} type="range" min={0.6} max={1.2} step={0.05} value={s.speechRate} onChange={(e) => set({ speechRate: Number(e.target.value) })} aria-label={t('settings.speechRate')} />
         </Row>
         <Row label={t('settings.autoplay')}><Switch checked={s.autoPlayAudio} onChange={(v) => set({ autoPlayAudio: v })} label={t('settings.autoplay')} /></Row>
+        <Row label={t('settings.recordings')} hint={t(recordings.failed ? 'settings.recordingsFailed' : 'settings.recordingsReady', { n: recordings.ready, total: recordings.total })}>
+          {recordings.ready < recordings.total && <button className="btn btn-secondary btn-sm" disabled={recordings.running}
+            onClick={() => void downloadRecordings(s.accent, new AbortController().signal)}>{t(recordings.running ? 'settings.recordingsRunning' : 'settings.recordingsGet')}</button>}
+        </Row>
         {!pending && <Row label={t('settings.testVoice')} hint={voiceList.length ? undefined : t('settings.noVoice')}>
           <button className="btn btn-secondary btn-sm" onClick={() => preview(saved)}><Volume2 /> {t('common.listen')}</button>
         </Row>}

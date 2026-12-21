@@ -28,7 +28,7 @@ Requires Node 20+.
 - **Progress** — real-data analytics with explicit "not enough data" states.
 - **Personal dictionary** — search, filters, favourites, custom words, CSV/JSON import & export.
 - **Settings** — TR/EN UI, British/American voice, theme, text size, reduce motion, backup/restore, reset, delete profile, install guide.
-- **Offline** — service worker precaches app + all content; data in IndexedDB survives updates.
+- **Offline** — service worker precaches app + all content; recordings of the chosen accent are stored in the background; data in IndexedDB survives updates.
 
 See [PROJECT_STATUS.md](PROJECT_STATUS.md) for honest status and known gaps, [ROADMAP.md](ROADMAP.md) for next phases.
 
@@ -39,3 +39,4 @@ Deploy over HTTPS (see ROADMAP Phase 12 — any static host works: Netlify, Clou
 [ARCHITECTURE](ARCHITECTURE.md) · [DESIGN_SYSTEM](DESIGN_SYSTEM.md) · [LEARNING_ENGINE](LEARNING_ENGINE.md) · [DATABASE_SCHEMA](DATABASE_SCHEMA.md) · [ROADMAP](ROADMAP.md) · [PROJECT_STATUS](PROJECT_STATUS.md) · [DECISION_LOG](DECISION_LOG.md) · [HANDOFF](HANDOFF.md) · [AGENTS](AGENTS.md)
 
 Content: original, CC BY 4.0 (see `content/packs/*.json`).
+Recorded voices: synthesized with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0). After changing content, run `node scripts/audio/texts.mjs` and `scripts/audio/make-audio.py`.
