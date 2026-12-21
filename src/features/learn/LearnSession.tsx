@@ -1,4 +1,6 @@
 import { GuidedPractice } from './GuidedPractice'
+import { PlanPractice } from './PlanPractice'
+import { planText } from './planText'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { naturePlan } from '../../engine/studyMode'
 import { useNavigate, useSearchParams } from 'react-router-dom'
@@ -6,7 +8,8 @@ import type { Word } from '../../content/schema'
 import { allWordsFor, getStates, graduateWord, markIntroduced, recordAnswer } from '../../db/repo'
 import { buildLoopQueue, graduationRating, LAST_STAGE, questionForStep, requeueFailed, STAGES, type LoopStep } from '../../engine/learningLoop'
 import { LINK_STAGE, natureQuestion, NATURE_LAST } from '../../engine/naturePractice'
-import { resumeWords, selectNewWords } from '../../engine/wordSelection'
+import { PLAN, PLAN_STAGES, planFor, planQuestion, techniqueFor, TRIAL_ORDER, type Technique } from '../../engine/teachingTrial'
+import { freshWords, resumeWords, selectNewWords } from '../../engine/wordSelection'
 import { useLang, useProfile, useT } from '../../state/hooks'
 import { useSessionSave } from '../session/useSessionSave'
 import { QuestionView } from '../session/QuestionView'
@@ -16,7 +19,7 @@ import { dateKey } from '../../lib/date'
 import { learningErrors } from '../../db/learningErrors'
 import type { StringKey } from '../../i18n'
 
-interface Loaded { words: Map<string, Word>; pool: Word[]; queue: LoopStep[] }
+interface Loaded { words: Map<string, Word>; pool: Word[]; queue: LoopStep[]; techniques: Map<string, Technique> }
 
 export function LearnSession() {
   const t = useT()
@@ -47,7 +50,11 @@ export function LearnSession() {
       const requested = Math.floor(Number(params.get('n'))) || 3
       const batch = Math.min(schedule?.remaining ?? 6, Math.max(1, requested))
       const resume = resumeWords(states, byId, batch, focusId)
-      const fresh = selectNewWords(pool, stateMap, p.level.vocabulary, p.settings.focusCategories, Math.max(0, batch - resume.length))
+      const free = Math.max(0, batch - resume.length)
+      const open = new Set(freshWords(pool, stateMap).map(w => w.id))
+      const fresh = params.has('trial')
+        ? TRIAL_ORDER.filter(id => open.has(id)).slice(0, free).map(id => byId.get(id)!)
+        : selectNewWords(pool, stateMap, p.level.vocabulary, p.settings.focusCategories, free)
       let ids = [...resume.map((s) => s.wordId), ...fresh.map((w) => w.id)]
       if (focusId && (!nature || !stateMap.get(focusId)?.card) && byId.has(focusId) && stateMap.get(focusId)?.status !== 'suspended') ids = [focusId, ...ids.filter((x) => x !== focusId)].slice(0, batch)
       const fromStage = Object.fromEntries(resume.map((s) => [s.wordId, s.stage]))
@@ -55,7 +62,7 @@ export function LearnSession() {
       const priorErrors = await learningErrors(p.id, resume)
       if (!cancelled) {
         setErrors(priorErrors)
-        setData({ words: byId, pool, queue: q })
+        setData({ words: byId, pool, queue: q, techniques: new Map(ids.map(id => [id, techniqueFor(byId.get(id)!, stateMap.get(id))])) })
         setQueue(q)
       }
     })()
@@ -65,10 +72,15 @@ export function LearnSession() {
   const step = queue[0]
   const word = step && data ? data.words.get(step.wordId) : undefined
 
+  const technique = step && data?.techniques.get(step.wordId)
+  const plan = word && technique === PLAN ? planFor(word) : undefined
+
   const question = useMemo(() => {
     if (!step || !word || !data || !step.stage) return null
+    // Nature keeps its own two closing rounds.
+    if (plan && step.stage <= LAST_STAGE) return planQuestion(word, step.stage, { pool: data.pool, lang }, planText(plan, lang).later)
     return (nature ? natureQuestion : questionForStep)(word, step.stage, { pool: data.pool, lang })
-  }, [step, word, data, lang, nature])
+  }, [step, word, data, lang, nature, plan])
 
   const total = useMemo(() => (data ? data.queue.length : 1), [data])
 
@@ -79,6 +91,11 @@ export function LearnSession() {
     setQueue(ok ? remaining : requeueFailed(remaining, step))
     lastCorrect.current = false
   }
+
+  const finishTeaching = () => void save.run(async () => {
+    if (step && !step.recap) await markIntroduced(p.id, step.wordId, 1, technique)
+    advance(true)
+  })
 
   if (!data) return <div className="session" />
   if (data.queue.length === 0) {
@@ -104,7 +121,7 @@ export function LearnSession() {
   }
 
   const stageKey = step.recap ? 'guide.recap' : step.stage === LINK_STAGE ? 'nature.link' : step.stage === NATURE_LAST ? 'nature.final' :
-    `stage.${STAGES[step.stage]?.key ?? 'present'}` as StringKey
+    `stage.${(plan ? PLAN_STAGES[step.stage] : STAGES[step.stage]?.key) ?? 'present'}` as StringKey
   return (
     <SessionFrame progress={doneSteps / total} count={`${doneSteps}/${total}`}>
       {save.notice}
@@ -113,10 +130,8 @@ export function LearnSession() {
         <span className="badge badge-level">{word.level}</span>
       </div>
       {step.stage === 0 ? (
-        <GuidedPractice key={word.id} word={word} blocked={save.blocked} finish={() => void save.run(async () => {
-          if (!step.recap) await markIntroduced(p.id, step.wordId, 1)
-          advance(true)
-        })} />
+        plan ? <PlanPractice key={word.id} word={word} plan={plan} recap={step.recap} blocked={save.blocked} finish={finishTeaching} />
+          : <GuidedPractice key={word.id} word={word} blocked={save.blocked} finish={finishTeaching} />
       ) : question ? (
         <QuestionView
           key={question.uid}

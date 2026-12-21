@@ -238,9 +238,11 @@ export async function graduateWord(profileId: string, wordId: string, rating: Re
   })
 }
 
-export async function markIntroduced(profileId: string, wordId: string, stage: number) {
+export async function markIntroduced(profileId: string, wordId: string, stage: number, technique?: WordState['technique']) {
   await patchState(profileId, wordId, s => ({
     status: s.card ? s.status : 'learning', stage, introducedAt: s.introducedAt ?? Date.now(),
+    // Only the first lesson decides the technique.
+    ...(s.introducedAt == null && technique ? { technique } : {}),
   }))
 }
 

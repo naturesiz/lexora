@@ -8,6 +8,8 @@ import { PageHeader } from '../../components/ui'
 import { useDashboard } from '../today/useDashboard'
 import { natureRoute } from '../../engine/studyMode'
 import { STAGES } from '../../engine/learningLoop'
+import { TRIAL_ORDER } from '../../engine/teachingTrial'
+import { isUnfinished } from '../../engine/wordSelection'
 
 export function LearnScreen() {
   const t = useT()
@@ -17,6 +19,11 @@ export function LearnScreen() {
   if (!dashboard) return null
   const { words, stateMap: states, nextNew: next, batch, due: dueWords, plan } = dashboard
   const due = dueWords.length
+  const trialLearned = TRIAL_ORDER.filter(id => states.get(id)?.card).length
+  const trialOpen = TRIAL_ORDER.some(id => {
+    const s = states.get(id)
+    return !s || (s.status === 'new' && !s.card) || isUnfinished(s)
+  })
   const quick = plan.find(i => i.reason === 'natureReview' && i.done < i.count)
 
   return (
@@ -45,6 +52,16 @@ export function LearnScreen() {
           </div>
         </section>
       </div>
+
+      <section className="card stack">
+        <div className="section-head"><h2 className="section-title">{t('trial.title')}</h2>
+          <span className="muted">{t('trial.progress', { n: trialLearned, total: TRIAL_ORDER.length })}</span></div>
+        <p className="muted">{t('trial.about')}</p>
+        {!trialOpen ? <p>{t('trial.done')}</p> : <>
+          {!batch && <p>{t('trial.waiting')}</p>}
+          <button className="btn btn-secondary btn-block" disabled={!batch} onClick={() => navigate('/session/learn?trial=1&n=' + batch)}>{t('trial.start')}</button>
+        </>}
+      </section>
 
       <section className="card">
         <div className="section-head"><h2 className="section-title">{t('nav.library')}</h2><Link to="/words">{t('common.seeAll')}</Link></div>

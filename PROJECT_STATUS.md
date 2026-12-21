@@ -197,3 +197,11 @@ Adaptive reviews ask for unaided writing first. Guided sentence practice uses fo
 The stricter scheduling rule runs only as a comparison on Progress. FSRS ratings are unchanged. No schema or backup change.
 
 Verified with unit tests and Chromium E2E on desktop and phone sizes. The two concurrent write tests fail against the previous code. Physical iPadOS, two real browser tabs and the effect on retention remain unverified.
+
+## Teaching trial (v0.10.0)
+
+Ten words use a word-specific plan: scene without the word, key idea and pattern, a decision on four situations (a three-step scale for reluctant), sentence building, writing with letters, unaided writing, an unseen sentence and a described situation. Ten similar words keep the standard lesson. Learn starts the trial within the daily limit. Progress counts the first written review per word at 1–6, 7–20 and 21+ days.
+
+Nine new scenes are drawn by `scripts/scenes/draw.mjs`. The precache grew from 1542 to 1614 KiB.
+
+Verified with unit tests and Chromium E2E on desktop and phone sizes. Physical iPadOS, synthesized effect quality and the effect on retention remain unverified. The teaching texts have not been reviewed by a bilingual editor.

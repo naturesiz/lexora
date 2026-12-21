@@ -4,8 +4,8 @@ import { expect, it } from 'vitest'
 import { content } from '../../content'
 import { sceneFor, scenes } from './scenes'
 
-it('maps 30 distinct bundled words to self-contained, opt-in animations', () => {
-  expect(new Set(scenes.map(s => s.id)).size).toBe(30)
+it('maps 39 distinct bundled words to self-contained, opt-in animations', () => {
+  expect(new Set(scenes.map(s => s.id)).size).toBe(39)
   for (const scene of scenes) {
     const word = content.wordById.get(scene.id)!
     expect(sceneFor(word)).toBe(scene)

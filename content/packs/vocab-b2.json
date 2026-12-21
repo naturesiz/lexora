@@ -48,7 +48,11 @@
       "examplesTr": [
         "Teklifi kabul etmeye gönülsüzdü.",
         "Pek çok insan alışkanlıklarını değiştirmeye isteksizdir."
-      ]
+      ],
+      "transfer": {
+        "text": "Arda hates the dentist. He went in the end, but he was very {reluctant} to go.",
+        "tr": "Arda dişçiden nefret eder. Sonunda gitti ama gitmeye hiç istekli değildi."
+      }
     },
     {
       "id": "thorough",
@@ -272,7 +276,11 @@
       "examplesTr": [
         "Mesajımı bilerek görmezden geldi.",
         "Sınav kasıtlı olarak zor hazırlandı."
-      ]
+      ],
+      "transfer": {
+        "text": "It was not an accident. He broke the window {deliberately}.",
+        "tr": "Kaza değildi. Camı bilerek kırdı."
+      }
     },
     {
       "id": "coherent",
@@ -362,7 +370,11 @@
       "examplesTr": [
         "Yaşlılar gribe karşı daha savunmasızdır.",
         "Eski yazılımlar bilgisayarını saldırılara karşı savunmasız bırakabilir."
-      ]
+      ],
+      "transfer": {
+        "text": "Without their mother, the young birds are {vulnerable} to hungry cats.",
+        "tr": "Anneleri olmadan yavru kuşlar aç kedilere karşı savunmasız."
+      }
     },
     {
       "id": "compelling",
@@ -801,7 +813,11 @@
       "examplesTr": [
         "Ağrı zamanla azalacak.",
         "Hiçbir şey onun başarısını küçültemez."
-      ]
+      ],
+      "transfer": {
+        "text": "As the storm moved away, the noise of the wind began to {diminish}.",
+        "tr": "Fırtına uzaklaştıkça rüzgârın sesi azalmaya başladı."
+      }
     },
     {
       "id": "bias",
@@ -847,7 +863,11 @@
       "examplesTr": [
         "Çalışma, taraflılığı nedeniyle eleştirildi.",
         "Yeni personel alırken önyargıdan kaçınmalıyız."
-      ]
+      ],
+      "transfer": {
+        "text": "The judge is his uncle, so people suspect {bias} in the decision.",
+        "tr": "Hâkim onun amcası, bu yüzden insanlar kararda taraflılık olduğundan şüpheleniyor."
+      }
     },
     {
       "id": "outcome",
@@ -933,6 +953,10 @@
           "Footsteps on the stairs"
         ],
         "ex": 0
+      },
+      "transfer": {
+        "text": "Forty stone steps lead down to the {dungeon}, where the king kept his prisoners.",
+        "tr": "Kırk taş basamak, kralın mahkûmlarını tuttuğu zindana iner."
       }
     }
   ]

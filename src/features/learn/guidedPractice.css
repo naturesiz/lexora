@@ -38,3 +38,5 @@
 .guide-choice[aria-pressed="true"] { border-color: var(--c-accent); }
 .present .token, .present-word { max-width: 100%; overflow-wrap: anywhere; }
 .present .token:disabled { opacity: .35; }
+.present .guide-choice { height: auto; min-height: var(--touch); white-space: normal; text-align: start; justify-content: flex-start; padding-block: var(--space-3); }
+.guide-scale { width: 100%; min-height: var(--touch); accent-color: var(--c-accent); }

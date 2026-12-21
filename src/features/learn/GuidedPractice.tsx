@@ -8,7 +8,8 @@ import { shuffleOptions } from '../../engine/random'
 import { stripBraces } from '../../engine/text'
 import { MemoryScene } from './MemoryScene'
 import { WordDetails, WordHeading } from './WordFace'
-import { checkOrder, examplePieces, teachingCues, tileOrder } from './teachingCues'
+import { teachingCues } from './teachingCues'
+import { SentenceBuilder } from './SentenceBuilder'
 import './guidedPractice.css'
 
 function Intention() {
@@ -31,23 +32,14 @@ export function GuidedPractice({ word, blocked, finish }: { word: Word; blocked:
   const t = useT()
   const profile = useProfile()
   const { frames, contrasts } = teachingCues(word, profile.settings.uiLang)
-  const { pieces, sentence } = examplePieces(word)
   const link = memoryLink(word)
   const [phase, setPhase] = useState<'see' | 'contrast' | 'build'>('see')
   const [options] = useState(() => shuffleOptions([0, 1]))
-  const [tiles] = useState(() => tileOrder(pieces))
-  const [used, setUsed] = useState<number[]>([])
   const [chosen, setChosen] = useState<number>()
-  const [check, setCheck] = useState<ReturnType<typeof checkOrder>>()
-  const [reveal, setReveal] = useState(false)
-  const complete = check !== undefined && check.verdict !== 'wrong'
-  const example = sentence ?? word.word
+  const example = word.examples[0] ?? word.word
   function move(next: typeof phase) {
     setPhase(next)
     setChosen(undefined)
-    setUsed([])
-    setReveal(false)
-    setCheck(undefined)
   }
   return <div className="present fade-in">
     <WordHeading key={phase} w={word} focus autoPlay={phase === 'see' && profile.settings.autoPlayAudio} />
@@ -87,40 +79,7 @@ export function GuidedPractice({ word, blocked, finish }: { word: Word; blocked:
       <div role="status">{chosen !== undefined && t(chosen === 0 ? 'guide.right' : 'guide.miss')}</div>
       {chosen === 0 && <button className="btn btn-primary" onClick={() => move('build')}>{t('guide.start')}</button>}
     </>}
-    {phase === 'build' && <>
-      <div className="row-between">
-        <h3 className="section-title">{t(sentence ? 'guide.order' : 'guide.buildWord')}</h3>
-        <SpeakButton text={stripBraces(example)} />
-      </div>
-      {sentence && <TrReveal text={word.examplesTr?.[0]} />}
-      <div className="tokens tokens-answer" lang="en" aria-live="polite">
-        {complete ? <p className="flash-example"><Highlighted text={example} /></p>
-          : used.map(i => <button className="token" key={i} onClick={() => {
-            setCheck(undefined)
-            setUsed(used.filter(x => x !== i))
-          }}>{pieces[i]}</button>)}
-      </div>
-      {!complete && <>
-        <div className="tokens" lang="en">
-          {tiles.filter(i => !used.includes(i)).map(i => <button className="token" key={i} onClick={() => {
-            setCheck(undefined)
-            setUsed([...used, i])
-          }}>{pieces[i]}</button>)}
-        </div>
-        <button className="btn btn-primary" disabled={used.length < pieces.length} onClick={() => {
-          const next = checkOrder(used.map(i => pieces[i]!), pieces, sentence)
-          setCheck(next)
-          if (next.verdict === 'wrong') setUsed(used.slice(0, next.kept))
-        }}>{t('common.check')}</button>
-        <button className="btn btn-secondary" aria-expanded={reveal} onClick={() => setReveal(!reveal)}>
-          {t(reveal ? 'guide.hide' : 'guide.show')}
-        </button>
-        {reveal && <p className="flash-example" lang="en"><Highlighted text={example} /></p>}
-      </>}
-      <div role="status">{check && (check.verdict === 'example' ? t('guide.ready') : check.verdict === 'other' ? t('guide.other')
-        : check.kept ? t('guide.kept', { n: check.kept }) : t('guide.retry'))}</div>
-      {complete && <button className="btn btn-primary" disabled={blocked} onClick={finish}>{t('guide.next')}</button>}
-    </>}
+    {phase === 'build' && <SentenceBuilder word={word} blocked={blocked} finish={finish} />}
     {phase !== 'see' && <button className="btn btn-ghost" disabled={blocked} onClick={() => move('see')}>{t('guide.back')}</button>}
   </div>
 }

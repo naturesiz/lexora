@@ -46,7 +46,11 @@
       "examplesTr": [
         "Kalemini bir dakikalığına ödünç alabilir miyim?",
         "Araba almak için kardeşinden borç para aldı."
-      ]
+      ],
+      "transfer": {
+        "text": "The library lets you {borrow} six books for three weeks.",
+        "tr": "Kütüphane, üç haftalığına altı kitap ödünç almanıza izin veriyor."
+      }
     },
     {
       "id": "dangerous",
