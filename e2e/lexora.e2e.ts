@@ -1,3 +1,4 @@
+import { buildExample } from './guided.js'
 import { readFileSync } from "node:fs"
 import { expect, test as base, type Page } from '@playwright/test'
 
@@ -52,7 +53,7 @@ test.beforeEach(async ({ page }) => {
 
 test('hold the current step after a failed storage write and retry it once', async ({ page }) => {
   await page.goto('/#/session/learn?word=family&n=1')
-  await button(page, 'Got it').click()
+  await buildExample(page)
   const correct = page.getByRole('group').getByText('aile', { exact: true })
   await expect(correct).toBeVisible()
   // Fail the daily counter after the answer and stage writes. The transaction must abort.
@@ -76,7 +77,7 @@ test('hold the current step after a failed storage write and retry it once', asy
   await expect(page.getByText(/· 2\/6/)).toBeVisible()
   await page.reload()
   await expect(page.getByRole('heading', { name: 'family' })).toBeVisible()
-  await button(page, 'Got it').click()
+  await buildExample(page)
   await expect(page.getByText(/· 2\/6/)).toBeVisible()
 })
 
@@ -220,7 +221,7 @@ test('refuse a newer backup version without offering to merge', async ({ page })
 async function graduateFamily(page: Page, nature = false) {
   const end = nature ? 8 : 6
   await page.goto('/#/session/learn?word=family&n=1')
-  await button(page, 'Got it').click()
+  await buildExample(page)
   async function advance(feedback = 'Correct') {
     await expect(page.getByText(feedback, { exact: true })).toBeVisible()
     await button(page, 'Continue').click()
@@ -260,7 +261,7 @@ async function graduateFamily(page: Page, nature = false) {
     await page.reload()
     await expect(page.getByRole('region', { name: 'Memory scene' })).toBeVisible()
     await expect(page.getByRole('textbox')).toHaveCount(0)
-    await button(page, 'Got it').click()
+    await buildExample(page)
     await expect(page.getByText('big _____')).toBeVisible()
     await typeAnswer('family')
     await advance()
@@ -310,7 +311,7 @@ test('Nature teaches first and keeps yesterday’s quick test separate', async (
   await page.reload()
   await page.goto('/#/learn')
   await button(page, 'Learn 3 new words').click()
-  await expect(button(page, 'Got it')).toBeVisible()
+  await expect(button(page, 'Build the sentence')).toBeVisible()
   await page.clock.setFixedTime(new Date(Date.now() + 2 * 86400000))
   await page.goto('/#/session/review?source=nature&mode=quiz')
   await page.getByRole('group').getByText('family', { exact: true }).click()
@@ -318,7 +319,7 @@ test('Nature teaches first and keeps yesterday’s quick test separate', async (
   await expect(page.getByText(/Written correctly without help · 0/)).toBeVisible()
   await page.clock.setFixedTime(new Date(Date.now() + 3 * 86400000))
   await page.goto('/#/session/learn')
-  await expect(button(page, 'Got it')).toBeVisible()
+  await expect(button(page, 'Build the sentence')).toBeVisible()
   await page.goto('/#/')
   await page.getByText('Nature · Quick review', { exact: true }).click()
   await expect(page).toHaveURL(/source=nature/)
@@ -478,7 +479,7 @@ test('settings touch targets and contrast at enlarged text sizes', async ({ page
 
 test('a hidden minute cannot become fast recall or active question time', async ({ page }) => {
   await page.goto('/#/session/learn?word=family&n=1')
-  await button(page, 'Got it').click()
+  await buildExample(page)
   const correct = page.getByRole('group').getByText('aile', { exact: true })
   await expect(correct).toBeVisible()
   await page.evaluate(() => {
@@ -562,9 +563,9 @@ test('memory scenes load offline, speak only English and disappear before testin
   await button(page, 'Show scene').click()
   await expect(scene.locator('img')).toBeVisible()
   await page.goto('/#/session/learn?word=dungeon&n=1')
-  await expect(button(page, 'Got it')).toBeVisible()
+  await expect(button(page, 'Spot the difference')).toBeVisible()
   await expect(scene).toBeVisible()
-  await button(page, 'Got it').click()
+  await buildExample(page, true)
   await expect(page.getByRole('group')).toBeVisible()
   await expect(scene).toHaveCount(0)
   await page.goto('/#/settings')
@@ -574,7 +575,7 @@ test('memory scenes load offline, speak only English and disappear before testin
   await expect(scene).toBeVisible()
   await expect(page.getByRole('heading', { name: 'dungeon' })).toBeInViewport()
   await expect(scene.locator('img')).toBeInViewport({ ratio: 0.95 })
-  await button(page, 'Got it').click()
+  await buildExample(page, true)
   await expect(page.getByRole('group')).toBeVisible()
   await expect(scene).toHaveCount(0)
 })
@@ -699,4 +700,29 @@ test('Nature writing hides the model, checks target use and leaves no draft', as
   await button(page, 'Fish').click()
   await start.click()
   await expect(input).toHaveValue('')
+})
+
+test('deliberately requires intent and context before practice, even after re-entry', async ({ page }) => {
+  test.setTimeout(60000)
+  await page.setViewportSize({ width: 820, height: 1180 })
+  await page.goto('/#/settings')
+  await button(page, 'Nature').click()
+  await expect(button(page, 'Nature')).toHaveAttribute('aria-pressed', 'true')
+  await page.goto('/#/session/learn?word=deliberately&n=1')
+  await expect(page.getByText('Neither got a reply. The difference is intent.')).toBeVisible()
+  await expect(page.getByRole('textbox')).toHaveCount(0)
+  await button(page, 'Spot the difference').click()
+  await button(page, 'Her hand hit the switch by accident.').click()
+  await expect(button(page, 'Build the sentence')).toHaveCount(0)
+  await button(page, 'She turned off the light to hide the surprise.').click()
+  await button(page, 'Build the sentence').click()
+  await button(page, 'deliberately').click()
+  await expect(page.getByText(/That piece goes elsewhere/)).toBeVisible()
+  await expect(button(page, 'Continue practice')).toHaveCount(0)
+  for (const piece of ['He', 'deliberately', 'ignored my message.']) await button(page, piece).click()
+  await button(page, 'Continue practice').click()
+  await expect(page.getByRole('group')).toBeVisible()
+  await page.reload()
+  await expect(button(page, 'Spot the difference')).toBeVisible()
+  await expect(page.getByRole('textbox')).toHaveCount(0)
 })

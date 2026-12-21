@@ -116,3 +116,7 @@ Ship phases 14–20 together from the tested Nature stack. Preserve the individu
 The original Nature flow redirected learning to a cumulative quiz. Keep its daily queue intact and make review an explicit action while new study is available. Show a recap on re-entry without a stage write. Replaying a checkpoint must neither reset accumulated errors nor count as successful retrieval.
 
 Clear learning history and assessment records independently in profile-scoped transactions. Daily statistics are shared aggregates, so clearing learning removes those totals while clearing placement leaves totals unchanged. Full profile deletion remains the only reset-related action that removes the personal dictionary. No schema migration.
+
+## v0.8.0 · Guided practice before independent recall
+
+Keep guided work local to the teaching card. Only a completed reconstruction allows a new word to be introduced. A recap preserves the saved question stage. Hints, repeated tries and time spent reading do not feed accuracy, recall timing or scheduling. The bilingual word cues load with the precached learning route. No timer forces the learner to wait.
