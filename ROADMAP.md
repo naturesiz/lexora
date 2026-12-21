@@ -89,3 +89,7 @@ Check the writing flow with the physical iPad keyboard and Turkish interface. As
 ## Phase 20 follow-up
 
 On a physical iPad, verify that day 1 and day 7 Quick Review results survive offline restart and backup restore. Check the device calendar after time-zone changes. Compare recognition coverage with written coverage before using the results to adjust any learning policy. A comparison of teaching techniques would additionally require logging actual exposure to each technique.
+
+## v0.7.0 device evaluation
+
+Use the same Nature profile on iPad for at least eight calendar dates to include the seventh day after the first lesson. Check voice selection, story writing, offline relaunch and the matched day-one and day-seven counts. Export a backup before upgrading.

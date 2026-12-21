@@ -106,3 +106,7 @@ Use an optional writing prompt on a story so the story, translation, quiz and wr
 Use the local dates of Nature graduation and quick review, counting calendar boundaries rather than elapsed hours. Limit each measurement to the earliest quick review per profile, learning date, word and checkpoint. A retry cannot replace the initial result. A missed date yields no sample. Historical review attempts cannot distinguish Nature from other modes, so the migration leaves their origin unknown.
 
 For each checkpoint, divide correct unaided written responses by all first written tests, including hinted responses in the denominator. Show counts immediately and apply the existing ten-review threshold independently to each percentage. Keep recognition separate. Compare counts for the intersection of written tests at both checkpoints to avoid comparing different sets of words. Intervening practice and adaptive choice questions affect the sample. These descriptive counts cannot establish which learning technique caused an improvement. Reuse the profile-scoped Progress query and leave FSRS unchanged.
+
+## v0.7.0 release
+
+Ship phases 14–20 together from the tested Nature stack. Preserve the individual commits and use the Pages workflow after a release PR merge. The new features warrant a minor version increase. Keep the existing service worker update safeguards.
