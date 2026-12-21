@@ -1,3 +1,4 @@
+import { buildExample } from './guided.js'
 import { expect, test, type Page } from '@playwright/test'
 import { createServer } from 'node:http'
 import { readFileSync, readdirSync } from 'node:fs'
@@ -73,7 +74,7 @@ for (const returning of [false, true]) {
       const lesson = returning ? await context.newPage() : undefined
       if (lesson) {
         await lesson.goto(site.url + '#/session/learn?word=family&n=1')
-        await button(lesson, 'Got it').click()
+        await buildExample(lesson)
         await expect(lesson.getByRole('group').getByText('aile', { exact: true })).toBeVisible()
       }
       if (returning) {

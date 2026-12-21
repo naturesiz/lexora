@@ -183,3 +183,9 @@ Today starts with an available learning block. Nature quick review remains avail
 Verified offline with a synthetic Turkish profile in Chromium touch emulation (820 × 1180). With a pending prior-day review and three interrupted spelling prompts, Today presented family, hungry and morning before stage 4. Reload showed the teaching card again. Opening Quick review separately asked about cheap. Physical iPad behavior remains unverified.
 
 Learning and placement resets have separate confirmations. Both keep personal dictionary entries, settings and other profiles. Scope isolation and transaction rollback are covered in the database tests.
+
+## Guided word practice (pending release)
+
+Both learning modes now require rebuilding an example before leaving a new or resumed teaching card. Of the 123 bundled words, 30 have existing animated scenes and 93 have three captioned symbol panels. The 21 B2 words include an extra meaning contrast. For deliberately, two phones show how missing a message differs from consciously ignoring it. These activities do not count as independent recall.
+
+A synthetic Turkish offline session in Chromium touch emulation (715 × 1024, mocked speech) reproduced a 0/12 start with three interrupted B2 words. An incorrect meaning choice blocked progression. After rebuilding the example, the next teaching card appeared. Physical iPadOS behavior and retention effects remain unverified.

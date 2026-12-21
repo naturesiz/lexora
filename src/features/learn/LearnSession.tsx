@@ -1,17 +1,16 @@
-import { MemoryScene } from './MemoryScene'
+import { GuidedPractice } from './GuidedPractice'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { naturePlan } from '../../engine/studyMode'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import type { Word } from '../../content/schema'
 import { allWordsFor, getStates, graduateWord, markIntroduced, recordAnswer } from '../../db/repo'
 import { buildLoopQueue, graduationRating, LAST_STAGE, questionForStep, requeueFailed, STAGES, type LoopStep } from '../../engine/learningLoop'
-import { LINK_STAGE, memoryLink, natureQuestion, NATURE_LAST } from '../../engine/naturePractice'
+import { LINK_STAGE, natureQuestion, NATURE_LAST } from '../../engine/naturePractice'
 import { isUnfinished, selectNewWords } from '../../engine/wordSelection'
 import { useLang, useProfile, useT } from '../../state/hooks'
 import { useSessionSave } from '../session/useSessionSave'
 import { QuestionView } from '../session/QuestionView'
 import { SessionFrame, SessionSummary } from '../session/SessionFrame'
-import { WordDetails, WordHeading } from './WordFace'
 import { EmptyState } from '../../components/ui'
 import { dateKey } from '../../lib/date'
 import { learningErrors } from '../../db/learningErrors'
@@ -104,8 +103,7 @@ export function LearnSession() {
     )
   }
 
-  const link = !step.stage ? memoryLink(word) : null
-  const stageKey = step.stage === LINK_STAGE ? 'nature.link' : step.stage === NATURE_LAST ? 'nature.final' :
+  const stageKey = step.recap ? 'guide.recap' : step.stage === LINK_STAGE ? 'nature.link' : step.stage === NATURE_LAST ? 'nature.final' :
     `stage.${STAGES[step.stage]?.key ?? 'present'}` as StringKey
   return (
     <SessionFrame progress={doneSteps / total} count={`${doneSteps}/${total}`}>
@@ -115,19 +113,10 @@ export function LearnSession() {
         <span className="badge badge-level">{word.level}</span>
       </div>
       {step.stage === 0 ? (
-        <div className="present fade-in" key={`p-${word.id}`}>
-          <WordHeading w={word} focus autoPlay={p.settings.autoPlayAudio} />
-          <MemoryScene word={word} />
-          {link && <div className="card card-pad-lg stack-sm">
-            <strong>{t('nature.link')}</strong>
-            <div>{t(`nature.${link.kind}`, { text: link.text })}</div>
-          </div>}
-          <div className="card card-pad-lg"><WordDetails w={word} /></div>
-          <button className="btn btn-primary btn-lg btn-block" disabled={save.blocked} onClick={() => void save.run(async () => {
-            if (!step.recap) await markIntroduced(p.id, step.wordId, 1)
-            advance(true)
-          })}>{t('session.gotIt')}</button>
-        </div>
+        <GuidedPractice key={word.id} word={word} blocked={save.blocked} finish={() => void save.run(async () => {
+          if (!step.recap) await markIntroduced(p.id, step.wordId, 1)
+          advance(true)
+        })} />
       ) : question ? (
         <QuestionView
           key={question.uid}
