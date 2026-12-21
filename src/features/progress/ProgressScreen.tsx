@@ -1,4 +1,5 @@
 import { NatureRetention } from './NatureRetentionCard'
+import { TeachingTrial } from './TeachingTrialCard'
 import { GradeShadow } from './GradeShadowCard'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
@@ -54,6 +55,8 @@ export default function ProgressScreen() {
 
       {(p.settings.learningMode === 'nature' || data.states.some(s => s.natureDay)) &&
         <NatureRetention data={data.nature} />}
+
+      {data.trial.plan.learned + data.trial.standard.learned > 0 && <TeachingTrial data={data.trial} />}
 
       <div className="grid grid-2">
         <section className="card">

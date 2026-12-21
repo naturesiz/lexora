@@ -94,7 +94,11 @@
       "examplesTr": [
         "Trafiğe takılmamak için erken çık.",
         "Geçmişi hakkında konuşmaktan kaçınıyor."
-      ]
+      ],
+      "transfer": {
+        "text": "She takes the back streets to {avoid} the noisy crowd.",
+        "tr": "Gürültülü kalabalıktan kaçınmak için arka sokakları kullanıyor."
+      }
     },
     {
       "id": "opportunity",
@@ -529,7 +533,11 @@
       "examplesTr": [
         "Babamı yeni bir dizüstü bilgisayar almaya ikna ettim.",
         "Onu kalmaya ikna etmeye çalıştı."
-      ]
+      ],
+      "transfer": {
+        "text": "It took an hour of good arguments to {persuade} my sister to see a doctor.",
+        "tr": "Kız kardeşimi doktora gitmeye ikna etmek için bir saat iyi nedenler saydım."
+      }
     },
     {
       "id": "struggle",
@@ -572,7 +580,11 @@
       "examplesTr": [
         "Birçok öğrenci telaffuzda zorlanır.",
         "Ağır kapıyı açmakta zorlandı."
-      ]
+      ],
+      "transfer": {
+        "text": "New parents often {struggle} to get enough sleep.",
+        "tr": "Yeni anne babalar yeterince uyumakta çoğu zaman zorlanır."
+      }
     },
     {
       "id": "previous",

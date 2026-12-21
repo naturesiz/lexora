@@ -29,9 +29,9 @@ export function QuestionView({ q, onAnswer, onContinue, onUnavailable, onHeard, 
   const ready = !q.audioOnly || heard
   const failed = audio === 'failed' || audio === 'interrupted'
   const timer = useActiveTimer(q.uid)
-  const hinted = useRef(false)
+  const hinted = useRef(!!q.support)
   const [result, setResult] = useState<AnswerResult | null>(null)
-  useEffect(() => { hinted.current = false; setResult(null) }, [q.uid])
+  useEffect(() => { hinted.current = !!q.support; setResult(null) }, [q.uid]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const submit = (chosen: string, correct: boolean, typo = false) => {
     if (result || !ready || blocked) return
@@ -179,6 +179,7 @@ function TypedInput({ q, result, onSubmit, onHint }: { onHint: () => void; q: Qu
   const state = result ? (result.correct ? ' correct' : ' wrong') : ''
   return (
     <div className="stack-sm">
+      {q.support && <p className="typed-support num" lang="en">{q.support}</p>}
       <form className="typed" onSubmit={(e) => { e.preventDefault(); if (!result && value.trim()) check() }}>
         <input className={`input${state}`} value={value} onChange={(e) => setValue(e.target.value)} disabled={!!result}
           autoFocus autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} lang="en" aria-label={q.instruction} />

@@ -32,6 +32,15 @@ export const scenes = [
   { id: 'arrive', cue: null },
   { id: 'improve', cue: null },
   { id: 'dangerous', cue: null },
+  { id: 'deliberately', cue: null },
+  { id: 'reluctant', cue: null },
+  { id: 'borrow', cue: null },
+  { id: 'persuade', cue: null },
+  { id: 'avoid', cue: null },
+  { id: 'struggle', cue: null },
+  { id: 'diminish', cue: null },
+  { id: 'vulnerable', cue: null },
+  { id: 'bias', cue: null },
 ] as const
 
 export function sceneFor(word: Word) {

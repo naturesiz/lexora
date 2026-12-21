@@ -46,10 +46,13 @@ export class LexoraDB extends Dexie {
     this.version(4).stores({}).upgrade(() => {
       // Older reviews have no reliable source or local review date. Do not backfill.
     })
+    this.version(5).stores({}).upgrade(() => {
+      // Words started earlier have no record of how they were taught. Leave technique unset.
+    })
   }
 }
 
-export const DB_SCHEMA_VERSION = 4
+export const DB_SCHEMA_VERSION = 5
 
 export let db = new LexoraDB()
 

@@ -128,3 +128,11 @@ Recognising a word among options does not show that it can be recalled, so the a
 Do not change FSRS ratings on argument alone. Replay past answers under the stricter rule and adopt it only if its prediction error is not higher on real data. Interrupted answers are stored as assisted, so the shadow rule treats them as such.
 
 Accept another word order only when it was checked by hand. Moving an adverb is not grammatical in every sentence. The message for other orders says that the example differs, not that the sentence is wrong.
+
+## v0.10.0 · Compare teaching before extending it
+
+Pair ten words with ten others of the same part of speech and similar level (`engine/teachingTrial.ts`). Record the technique once, when a word is first taught, because the lesson for a word can change later. Words started earlier stay unlabelled and are not counted. Reviews are identical for both groups.
+
+A word keeps its technique until it graduates. In Nature mode the plan replaces questions 1–6 of a trial word. The three daily words, the cumulative review and the two closing rounds are unchanged.
+
+Show counts without percentages or a winner. Ten pairs from one learner cannot establish an effect, and the new lesson may also take longer.

@@ -1,6 +1,7 @@
 import { db } from '../../db/db'
 import { topicWeaknesses, wordWeaknesses } from '../../engine/mistakes'
 import { dateKey, DAY_MS, startOfDay } from '../../lib/date'
+import { trialResults } from '../../engine/teachingTrial'
 import { natureRetention } from './natureRetention'
 import { answerAccuracy, skillAccuracy30 } from './analytics'
 
@@ -18,6 +19,7 @@ export async function loadProgress(id: string, now = Date.now()) {
   const practice = attempts.filter(a => a.context !== 'placement')
   return {
     nature: natureRetention(id, practice, now),
+    trial: trialResults(states, practice),
     now, states, logs, stats, accuracy: answerAccuracy(practice), skillAcc: skillAccuracy30(practice, now),
     missedWords: wordWeaknesses(practice).slice(0, 5),
     missedTopics: topicWeaknesses(practice, now).slice(0, 3),

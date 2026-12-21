@@ -36,6 +36,8 @@ export const wordSchema = z.object({
   examples: z.array(exampleSchema).min(1),
   /** Turkish translation of each example, same order (optional, revealed on tap) */
   examplesTr: z.array(z.string()).optional(),
+  /** An unseen sentence for the transfer question. Never shown while teaching. */
+  transfer: z.object({ text: exampleSchema, tr: z.string().min(1) }).optional(),
   hint: z.string().optional(),
   synonyms: z.array(z.string()).default([]),
   antonyms: z.array(z.string()).default([]),

@@ -36,6 +36,8 @@ export interface Question {
   tokens?: string[]
   /** Hint shown on request (typed) */
   meaningHint?: string
+  /** Letters shown from the start. The answer counts as assisted. */
+  support?: string
   hint?: string
   exactSpelling?: boolean
   /** Always shown after answering */

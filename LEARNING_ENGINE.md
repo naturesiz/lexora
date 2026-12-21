@@ -23,6 +23,9 @@ recognition 20 + recall 25 + listening 15 + usage 20 + retention 20 (log-scaled 
 Words in a batch are interleaved round-robin (spacing within the session). A failed step can move behind up to three steps for other words. It always stays ahead of the next step for its own word.
 Graduation enters FSRS with rating by errors: 0 → Good, 1 → Hard, ≥2 → Again. Unfinished words resume at their stage next session. Only incorrect learning attempts for that profile and word since its introduction count toward the initial rating.
 
+## Teaching trial (`teachingTrial.ts`)
+For ten words the loop is: 0 plan · 1 typed with a letter skeleton (always assisted) · 2 understand · 3 hear · 4 unaided recall · 5 the pack's unseen `transfer` sentence without a Turkish gloss · 6 a described situation. The number of questions matches the standard loop.
+
 ## Reviews
 - Flashcards: learner self-rates; FSRS schedules. Self-ratings do **not** change Word DNA (not objective evidence).
 - Active recall (`reviewKinds`): asks for typed recall until the latest review of that word was correct, typed and unassisted. The next review then checks the weakest DNA channel. Rating = wrong → Again, typo → Hard, else Good, or Easy after two fast unaided answers at least a day apart (`recallPace.ts`).

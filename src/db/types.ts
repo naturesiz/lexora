@@ -79,6 +79,8 @@ export interface WordState {
   wordId: string
   natureDay?: string
   natureTestDay?: string
+  /** How the word was first taught. Absent for words started before v0.10. */
+  technique?: 'standard' | 'plan-1'
   status: WordStatus
   /** Index of the next step in the in-session learning loop (see engine/learningLoop.ts). */
   stage: number

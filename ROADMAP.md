@@ -105,3 +105,7 @@ Validate guided practice on iPad in portrait and landscape, including a resumed 
 ## v0.9.0 follow-up
 
 After 30 delayed answers, compare both scheduling rules on Progress and decide whether to adopt the stricter one. Two-option contrasts and symbol strips for abstract words remain for the ten-word teaching pilot.
+
+## v0.10.0 follow-up
+
+Decide about extending the plans only after trial words have reached the 21 day window. Teaching time per word is not measured yet, so compare the time cost before phase 5. Have the plan texts reviewed by a bilingual editor.
