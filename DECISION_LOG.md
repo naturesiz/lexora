@@ -144,3 +144,11 @@ Safari does not offer the downloaded Premium voices to web apps, so the advice i
 Name each file after a hash of its text (`content/spoken.ts`). Changed text can then never play an old recording, and a test fails until the new one exists. Keep the files out of the Workbox precache: an app update must not wait for them, and a learner needs one accent, not both. The service worker does not handle them. The app reads its own cache first, then the network, then the device voice.
 
 One audio element is reused and started inside the tap, because iPadOS refuses playback that begins after a download. Volume is normalized and the speech rate setting changes playback speed.
+
+## v0.12.0 · Different sentences instead of more symbols
+
+A blank in the sentence the learner has just built tests short-term memory of that sentence. Give each lesson step its own example (`lessonExample`). Words with fewer than four examples, which are the trial words and personal words, keep the original order, so the trial compares what it started with.
+
+Lengthen wrong options rather than shorten right ones, and leave a third untouched. A right answer that is never the longest would be a clue as well.
+
+Do not extend the emoji strips to new words. The teaching method for them waits for the trial result.

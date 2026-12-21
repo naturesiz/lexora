@@ -42,7 +42,7 @@ export function natureQuestion(w: Word, stage: number, ctx: GenContext): Questio
   }
   const link = memoryLink(w)
   if (link.kind === 'action') {
-    const order = ordering(w, ctx)
+    const order = ordering(w, { ...ctx, example: 0 })
     if (order) return { ...order, instruction: t('nature.rebuild'), context: order.translation }
   }
   if (link.kind === 'contrast') {

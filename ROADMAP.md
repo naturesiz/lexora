@@ -17,7 +17,7 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 | 0 | Architecture, tooling, git | ✅ done |
 | 1 | PWA infrastructure, design system | ✅ done |
 | 2 | Multi-user profiles | ✅ done — profile reset includes levels and progress in one transaction |
-| 3 | Flashcards, word bank (122 words) | ✅ done — content needs to grow |
+| 3 | Flashcards, word bank (303 words) | ✅ done |
 | 4 | FSRS + learning algorithm (DNA, score) | ✅ done — retries respect prerequisites and resume includes prior mistakes |
 | 5 | Adaptive placement test | Optional upper-band checks and per-skill uncertainty. Independent calibration pending. |
 | 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates. Practice and exam targets exclude suspended words |
@@ -113,3 +113,7 @@ Decide about extending the plans only after trial words have reached the 21 day 
 ## v0.11.0 follow-up
 
 On iPad, check playback after the first tap, automatic playback on the next question, an offline lesson, the silent switch, Bluetooth and interruption by a call. Ask learners to report odd pronunciations and add a spelling override for those texts in `scripts/audio/make-audio.py`.
+
+## v0.12.0 follow-up
+
+Have a bilingual editor read the new sentences. Extend the winning lesson of the teaching trial to all words only after the 21 day window (phase 5).

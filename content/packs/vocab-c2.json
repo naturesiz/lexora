@@ -2,7 +2,7 @@
   "id": "core-vocab-c2",
   "kind": "vocabulary",
   "title": "Core Vocabulary C2",
-  "version": 2,
+  "version": 3,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -19,7 +19,9 @@
       "definition": "seeming to be everywhere at the same time",
       "examples": [
         "Coffee shops have become {ubiquitous} in big cities.",
-        "Mobile phones are now {ubiquitous}."
+        "Mobile phones are now {ubiquitous}.",
+        "Plastic is so {ubiquitous} that it is found in the deep sea.",
+        "The {ubiquitous} yellow taxis are a symbol of the city."
       ],
       "synonyms": [
         "omnipresent",
@@ -42,12 +44,14 @@
         "options": [
           "You can find them everywhere",
           "They are closing",
-          "They are very expensive"
+          "They are too expensive for most people"
         ]
       },
       "examplesTr": [
         "Kahve dükkânları büyük şehirlerde her yerde bulunur hale geldi.",
-        "Cep telefonları artık her yerde."
+        "Cep telefonları artık her yerde.",
+        "Plastik o kadar yaygın ki denizin derinliklerinde bile bulunuyor.",
+        "Her yerde görülen sarı taksiler şehrin simgesidir."
       ]
     },
     {
@@ -63,7 +67,9 @@
       "definition": "lasting for a very short time",
       "examples": [
         "Fame on social media is often {ephemeral}.",
-        "The beauty of cherry blossoms is {ephemeral}."
+        "The beauty of cherry blossoms is {ephemeral}.",
+        "Snapshots turn {ephemeral} moments into lasting memories.",
+        "The desert stream is {ephemeral} and flows only after storms."
       ],
       "synonyms": [
         "fleeting",
@@ -85,12 +91,14 @@
         "options": [
           "It usually doesn't last long",
           "It lasts forever",
-          "It is easy to get"
+          "Only young people are able to get it"
         ]
       },
       "examplesTr": [
         "Sosyal medyadaki ün çoğu zaman kısa ömürlüdür.",
-        "Kiraz çiçeklerinin güzelliği geçicidir."
+        "Kiraz çiçeklerinin güzelliği geçicidir.",
+        "Fotoğraflar geçici anları kalıcı anılara dönüştürür.",
+        "Çöl deresi kısa ömürlüdür ve yalnızca fırtınalardan sonra akar."
       ]
     },
     {
@@ -106,7 +114,9 @@
       "definition": "not clear or decided, often deliberately; able to be understood in more than one way",
       "examples": [
         "The minister gave an {equivocal} answer.",
-        "The evidence is {equivocal}, so no conclusion can be drawn."
+        "The evidence is {equivocal}, so no conclusion can be drawn.",
+        "His {equivocal} smile could have meant yes or no.",
+        "When asked about the money, she was {equivocal}."
       ],
       "synonyms": [
         "ambiguous",
@@ -135,7 +145,9 @@
       },
       "examplesTr": [
         "Bakan kaçamak bir cevap verdi.",
-        "Kanıtlar belirsiz, bu yüzden bir sonuca varılamaz."
+        "Kanıtlar belirsiz, bu yüzden bir sonuca varılamaz.",
+        "Belirsiz gülümsemesi evet de hayır da anlamına gelebilirdi.",
+        "Para sorulduğunda kaçamak konuştu."
       ]
     },
     {
@@ -152,7 +164,9 @@
       "definition": "to make something deliberately unclear or difficult to understand",
       "examples": [
         "The report used jargon to {obfuscate} the real problem.",
-        "Developers sometimes {obfuscate} code to protect it."
+        "Developers sometimes {obfuscate} code to protect it.",
+        "The lawyer tried to {obfuscate} the facts with long speeches.",
+        "Such vague terms {obfuscate} who is responsible."
       ],
       "synonyms": [
         "obscure",
@@ -179,7 +193,9 @@
       },
       "examplesTr": [
         "Rapor, asıl sorunu bulandırmak için teknik jargon kullandı.",
-        "Yazılımcılar bazen kodu korumak için karmaşıklaştırır."
+        "Yazılımcılar bazen kodu korumak için karmaşıklaştırır.",
+        "Avukat uzun konuşmalarla gerçekleri bulandırmaya çalıştı.",
+        "Böyle muğlak terimler kimin sorumlu olduğunu gizler."
       ]
     },
     {
@@ -196,7 +212,9 @@
       "definition": "done quickly, without real interest or care",
       "examples": [
         "He gave the document a {perfunctory} glance and signed it.",
-        "Her apology felt {perfunctory}."
+        "Her apology felt {perfunctory}.",
+        "After a {perfunctory} search, the guard let us through.",
+        "The waiter gave a {perfunctory} nod and walked away."
       ],
       "synonyms": [
         "cursory",
@@ -223,7 +241,9 @@
       },
       "examplesTr": [
         "Belgeye üstünkörü bir göz atıp imzaladı.",
-        "Özrü baştan savma gibi geldi."
+        "Özrü baştan savma gibi geldi.",
+        "Üstünkörü bir aramadan sonra görevli geçmemize izin verdi.",
+        "Garson baştan savma bir baş selamı verip uzaklaştı."
       ]
     },
     {
@@ -240,7 +260,9 @@
       "definition": "clear, logical and convincing",
       "examples": [
         "She presented a {cogent} case for reform.",
-        "The essay lacks a {cogent} argument."
+        "The essay lacks a {cogent} argument.",
+        "Her {cogent} reasoning changed the judge's mind.",
+        "Give me one {cogent} reason to stay."
       ],
       "synonyms": [
         "compelling",
@@ -263,13 +285,15 @@
         "options": [
           "A clear, convincing argument",
           "Enough words",
-          "A title"
+          "A title and a longer introduction"
         ],
         "ex": 1
       },
       "examplesTr": [
         "Reform için güçlü ve ikna edici bir gerekçe sundu.",
-        "Makalede ikna edici bir argüman yok."
+        "Makalede ikna edici bir argüman yok.",
+        "Güçlü akıl yürütmesi hâkimin fikrini değiştirdi.",
+        "Kalmam için bana ikna edici tek bir neden göster."
       ]
     },
     {
@@ -286,7 +310,9 @@
       "definition": "refusing to change your opinions or behaviour",
       "examples": [
         "Both sides remained {intransigent}, and talks collapsed.",
-        "The manager's {intransigent} attitude frustrated the team."
+        "The manager's {intransigent} attitude frustrated the team.",
+        "The union was {intransigent} on pay but flexible on hours.",
+        "Faced with an {intransigent} landlord, they went to court."
       ],
       "synonyms": [
         "uncompromising",
@@ -308,12 +334,14 @@
         "options": [
           "Neither side would change its position",
           "They ran out of time",
-          "They reached an agreement"
+          "They reached an agreement too early in the day"
         ]
       },
       "examplesTr": [
         "İki taraf da uzlaşmaz kaldı ve görüşmeler çöktü.",
-        "Yöneticinin uzlaşmaz tavrı ekibi bezdirdi."
+        "Yöneticinin uzlaşmaz tavrı ekibi bezdirdi.",
+        "Sendika ücret konusunda uzlaşmaz, çalışma saatlerinde ise esnekti.",
+        "Uzlaşmaz bir ev sahibiyle karşılaşınca mahkemeye gittiler."
       ]
     },
     {
@@ -330,7 +358,9 @@
       "definition": "positive and hopeful, especially in a difficult situation",
       "examples": [
         "Investors are not {sanguine} about next year.",
-        "She remained {sanguine} despite the setbacks."
+        "She remained {sanguine} despite the setbacks.",
+        "He takes a {sanguine} view of the company's debts.",
+        "Doctors were {sanguine} about her chances of a full recovery."
       ],
       "synonyms": [
         "optimistic",
@@ -357,7 +387,9 @@
       },
       "examplesTr": [
         "Yatırımcılar gelecek yıl konusunda iyimser değil.",
-        "Aksiliklere rağmen iyimserliğini korudu."
+        "Aksiliklere rağmen iyimserliğini korudu.",
+        "Şirketin borçlarına iyimser bakıyor.",
+        "Doktorlar tamamen iyileşme şansı konusunda iyimserdi."
       ]
     },
     {
@@ -374,7 +406,9 @@
       "definition": "being the most typical example of something",
       "examples": [
         "Fish and chips is the {quintessential} British meal.",
-        "He was the {quintessential} gentleman."
+        "He was the {quintessential} gentleman.",
+        "A yellow raincoat is the {quintessential} image of a rainy childhood.",
+        "Istanbul's ferries are {quintessential} to life in the city."
       ],
       "synonyms": [
         "typical",
@@ -396,12 +430,14 @@
         "options": [
           "It is a perfect example of a British meal",
           "It is rarely eaten in Britain",
-          "It is unhealthy"
+          "It was first brought to Britain by visitors from abroad"
         ]
       },
       "examplesTr": [
         "Fish and chips, İngiliz mutfağının en tipik yemeğidir.",
-        "O, tam anlamıyla bir beyefendiydi."
+        "O, tam anlamıyla bir beyefendiydi.",
+        "Sarı bir yağmurluk, yağmurlu bir çocukluğun en tipik simgesidir.",
+        "İstanbul'un vapurları şehirdeki yaşamın özünü yansıtır."
       ]
     },
     {
@@ -417,7 +453,9 @@
       "definition": "unwilling to obey or cooperate; difficult to control",
       "examples": [
         "The teacher struggled with a few {recalcitrant} pupils.",
-        "A {recalcitrant} printer delayed the whole meeting."
+        "A {recalcitrant} printer delayed the whole meeting.",
+        "The {recalcitrant} mule refused to move another step.",
+        "Fines were used to deal with {recalcitrant} taxpayers."
       ],
       "synonyms": [
         "uncooperative",
@@ -439,12 +477,14 @@
         "options": [
           "Some pupils refused to cooperate",
           "The pupils were all absent",
-          "The classroom was cold"
+          "The classroom was cold and too small"
         ]
       },
       "examplesTr": [
         "Öğretmen birkaç söz dinlemez öğrenciyle uğraştı.",
-        "İnatçı bir yazıcı tüm toplantıyı geciktirdi."
+        "İnatçı bir yazıcı tüm toplantıyı geciktirdi.",
+        "Dik başlı katır bir adım daha atmayı reddetti.",
+        "Söz dinlemeyen vergi mükelleflerine karşı para cezaları kullanıldı."
       ]
     },
     {
@@ -460,7 +500,9 @@
       "definition": "understood or enjoyed only by a small number of people with special knowledge",
       "examples": [
         "The lecture was too {esoteric} for most students.",
-        "He has rather {esoteric} tastes in music."
+        "He has rather {esoteric} tastes in music.",
+        "The manual is full of {esoteric} terms only engineers know.",
+        "What was once an {esoteric} hobby is now a huge industry."
       ],
       "synonyms": [
         "obscure",
@@ -487,7 +529,9 @@
       },
       "examplesTr": [
         "Ders o kadar uzmanlık gerektiriyordu ki çoğu öğrenci konuyu anlamakta zorlandı.",
-        "Müzikte oldukça sıra dışı zevkleri var."
+        "Müzikte oldukça sıra dışı zevkleri var.",
+        "Kılavuz, yalnızca mühendislerin bildiği anlaşılması zor terimlerle dolu.",
+        "Bir zamanlar az kişinin ilgilendiği bir hobi, şimdi dev bir sektör."
       ]
     },
     {
@@ -505,7 +549,9 @@
       "definition": "to make a problem or bad situation worse",
       "examples": [
         "Cutting public transport would {exacerbate} traffic problems.",
-        "Stress can {exacerbate} skin conditions."
+        "Stress can {exacerbate} skin conditions.",
+        "Scratching will only {exacerbate} the itch.",
+        "The drought was {exacerbated} by poor planning."
       ],
       "synonyms": [
         "aggravate",
@@ -527,12 +573,14 @@
         "options": [
           "Traffic would get worse",
           "Traffic would improve",
-          "Nothing would change"
+          "More people would walk to work"
         ]
       },
       "examplesTr": [
         "Toplu taşımayı azaltmak trafik sorunlarını daha da kötüleştirir.",
-        "Stres cilt sorunlarını kötüleştirebilir."
+        "Stres cilt sorunlarını kötüleştirebilir.",
+        "Kaşımak kaşıntıyı yalnızca daha da kötüleştirir.",
+        "Kuraklık, kötü planlama yüzünden daha da ağırlaştı."
       ]
     },
     {
@@ -548,7 +596,9 @@
       "definition": "generous and kind, especially towards an opponent or someone weaker",
       "examples": [
         "She was {magnanimous} in victory and praised her rival.",
-        "It was {magnanimous} of him to forgive them."
+        "It was {magnanimous} of him to forgive them.",
+        "The {magnanimous} king freed the soldiers who had fought him.",
+        "He was not {magnanimous} enough to admit she was right."
       ],
       "synonyms": [
         "generous",
@@ -571,12 +621,14 @@
         "options": [
           "Kindly, with praise",
           "She ignored her",
-          "She laughed at her"
+          "She laughed at her in public"
         ]
       },
       "examplesTr": [
         "Zaferinde yüce gönüllüydü ve rakibini övdü.",
-        "Onları affetmesi büyüklüğündendi."
+        "Onları affetmesi büyüklüğündendi.",
+        "Yüce gönüllü kral, kendisine karşı savaşan askerleri serbest bıraktı.",
+        "Onun haklı olduğunu kabul edecek kadar yüce gönüllü değildi."
       ]
     },
     {
@@ -593,7 +645,9 @@
       "definition": "experienced by watching or reading about other people rather than doing it yourself",
       "examples": [
         "Travel shows give me {vicarious} pleasure.",
-        "Parents sometimes live {vicariously} through their children."
+        "Parents sometimes get {vicarious} joy from their children's success.",
+        "She felt a {vicarious} thrill as her son crossed the finish line.",
+        "Reading about the climb gave him a {vicarious} sense of danger."
       ],
       "synonyms": [
         "indirect",
@@ -620,7 +674,9 @@
       },
       "examplesTr": [
         "Seyahat programları bana dolaylı bir keyif veriyor.",
-        "Ebeveynler bazen hayatı çocukları aracılığıyla yaşar."
+        "Anne babalar bazen çocuklarının başarısından dolaylı bir sevinç duyar.",
+        "Oğlu bitiş çizgisini geçerken onun heyecanını kendisi yaşıyormuş gibi hissetti.",
+        "Tırmanışı okumak ona tehlikeyi dolaylı olarak hissettirdi."
       ]
     },
     {
@@ -637,7 +693,9 @@
       "definition": "something that encourages a process or activity to happen or develop faster",
       "examples": [
         "The new funding gave fresh {impetus} to the research.",
-        "The crisis provided the {impetus} for reform."
+        "The crisis provided the {impetus} for reform.",
+        "The debate lost its {impetus} once the elections were over.",
+        "A broken leg was the {impetus} for his first novel."
       ],
       "synonyms": [
         "momentum",
@@ -659,12 +717,14 @@
         "options": [
           "It pushed the research forward",
           "It stopped the research",
-          "It had no effect"
+          "It delayed the research for a year"
         ]
       },
       "examplesTr": [
         "Yeni fon, araştırmaya taze bir ivme kazandırdı.",
-        "Kriz, reform için itici güç oldu."
+        "Kriz, reform için itici güç oldu.",
+        "Seçimler bitince tartışma ivmesini kaybetti.",
+        "Kırık bir bacak, ilk romanı için itici güç oldu."
       ]
     },
     {
@@ -680,7 +740,9 @@
       "definition": "to put things next to each other, especially to compare or contrast them",
       "examples": [
         "The exhibition {juxtaposes} old and new photographs of the city.",
-        "The novel {juxtaposes} wealth and poverty."
+        "The novel {juxtaposes} wealth and poverty.",
+        "The director {juxtaposed} scenes of war with a child's birthday.",
+        "If you {juxtapose} the two maps, the coastline looks different."
       ],
       "synonyms": [
         "contrast",
@@ -701,12 +763,14 @@
         "options": [
           "Old and new ones next to each other",
           "Only old ones",
-          "Only new ones"
+          "On a large screen, one after another"
         ]
       },
       "examplesTr": [
         "Sergi, şehrin eski ve yeni fotoğraflarını yan yana koyuyor.",
-        "Roman zenginlikle yoksulluğu karşı karşıya getiriyor."
+        "Roman zenginlikle yoksulluğu karşı karşıya getiriyor.",
+        "Yönetmen savaş sahneleriyle bir çocuğun doğum gününü yan yana koydu.",
+        "İki haritayı yan yana koyarsan kıyı şeridi farklı görünür."
       ]
     },
     {
@@ -722,7 +786,9 @@
       "definition": "having a harmful effect, especially gradually or in a way that is not easily noticed",
       "examples": [
         "Misinformation has a {pernicious} effect on public debate.",
-        "Parents worry about the {pernicious} influence of gambling ads on children."
+        "Parents worry about the {pernicious} influence of gambling ads on children.",
+        "Gossip can be more {pernicious} than an open insult.",
+        "The book attacks the {pernicious} myth that talent is everything."
       ],
       "synonyms": [
         "harmful",
@@ -749,7 +815,9 @@
       },
       "examplesTr": [
         "Yanlış bilgi, toplumdaki tartışma ortamını fark ettirmeden bozar.",
-        "Anne babalar, kumar reklamlarının çocuklar üzerindeki sinsi etkisinden endişe ediyor."
+        "Anne babalar, kumar reklamlarının çocuklar üzerindeki sinsi etkisinden endişe ediyor.",
+        "Dedikodu, açık bir hakaretten daha sinsi ve zararlı olabilir.",
+        "Kitap, yeteneğin her şey olduğu yönündeki zararlı efsaneye karşı çıkıyor."
       ]
     },
     {
@@ -765,7 +833,9 @@
       "definition": "using very few words",
       "examples": [
         "His {laconic} reply was simply 'No.'",
-        "She's known for her {laconic} sense of humour."
+        "She's known for her {laconic} sense of humour.",
+        "The {laconic} farmer answered every question with a nod.",
+        "Her emails are {laconic}: rarely more than five words."
       ],
       "synonyms": [
         "terse",
@@ -792,7 +862,9 @@
       },
       "examplesTr": [
         "Kısa ve öz cevabı sadece 'Hayır' oldu.",
-        "Az sözle çok şey anlatan mizah anlayışıyla tanınır."
+        "Az sözle çok şey anlatan mizah anlayışıyla tanınır.",
+        "Az konuşan çiftçi her soruya başını sallayarak yanıt verdi.",
+        "E-postaları kısa ve özdür: Nadiren beş kelimeyi geçer."
       ]
     },
     {
@@ -809,7 +881,9 @@
       "definition": "a confusing and difficult problem",
       "examples": [
         "How to fund the project remains a {conundrum}.",
-        "Choosing a university was a real {conundrum} for her."
+        "Choosing a university was a real {conundrum} for her.",
+        "Scientists face a {conundrum}: the cure is also a poison.",
+        "He solved the {conundrum} by asking a child."
       ],
       "synonyms": [
         "dilemma",
@@ -828,12 +902,14 @@
         "options": [
           "Nobody knows how to solve it yet",
           "It is fully funded",
-          "It was cancelled"
+          "It was cancelled because the money ran out"
         ]
       },
       "examplesTr": [
         "Projenin nasıl finanse edileceği hâlâ çözülmemiş bir sorun.",
-        "Üniversite seçmek onun için gerçek bir ikilemdi."
+        "Üniversite seçmek onun için gerçek bir ikilemdi.",
+        "Bilim insanları içinden çıkılmaz bir sorunla karşı karşıya: Tedavi aynı zamanda bir zehir.",
+        "Bilmeceyi bir çocuğa sorarak çözdü."
       ]
     },
     {
@@ -849,7 +925,9 @@
       "definition": "to make a bad or unpleasant situation better",
       "examples": [
         "The charity works to {ameliorate} living conditions in poor areas.",
-        "Steps were taken to {ameliorate} the situation."
+        "Steps were taken to {ameliorate} the situation.",
+        "A shorter working day {ameliorated} the workers' health.",
+        "No apology can {ameliorate} the harm he caused."
       ],
       "synonyms": [
         "improve",
@@ -871,15 +949,1524 @@
         "options": [
           "Make living conditions better",
           "Build new cities",
-          "Collect taxes"
+          "Collect taxes from rich areas"
         ]
       },
       "examplesTr": [
         "Yardım kuruluşu yoksul bölgelerdeki yaşam koşullarını iyileştirmek için çalışıyor.",
-        "Durumu iyileştirmek için adımlar atıldı."
+        "Durumu iyileştirmek için adımlar atıldı.",
+        "Daha kısa bir iş günü işçilerin sağlığını iyileştirdi.",
+        "Hiçbir özür onun verdiği zararı hafifletemez."
       ]
     },
-    {"id": "constraint", "word": "constraint", "level": "C2", "pos": "noun", "categories": ["academic", "business"], "ipa": "/kənˈstreɪnt/", "tr": "kısıt, sınırlama", "definition": "A condition that limits what you can do.", "examples": ["The main {constraint} on the exhibition was the height of the ceiling.", "A tight budget need not be a {constraint} on creativity."], "examplesTr": ["Sergiyi en çok sınırlayan etken tavanın yüksekliğiydi.", "Dar bir bütçenin yaratıcılığı sınırlaması gerekmez."], "synonyms": ["restriction"], "antonyms": ["freedom"], "family": ["constrain"], "collocations": ["financial constraint", "impose a constraint"], "check": {"q": "What limited the exhibition?", "options": ["The height of the ceiling", "The number of painters", "The cost of transport"], "ex": 0}},
-    {"id": "reconcile", "word": "reconcile", "level": "C2", "pos": "verb", "categories": ["academic", "general"], "ipa": "/ˈrekənsaɪl/", "tr": "bağdaştırmak, uzlaştırmak", "definition": "To find a way for two apparently conflicting things to fit together.", "examples": ["Mina struggled to {reconcile} the witness statement with the video.", "We need to {reconcile} the demand for housing with the need for green space."], "examplesTr": ["Mina tanığın ifadesini video kaydıyla bağdaştırmakta zorlandı.", "Konut talebiyle yeşil alan ihtiyacını uzlaştırmamız gerekiyor."], "synonyms": ["harmonise"], "antonyms": [], "family": ["reconciliation"], "collocations": ["reconcile differences", "reconcile two accounts"], "check": {"q": "What did Mina compare with the witness statement?", "options": ["The video", "A map", "A receipt"], "ex": 0}}
+    {
+      "id": "constraint",
+      "word": "constraint",
+      "level": "C2",
+      "pos": "noun",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/kənˈstreɪnt/",
+      "tr": "kısıt, sınırlama",
+      "definition": "A condition that limits what you can do.",
+      "examples": [
+        "The main {constraint} on the exhibition was the height of the ceiling.",
+        "A tight budget need not be a {constraint} on creativity.",
+        "Time {constraints} forced us to skip the last chapter.",
+        "The contract places no {constraint} on where you work."
+      ],
+      "examplesTr": [
+        "Sergiyi en çok sınırlayan etken tavanın yüksekliğiydi.",
+        "Dar bir bütçenin yaratıcılığı sınırlaması gerekmez.",
+        "Zaman kısıtları son bölümü atlamamıza yol açtı.",
+        "Sözleşme nerede çalışacağına hiçbir kısıt getirmiyor."
+      ],
+      "synonyms": [
+        "restriction"
+      ],
+      "antonyms": [
+        "freedom"
+      ],
+      "family": [
+        "constrain"
+      ],
+      "collocations": [
+        "financial constraint",
+        "impose a constraint"
+      ],
+      "check": {
+        "q": "What limited the exhibition?",
+        "options": [
+          "The height of the ceiling",
+          "The number of painters",
+          "The cost of transport"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "reconcile",
+      "word": "reconcile",
+      "level": "C2",
+      "pos": "verb",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˈrekənsaɪl/",
+      "tr": "bağdaştırmak, uzlaştırmak",
+      "definition": "To find a way for two apparently conflicting things to fit together.",
+      "examples": [
+        "Mina struggled to {reconcile} the witness statement with the video.",
+        "We need to {reconcile} the demand for housing with the need for green space.",
+        "She found it hard to {reconcile} her beliefs with her job.",
+        "The accountant {reconciled} the two lists line by line."
+      ],
+      "examplesTr": [
+        "Mina tanığın ifadesini video kaydıyla bağdaştırmakta zorlandı.",
+        "Konut talebiyle yeşil alan ihtiyacını uzlaştırmamız gerekiyor.",
+        "İnançlarını işiyle bağdaştırmakta zorlandı.",
+        "Muhasebeci iki listeyi satır satır uzlaştırdı."
+      ],
+      "synonyms": [
+        "harmonise"
+      ],
+      "antonyms": [],
+      "family": [
+        "reconciliation"
+      ],
+      "collocations": [
+        "reconcile differences",
+        "reconcile two accounts"
+      ],
+      "check": {
+        "q": "What did Mina compare with the witness statement?",
+        "options": [
+          "The video",
+          "A map",
+          "A receipt"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "corroborate",
+      "word": "corroborate",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/kəˈrɒbəreɪt/",
+      "tr": "doğrulamak",
+      "definition": "to provide evidence that supports a statement or theory",
+      "examples": [
+        "Two witnesses {corroborated} her account of the accident.",
+        "The new findings {corroborate} earlier research on sleep.",
+        "Without evidence to {corroborate} the accusation, the police released him.",
+        "The diary {corroborates} what the old sailor told us."
+      ],
+      "examplesTr": [
+        "İki tanık kazaya ilişkin anlattıklarını doğruladı.",
+        "Yeni bulgular uykuyla ilgili önceki araştırmaları doğruluyor.",
+        "Suçlamayı doğrulayacak kanıt olmadığından polis onu serbest bıraktı.",
+        "Günlük, yaşlı denizcinin bize anlattıklarını doğruluyor."
+      ],
+      "synonyms": [
+        "confirm",
+        "support",
+        "verify"
+      ],
+      "antonyms": [
+        "contradict",
+        "refute"
+      ],
+      "family": [
+        "corroboration (n)",
+        "corroborative (adj)"
+      ],
+      "collocations": [
+        "corroborate a claim",
+        "corroborate evidence"
+      ],
+      "check": {
+        "q": "Why did the police let him go?",
+        "options": [
+          "Nothing confirmed the accusation",
+          "He paid a fine",
+          "A witness suddenly changed her story"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "galvanise",
+      "word": "galvanise",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈɡælvənaɪz/",
+      "tr": "harekete geçirmek",
+      "definition": "to shock or excite someone into taking action",
+      "examples": [
+        "The flood {galvanised} residents into demanding better defences.",
+        "Her speech {galvanised} the team before the final.",
+        "Little can {galvanise} voters like a rise in fuel prices.",
+        "A single photograph {galvanised} public opinion."
+      ],
+      "examplesTr": [
+        "Sel, sakinleri daha iyi önlemler talep etmeye yöneltti.",
+        "Konuşması finalden önce takımı ateşledi.",
+        "Akaryakıt fiyatlarındaki bir artış kadar seçmenleri harekete geçiren pek az şey vardır.",
+        "Tek bir fotoğraf kamuoyunu harekete geçirdi."
+      ],
+      "synonyms": [
+        "spur",
+        "motivate",
+        "stir"
+      ],
+      "antonyms": [],
+      "family": [
+        "galvanised (adj)"
+      ],
+      "collocations": [
+        "galvanise into action",
+        "galvanise support"
+      ],
+      "check": {
+        "q": "What did the flood push residents to do?",
+        "options": [
+          "Demand better defences",
+          "Move away",
+          "Help each other clean their homes"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "extrapolate",
+      "word": "extrapolate",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "science"
+      ],
+      "ipa": "/ɪkˈstræpəleɪt/",
+      "tr": "mevcut verilerden çıkarım yapmak",
+      "definition": "to use known facts to estimate something unknown or in the future",
+      "examples": [
+        "It's risky to {extrapolate} from such a small sample.",
+        "By {extrapolating} current trends, experts predict that demand will double by 2040.",
+        "You can't {extrapolate} the results of a study on mice to humans.",
+        "She {extrapolated} the cost of the whole wall from one square metre."
+      ],
+      "examplesTr": [
+        "Bu kadar küçük bir örneklemden genelleme yapmak riskli.",
+        "Uzmanlar mevcut eğilimlerden yola çıkarak talebin 2040'a kadar iki katına çıkacağını öngörüyor.",
+        "Fareler üzerinde yapılan bir çalışmanın sonuçlarını insanlara genelleyemezsin.",
+        "Bir metrekareden yola çıkarak bütün duvarın maliyetini hesapladı."
+      ],
+      "synonyms": [
+        "infer",
+        "project"
+      ],
+      "antonyms": [],
+      "family": [
+        "extrapolation (n)"
+      ],
+      "collocations": [
+        "extrapolate from",
+        "extrapolate to"
+      ],
+      "check": {
+        "q": "Why can't the results of the study be applied directly to people?",
+        "options": [
+          "The study was done on mice",
+          "The study was too short",
+          "The results were lost"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "circumvent",
+      "word": "circumvent",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/ˌsɜːkəmˈvent/",
+      "tr": "atlatmak, etrafından dolaşmak",
+      "definition": "to find a way of avoiding a rule, law or difficulty",
+      "examples": [
+        "The company set up offices abroad to {circumvent} tax laws.",
+        "Users found a way to {circumvent} the website's security.",
+        "We {circumvented} the traffic by taking the coastal road.",
+        "Smugglers {circumvent} the checkpoint by crossing the river at night."
+      ],
+      "examplesTr": [
+        "Şirket vergi yasalarını delmek için yurt dışında ofisler kurdu.",
+        "Kullanıcılar sitenin güvenlik önlemlerini aşmanın bir yolunu buldu.",
+        "Sahil yolunu kullanarak trafiği atlattık.",
+        "Kaçakçılar geceleri nehri geçerek kontrol noktasını atlatıyor."
+      ],
+      "synonyms": [
+        "get around",
+        "bypass",
+        "evade"
+      ],
+      "antonyms": [
+        "obey"
+      ],
+      "family": [
+        "circumvention (n)"
+      ],
+      "collocations": [
+        "circumvent the law",
+        "circumvent restrictions"
+      ],
+      "check": {
+        "q": "Why did the company set up offices abroad?",
+        "options": [
+          "To avoid certain tax laws",
+          "To find cheaper workers",
+          "To sell more products to foreign customers"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "placate",
+      "word": "placate",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/pləˈkeɪt/",
+      "tr": "yatıştırmak",
+      "definition": "to make someone less angry",
+      "examples": [
+        "The airline offered free meals to {placate} angry passengers.",
+        "Nothing he said could {placate} his furious neighbours.",
+        "The minister's promises did little to {placate} the protesters.",
+        "She {placated} the crying child with a story."
+      ],
+      "examplesTr": [
+        "Havayolu öfkeli yolcuları yatıştırmak için ücretsiz yemek verdi.",
+        "Söylediği hiçbir şey öfkeden köpüren komşularını yatıştıramadı.",
+        "Bakanın vaatleri protestocuları yatıştırmaya pek yetmedi.",
+        "Ağlayan çocuğu bir hikâyeyle yatıştırdı."
+      ],
+      "synonyms": [
+        "calm",
+        "pacify",
+        "appease"
+      ],
+      "antonyms": [
+        "provoke",
+        "anger"
+      ],
+      "family": [
+        "placatory (adj)"
+      ],
+      "collocations": [
+        "placate critics",
+        "try to placate"
+      ],
+      "check": {
+        "q": "Why did the airline offer free meals?",
+        "options": [
+          "To calm down angry passengers",
+          "To celebrate a new route",
+          "Because the flight was nearly empty"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "relinquish",
+      "word": "relinquish",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "business",
+        "academic"
+      ],
+      "ipa": "/rɪˈlɪŋkwɪʃ/",
+      "tr": "bırakmak, feragat etmek",
+      "definition": "to give up power, control or a right, often unwillingly",
+      "examples": [
+        "The founder refused to {relinquish} control of the company.",
+        "She {relinquished} her title after the scandal.",
+        "Few leaders {relinquish} power voluntarily.",
+        "He slowly {relinquished} his grip on the railing."
+      ],
+      "examplesTr": [
+        "Kurucu şirketin kontrolünü bırakmayı reddetti.",
+        "Skandalın ardından unvanından feragat etti.",
+        "Pek az lider gücü gönüllü olarak bırakır.",
+        "Korkuluğu tutan elini yavaşça gevşetip bıraktı."
+      ],
+      "synonyms": [
+        "give up",
+        "surrender"
+      ],
+      "antonyms": [
+        "retain",
+        "seize"
+      ],
+      "family": [
+        "relinquishment (n)"
+      ],
+      "collocations": [
+        "relinquish control",
+        "relinquish power",
+        "relinquish a claim"
+      ],
+      "check": {
+        "q": "What happened after the scandal?",
+        "options": [
+          "She gave up her title",
+          "She won an award",
+          "She was promoted"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "debunk",
+      "word": "debunk",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "science",
+        "academic"
+      ],
+      "ipa": "/ˌdiːˈbʌŋk/",
+      "tr": "çürütmek",
+      "definition": "to show that a belief or idea is false",
+      "examples": [
+        "Scientists have {debunked} the myth that we only use 10 percent of our brains.",
+        "The article {debunks} several popular diet claims.",
+        "The video was quickly {debunked} as fake.",
+        "A simple experiment was enough to {debunk} the claim."
+      ],
+      "examplesTr": [
+        "Bilim insanları beynimizin yalnızca yüzde 10'unu kullandığımız efsanesini çürüttü.",
+        "Makale, birkaç popüler diyet iddiasını çürütüyor.",
+        "Videonun sahte olduğu kısa sürede ortaya kondu.",
+        "İddiayı çürütmek için basit bir deney yeterliydi."
+      ],
+      "synonyms": [
+        "disprove",
+        "refute",
+        "expose"
+      ],
+      "antonyms": [
+        "confirm",
+        "prove"
+      ],
+      "family": [
+        "debunker (n)"
+      ],
+      "collocations": [
+        "debunk a myth",
+        "debunk claims"
+      ],
+      "check": {
+        "q": "What was shown about the video?",
+        "options": [
+          "It was fake",
+          "It was very old",
+          "It was very popular"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "epitomise",
+      "word": "epitomise",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ɪˈpɪtəmaɪz/",
+      "tr": "simgelemek, en iyi örneği olmak",
+      "definition": "to be a perfect example of something",
+      "examples": [
+        "The old fishing village {epitomises} the charm of the Aegean coast.",
+        "His career {epitomised} the idea that hard work pays off.",
+        "The building {epitomises} 1960s architecture.",
+        "For many people, a cup of tea {epitomises} hospitality."
+      ],
+      "examplesTr": [
+        "Eski balıkçı köyü, Ege kıyısının cazibesini en iyi şekilde yansıtıyor.",
+        "Kariyeri, sıkı çalışmanın karşılığının alınacağı fikrinin en iyi örneğiydi.",
+        "Bina, 1960'ların mimarisinin tipik bir örneği.",
+        "Pek çok kişi için bir bardak çay misafirperverliğin simgesidir."
+      ],
+      "synonyms": [
+        "embody",
+        "typify",
+        "represent"
+      ],
+      "antonyms": [],
+      "family": [
+        "epitome (n)"
+      ],
+      "collocations": [
+        "epitomise the spirit of"
+      ],
+      "check": {
+        "q": "What idea does his career show perfectly?",
+        "options": [
+          "Hard work pays off",
+          "Luck matters most",
+          "Talent is everything"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "vindicate",
+      "word": "vindicate",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˈvɪndɪkeɪt/",
+      "tr": "haklı çıkarmak, aklamak",
+      "definition": "to prove that someone or something was right or not guilty",
+      "examples": [
+        "The court's decision {vindicated} the journalist.",
+        "Recent events have {vindicated} those who warned about the risks.",
+        "She felt {vindicated} when the results came in.",
+        "Ten years later, a new trial {vindicated} him completely."
+      ],
+      "examplesTr": [
+        "Mahkemenin kararı gazeteciyi akladı.",
+        "Son olaylar, risklere karşı uyaranları haklı çıkardı.",
+        "Sonuçlar geldiğinde haklı çıktığını hissetti.",
+        "On yıl sonra yeni bir dava onu tamamen akladı."
+      ],
+      "synonyms": [
+        "justify",
+        "prove right",
+        "clear"
+      ],
+      "antonyms": [
+        "discredit"
+      ],
+      "family": [
+        "vindication (n)"
+      ],
+      "collocations": [
+        "be vindicated",
+        "feel vindicated"
+      ],
+      "check": {
+        "q": "What do recent events show about the people who warned about the risks?",
+        "options": [
+          "They were right",
+          "They were wrong",
+          "They were exaggerating"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "encroach",
+      "word": "encroach",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "general",
+        "science"
+      ],
+      "ipa": "/ɪnˈkrəʊtʃ/",
+      "tr": "yavaş yavaş işgal etmek, el atmak",
+      "definition": "to gradually take more of someone's time, rights or land",
+      "examples": [
+        "New housing is {encroaching} on the forest.",
+        "Work increasingly {encroaches} on our free time.",
+        "The neighbours' fence {encroaches} on our garden by half a metre.",
+        "The sea is slowly {encroaching} on the old cemetery."
+      ],
+      "examplesTr": [
+        "Yeni konutlar ormanı giderek işgal ediyor.",
+        "İş, boş zamanımızı giderek daha fazla işgal ediyor.",
+        "Komşuların çiti bahçemize yarım metre taşıyor.",
+        "Deniz yavaş yavaş eski mezarlığa ilerliyor."
+      ],
+      "synonyms": [
+        "intrude",
+        "invade"
+      ],
+      "antonyms": [
+        "withdraw"
+      ],
+      "family": [
+        "encroachment (n)"
+      ],
+      "collocations": [
+        "encroach on",
+        "encroach upon"
+      ],
+      "check": {
+        "q": "What is the problem with the fence?",
+        "options": [
+          "It stands half a metre inside the garden",
+          "It is too low",
+          "It broke during a storm and nobody has repaired it"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "dichotomy",
+      "word": "dichotomy",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/daɪˈkɒtəmi/",
+      "tr": "ikilik, karşıtlık",
+      "definition": "a division between two completely opposite things",
+      "examples": [
+        "The novel explores the {dichotomy} between city and country life.",
+        "There is a false {dichotomy} between economic growth and protecting nature.",
+        "He rejected the simple {dichotomy} of good and evil.",
+        "The {dichotomy} between art and science is fairly recent."
+      ],
+      "examplesTr": [
+        "Roman, şehir ve kırsal yaşam arasındaki karşıtlığı inceliyor.",
+        "Ekonomik büyüme ile doğayı korumak arasında yapay bir ikilik var.",
+        "İyi ve kötü şeklindeki basit ayrımı reddetti.",
+        "Sanat ile bilim arasındaki karşıtlık oldukça yenidir."
+      ],
+      "synonyms": [
+        "split",
+        "division",
+        "contrast"
+      ],
+      "antonyms": [],
+      "family": [
+        "dichotomous (adj)"
+      ],
+      "collocations": [
+        "false dichotomy",
+        "dichotomy between"
+      ],
+      "check": {
+        "q": "What does the speaker believe about economic growth and nature?",
+        "options": [
+          "We don't have to choose between them",
+          "Growth must stop",
+          "Nature is far less important than economic growth"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "paradigm",
+      "word": "paradigm",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "science"
+      ],
+      "ipa": "/ˈpærədaɪm/",
+      "tr": "paradigma, model",
+      "definition": "a typical example or pattern of thinking",
+      "examples": [
+        "The discovery led to a {paradigm} shift in physics.",
+        "The school became a {paradigm} for inclusive education.",
+        "Remote work has challenged the traditional office {paradigm}.",
+        "Under the old {paradigm}, patients simply obeyed their doctors."
+      ],
+      "examplesTr": [
+        "Keşif, fizikte bir paradigma değişikliğine yol açtı.",
+        "Okul, kapsayıcı eğitim için örnek bir model oldu.",
+        "Uzaktan çalışma, geleneksel ofis anlayışını sorguladı.",
+        "Eski paradigmada hastalar yalnızca doktorlarının sözünü dinlerdi."
+      ],
+      "synonyms": [
+        "model",
+        "pattern"
+      ],
+      "antonyms": [],
+      "family": [
+        "paradigmatic (adj)"
+      ],
+      "collocations": [
+        "paradigm shift",
+        "new paradigm"
+      ],
+      "check": {
+        "q": "What has remote work called into question?",
+        "options": [
+          "The traditional idea of working in an office",
+          "The need for computers",
+          "The cost of office rents"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "caveat",
+      "word": "caveat",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/ˈkæviæt/",
+      "tr": "çekince, uyarı",
+      "definition": "a warning that something is limited or conditional",
+      "examples": [
+        "The report is positive, with one {caveat}: the data is two years old.",
+        "I'd recommend the course, with the {caveat} that it's very time-consuming.",
+        "He agreed, but added a {caveat} about the budget.",
+        "There is a {caveat}: the offer excludes Sundays."
+      ],
+      "examplesTr": [
+        "Rapor olumlu, tek bir çekinceyle: veriler iki yıllık.",
+        "Kursu tavsiye ederim, ancak çok zaman aldığını da belirtmeliyim.",
+        "Kabul etti ama bütçeyle ilgili bir çekince ekledi.",
+        "Bir çekince var: Teklif pazar günlerini kapsamıyor."
+      ],
+      "synonyms": [
+        "warning",
+        "proviso",
+        "qualification"
+      ],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "one caveat",
+        "with the caveat that",
+        "add a caveat"
+      ],
+      "check": {
+        "q": "What weakness does the report have?",
+        "options": [
+          "Its data is two years old",
+          "It is too short",
+          "Nobody checked who had written it"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "propensity",
+      "word": "propensity",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/prəˈpensəti/",
+      "tr": "eğilim, yatkınlık",
+      "definition": "a natural tendency to behave in a particular way",
+      "examples": [
+        "He has a {propensity} to exaggerate.",
+        "Teenagers have a greater {propensity} for risk-taking.",
+        "The region's {propensity} for earthquakes makes building expensive.",
+        "Her {propensity} for asking awkward questions made her a good reporter."
+      ],
+      "examplesTr": [
+        "Abartmaya eğilimli biri.",
+        "Ergenlerin risk alma eğilimi daha yüksektir.",
+        "Bölgenin depreme yatkınlığı inşaatı pahalı hale getiriyor.",
+        "Rahatsız edici sorular sorma eğilimi onu iyi bir muhabir yaptı."
+      ],
+      "synonyms": [
+        "tendency",
+        "inclination"
+      ],
+      "antonyms": [
+        "aversion"
+      ],
+      "family": [],
+      "collocations": [
+        "propensity for",
+        "propensity to do"
+      ],
+      "check": {
+        "q": "Why is building expensive in the region?",
+        "options": [
+          "Earthquakes are common there",
+          "Land is scarce",
+          "Workers there expect high salaries"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "impasse",
+      "word": "impasse",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "business",
+        "academic"
+      ],
+      "ipa": "/ˈæmpɑːs/",
+      "tr": "çıkmaz",
+      "definition": "a situation in which no progress is possible",
+      "examples": [
+        "Talks between the two sides have reached an {impasse}.",
+        "To break the {impasse}, a mediator was brought in.",
+        "The project is at an {impasse} until funding is approved.",
+        "The marriage had reached an {impasse}, and neither would speak first."
+      ],
+      "examplesTr": [
+        "İki taraf arasındaki görüşmeler çıkmaza girdi.",
+        "Çıkmazı aşmak için bir arabulucu getirildi.",
+        "Finansman onaylanana kadar proje çıkmazda.",
+        "Evlilik çıkmaza girmişti ve ikisi de ilk konuşan olmak istemiyordu."
+      ],
+      "synonyms": [
+        "deadlock",
+        "stalemate"
+      ],
+      "antonyms": [
+        "breakthrough"
+      ],
+      "family": [],
+      "collocations": [
+        "reach an impasse",
+        "break the impasse"
+      ],
+      "check": {
+        "q": "Who was brought in to help end the deadlock?",
+        "options": [
+          "A mediator",
+          "The police",
+          "A journalist"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "hubris",
+      "word": "hubris",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˈhjuːbrɪs/",
+      "tr": "kibir",
+      "definition": "too much pride or confidence, which often leads to failure",
+      "examples": [
+        "The chief executive's {hubris} led him to ignore every warning.",
+        "It was {hubris} to think the ship could never sink.",
+        "The team's {hubris} cost them the championship.",
+        "Greek tragedies often punish a hero's {hubris}."
+      ],
+      "examplesTr": [
+        "Genel müdürün kibri tüm uyarıları görmezden gelmesine yol açtı.",
+        "Geminin asla batmayacağını düşünmek kibirdi.",
+        "Takımın kibri ona şampiyonluğu kaybettirdi.",
+        "Yunan tragedyaları çoğu zaman kahramanın kibrini cezalandırır."
+      ],
+      "synonyms": [
+        "arrogance",
+        "overconfidence"
+      ],
+      "antonyms": [
+        "humility"
+      ],
+      "family": [
+        "hubristic (adj)"
+      ],
+      "collocations": [
+        "act of hubris",
+        "political hubris"
+      ],
+      "check": {
+        "q": "What was wrong with thinking the ship could never sink?",
+        "options": [
+          "It showed too much confidence",
+          "It was based on good evidence",
+          "It was only a joke"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "panacea",
+      "word": "panacea",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˌpænəˈsiːə/",
+      "tr": "her derde deva",
+      "definition": "something that people think will solve all problems",
+      "examples": [
+        "Technology is not a {panacea} for poor teaching.",
+        "Lower taxes are often presented as a {panacea} for economic problems.",
+        "There's no {panacea}, but exercise helps with many conditions.",
+        "The new drug is useful, but it is no {panacea}."
+      ],
+      "examplesTr": [
+        "Teknoloji kötü öğretimin ilacı değildir.",
+        "Vergi indirimleri genellikle ekonomik sorunlar için her derde deva olarak sunuluyor.",
+        "Mucize bir çözüm yok ama egzersiz birçok rahatsızlığa iyi gelir.",
+        "Yeni ilaç yararlı ama her derde deva değil."
+      ],
+      "synonyms": [
+        "cure-all",
+        "magic bullet"
+      ],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "no panacea",
+        "panacea for"
+      ],
+      "check": {
+        "q": "What does the sentence say about technology?",
+        "options": [
+          "It cannot fix poor teaching on its own",
+          "It makes teaching worse",
+          "It is too expensive for schools"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "dearth",
+      "word": "dearth",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/dɜːθ/",
+      "tr": "kıtlık, yokluk",
+      "definition": "a lack of something",
+      "examples": [
+        "There is a {dearth} of affordable housing in the city centre.",
+        "The {dearth} of evidence made the case difficult to prosecute.",
+        "Despite the {dearth} of rain, the harvest was good.",
+        "Theatres are closing because of a {dearth} of new plays."
+      ],
+      "examplesTr": [
+        "Şehir merkezinde uygun fiyatlı konut kıtlığı var.",
+        "Kanıt yetersizliği davayı yürütmeyi zorlaştırdı.",
+        "Yağmur azlığına rağmen hasat iyiydi.",
+        "Yeni oyunların kıtlığı yüzünden tiyatrolar kapanıyor."
+      ],
+      "synonyms": [
+        "lack",
+        "scarcity"
+      ],
+      "antonyms": [
+        "abundance",
+        "plenty"
+      ],
+      "family": [],
+      "collocations": [
+        "a dearth of"
+      ],
+      "check": {
+        "q": "How was the harvest, considering the weather?",
+        "options": [
+          "Good, despite little rain",
+          "Poor, because of floods",
+          "Poor, because of the heat"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "veneer",
+      "word": "veneer",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/vəˈnɪə(r)/",
+      "tr": "dış görünüş, cila",
+      "definition": "a thin outer appearance that hides the real nature of something",
+      "examples": [
+        "Beneath the {veneer} of politeness, there was real hostility.",
+        "The table has a thin oak {veneer} over cheaper wood.",
+        "The scandal stripped away the company's {veneer} of respectability.",
+        "His {veneer} of confidence cracked at the first question."
+      ],
+      "examplesTr": [
+        "Kibarlık görüntüsünün altında gerçek bir düşmanlık vardı.",
+        "Masanın ucuz ahşabın üzerinde ince bir meşe kaplaması var.",
+        "Skandal, şirketin saygın görüntüsünü yerle bir etti.",
+        "Özgüvenli görüntüsü ilk soruda çatladı."
+      ],
+      "synonyms": [
+        "facade",
+        "front"
+      ],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "veneer of respectability",
+        "thin veneer"
+      ],
+      "check": {
+        "q": "What was hidden behind the politeness?",
+        "options": [
+          "Real hostility",
+          "Real friendship",
+          "Tiredness"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "acumen",
+      "word": "acumen",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "business"
+      ],
+      "ipa": "/ˈækjəmən/",
+      "tr": "keskin zekâ, sezgi",
+      "definition": "the ability to make good judgements, especially in business",
+      "examples": [
+        "Her business {acumen} turned a small bakery into a national chain.",
+        "He lacks the political {acumen} to lead the party.",
+        "Investors trust her financial {acumen}.",
+        "It takes some {acumen} to spot a bargain at an auction."
+      ],
+      "examplesTr": [
+        "İş zekâsı, küçük bir fırını ulusal bir zincire dönüştürdü.",
+        "Partiye liderlik edecek siyasi sezgiden yoksun.",
+        "Yatırımcılar onun finansal öngörüsüne güveniyor.",
+        "Müzayedede kelepir bir parçayı fark etmek keskin bir zekâ ister."
+      ],
+      "synonyms": [
+        "shrewdness",
+        "judgement"
+      ],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "business acumen",
+        "political acumen",
+        "financial acumen"
+      ],
+      "check": {
+        "q": "What did her business skills achieve?",
+        "options": [
+          "A small bakery became a national chain",
+          "She opened a bank",
+          "She won an election and became the mayor"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "acrimonious",
+      "word": "acrimonious",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˌækrɪˈməʊniəs/",
+      "tr": "sert, kırıcı, düşmanca",
+      "definition": "full of anger and bitterness",
+      "examples": [
+        "The divorce was long and {acrimonious}.",
+        "The meeting ended in an {acrimonious} argument over money.",
+        "After an {acrimonious} split, the band never played together again.",
+        "Years of {acrimonious} letters filled the lawyer's drawer."
+      ],
+      "examplesTr": [
+        "Boşanma uzun ve çok çekişmeli geçti.",
+        "Toplantı, para yüzünden çıkan sert bir tartışmayla sona erdi.",
+        "Kırıcı bir ayrılığın ardından grup bir daha hiç birlikte çalmadı.",
+        "Avukatın çekmecesi yıllar süren kırıcı mektuplarla doluydu."
+      ],
+      "synonyms": [
+        "bitter",
+        "hostile"
+      ],
+      "antonyms": [
+        "amicable",
+        "friendly"
+      ],
+      "family": [
+        "acrimony (n)",
+        "acrimoniously (adv)"
+      ],
+      "collocations": [
+        "acrimonious divorce",
+        "acrimonious dispute"
+      ],
+      "check": {
+        "q": "What happened to the band after the split?",
+        "options": [
+          "They never played together again",
+          "They released a new album",
+          "They got back together after a few months"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "astute",
+      "word": "astute",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/əˈstjuːt/",
+      "tr": "zeki, isabetli",
+      "definition": "clever at understanding situations and people quickly",
+      "examples": [
+        "It was an {astute} decision to buy the land before prices rose.",
+        "She's an {astute} observer of human behaviour.",
+        "{Astute} investors sold their shares before the crash.",
+        "An {astute} reader will guess the ending early."
+      ],
+      "examplesTr": [
+        "Fiyatlar yükselmeden önce araziyi satın almak isabetli bir karardı.",
+        "İnsan davranışlarının keskin bir gözlemcisi.",
+        "Akıllı yatırımcılar hisselerini çöküşten önce sattı.",
+        "Zeki bir okur sonu erkenden tahmin eder."
+      ],
+      "synonyms": [
+        "shrewd",
+        "sharp",
+        "perceptive"
+      ],
+      "antonyms": [
+        "foolish",
+        "naive"
+      ],
+      "family": [
+        "astutely (adv)",
+        "astuteness (n)"
+      ],
+      "collocations": [
+        "astute observer",
+        "astute decision",
+        "politically astute"
+      ],
+      "check": {
+        "q": "Why was buying the land a good idea?",
+        "options": [
+          "Prices rose later",
+          "The land was a gift",
+          "It had a house on it"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "convoluted",
+      "word": "convoluted",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˈkɒnvəluːtɪd/",
+      "tr": "karmaşık, dolambaçlı",
+      "definition": "extremely complicated and difficult to follow",
+      "examples": [
+        "The plot of the film is so {convoluted} that I gave up trying to follow it.",
+        "Applying for a visa involves a {convoluted} process.",
+        "His explanation was {convoluted} and full of jargon.",
+        "He took a {convoluted} route through the back streets."
+      ],
+      "examplesTr": [
+        "Filmin konusu o kadar karmaşık ki takip etmeye çalışmaktan vazgeçtim.",
+        "Vize başvurusu dolambaçlı bir süreç gerektiriyor.",
+        "Açıklaması karmaşıktı ve teknik terimlerle doluydu.",
+        "Arka sokaklardan geçen dolambaçlı bir yol izledi."
+      ],
+      "synonyms": [
+        "complicated",
+        "complex",
+        "tortuous"
+      ],
+      "antonyms": [
+        "simple",
+        "straightforward"
+      ],
+      "family": [
+        "convolution (n)"
+      ],
+      "collocations": [
+        "convoluted plot",
+        "convoluted process",
+        "convoluted argument"
+      ],
+      "check": {
+        "q": "Why did the speaker stop trying to follow the film?",
+        "options": [
+          "The plot was too complicated",
+          "The sound was bad",
+          "It was too slow"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "tenuous",
+      "word": "tenuous",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈtenjuəs/",
+      "tr": "zayıf, cılız",
+      "definition": "very weak or slight",
+      "examples": [
+        "The link between the two crimes is {tenuous} at best.",
+        "The government has only a {tenuous} majority in parliament.",
+        "He kept a {tenuous} hold on the rope until help arrived.",
+        "Her claim to the land rests on a {tenuous} family story."
+      ],
+      "examplesTr": [
+        "İki suç arasındaki bağlantı en iyi ihtimalle zayıf.",
+        "Hükümetin mecliste yalnızca kıl payı bir çoğunluğu var.",
+        "Yardım gelene kadar ipe güçlükle tutundu.",
+        "Arazi üzerindeki hak iddiası zayıf bir aile hikâyesine dayanıyor."
+      ],
+      "synonyms": [
+        "weak",
+        "flimsy",
+        "slight"
+      ],
+      "antonyms": [
+        "strong",
+        "solid"
+      ],
+      "family": [
+        "tenuously (adv)"
+      ],
+      "collocations": [
+        "tenuous link",
+        "tenuous connection",
+        "tenuous grip"
+      ],
+      "check": {
+        "q": "How strong is the majority of the government in parliament?",
+        "options": [
+          "Very weak; it could easily be lost",
+          "Very strong",
+          "About the same as it was before the election"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "spurious",
+      "word": "spurious",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "science"
+      ],
+      "ipa": "/ˈspjʊəriəs/",
+      "tr": "asılsız, yanıltıcı",
+      "definition": "false and not based on facts or good reasoning",
+      "examples": [
+        "He made {spurious} claims about his qualifications.",
+        "The study found a {spurious} correlation between ice cream sales and crime.",
+        "Don't be fooled by {spurious} statistics.",
+        "The email used a {spurious} deadline to make people panic."
+      ],
+      "examplesTr": [
+        "Nitelikleri hakkında asılsız iddialarda bulundu.",
+        "Çalışma, dondurma satışları ile suç arasında yanıltıcı bir korelasyon buldu.",
+        "Yanıltıcı istatistiklere kanma.",
+        "E-posta, insanları paniğe sürüklemek için asılsız bir son tarih kullanıyordu."
+      ],
+      "synonyms": [
+        "false",
+        "bogus"
+      ],
+      "antonyms": [
+        "genuine",
+        "valid"
+      ],
+      "family": [
+        "spuriously (adv)"
+      ],
+      "collocations": [
+        "spurious claim",
+        "spurious argument"
+      ],
+      "check": {
+        "q": "What was wrong with his claims about his qualifications?",
+        "options": [
+          "They were not true",
+          "They were too modest",
+          "They were out of date"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "draconian",
+      "word": "draconian",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/drəˈkəʊniən/",
+      "tr": "çok sert, acımasız",
+      "definition": "extremely strict or severe",
+      "examples": [
+        "The new {draconian} laws ban all public protests.",
+        "Critics called the spending cuts {draconian}.",
+        "The school's {draconian} dress code was finally relaxed.",
+        "A fine of a month's salary for littering seems {draconian}."
+      ],
+      "examplesTr": [
+        "Yeni ve son derece sert yasalar tüm kamusal protestoları yasaklıyor.",
+        "Eleştirmenler harcama kesintilerini acımasız olarak nitelendirdi.",
+        "Okulun son derece katı kıyafet kuralları sonunda gevşetildi.",
+        "Yere çöp atmaya bir aylık maaş kadar ceza acımasız görünüyor."
+      ],
+      "synonyms": [
+        "harsh",
+        "severe"
+      ],
+      "antonyms": [
+        "lenient",
+        "mild"
+      ],
+      "family": [],
+      "collocations": [
+        "draconian measures",
+        "draconian laws",
+        "draconian cuts"
+      ],
+      "check": {
+        "q": "What do the new laws ban?",
+        "options": [
+          "All public protests",
+          "Driving at night",
+          "Selling food in the street"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "insidious",
+      "word": "insidious",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "science"
+      ],
+      "ipa": "/ɪnˈsɪdiəs/",
+      "tr": "sinsi",
+      "definition": "spreading gradually and causing harm without being noticed",
+      "examples": [
+        "High blood pressure is an {insidious} condition with few symptoms.",
+        "The {insidious} spread of fake news threatens democracy.",
+        "Loneliness can have an {insidious} effect on health.",
+        "Mould is {insidious}: it grows behind the paint for years."
+      ],
+      "examplesTr": [
+        "Yüksek tansiyon, az belirti veren sinsi bir hastalıktır.",
+        "Sahte haberlerin sinsi yayılımı demokrasiyi tehdit ediyor.",
+        "Yalnızlığın sağlık üzerinde sinsi bir etkisi olabilir.",
+        "Küf sinsidir: Yıllarca boyanın arkasında büyür."
+      ],
+      "synonyms": [
+        "stealthy",
+        "subtle"
+      ],
+      "antonyms": [
+        "obvious"
+      ],
+      "family": [
+        "insidiously (adv)"
+      ],
+      "collocations": [
+        "insidious effect",
+        "insidious disease"
+      ],
+      "check": {
+        "q": "Why is high blood pressure dangerous?",
+        "options": [
+          "People may not notice the symptoms",
+          "It is very painful",
+          "It spreads to other people"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "ostensibly",
+      "word": "ostensibly",
+      "pos": "adverb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ɒˈstensəbli/",
+      "tr": "görünüşte",
+      "definition": "in a way that seems true but may not be",
+      "examples": [
+        "He went to Paris, {ostensibly} for business, but mostly to see friends.",
+        "The rules are {ostensibly} about safety, but they really protect big companies.",
+        "She resigned, {ostensibly} for health reasons.",
+        "The meeting was {ostensibly} open to all, but nobody was told."
+      ],
+      "examplesTr": [
+        "Görünüşte iş için Paris'e gitti ama asıl amacı arkadaşlarını görmekti.",
+        "Kurallar görünüşte güvenlikle ilgili ama aslında büyük şirketleri koruyor.",
+        "Görünüşte sağlık nedenleriyle istifa etti.",
+        "Toplantı görünüşte herkese açıktı ama kimseye haber verilmemişti."
+      ],
+      "synonyms": [
+        "apparently",
+        "supposedly",
+        "seemingly"
+      ],
+      "antonyms": [
+        "genuinely",
+        "actually"
+      ],
+      "family": [
+        "ostensible (adj)"
+      ],
+      "collocations": [],
+      "check": {
+        "q": "What was the main reason for his trip to Paris?",
+        "options": [
+          "To see friends",
+          "To do business",
+          "To study"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "inexorably",
+      "word": "inexorably",
+      "pos": "adverb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ɪnˈeksərəbli/",
+      "tr": "durdurulamaz biçimde",
+      "definition": "in a way that cannot be stopped",
+      "examples": [
+        "Prices are rising {inexorably}.",
+        "The country moved {inexorably} towards war.",
+        "Sea levels are creeping {inexorably} higher.",
+        "The glacier moves {inexorably} down the valley."
+      ],
+      "examplesTr": [
+        "Fiyatlar durdurulamaz bir şekilde artıyor.",
+        "Ülke kaçınılmaz bir şekilde savaşa doğru sürüklendi.",
+        "Deniz seviyesi amansızca yükseliyor.",
+        "Buzul, vadiden aşağı durdurulamaz biçimde ilerliyor."
+      ],
+      "synonyms": [
+        "relentlessly",
+        "unstoppably"
+      ],
+      "antonyms": [],
+      "family": [
+        "inexorable (adj)"
+      ],
+      "collocations": [],
+      "check": {
+        "q": "Could the country easily have avoided war at that point?",
+        "options": [
+          "No, it seemed impossible to stop",
+          "Yes, very easily",
+          "Yes, because both sides had agreed on peace"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "tacitly",
+      "word": "tacitly",
+      "pos": "adverb",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/ˈtæsɪtli/",
+      "tr": "zımnen, üstü kapalı olarak",
+      "definition": "in a way that is understood without being said",
+      "examples": [
+        "By staying silent, the board {tacitly} approved the plan.",
+        "Everyone {tacitly} agreed not to mention the incident.",
+        "The government {tacitly} admitted that the policy had failed.",
+        "The two rivals {tacitly} avoided each other's territory."
+      ],
+      "examplesTr": [
+        "Yönetim kurulu sessiz kalarak planı zımnen onayladı.",
+        "Herkes olaydan bahsetmemeye zımnen razı oldu.",
+        "Hükümet, politikanın başarısız olduğunu üstü kapalı olarak kabul etti.",
+        "İki rakip, sessiz bir anlaşmayla birbirinin bölgesinden uzak duruyordu."
+      ],
+      "synonyms": [
+        "implicitly",
+        "silently"
+      ],
+      "antonyms": [
+        "explicitly",
+        "openly"
+      ],
+      "family": [
+        "tacit (adj)"
+      ],
+      "collocations": [],
+      "check": {
+        "q": "How did the board show that it accepted the plan?",
+        "options": [
+          "By staying silent",
+          "By voting",
+          "By signing a letter"
+        ],
+        "ex": 0
+      }
+    }
   ]
 }

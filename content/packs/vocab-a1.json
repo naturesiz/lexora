@@ -2,7 +2,7 @@
   "id": "core-vocab-a1",
   "kind": "vocabulary",
   "title": "Core Vocabulary A1",
-  "version": 1,
+  "version": 2,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -19,7 +19,9 @@
       "definition": "a group of people who are related to each other, especially parents and their children",
       "examples": [
         "My {family} lives in a small town near the sea.",
-        "We have a big {family} dinner every Sunday."
+        "We have a big {family} dinner every Sunday.",
+        "Her {family} moved to Canada when she was ten.",
+        "I call my {family} every evening after work."
       ],
       "hint": "parents, brothers, sisters…",
       "synonyms": [
@@ -39,12 +41,14 @@
         "options": [
           "In a small town near the sea",
           "In a big city",
-          "Abroad"
+          "In another country, a long way away"
         ]
       },
       "examplesTr": [
         "Ailem denize yakın küçük bir kasabada yaşıyor.",
-        "Her pazar büyük bir aile yemeği yeriz."
+        "Her pazar büyük bir aile yemeği yeriz.",
+        "O on yaşındayken ailesi Kanada'ya taşındı.",
+        "Her akşam işten sonra ailemi ararım."
       ]
     },
     {
@@ -61,7 +65,9 @@
       "definition": "the early part of the day, from when the sun rises until midday",
       "examples": [
         "I drink coffee every {morning} before work.",
-        "The shop opens at nine in the {morning}."
+        "The shop opens at nine in the {morning}.",
+        "It was raining this {morning}, but now it's sunny.",
+        "My son has a piano lesson on Saturday {morning}."
       ],
       "synonyms": [],
       "antonyms": [
@@ -80,12 +86,14 @@
         "options": [
           "Before work, early in the day",
           "After dinner",
-          "Only at weekends"
+          "In the middle of the afternoon"
         ]
       },
       "examplesTr": [
         "Her sabah işe gitmeden önce kahve içerim.",
-        "Dükkân sabah dokuzda açılır."
+        "Dükkân sabah dokuzda açılır.",
+        "Bu sabah yağmur yağıyordu ama şimdi hava güneşli.",
+        "Oğlumun cumartesi sabahı piyano dersi var."
       ]
     },
     {
@@ -102,7 +110,9 @@
       "definition": "wanting or needing food",
       "examples": [
         "I'm {hungry}. Let's have lunch.",
-        "The children were {hungry} after the long walk."
+        "The children were {hungry} after the long walk.",
+        "If you're {hungry}, there is some soup in the fridge.",
+        "The {hungry} dog ate everything on the plate."
       ],
       "synonyms": [
         "starving"
@@ -129,7 +139,9 @@
       },
       "examplesTr": [
         "Açım. Hadi öğle yemeği yiyelim.",
-        "Çocuklar uzun yürüyüşten sonra acıkmıştı."
+        "Çocuklar uzun yürüyüşten sonra acıkmıştı.",
+        "Açsan buzdolabında biraz çorba var.",
+        "Aç köpek tabaktaki her şeyi yedi."
       ]
     },
     {
@@ -147,7 +159,9 @@
       "definition": "costing little money",
       "examples": [
         "This hotel is {cheap}, but it's very clean.",
-        "Fruit is {cheap} at the market."
+        "Fruit is {cheap} at the market.",
+        "These shoes were {cheap}, but they broke after a week.",
+        "We found a {cheap} flight to Rome for ten euros."
       ],
       "synonyms": [
         "inexpensive"
@@ -174,7 +188,9 @@
       },
       "examplesTr": [
         "Bu otel ucuz ama çok temiz.",
-        "Pazarda meyve ucuz."
+        "Pazarda meyve ucuz.",
+        "Bu ayakkabılar ucuzdu ama bir hafta sonra bozuldu.",
+        "Roma'ya on avroya ucuz bir uçak bileti bulduk."
       ]
     },
     {
@@ -191,7 +207,9 @@
       "definition": "costing a lot of money",
       "examples": [
         "Taxis are very {expensive} in this city.",
-        "She bought an {expensive} watch for her father."
+        "She bought an {expensive} watch for her father.",
+        "The restaurant was too {expensive}, so we ate at home.",
+        "Why is this phone more {expensive} than that one?"
       ],
       "synonyms": [
         "costly"
@@ -212,12 +230,14 @@
         "options": [
           "They cost a lot of money",
           "They are slow",
-          "There are no taxis"
+          "You have to wait a very long time"
         ]
       },
       "examplesTr": [
         "Bu şehirde taksiler çok pahalı.",
-        "Babası için pahalı bir saat aldı."
+        "Babası için pahalı bir saat aldı.",
+        "Restoran çok pahalıydı, bu yüzden evde yedik.",
+        "Bu telefon neden şundan daha pahalı?"
       ]
     },
     {
@@ -234,7 +254,9 @@
       "definition": "a piece of paper or electronic document that shows you have paid to travel or enter a place",
       "examples": [
         "I bought a train {ticket} online.",
-        "Can I see your {ticket}, please?"
+        "Can I see your {ticket}, please?",
+        "The {ticket} for the concert was forty lira.",
+        "He lost his {ticket} and couldn't get on the plane."
       ],
       "synonyms": [
         "pass"
@@ -253,12 +275,14 @@
         "options": [
           "On the internet",
           "At the station",
-          "From a friend"
+          "By phone, with the help of a friend"
         ]
       },
       "examplesTr": [
         "İnternetten bir tren bileti aldım.",
-        "Biletinizi görebilir miyim, lütfen?"
+        "Biletinizi görebilir miyim, lütfen?",
+        "Konser bileti kırk liraydı.",
+        "Biletini kaybetti ve uçağa binemedi."
       ]
     },
     {
@@ -274,7 +298,9 @@
       "definition": "at all times; every time",
       "examples": [
         "He {always} walks to school.",
-        "The museum is {always} busy on Saturdays."
+        "The museum is {always} busy on Saturdays.",
+        "I {always} brush my teeth before bed.",
+        "She is {always} late, so we started without her."
       ],
       "synonyms": [
         "constantly"
@@ -297,7 +323,9 @@
       },
       "examplesTr": [
         "O her zaman okula yürüyerek gider.",
-        "Müze cumartesileri her zaman kalabalıktır."
+        "Müze cumartesileri her zaman kalabalıktır.",
+        "Yatmadan önce her zaman dişlerimi fırçalarım.",
+        "O hep geç kalır, bu yüzden onsuz başladık."
       ]
     },
     {
@@ -315,7 +343,9 @@
       "definition": "having a lot to do; (of a place) full of people or activity",
       "examples": [
         "I'm {busy} today. Can we meet tomorrow?",
-        "This is a very {busy} street."
+        "This is a very {busy} street.",
+        "The shops are very {busy} before the holiday.",
+        "My father was too {busy} to watch the match."
       ],
       "synonyms": [
         "occupied"
@@ -336,12 +366,14 @@
         "options": [
           "They have a lot to do today",
           "They are ill",
-          "They forgot the meeting"
+          "The weather is too bad to go out"
         ]
       },
       "examplesTr": [
         "Bugün meşgulüm. Yarın buluşabilir miyiz?",
-        "Burası çok kalabalık bir cadde."
+        "Burası çok kalabalık bir cadde.",
+        "Bayramdan önce dükkânlar çok kalabalık olur.",
+        "Babam maçı izleyemeyecek kadar meşguldü."
       ]
     },
     {
@@ -359,11 +391,11 @@
       "definition": "the conditions in the air, such as sun, rain or wind, at a particular time",
       "examples": [
         "The {weather} is lovely today.",
-        "We stayed inside because of the bad {weather}."
+        "We stayed inside because of the bad {weather}.",
+        "What's the {weather} like in Izmir in April?",
+        "The match stopped because the {weather} was too hot."
       ],
-      "synonyms": [
-        "climate"
-      ],
+      "synonyms": [],
       "antonyms": [],
       "family": [],
       "collocations": [
@@ -382,7 +414,9 @@
       },
       "examplesTr": [
         "Bugün hava çok güzel.",
-        "Kötü hava yüzünden içeride kaldık."
+        "Kötü hava yüzünden içeride kaldık.",
+        "Nisanda İzmir'de hava nasıl olur?",
+        "Hava çok sıcak olduğu için maç durdu."
       ]
     },
     {
@@ -398,7 +432,9 @@
       "definition": "the room where you prepare and cook food",
       "examples": [
         "My mother is cooking in the {kitchen}.",
-        "The {kitchen} is next to the living room."
+        "The {kitchen} is next to the living room.",
+        "There is a small table in the {kitchen}.",
+        "Who left the {kitchen} light on last night?"
       ],
       "synonyms": [],
       "antonyms": [],
@@ -414,12 +450,14 @@
         "options": [
           "Preparing food",
           "Sleeping",
-          "Watching TV"
+          "Watching television"
         ]
       },
       "examplesTr": [
         "Annem mutfakta yemek yapıyor.",
-        "Mutfak oturma odasının yanında."
+        "Mutfak oturma odasının yanında.",
+        "Mutfakta küçük bir masa var.",
+        "Dün gece mutfağın ışığını kim açık bıraktı?"
       ]
     },
     {
@@ -436,7 +474,9 @@
       "definition": "making very little noise; calm",
       "examples": [
         "The library is {quiet}, so I study there.",
-        "Please be {quiet}. The baby is sleeping."
+        "Please be {quiet}. The baby is sleeping.",
+        "It's a {quiet} village with only one shop.",
+        "He is a {quiet} boy, but he has many friends."
       ],
       "synonyms": [
         "silent",
@@ -465,7 +505,9 @@
       },
       "examplesTr": [
         "Kütüphane sessiz, o yüzden orada çalışıyorum.",
-        "Lütfen sessiz ol. Bebek uyuyor."
+        "Lütfen sessiz ol. Bebek uyuyor.",
+        "Tek dükkânı olan sakin bir köy.",
+        "Sessiz bir çocuk ama çok arkadaşı var."
       ]
     },
     {
@@ -482,7 +524,9 @@
       "definition": "happening before the usual or expected time",
       "examples": [
         "I take the {early} bus to school.",
-        "We were {early}, so we waited outside."
+        "We were {early}, so we waited outside.",
+        "The {early} train is cheaper than the later ones.",
+        "It's too {early} to call her. She's still asleep."
       ],
       "synonyms": [],
       "antonyms": [
@@ -507,7 +551,9 @@
       },
       "examplesTr": [
         "Okula sabah erken kalkan otobüsle giderim.",
-        "Erken gelmiştik, bu yüzden dışarıda bekledik."
+        "Erken gelmiştik, bu yüzden dışarıda bekledik.",
+        "Erken tren, sonrakilerden daha ucuz.",
+        "Onu aramak için çok erken. Hâlâ uyuyor."
       ]
     },
     {
@@ -524,7 +570,9 @@
       "definition": "to get something by paying money for it",
       "examples": [
         "I need to {buy} some bread.",
-        "Where did you {buy} that jacket?"
+        "Where did you {buy} that jacket?",
+        "My parents want to {buy} a house near the lake.",
+        "He {buys} fresh fish every Friday."
       ],
       "synonyms": [
         "purchase"
@@ -545,12 +593,14 @@
         "options": [
           "Pay money to get bread",
           "Bake bread",
-          "Eat bread"
+          "Take some food to a neighbour"
         ]
       },
       "examplesTr": [
         "Biraz ekmek almam gerekiyor.",
-        "O ceketi nereden aldın?"
+        "O ceketi nereden aldın?",
+        "Annemle babam gölün yakınında bir ev almak istiyor.",
+        "Her cuma taze balık alır."
       ]
     },
     {
@@ -567,7 +617,9 @@
       "definition": "to move something so that it is no longer closed",
       "examples": [
         "Can you {open} the window? It's hot.",
-        "The bank doesn't {open} on Sundays."
+        "The bank doesn't {open} on Sundays.",
+        "She {opened} the letter and started to smile.",
+        "This box is hard to {open} without a knife."
       ],
       "synonyms": [],
       "antonyms": [
@@ -587,12 +639,14 @@
         "options": [
           "The room is too warm",
           "It is too dark",
-          "They want to leave"
+          "They want to talk to someone in the street"
         ]
       },
       "examplesTr": [
         "Pencereyi açabilir misin? Hava sıcak.",
-        "Banka pazar günleri açılmaz."
+        "Banka pazar günleri açılmaz.",
+        "Mektubu açtı ve gülümsemeye başladı.",
+        "Bu kutuyu bıçaksız açmak zor."
       ]
     },
     {
@@ -608,7 +662,9 @@
       "definition": "not difficult; needing little effort",
       "examples": [
         "The first lesson was {easy}.",
-        "It's {easy} to find the station from here."
+        "It's {easy} to find the station from here.",
+        "This is an {easy} recipe with only three ingredients.",
+        "The exam wasn't {easy}, but everyone passed."
       ],
       "synonyms": [
         "simple"
@@ -636,7 +692,9 @@
       },
       "examplesTr": [
         "İlk ders kolaydı.",
-        "Buradan istasyonu bulmak kolay."
+        "Buradan istasyonu bulmak kolay.",
+        "Bu, yalnızca üç malzemeli kolay bir tarif.",
+        "Sınav kolay değildi ama herkes geçti."
       ]
     },
     {
@@ -653,7 +711,9 @@
       "definition": "feeling that you need to rest or sleep",
       "examples": [
         "I'm {tired} after a long day at work.",
-        "She was too {tired} to go out."
+        "She was too {tired} to go out.",
+        "You look {tired}. Did you sleep well?",
+        "The {tired} children fell asleep in the car."
       ],
       "synonyms": [
         "exhausted"
@@ -681,7 +741,9 @@
       },
       "examplesTr": [
         "Uzun bir iş gününden sonra yorgunum.",
-        "Dışarı çıkamayacak kadar yorgundu."
+        "Dışarı çıkamayacak kadar yorgundu.",
+        "Yorgun görünüyorsun. İyi uyudun mu?",
+        "Yorgun çocuklar arabada uyuyakaldı."
       ]
     },
     {
@@ -698,7 +760,9 @@
       "definition": "a person you know well and like",
       "examples": [
         "My best {friend} lives in London.",
-        "I'm meeting a {friend} for coffee."
+        "I'm meeting a {friend} for coffee.",
+        "He became my {friend} on the first day of school.",
+        "I sold my bike to a {friend} from work."
       ],
       "synonyms": [
         "mate"
@@ -720,13 +784,15 @@
         "options": [
           "Someone they know and like",
           "Their boss",
-          "A stranger"
+          "A doctor at the hospital"
         ],
         "ex": 1
       },
       "examplesTr": [
         "En yakın arkadaşım Londra'da yaşıyor.",
-        "Kahve için bir arkadaşımla buluşuyorum."
+        "Kahve için bir arkadaşımla buluşuyorum.",
+        "Okulun ilk gününde arkadaşım oldu.",
+        "Bisikletimi işten bir arkadaşa sattım."
       ]
     },
     {
@@ -742,7 +808,9 @@
       "definition": "many times",
       "examples": [
         "We {often} go to the beach in summer.",
-        "How {often} do you play tennis?"
+        "How {often} do you play tennis?",
+        "My grandfather {often} tells us the same story.",
+        "I don't {often} watch TV, but I love this show."
       ],
       "synonyms": [
         "frequently"
@@ -761,12 +829,14 @@
         "options": [
           "Many times",
           "Never",
-          "Once"
+          "Only one time"
         ]
       },
       "examplesTr": [
         "Yazın sık sık plaja gideriz.",
-        "Ne sıklıkla tenis oynarsın?"
+        "Ne sıklıkla tenis oynarsın?",
+        "Dedem bize sık sık aynı hikâyeyi anlatır.",
+        "Pek sık televizyon izlemem ama bu programı seviyorum."
       ]
     },
     {
@@ -782,7 +852,9 @@
       "definition": "not moving or happening quickly",
       "examples": [
         "The bus is very {slow} in the morning.",
-        "My computer is {slow} today."
+        "My computer is {slow} today.",
+        "He is a {slow} eater, so lunch takes an hour.",
+        "The internet is too {slow} to watch a film."
       ],
       "synonyms": [],
       "antonyms": [
@@ -807,7 +879,9 @@
       },
       "examplesTr": [
         "Otobüs sabahları çok yavaş.",
-        "Bilgisayarım bugün yavaş."
+        "Bilgisayarım bugün yavaş.",
+        "Yavaş yer, bu yüzden öğle yemeği bir saat sürer.",
+        "İnternet film izlemek için çok yavaş."
       ]
     },
     {
@@ -823,7 +897,9 @@
       "definition": "to clean something using water",
       "examples": [
         "{Wash} your hands before dinner.",
-        "I {wash} my car every weekend."
+        "I {wash} my car every weekend.",
+        "Dad is {washing} the dishes, and I'm drying them.",
+        "These apples are dirty. Did you {wash} them?"
       ],
       "synonyms": [
         "clean"
@@ -842,13 +918,1417 @@
         "options": [
           "Clean your hands with water",
           "Cook the food",
-          "Set the table"
+          "Put the plates on the table"
         ]
       },
       "examplesTr": [
         "Akşam yemeğinden önce ellerini yıka.",
-        "Her hafta sonu arabamı yıkarım."
+        "Her hafta sonu arabamı yıkarım.",
+        "Babam bulaşıkları yıkıyor, ben de kuruluyorum.",
+        "Bu elmalar kirli. Onları yıkadın mı?"
       ]
+    },
+    {
+      "id": "eat",
+      "word": "eat",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "general"
+      ],
+      "ipa": "/iːt/",
+      "tr": "yemek",
+      "definition": "to put food in your mouth and swallow it",
+      "examples": [
+        "We usually {eat} dinner at seven.",
+        "Don't {eat} too much chocolate before bed.",
+        "The children {ate} all the sandwiches in ten minutes.",
+        "You should {eat} something before the exam."
+      ],
+      "examplesTr": [
+        "Genellikle akşam yemeğini yedide yeriz.",
+        "Yatmadan önce çok fazla çikolata yeme.",
+        "Çocuklar bütün sandviçleri on dakikada yedi.",
+        "Sınavdan önce bir şey yemelisin."
+      ],
+      "synonyms": [
+        "have"
+      ],
+      "antonyms": [],
+      "family": [
+        "ate (past)",
+        "eaten (past participle)",
+        "eating (n)"
+      ],
+      "collocations": [
+        "eat breakfast",
+        "eat out",
+        "eat healthily"
+      ],
+      "check": {
+        "q": "How quickly did the children finish the sandwiches?",
+        "options": [
+          "In ten minutes",
+          "In an hour",
+          "They didn't finish them"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "sleep",
+      "word": "sleep",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "general"
+      ],
+      "ipa": "/sliːp/",
+      "tr": "uyumak",
+      "definition": "to rest with your eyes closed, not conscious",
+      "examples": [
+        "I {sleep} for eight hours every night.",
+        "The baby is {sleeping}, so please speak quietly.",
+        "I couldn't {sleep} because the music next door was so loud.",
+        "My cat {sleeps} on top of the fridge."
+      ],
+      "examplesTr": [
+        "Her gece sekiz saat uyurum.",
+        "Bebek uyuyor, lütfen sessiz konuşun.",
+        "Yan dairedeki müzik çok yüksek olduğu için uyuyamadım.",
+        "Kedim buzdolabının üstünde uyur."
+      ],
+      "synonyms": [
+        "rest"
+      ],
+      "antonyms": [
+        "wake up"
+      ],
+      "family": [
+        "sleepy (adj)",
+        "asleep (adj)",
+        "slept (past)"
+      ],
+      "collocations": [
+        "sleep well",
+        "go to sleep",
+        "sleep late"
+      ],
+      "check": {
+        "q": "Why couldn't the speaker sleep?",
+        "options": [
+          "The music next door was loud",
+          "The room was too cold",
+          "They drank two cups of strong coffee"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "write",
+      "word": "write",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/raɪt/",
+      "tr": "yazmak",
+      "definition": "to make letters or words on paper or on a screen",
+      "examples": [
+        "Please {write} your name at the top of the page.",
+        "My grandmother {writes} me a letter every month.",
+        "He {wrote} the shopping list on his phone so he wouldn't forget it.",
+        "What are you {writing} in that little notebook?"
+      ],
+      "examplesTr": [
+        "Lütfen adını sayfanın üst kısmına yaz.",
+        "Büyükannem bana her ay bir mektup yazar.",
+        "Unutmamak için alışveriş listesini telefonuna yazdı.",
+        "O küçük deftere ne yazıyorsun?"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "writer (n)",
+        "writing (n)",
+        "wrote (past)",
+        "written (past participle)"
+      ],
+      "collocations": [
+        "write a letter",
+        "write down",
+        "write an email"
+      ],
+      "check": {
+        "q": "Why did he put the shopping list on his phone?",
+        "options": [
+          "So he would remember it",
+          "Because his pen was broken",
+          "To send it to a friend"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "read",
+      "word": "read",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/riːd/",
+      "tr": "okumak",
+      "definition": "to look at words and understand them",
+      "examples": [
+        "I {read} a few pages before I go to sleep.",
+        "Can you {read} the sign? It's too small for me.",
+        "She {read} the whole book on the train to Izmir.",
+        "He is {reading} the menu again because he can't choose."
+      ],
+      "examplesTr": [
+        "Uyumadan önce birkaç sayfa okurum.",
+        "Tabelayı okuyabiliyor musun? Benim için çok küçük.",
+        "Bütün kitabı İzmir treninde okudu.",
+        "Seçemediği için menüyü yeniden okuyor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reader (n)",
+        "reading (n)",
+        "read /red/ (past)"
+      ],
+      "collocations": [
+        "read a book",
+        "read aloud",
+        "read the news"
+      ],
+      "check": {
+        "q": "Why does the speaker ask for help with the sign?",
+        "options": [
+          "The writing is too small for them",
+          "They don't speak English",
+          "The sign is broken"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "cook",
+      "word": "cook",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/kʊk/",
+      "tr": "pişirmek, yemek yapmak",
+      "definition": "to make food ready to eat by heating it",
+      "examples": [
+        "My father {cooks} fish every Friday.",
+        "{Cook} the rice for twenty minutes.",
+        "We were too tired to {cook}, so we ordered a pizza.",
+        "She {cooked} for forty people at the wedding."
+      ],
+      "examplesTr": [
+        "Babam her cuma balık pişirir.",
+        "Pirinci yirmi dakika pişir.",
+        "Yemek yapamayacak kadar yorgunduk, bu yüzden pizza sipariş ettik.",
+        "Düğünde kırk kişiye yemek yaptı."
+      ],
+      "synonyms": [
+        "prepare"
+      ],
+      "antonyms": [],
+      "family": [
+        "cook (n)",
+        "cooker (n)",
+        "cooking (n)"
+      ],
+      "collocations": [
+        "cook dinner",
+        "cook a meal",
+        "cook for someone"
+      ],
+      "check": {
+        "q": "Why did they order a pizza?",
+        "options": [
+          "They were too tired to make food",
+          "The kitchen was closed",
+          "It was their son's birthday that evening"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "help",
+      "word": "help",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/help/",
+      "tr": "yardım etmek",
+      "definition": "to make it easier for someone to do something",
+      "examples": [
+        "Can you {help} me with this heavy bag?",
+        "My brother {helps} me with my maths homework.",
+        "The map {helped} us find the hotel quickly.",
+        "A stranger {helped} the old man across the street."
+      ],
+      "examplesTr": [
+        "Bu ağır çantayı taşımama yardım edebilir misin?",
+        "Ağabeyim matematik ödevimde bana yardım eder.",
+        "Harita, oteli hızlıca bulmamıza yardımcı oldu.",
+        "Bir yabancı, yaşlı adamın karşıya geçmesine yardım etti."
+      ],
+      "synonyms": [
+        "assist"
+      ],
+      "antonyms": [],
+      "family": [
+        "help (n)",
+        "helpful (adj)",
+        "helper (n)"
+      ],
+      "collocations": [
+        "help someone with",
+        "ask for help",
+        "help yourself"
+      ],
+      "check": {
+        "q": "What made it easy to find the hotel?",
+        "options": [
+          "The map",
+          "A taxi driver",
+          "The receptionist"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "listen",
+      "word": "listen",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈlɪsn/",
+      "tr": "dinlemek",
+      "definition": "to give attention to a sound or to someone speaking",
+      "examples": [
+        "I {listen} to the radio in the car.",
+        "{Listen} carefully, because I'll only say this once.",
+        "Nobody {listened} to the guide, so we got lost.",
+        "She is {listening} to music, so she can't hear you."
+      ],
+      "examplesTr": [
+        "Arabada radyo dinlerim.",
+        "Dikkatle dinle, çünkü bunu sadece bir kez söyleyeceğim.",
+        "Kimse rehberi dinlemedi, bu yüzden kaybolduk.",
+        "Müzik dinliyor, bu yüzden seni duyamıyor."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "ignore"
+      ],
+      "family": [
+        "listener (n)",
+        "listening (n)"
+      ],
+      "collocations": [
+        "listen to music",
+        "listen carefully",
+        "listen to someone"
+      ],
+      "check": {
+        "q": "Why did the group get lost?",
+        "options": [
+          "They didn't pay attention to the guide",
+          "The guide went home",
+          "The guide gave them a map of the wrong city"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "carry",
+      "word": "carry",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "travel"
+      ],
+      "ipa": "/ˈkæri/",
+      "tr": "taşımak",
+      "definition": "to hold something and take it with you",
+      "examples": [
+        "I always {carry} an umbrella in my bag.",
+        "Can you {carry} this box upstairs for me?",
+        "The bridge is old, so it can't {carry} heavy lorries.",
+        "He {carried} his sleeping daughter to bed."
+      ],
+      "examplesTr": [
+        "Çantamda her zaman bir şemsiye taşırım.",
+        "Bu kutuyu benim için yukarı taşıyabilir misin?",
+        "Köprü eski, bu yüzden ağır kamyonları taşıyamaz.",
+        "Uyuyan kızını yatağına taşıdı."
+      ],
+      "synonyms": [
+        "take"
+      ],
+      "antonyms": [],
+      "family": [
+        "carrier (n)",
+        "carried (past)"
+      ],
+      "collocations": [
+        "carry a bag",
+        "carry on",
+        "carry out"
+      ],
+      "check": {
+        "q": "Why can't heavy lorries use the bridge?",
+        "options": [
+          "The bridge is too old to hold them",
+          "The road is closed",
+          "Lorries are too wide"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "close",
+      "word": "close",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "general"
+      ],
+      "ipa": "/kləʊz/",
+      "tr": "kapatmak, kapanmak",
+      "definition": "to move something so that it is not open; to stop being open",
+      "examples": [
+        "Please {close} the door when you leave.",
+        "The museum {closes} at five on Mondays.",
+        "{Close} your eyes and try to relax.",
+        "The café {closed} because it had no customers."
+      ],
+      "examplesTr": [
+        "Çıkarken lütfen kapıyı kapat.",
+        "Müze pazartesileri saat beşte kapanır.",
+        "Gözlerini kapat ve rahatlamaya çalış.",
+        "Kafe müşterisi olmadığı için kapandı."
+      ],
+      "synonyms": [
+        "shut"
+      ],
+      "antonyms": [
+        "open"
+      ],
+      "family": [
+        "closed (adj)",
+        "closing (n)"
+      ],
+      "collocations": [
+        "close the door",
+        "close early",
+        "close your eyes"
+      ],
+      "check": {
+        "q": "Can you visit the museum at six o'clock on Mondays?",
+        "options": [
+          "No, it is already closed by then",
+          "Yes, it is open until eight",
+          "Only with a ticket"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "call",
+      "word": "call",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/kɔːl/",
+      "tr": "(telefonla) aramak",
+      "definition": "to telephone someone",
+      "examples": [
+        "I'll {call} you when I get home.",
+        "She {called} the doctor because her son had a high temperature.",
+        "Please don't {call} after ten. We go to bed early.",
+        "Someone {called} while you were in the shower."
+      ],
+      "examplesTr": [
+        "Eve varınca seni ararım.",
+        "Oğlunun ateşi yüksek olduğu için doktoru aradı.",
+        "Lütfen saat ondan sonra arama. Erken yatarız.",
+        "Sen duştayken biri aradı."
+      ],
+      "synonyms": [
+        "phone",
+        "ring"
+      ],
+      "antonyms": [],
+      "family": [
+        "call (n)",
+        "caller (n)"
+      ],
+      "collocations": [
+        "call back",
+        "make a call",
+        "call someone"
+      ],
+      "check": {
+        "q": "Why did she phone the doctor?",
+        "options": [
+          "Her son had a high temperature",
+          "She needed a new job",
+          "She had lost her keys and could not get in"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "house",
+      "word": "house",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/haʊs/",
+      "tr": "ev",
+      "definition": "a building where people, usually one family, live",
+      "examples": [
+        "They live in a small {house} near the park.",
+        "Our {house} has three bedrooms and a garden.",
+        "We cleaned the whole {house} before the guests arrived.",
+        "The old {house} on the hill has no electricity."
+      ],
+      "examplesTr": [
+        "Parkın yakınında küçük bir evde yaşıyorlar.",
+        "Evimizin üç yatak odası ve bir bahçesi var.",
+        "Misafirler gelmeden önce bütün evi temizledik.",
+        "Tepedeki eski evde elektrik yok."
+      ],
+      "synonyms": [
+        "home"
+      ],
+      "antonyms": [],
+      "family": [
+        "houses (n, plural)",
+        "housework (n)",
+        "household (n)"
+      ],
+      "collocations": [
+        "big house",
+        "at my house",
+        "move house"
+      ],
+      "check": {
+        "q": "When did they clean the house?",
+        "options": [
+          "Before the guests came",
+          "After dinner",
+          "Every Sunday, when the children are at school"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "water",
+      "word": "water",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "general"
+      ],
+      "ipa": "/ˈwɔːtə(r)/",
+      "tr": "su",
+      "definition": "the clear liquid in rivers and seas that people drink",
+      "examples": [
+        "Can I have a glass of {water}, please?",
+        "Drink plenty of {water} when it's hot.",
+        "The {water} in the lake was too cold for swimming.",
+        "The plants died because nobody gave them {water}."
+      ],
+      "examplesTr": [
+        "Bir bardak su alabilir miyim, lütfen?",
+        "Hava sıcakken bol su iç.",
+        "Göldeki su yüzmek için çok soğuktu.",
+        "Kimse su vermediği için bitkiler öldü."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "watery (adj)",
+        "waterfall (n)"
+      ],
+      "collocations": [
+        "a glass of water",
+        "drinking water",
+        "hot water"
+      ],
+      "check": {
+        "q": "Why didn't they swim in the lake?",
+        "options": [
+          "The water was too cold",
+          "The lake was dirty",
+          "It was raining"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "book",
+      "word": "book",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/bʊk/",
+      "tr": "kitap",
+      "definition": "a set of printed pages that you read",
+      "examples": [
+        "I'm reading a {book} about the history of Istanbul.",
+        "Can I borrow your English {book} for tonight?",
+        "This {book} is so heavy that I can't carry it in my bag.",
+        "She left her {book} on the bus this morning."
+      ],
+      "examplesTr": [
+        "İstanbul'un tarihi hakkında bir kitap okuyorum.",
+        "İngilizce kitabını bu akşam için ödünç alabilir miyim?",
+        "Bu kitap o kadar ağır ki çantamda taşıyamıyorum.",
+        "Bu sabah kitabını otobüste unuttu."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bookshop (n)",
+        "bookshelf (n)",
+        "book (v)"
+      ],
+      "collocations": [
+        "read a book",
+        "write a book",
+        "library book"
+      ],
+      "check": {
+        "q": "What is the book about?",
+        "options": [
+          "The history of Istanbul",
+          "Cooking",
+          "The life of a famous footballer"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "school",
+      "word": "school",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "general"
+      ],
+      "ipa": "/skuːl/",
+      "tr": "okul",
+      "definition": "a place where children go to learn",
+      "examples": [
+        "My son walks to {school} with his friends.",
+        "{School} starts at half past eight.",
+        "There was no {school} on Monday because of the snow.",
+        "After {school}, the girls play basketball in the park."
+      ],
+      "examplesTr": [
+        "Oğlum okula arkadaşlarıyla yürüyerek gider.",
+        "Okul sekiz buçukta başlar.",
+        "Kar yüzünden pazartesi okul yoktu.",
+        "Kızlar okuldan sonra parkta basketbol oynar."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "schoolteacher (n)",
+        "schoolchildren (n, plural)"
+      ],
+      "collocations": [
+        "go to school",
+        "after school",
+        "primary school"
+      ],
+      "check": {
+        "q": "Why were the children at home on Monday?",
+        "options": [
+          "Because of the snow",
+          "Because they were ill",
+          "It was a holiday"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "money",
+      "word": "money",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "business"
+      ],
+      "ipa": "/ˈmʌni/",
+      "tr": "para",
+      "definition": "coins and notes that you use to buy things",
+      "examples": [
+        "I don't have any {money} with me. Can you pay?",
+        "She saves {money} every month for a new bike.",
+        "He lost his wallet, so he had no {money} for the bus.",
+        "How much {money} do we need for the tickets?"
+      ],
+      "examplesTr": [
+        "Yanımda hiç para yok. Sen ödeyebilir misin?",
+        "Yeni bir bisiklet için her ay para biriktiriyor.",
+        "Cüzdanını kaybetti, bu yüzden otobüs için hiç parası yoktu.",
+        "Biletler için ne kadar paraya ihtiyacımız var?"
+      ],
+      "synonyms": [
+        "cash"
+      ],
+      "antonyms": [],
+      "family": [
+        "monetary (adj)"
+      ],
+      "collocations": [
+        "save money",
+        "spend money",
+        "borrow money"
+      ],
+      "check": {
+        "q": "Why does she put some aside every month?",
+        "options": [
+          "To buy a new bike",
+          "To go on holiday",
+          "To pay the rent for her flat"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "door",
+      "word": "door",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/dɔː(r)/",
+      "tr": "kapı",
+      "definition": "the thing you open and close to go into a room or building",
+      "examples": [
+        "Someone is knocking at the {door}.",
+        "Please lock the front {door} when you go out.",
+        "The {door} was open, so the cat ran into the street.",
+        "He painted the kitchen {door} blue."
+      ],
+      "examplesTr": [
+        "Biri kapıyı çalıyor.",
+        "Dışarı çıkınca lütfen ön kapıyı kilitle.",
+        "Kapı açıktı, bu yüzden kedi sokağa koştu.",
+        "Mutfak kapısını maviye boyadı."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "doorbell (n)",
+        "doorway (n)"
+      ],
+      "collocations": [
+        "open the door",
+        "lock the door",
+        "front door"
+      ],
+      "check": {
+        "q": "How did the cat get into the street?",
+        "options": [
+          "The door was open",
+          "Someone carried it",
+          "It jumped from the window"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "shop",
+      "word": "shop",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ʃɒp/",
+      "tr": "dükkân, mağaza",
+      "definition": "a place where you buy things",
+      "examples": [
+        "There's a small {shop} at the end of our street.",
+        "The {shop} was closed, so we couldn't buy any milk.",
+        "She works in a shoe {shop} on Saturdays.",
+        "Is there a {shop} near here that sells stamps?"
+      ],
+      "examplesTr": [
+        "Sokağımızın sonunda küçük bir dükkân var.",
+        "Dükkân kapalıydı, bu yüzden süt alamadık.",
+        "Cumartesileri bir ayakkabı mağazasında çalışıyor.",
+        "Buralarda pul satan bir dükkân var mı?"
+      ],
+      "synonyms": [
+        "store"
+      ],
+      "antonyms": [],
+      "family": [
+        "shopping (n)",
+        "shopkeeper (n)",
+        "shop (v)"
+      ],
+      "collocations": [
+        "corner shop",
+        "shop assistant",
+        "go to the shop"
+      ],
+      "check": {
+        "q": "Why didn't they get any milk?",
+        "options": [
+          "The shop was closed",
+          "The milk was too expensive",
+          "They forgot"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "car",
+      "word": "car",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "travel"
+      ],
+      "ipa": "/kɑː(r)/",
+      "tr": "araba",
+      "definition": "a road vehicle with four wheels and an engine",
+      "examples": [
+        "We went to the beach by {car}.",
+        "My {car} is very old, but it still works.",
+        "There was nowhere to park the {car}, so we left it at the station.",
+        "Dad is washing his {car} in the street."
+      ],
+      "examplesTr": [
+        "Plaja arabayla gittik.",
+        "Arabam çok eski ama hâlâ çalışıyor.",
+        "Arabayı park edecek yer yoktu, bu yüzden istasyonda bıraktık.",
+        "Babam arabasını sokakta yıkıyor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "car park (n)"
+      ],
+      "collocations": [
+        "drive a car",
+        "by car",
+        "car park"
+      ],
+      "check": {
+        "q": "Where did they leave the car?",
+        "options": [
+          "At the station",
+          "In front of the house",
+          "At the beach"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "room",
+      "word": "room",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "travel"
+      ],
+      "ipa": "/ruːm/",
+      "tr": "oda",
+      "definition": "one of the separate areas inside a building",
+      "examples": [
+        "My {room} is on the second floor.",
+        "This {room} is too dark. Let's open the curtains.",
+        "The hotel gave us a {room} with a view of the sea.",
+        "The children are playing in the next {room}."
+      ],
+      "examplesTr": [
+        "Odam ikinci katta.",
+        "Bu oda çok karanlık. Perdeleri açalım.",
+        "Otel bize deniz manzaralı bir oda verdi.",
+        "Çocuklar yan odada oynuyor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "roommate (n)"
+      ],
+      "collocations": [
+        "living room",
+        "double room",
+        "room service"
+      ],
+      "check": {
+        "q": "Why does the speaker want to open the curtains?",
+        "options": [
+          "The room needs more light",
+          "It is too hot",
+          "They want to see the garden"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "hand",
+      "word": "hand",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/hænd/",
+      "tr": "el",
+      "definition": "the part of your body at the end of your arm",
+      "examples": [
+        "Raise your {hand} if you know the answer.",
+        "She held the cup in both {hands} because it was hot.",
+        "I write with my left {hand}.",
+        "Hold my {hand} when we cross the road."
+      ],
+      "examplesTr": [
+        "Cevabı biliyorsan elini kaldır.",
+        "Fincan sıcak olduğu için onu iki eliyle tuttu.",
+        "Sol elimle yazarım.",
+        "Karşıya geçerken elimi tut."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "handful (n)",
+        "handshake (n)",
+        "hand (v)"
+      ],
+      "collocations": [
+        "shake hands",
+        "left hand",
+        "hand in hand"
+      ],
+      "check": {
+        "q": "Why did she hold the cup carefully with both hands?",
+        "options": [
+          "Because it was hot",
+          "Because it was heavy",
+          "Because it was broken"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "big",
+      "word": "big",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/bɪɡ/",
+      "tr": "büyük",
+      "definition": "large in size",
+      "examples": [
+        "Elephants are very {big} animals.",
+        "This T-shirt is too {big} for me. Do you have a smaller one?",
+        "We need a {big} table because twelve people are coming.",
+        "They made a {big} mistake with the bill."
+      ],
+      "examplesTr": [
+        "Filler çok büyük hayvanlardır.",
+        "Bu tişört bana çok büyük. Daha küçüğü var mı?",
+        "Büyük bir masaya ihtiyacımız var çünkü on iki kişi geliyor.",
+        "Hesapta büyük bir hata yaptılar."
+      ],
+      "synonyms": [
+        "large"
+      ],
+      "antonyms": [
+        "small",
+        "little"
+      ],
+      "family": [
+        "bigger (adj, comparative)",
+        "biggest (adj, superlative)"
+      ],
+      "collocations": [
+        "big city",
+        "big problem",
+        "big family"
+      ],
+      "check": {
+        "q": "Why do they need a large table?",
+        "options": [
+          "Twelve people are coming",
+          "Their old table broke",
+          "They are selling furniture"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "small",
+      "word": "small",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/smɔːl/",
+      "tr": "küçük",
+      "definition": "not large in size or amount",
+      "examples": [
+        "We stayed in a {small} hotel near the beach.",
+        "The shoes are too {small}, so my feet hurt.",
+        "She lives in a {small} village with only two hundred people.",
+        "There is a {small} hole in my sock."
+      ],
+      "examplesTr": [
+        "Plajın yakınındaki küçük bir otelde kaldık.",
+        "Ayakkabılar çok küçük, bu yüzden ayaklarım acıyor.",
+        "Sadece iki yüz kişinin yaşadığı küçük bir köyde yaşıyor.",
+        "Çorabımda küçük bir delik var."
+      ],
+      "synonyms": [
+        "little"
+      ],
+      "antonyms": [
+        "big",
+        "large"
+      ],
+      "family": [
+        "smaller (adj, comparative)",
+        "smallest (adj, superlative)"
+      ],
+      "collocations": [
+        "small town",
+        "small amount",
+        "small child"
+      ],
+      "check": {
+        "q": "Why do the speaker's feet hurt?",
+        "options": [
+          "The shoes don't fit",
+          "They walked too far",
+          "They fell down"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "hot",
+      "word": "hot",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "general"
+      ],
+      "ipa": "/hɒt/",
+      "tr": "sıcak",
+      "definition": "having a high temperature",
+      "examples": [
+        "It's very {hot} today. Let's go to the beach.",
+        "Be careful, the soup is {hot}.",
+        "I want a {hot} shower after this long walk in the rain.",
+        "The car was so {hot} that the chocolate melted."
+      ],
+      "examplesTr": [
+        "Bugün hava çok sıcak. Plaja gidelim.",
+        "Dikkat et, çorba sıcak.",
+        "Yağmurdaki bu uzun yürüyüşten sonra sıcak bir duş istiyorum.",
+        "Araba o kadar sıcaktı ki çikolata eridi."
+      ],
+      "synonyms": [
+        "warm"
+      ],
+      "antonyms": [
+        "cold"
+      ],
+      "family": [
+        "heat (n)",
+        "hotter (adj, comparative)"
+      ],
+      "collocations": [
+        "hot weather",
+        "hot water",
+        "hot drink"
+      ],
+      "check": {
+        "q": "Why does the speaker want to go to the beach today?",
+        "options": [
+          "The weather is very warm",
+          "They want to fish",
+          "Their friends are there"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "cold",
+      "word": "cold",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "general"
+      ],
+      "ipa": "/kəʊld/",
+      "tr": "soğuk",
+      "definition": "having a low temperature",
+      "examples": [
+        "Put on a coat. It's {cold} outside.",
+        "My coffee is {cold} because I forgot about it.",
+        "The {cold} wind made our hands hurt.",
+        "I don't like swimming in {cold} water."
+      ],
+      "examplesTr": [
+        "Mont giy. Dışarısı soğuk.",
+        "Kahvem soğudu çünkü onu unuttum.",
+        "Soğuk rüzgâr ellerimizi acıttı.",
+        "Soğuk suda yüzmeyi sevmem."
+      ],
+      "synonyms": [
+        "chilly"
+      ],
+      "antonyms": [
+        "hot",
+        "warm"
+      ],
+      "family": [
+        "coldness (n)",
+        "cold (n, illness)"
+      ],
+      "collocations": [
+        "cold weather",
+        "cold drink",
+        "catch a cold"
+      ],
+      "check": {
+        "q": "Why isn't the speaker's coffee hot any more?",
+        "options": [
+          "They forgot about it",
+          "The machine is broken",
+          "They added ice"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "happy",
+      "word": "happy",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈhæpi/",
+      "tr": "mutlu",
+      "definition": "feeling or showing pleasure",
+      "examples": [
+        "The children were very {happy} with their presents.",
+        "I'm {happy} to help you with your homework.",
+        "She looks {happy} today because she passed her driving test.",
+        "He was {happy} when his lost dog came home."
+      ],
+      "examplesTr": [
+        "Çocuklar hediyelerinden çok mutluydu.",
+        "Ödevinde sana yardım etmekten mutluluk duyarım.",
+        "Bugün mutlu görünüyor çünkü ehliyet sınavını geçti.",
+        "Kaybolan köpeği eve dönünce mutlu oldu."
+      ],
+      "synonyms": [
+        "glad",
+        "pleased"
+      ],
+      "antonyms": [
+        "sad",
+        "unhappy"
+      ],
+      "family": [
+        "happiness (n)",
+        "happily (adv)",
+        "unhappy (adj)"
+      ],
+      "collocations": [
+        "very happy",
+        "happy birthday",
+        "happy with"
+      ],
+      "check": {
+        "q": "Why does she look so pleased today?",
+        "options": [
+          "She passed her driving test",
+          "It's her birthday",
+          "She got a new job in another city"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "new",
+      "word": "new",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/njuː/",
+      "tr": "yeni",
+      "definition": "recently made, bought or started",
+      "examples": [
+        "I bought a {new} phone last week.",
+        "Our teacher is {new}. She started in September.",
+        "Welcome to your {new} home!",
+        "The {new} supermarket opens on Monday."
+      ],
+      "examplesTr": [
+        "Geçen hafta yeni bir telefon aldım.",
+        "Öğretmenimiz yeni. Eylülde başladı.",
+        "Yeni evine hoş geldin!",
+        "Yeni süpermarket pazartesi günü açılıyor."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "old"
+      ],
+      "family": [
+        "newly (adv)",
+        "news (n)"
+      ],
+      "collocations": [
+        "brand new",
+        "new job",
+        "new friend"
+      ],
+      "check": {
+        "q": "When did the teacher start?",
+        "options": [
+          "In September",
+          "Many years ago",
+          "Last week"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "clean",
+      "word": "clean",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/kliːn/",
+      "tr": "temiz",
+      "definition": "not dirty",
+      "examples": [
+        "Are these towels {clean}?",
+        "The beach was {clean}, with no rubbish at all.",
+        "Keep your hands {clean} when you cook.",
+        "I need a {clean} shirt for the interview."
+      ],
+      "examplesTr": [
+        "Bu havlular temiz mi?",
+        "Plaj temizdi, hiç çöp yoktu.",
+        "Yemek yaparken ellerini temiz tut.",
+        "Görüşme için temiz bir gömleğe ihtiyacım var."
+      ],
+      "synonyms": [
+        "tidy"
+      ],
+      "antonyms": [
+        "dirty"
+      ],
+      "family": [
+        "clean (v)",
+        "cleaner (n)",
+        "cleanly (adv)"
+      ],
+      "collocations": [
+        "clean water",
+        "clean clothes",
+        "keep clean"
+      ],
+      "check": {
+        "q": "What was the beach like?",
+        "options": [
+          "There was no rubbish on it",
+          "It was full of people",
+          "It was closed because of the storm"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "usually",
+      "word": "usually",
+      "pos": "adverb",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈjuːʒuəli/",
+      "tr": "genellikle",
+      "definition": "in the way that happens most often",
+      "examples": [
+        "I {usually} have tea for breakfast.",
+        "The bus is {usually} on time, but today it was late.",
+        "We {usually} go to my grandparents' house on Sundays.",
+        "What do you {usually} do after dinner?"
+      ],
+      "examplesTr": [
+        "Kahvaltıda genellikle çay içerim.",
+        "Otobüs genellikle zamanında gelir ama bugün gecikti.",
+        "Pazar günleri genellikle büyükannemlerin evine gideriz.",
+        "Akşam yemeğinden sonra genellikle ne yaparsın?"
+      ],
+      "synonyms": [
+        "normally",
+        "generally"
+      ],
+      "antonyms": [
+        "rarely"
+      ],
+      "family": [
+        "usual (adj)",
+        "unusual (adj)"
+      ],
+      "collocations": [
+        "usually go",
+        "usually have"
+      ],
+      "check": {
+        "q": "What was different about the bus today?",
+        "options": [
+          "It was late",
+          "It was full",
+          "It didn't come"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "never",
+      "word": "never",
+      "pos": "adverb",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈnevə(r)/",
+      "tr": "asla, hiç",
+      "definition": "not at any time",
+      "examples": [
+        "I {never} drink coffee in the evening.",
+        "She has {never} been to London.",
+        "My brother {never} remembers my birthday.",
+        "We {never} lock the back door."
+      ],
+      "examplesTr": [
+        "Akşamları asla kahve içmem.",
+        "Hiç Londra'ya gitmedi.",
+        "Ağabeyim doğum günümü hiç hatırlamaz.",
+        "Arka kapıyı asla kilitlemeyiz."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "always"
+      ],
+      "family": [],
+      "collocations": [
+        "never mind",
+        "never again",
+        "almost never"
+      ],
+      "check": {
+        "q": "Has she visited London?",
+        "options": [
+          "No, not once",
+          "Yes, many times",
+          "Yes, last year"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "together",
+      "word": "together",
+      "pos": "adverb",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/təˈɡeðə(r)/",
+      "tr": "birlikte",
+      "definition": "with each other",
+      "examples": [
+        "We walk to work {together} every morning.",
+        "Let's have lunch {together} on Friday.",
+        "The two brothers built the boat {together}.",
+        "The sisters live {together} in a flat by the sea."
+      ],
+      "examplesTr": [
+        "Her sabah işe birlikte yürüyoruz.",
+        "Cuma günü birlikte öğle yemeği yiyelim.",
+        "İki kardeş tekneyi birlikte yaptı.",
+        "Kız kardeşler deniz kenarında bir dairede birlikte yaşıyor."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "alone",
+        "apart"
+      ],
+      "family": [],
+      "collocations": [
+        "work together",
+        "live together",
+        "get together"
+      ],
+      "check": {
+        "q": "Who built the boat?",
+        "options": [
+          "The two brothers, as a team",
+          "One brother alone",
+          "A company"
+        ],
+        "ex": 2
+      }
     }
   ]
 }
