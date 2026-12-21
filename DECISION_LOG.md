@@ -111,7 +111,7 @@ For each checkpoint, divide correct unaided written responses by all first writt
 
 Ship phases 14–20 together from the tested Nature stack. Preserve the individual commits and use the Pages workflow after a release PR merge. The new features warrant a minor version increase. Keep the existing service worker update safeguards.
 
-## Teach first and separate reset scopes
+## v0.7.1 · Teach first and separate reset scopes
 
 The original Nature flow redirected learning to a cumulative quiz. Keep its daily queue intact and make review an explicit action while new study is available. Show a recap on re-entry without a stage write. Replaying a checkpoint must neither reset accumulated errors nor count as successful retrieval.
 

@@ -176,7 +176,7 @@ Progress reports unassisted correct answers out of written Nature quick reviews 
 
 Verified offline in Chromium touch emulation (820 × 1180) with a synthetic profile, mocked speech and simulated calendar. Day 1 yielded one independent success in two written tests plus a choice. Day 7 yielded three in three. The paired comparison included only the two common written targets and showed one then two independent successes after a Turkish offline reload. These are test fixtures. Physical iPad behavior and actual learning outcomes remain unverified.
 
-## Teaching cards and separate resets (unreleased)
+## Teaching cards and separate resets (v0.7.1)
 
 Today starts with an available learning block. Nature quick review remains available separately from Today and Learn. New and resumed sessions in both modes present the words and memory links before testing. The 30 illustrated words also show their scenes. Resuming a lesson preserves its saved question checkpoints.
 

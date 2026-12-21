@@ -94,6 +94,6 @@ On a physical iPad, verify that day 1 and day 7 Quick Review results survive off
 
 Use the same Nature profile on iPad for at least eight calendar dates to include the seventh day after the first lesson. Check voice selection, story writing, offline relaunch and the matched day-one and day-seven counts. Export a backup before upgrading.
 
-## Teaching-first follow-up
+## v0.7.1 teaching-first follow-up
 
 On iPad, resume a lesson at spelling with yesterday’s review pending. Check that the first screen shows the word and its memory cue, then explicitly start Quick review. Verify both reset confirmations with a disposable profile. Monitor whether learners still choose cumulative review after completing new words.
