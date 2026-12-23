@@ -983,7 +983,7 @@ test('settings are one tap away on every main screen and keep it open', async ({
   await button(page, 'Settings').click()
   await button(page, 'Reset level').click()
   await page.getByRole('dialog', { name: 'Reset level' }).getByRole('button', { name: 'Reset level' }).click()
-  await expect(page.getByRole('dialog').locator('.toast')).toBeVisible()
+  await expect(page.getByRole('dialog').locator('.toast', { hasText: 'Level reset.' })).toBeVisible()
   await button(page, 'Switch profile').click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
   await expect(page.getByText('Add profile')).toBeVisible()
