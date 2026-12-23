@@ -170,3 +170,11 @@ Navigating to Settings unmounted the lesson. Open the same screen in a modal dia
 A scene is part of what the trial compares, so its nine comparison words without a scene get none until the results are in. A test fails if one is added by accident.
 
 Draw scenes from shared figures and props in code instead of generated images. They stay small, share one style, work offline and can be corrected by hand.
+
+## v0.16.0 · Widen every level evenly
+
+Add the same number of words to each level, so a learner at any level gets new material. Choose frequent words at A1 to B1 that the bank lacked, and precise words at C1 and C2.
+
+Append the two extra sentences instead of replacing the first ones. Saved answers keep pointing to the sentences they were given for.
+
+Give new words scenes, although the trial is still running. They are not part of the comparison, and the trial words keep their old content.

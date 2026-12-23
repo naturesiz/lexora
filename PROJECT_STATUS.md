@@ -247,3 +247,13 @@ Settings open over the current screen, lessons, reviews, tests and stories inclu
 294 of the 303 words have an original four-second scene. The other nine are comparison words of the teaching trial and stay as they are until the trial ends. `scripts/scenes/words.mjs` draws the 255 new scenes from the parts in `kit.mjs`. Captions moved out of the main bundle to `src/i18n/teaching/scenes.*.ts`. The 39 older scenes keep their optional effect; new scenes are silent and show no effect button.
 
 All example sentences and Turkish lines were read again. Two English sentences were replaced and recorded again, and thirteen Turkish lines were reworded. This was not a review by a bilingual editor. The effect of the scenes on recall is not measured.
+
+## More words and sentences (v0.16.0)
+
+The bank has 453 words, about 75 per level: 150 new ones, 25 for each level. Each new word has four example sentences with Turkish lines, a check question, a four-second scene and recordings in both accents. New B2 words have meaning contrasts.
+
+The 283 earlier words outside the teaching trial have six example sentences instead of four. Reviews pick any of them and the word page lists them all; it used to stop at three. The first four are unchanged. The twenty trial words are unchanged. In total there are 2,338 example sentences.
+
+The precache grew from 2652 to 3327 KiB because the scenes are part of it. All 2,920 texts have recordings, about 29 MB per accent, and downloading them stays optional.
+
+The new texts, scenes and recordings have not been reviewed by a bilingual editor. Physical iPad behavior is unverified.

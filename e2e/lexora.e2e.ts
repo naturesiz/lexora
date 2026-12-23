@@ -583,6 +583,14 @@ test('memory scenes load offline, speak only English and disappear before testin
   await expect(scene).toHaveCount(0)
 })
 
+test('the word page shows every example sentence', async ({ page }) => {
+  for (const [id, count] of [['family', 6], ['lend', 4]] as const) {
+    await page.goto('/#/words/' + id)
+    await expect(page.locator('.present-word')).toHaveText(id)
+    await expect(page.locator('.flash-example')).toHaveCount(count)
+  }
+})
+
 test('filter scenes, play and replay offline, respect motion preferences', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' })
   await page.evaluate(async () => { await navigator.serviceWorker.ready })
@@ -592,7 +600,10 @@ test('filter scenes, play and replay offline, respect motion preferences', async
   await page.goto('/#/words')
   await button(page, 'Memory scenes').click()
   const links = page.locator('a[href*="/words/"]')
-  await expect(links).toHaveCount(294)
+  await expect(links).toHaveCount(300)
+  await button(page, 'Show more words').click()
+  await expect(links).toHaveCount(444)
+  await expect(button(page, 'Show more words')).toHaveCount(0)
   await links.filter({ hasText: 'dungeon' }).click()
   const img = page.locator('.memory-scene')
   await button(page, 'Play scene').click()
@@ -607,7 +618,7 @@ test('filter scenes, play and replay offline, respect motion preferences', async
   await expect(button(page, 'Replay scene')).toHaveCount(0)
   await expect(button(page, 'Play scene')).toHaveCount(0)
   await page.goBack()
-  await expect(links).toHaveCount(294)
+  await expect(links).toHaveCount(300)
   await page.emulateMedia({ reducedMotion: 'no-preference' })
   await page.goto('/#/settings')
   const motion = page.getByRole('switch', { name: 'Reduce motion' })
@@ -848,6 +859,8 @@ test('a trial word is taught by scale, written unaided and used in an unseen sen
 })
 
 test('recorded voices download once, play offline and follow the accent', async ({ page, context }) => {
+  // About 2,900 files are fetched and stored first.
+  test.setTimeout(90_000)
   await context.unroute('**/audio/**')
   await page.addInitScript(() => {
     const speak = speechSynthesis.speak.bind(speechSynthesis)

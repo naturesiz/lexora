@@ -22,6 +22,11 @@ const MAX_TILES = 7
 const OTHER_ORDERS: Record<string, string[]> = {
   'He {deliberately} ignored my message.': ['He ignored my message deliberately', 'Deliberately he ignored my message'],
   'My English is {gradually} getting better.': ['My English is getting better gradually', 'Gradually my English is getting better'],
+  'I {sometimes} walk to work.': ['Sometimes I walk to work', 'I walk to work sometimes'],
+  '{Suddenly} the lights went out.': ['The lights suddenly went out', 'The lights went out suddenly'],
+  'I have {already} seen this film.': ['I have seen this film already'],
+  'I have {recently} started a new course.': ['I have started a new course recently', 'Recently I have started a new course'],
+  'He {surreptitiously} checked his phone during dinner.': ['During dinner he surreptitiously checked his phone', 'He checked his phone surreptitiously during dinner'],
   'We {often} go to the beach in summer.': ['We go to the beach often in summer', 'Often we go to the beach in summer', 'In summer we often go to the beach'],
 }
 const OPENERS = new Set(['a', 'an', 'the', 'he', 'she', 'it', 'we', 'they', 'you', 'my', 'your', 'his', 'her', 'our', 'their',
@@ -31,7 +36,9 @@ const OPENERS = new Set(['a', 'an', 'the', 'he', 'she', 'it', 'we', 'they', 'you
   'coffee', 'constant', 'cutting', 'cycling', 'despite', 'elephants', 'experts', 'fame', 'families', 'fish', 'good', 'heavy', 'high', 'hurry',
   'immigration', 'investors', 'luckily', 'misinformation', 'new', 'one', 'passengers', 'photos', 'planting', 'plastic', 'prices', 'put', 'raise',
   'scientists', 'short', 'smartphones', 'solar', 'someone', 'talks', 'taxis', 'technology', 'thousands', 'translators', 'travel', 'two',
-  'vegetables', 'voters', 'wear', 'what', 'young'])
+  'vegetables', 'voters', 'wear', 'what', 'young',
+  'bad', 'compromise', 'cooking', 'divers', 'email', 'everyone', 'jeans', 'lack', 'last', 'learning', 'low', 'nothing',
+  'oil', 'over', 'send', 'shared', 'smoking', 'stress', 'water', 'who'])
 
 function chunks(words: string[], size: number) {
   const out: string[] = []

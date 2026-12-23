@@ -47,7 +47,7 @@ export default function WordScreen() {
 
       <WordHeading w={w} />
       <MemoryScene key={w.id} word={w} />
-      <section className="card card-pad-lg"><WordDetails w={w} /></section>
+      <section className="card card-pad-lg"><WordDetails w={w} all /></section>
 
       <section className="card stack">
         <div className="section-head" style={{ marginBottom: 0 }}><h2 className="section-title">{t('words.dna')}</h2>
