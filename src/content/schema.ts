@@ -131,6 +131,10 @@ export const listeningPackSchema = z.object({
   items: z.array(listeningItemSchema),
 })
 
+/**
+ * A story or dialogue may mark target forms with {braces}. `words` then names the word of each mark, in reading order.
+ * A dialogue is read node by node: the line first, then its replies.
+ */
 export const storySchema = z.object({
   writingPrompt: z.object({ en: z.string().min(1), tr: z.string().min(1) }).optional(),
   id: z.string(),
@@ -158,10 +162,12 @@ export const scenarioChoiceSchema = z.object({
   next: z.string(),
   quality: z.enum(['great', 'ok', 'awkward']),
   feedback: z.string(),
+  feedbackTr: z.string().optional(),
 })
 export const scenarioNodeSchema = z.object({
   speaker: z.string(),
   line: z.string(),
+  lineTr: z.string().optional(),
   choices: z.array(scenarioChoiceSchema),
 })
 export const scenarioSchema = z.object({
@@ -169,6 +175,8 @@ export const scenarioSchema = z.object({
   level: cefrSchema,
   title: z.string(),
   setting: z.string(),
+  settingTr: z.string().optional(),
+  words: z.array(z.string()).optional(),
   start: z.string(),
   nodes: z.record(z.string(), scenarioNodeSchema),
 })

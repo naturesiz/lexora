@@ -1,0 +1,1410 @@
+{
+ "id": "bank-stories",
+ "kind": "stories",
+ "title": "Stories with your words",
+ "version": 1,
+ "license": "Original LEXORA content, CC BY 4.0",
+ "stories": [
+  {
+   "id": "s-bank-wrong-train",
+   "level": "A1",
+   "title": "The Wrong Train",
+   "words": [
+    "early",
+    "ticket",
+    "busy",
+    "train",
+    "sit",
+    "window",
+    "city",
+    "wait"
+   ],
+   "paragraphs": [
+    "It is seven o'clock. Emre is at the station very {early}. He has a {ticket} to the sea.",
+    "The station is {busy}, but he finds a {train}. He {sits} next to the {window} and sleeps.",
+    "Two hours later, he opens his eyes. He cannot see the sea. He sees a big {city} with tall houses.",
+    "\"Is this the sea?\" he asks a woman. She laughs. \"No, but there is a boat on the river. Don't {wait}, it leaves now!\"",
+    "Emre has a very good day. In the evening he calls his mother. \"The sea is small here,\" he says, \"but I like it.\""
+   ],
+   "paragraphsTr": [
+    "Saat yedi. Emre çok erken saatte istasyonda. Deniz kıyısına bir bileti var.",
+    "İstasyon kalabalık ama bir tren buluyor. Pencerenin yanına oturuyor ve uyuyor.",
+    "İki saat sonra gözlerini açıyor. Denizi göremiyor. Yüksek evleri olan büyük bir şehir görüyor.",
+    "\"Burası deniz mi?\" diye soruyor bir kadına. Kadın gülüyor. \"Hayır ama nehirde bir tekne var. Bekleme, şimdi kalkıyor!\"",
+    "Emre çok güzel bir gün geçiriyor. Akşam annesini arıyor. \"Deniz burada küçük,\" diyor, \"ama seviyorum.\""
+   ],
+   "questions": [
+    {
+     "q": "Where does Emre want to go?",
+     "options": [
+      "To the sea",
+      "To the city",
+      "To his mother"
+     ],
+     "explanation": "He has a ticket to the sea."
+    },
+    {
+     "q": "What does he do on the train?",
+     "options": [
+      "He sleeps",
+      "He reads a book",
+      "He talks to a woman"
+     ],
+     "explanation": "He sits next to the window and sleeps."
+    },
+    {
+     "q": "What does the woman tell him about?",
+     "options": [
+      "A boat",
+      "A hotel",
+      "Another train to the sea"
+     ],
+     "explanation": "She says there is a boat on the river."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-grandpas-car",
+   "level": "A1",
+   "title": "Grandpa's Car",
+   "words": [
+    "old",
+    "slow",
+    "wash",
+    "street",
+    "child",
+    "help",
+    "clean",
+    "never",
+    "happy"
+   ],
+   "paragraphs": [
+    "My grandpa has a very {old} car. It is green and very {slow}. A bike is faster.",
+    "On Sundays he {washes} it in the {street}. The {children} come and {help} him. After that, the car is {clean} and everybody is wet.",
+    "\"Buy a new car, Dad,\" says my mother. Grandpa {never} answers. He only smiles.",
+    "Today it is snowing. The new cars in our street do not start. But the green car says \"brrrm\". Grandpa takes six children to school, and he is very {happy}."
+   ],
+   "paragraphsTr": [
+    "Dedemin çok eski bir arabası var. Yeşil ve çok yavaş. Bisiklet ondan daha hızlı.",
+    "Pazar günleri onu sokakta yıkıyor. Çocuklar gelip ona yardım ediyor. Sonra araba temiz, herkes de ıslak oluyor.",
+    "\"Yeni bir araba al baba,\" diyor annem. Dedem hiç cevap vermiyor. Sadece gülümsüyor.",
+    "Bugün kar yağıyor. Sokağımızdaki yeni arabalar çalışmıyor. Ama yeşil araba \"bırrm\" diyor. Dedem altı çocuğu okula götürüyor ve çok mutlu."
+   ],
+   "questions": [
+    {
+     "q": "What does Grandpa do on Sundays?",
+     "options": [
+      "He washes his car",
+      "He buys a car",
+      "He takes the children to school"
+     ],
+     "explanation": "On Sundays he washes it in the street."
+    },
+    {
+     "q": "Which car starts in the snow?",
+     "options": [
+      "The green one",
+      "The new ones",
+      "Mother's car"
+     ],
+     "explanation": "The new cars do not start, but the green car does."
+    },
+    {
+     "q": "What does Mother want?",
+     "options": [
+      "A new car for Grandpa",
+      "A bike for the children",
+      "A day with no snow"
+     ],
+     "explanation": "She says: \"Buy a new car, Dad.\""
+    }
+   ]
+  },
+  {
+   "id": "s-bank-soup",
+   "level": "A1",
+   "title": "Soup for Two",
+   "words": [
+    "cold",
+    "tired",
+    "hungry",
+    "kitchen",
+    "open",
+    "door",
+    "friend",
+    "hand",
+    "cook",
+    "hot",
+    "eat",
+    "together"
+   ],
+   "paragraphs": [
+    "It is a {cold} evening. Ada is {tired} and {hungry}. She goes to the {kitchen} and {opens} the fridge. There is one potato and one onion.",
+    "Then she hears the {door}. It is her {friend} Mert. He has a carrot in his {hand}. \"This is all my food,\" he says.",
+    "They {cook} the potato, the onion and the carrot in {hot} water. The soup is orange and it smells good.",
+    "They {eat} {together} and laugh. \"One potato is a sad dinner,\" says Ada. \"But this is a restaurant!\""
+   ],
+   "paragraphsTr": [
+    "Soğuk bir akşam. Ada yorgun ve aç. Mutfağa gidiyor ve buzdolabını açıyor. Bir patates ve bir soğan var.",
+    "Sonra kapıyı duyuyor. Gelen, arkadaşı Mert. Elinde bir havuç var. \"Bütün yiyeceğim bu,\" diyor.",
+    "Patatesi, soğanı ve havucu sıcak suda pişiriyorlar. Çorba turuncu ve güzel kokuyor.",
+    "Birlikte yiyip gülüyorlar. \"Tek patates üzücü bir akşam yemeği,\" diyor Ada. \"Ama burası bir restoran!\""
+   ],
+   "questions": [
+    {
+     "q": "What does Mert bring?",
+     "options": [
+      "A carrot",
+      "An onion",
+      "A potato"
+     ],
+     "explanation": "He has a carrot in his hand."
+    },
+    {
+     "q": "How is the soup?",
+     "options": [
+      "It smells good",
+      "It is cold",
+      "It is too small for two friends"
+     ],
+     "explanation": "The soup is orange and it smells good."
+    },
+    {
+     "q": "Why is Ada happy at the end?",
+     "options": [
+      "She eats with a friend",
+      "She has a lot of food",
+      "She goes to a restaurant"
+     ],
+     "explanation": "They eat together and laugh."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-one-lira-book",
+   "level": "A1",
+   "title": "The One-Lira Book",
+   "words": [
+    "small",
+    "shop",
+    "school",
+    "book",
+    "expensive",
+    "cheap",
+    "money",
+    "buy",
+    "easy",
+    "write"
+   ],
+   "paragraphs": [
+    "There is a {small} {shop} near our {school}. It has a thousand old {books}. Most books are {expensive}, but one box is very {cheap}: one lira for a book!",
+    "I have no {money} for a big book, so I {buy} a little blue one. At home I open it. The pages are white. There are no words in it.",
+    "I go back to the shop. \"This book is empty,\" I say. The old man looks at me. \"It is not {easy} to find that book,\" he says. \"You must {write} it.\"",
+    "Now I write one page every night. You are reading page four."
+   ],
+   "paragraphsTr": [
+    "Okulumuzun yakınında küçük bir dükkân var. İçinde bin tane eski kitap var. Çoğu kitap pahalı ama bir kutu çok ucuz: Bir kitap bir lira!",
+    "Büyük bir kitaba param yok, bu yüzden küçük mavi bir kitap alıyorum. Evde açıyorum. Sayfaları beyaz. İçinde hiç kelime yok.",
+    "Dükkâna geri dönüyorum. \"Bu kitap boş,\" diyorum. Yaşlı adam bana bakıyor. \"O kitabı bulmak kolay değil,\" diyor. \"Onu senin yazman gerek.\"",
+    "Şimdi her gece bir sayfa yazıyorum. Sen dördüncü sayfayı okuyorsun."
+   ],
+   "questions": [
+    {
+     "q": "Why does the child buy the blue book?",
+     "options": [
+      "It is cheap",
+      "It is a big book",
+      "The teacher wants it"
+     ],
+     "explanation": "The child has no money for a big book."
+    },
+    {
+     "q": "What is strange about the book?",
+     "options": [
+      "It has no words",
+      "It is very old",
+      "It is about a shop and a school"
+     ],
+     "explanation": "The pages are white. There are no words in it."
+    },
+    {
+     "q": "What does the child do now?",
+     "options": [
+      "Writes in the book every night",
+      "Sells the book",
+      "Reads to the old man"
+     ],
+     "explanation": "\"Now I write one page every night.\""
+    }
+   ]
+  },
+  {
+   "id": "s-bank-wrong-party",
+   "level": "A2",
+   "title": "The Wrong Party",
+   "words": [
+    "neighbour",
+    "invite",
+    "choose",
+    "arrive",
+    "crowded",
+    "noisy",
+    "polite",
+    "delicious",
+    "strange",
+    "forget"
+   ],
+   "paragraphs": [
+    "Selin's new {neighbour} {invited} her to a birthday dinner. She {chose} a small present and {arrived} at seven o'clock.",
+    "A man opened the door. The flat was {crowded} and {noisy}. Everybody was very {polite}, and the food was {delicious}. But nobody said \"Happy birthday\".",
+    "\"Where is the birthday girl?\" Selin asked. The man looked {strange}. \"This is a wedding dinner,\" he said.",
+    "Selin was on the fourth floor. Her neighbour lived on the third floor. She said sorry a hundred times and went to the stairs.",
+    "\"Wait!\" shouted the bride. \"You {forgot} your cake!\" So Selin came to the birthday dinner late, with a present and a piece of wedding cake."
+   ],
+   "paragraphsTr": [
+    "Selin'in yeni komşusu onu bir doğum günü yemeğine davet etti. Selin küçük bir hediye seçti ve saat yedide geldi.",
+    "Kapıyı bir adam açtı. Daire kalabalık ve gürültülüydü. Herkes çok kibardı, yemekler de lezzetliydi. Ama kimse \"Mutlu yıllar\" demedi.",
+    "\"Doğum günü kızı nerede?\" diye sordu Selin. Adamın yüzünde tuhaf bir ifade belirdi. \"Bu bir düğün yemeği,\" dedi.",
+    "Selin dördüncü kattaydı. Komşusu üçüncü katta oturuyordu. Yüz kere özür diledi ve merdivenlere yöneldi.",
+    "\"Bekle!\" diye bağırdı gelin. \"Pastanı unuttun!\" Böylece Selin doğum günü yemeğine geç, bir hediye ve bir dilim düğün pastasıyla geldi."
+   ],
+   "questions": [
+    {
+     "q": "What mistake did Selin make?",
+     "options": [
+      "She went to the wrong floor",
+      "She came on the wrong day",
+      "She brought no present for the birthday girl"
+     ],
+     "explanation": "She was on the fourth floor, but her neighbour lived on the third."
+    },
+    {
+     "q": "What was the dinner on the fourth floor for?",
+     "options": [
+      "A wedding",
+      "A birthday",
+      "A new flat"
+     ],
+     "explanation": "The man said: \"This is a wedding dinner.\""
+    },
+    {
+     "q": "What did the bride give Selin?",
+     "options": [
+      "Some cake",
+      "A present",
+      "Help with the stairs"
+     ],
+     "explanation": "The bride shouted: \"You forgot your cake!\""
+    }
+   ]
+  },
+  {
+   "id": "s-bank-island-map",
+   "level": "A2",
+   "title": "The Island with No Map",
+   "words": [
+    "travel",
+    "island",
+    "holiday",
+    "lose",
+    "map",
+    "worry",
+    "follow",
+    "empty",
+    "beach",
+    "enjoy",
+    "safe"
+   ],
+   "paragraphs": [
+    "Last summer Burak and Ece {travelled} to a small {island} for a short {holiday}. On the second day, Burak {lost} the {map} in the sea.",
+    "\"Don't {worry},\" said Ece. \"We can {follow} that cat. Cats always go home.\" So they walked behind the cat for an hour.",
+    "The cat did not go to the village. It went to an {empty} {beach} with white sand. An old fisherman was sitting there with a basket of fish.",
+    "\"She brings me tourists every week,\" he laughed. He cooked some fish, and they {enjoyed} it very much. Then he took them back in his boat. They were tired but {safe}."
+   ],
+   "paragraphsTr": [
+    "Geçen yaz Burak ve Ece kısa bir tatil için küçük bir adaya gittiler. İkinci gün Burak haritayı denize düşürdü.",
+    "\"Endişelenme,\" dedi Ece. \"Şu kediyi takip edebiliriz. Kediler hep eve gider.\" Böylece bir saat kedinin peşinden yürüdüler.",
+    "Kedi köye gitmedi. Beyaz kumlu, boş bir plaja gitti. Orada yaşlı bir balıkçı bir sepet balıkla oturuyordu.",
+    "\"Bana her hafta turist getirir,\" diye güldü. Biraz balık pişirdi, onlar da çok beğendi. Sonra onları teknesiyle geri götürdü. Yorgunlardı ama güvendeydiler."
+   ],
+   "questions": [
+    {
+     "q": "What happened to the map?",
+     "options": [
+      "It fell into the sea",
+      "A cat took it",
+      "Ece left it in the village"
+     ],
+     "explanation": "Burak lost the map in the sea."
+    },
+    {
+     "q": "Where did the cat take them?",
+     "options": [
+      "To a beach",
+      "To the village",
+      "To its own home in the hills"
+     ],
+     "explanation": "It went to an empty beach with white sand."
+    },
+    {
+     "q": "How did they get back?",
+     "options": [
+      "By boat",
+      "On foot",
+      "Behind the cat"
+     ],
+     "explanation": "The fisherman took them back in his boat."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-umbrella",
+   "level": "A2",
+   "title": "The Travelling Umbrella",
+   "words": [
+    "heavy",
+    "lend",
+    "return",
+    "already",
+    "nearly",
+    "catch",
+    "suddenly",
+    "decide",
+    "hope"
+   ],
+   "paragraphs": [
+    "It was raining when Zeynep left work. A man at the bus stop had no umbrella and his shopping was {heavy}. \"I can {lend} you mine,\" she said. \"I live near here.\"",
+    "\"How can I {return} it?\" he asked. The bus was {already} there. \"Just give it to another person!\" she shouted.",
+    "{Nearly} a year later, Zeynep was in another city. She wanted to {catch} a train, but {suddenly} it started to rain.",
+    "A girl gave her an umbrella. \"Take it,\" she said. \"A boy gave it to me last month.\" Inside the umbrella there was a small paper with many names. The first name was Zeynep's.",
+    "She {decided} to write one more line: \"I {hope} you stay dry.\""
+   ],
+   "paragraphsTr": [
+    "Zeynep işten çıktığında yağmur yağıyordu. Duraktaki bir adamın şemsiyesi yoktu ve alışveriş torbaları ağırdı. \"Benimkini ödünç verebilirim,\" dedi. \"Yakında oturuyorum.\"",
+    "\"Nasıl geri vereceğim?\" diye sordu adam. Otobüs çoktan gelmişti. \"Başka birine ver, yeter!\" diye bağırdı Zeynep.",
+    "Neredeyse bir yıl sonra Zeynep başka bir şehirdeydi. Bir trene yetişmek istiyordu ama birden yağmur başladı.",
+    "Bir kız ona bir şemsiye uzattı. \"Al,\" dedi. \"Bana da geçen ay bir çocuk verdi.\" Şemsiyenin içinde, üzerinde birçok isim yazan küçük bir kâğıt vardı. İlk isim Zeynep'inkiydi.",
+    "Bir satır daha yazmaya karar verdi: \"Umarım ıslanmazsın.\""
+   ],
+   "questions": [
+    {
+     "q": "Why did Zeynep give away her umbrella?",
+     "options": [
+      "She lived near the bus stop",
+      "She did not like it",
+      "The man paid her"
+     ],
+     "explanation": "She said: \"I live near here.\""
+    },
+    {
+     "q": "What was special about the girl's umbrella?",
+     "options": [
+      "It was Zeynep's old one",
+      "It was a new one",
+      "It belonged to a train company"
+     ],
+     "explanation": "The first name on the paper was Zeynep's."
+    },
+    {
+     "q": "How long was the umbrella travelling?",
+     "options": [
+      "Almost a year",
+      "One month",
+      "One rainy day"
+     ],
+     "explanation": "Nearly a year later, Zeynep saw it again."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-brave-dentist",
+   "level": "A2",
+   "title": "A Brave Man",
+   "words": [
+    "dangerous",
+    "appointment",
+    "dentist",
+    "advice",
+    "meal",
+    "careful",
+    "explain",
+    "finish",
+    "remember",
+    "probably"
+   ],
+   "paragraphs": [
+    "Hakan is a firefighter. He is not afraid of fire or {dangerous} buildings. But today he has an {appointment} with the {dentist}, and his face is white.",
+    "In the waiting room there is a little girl. \"Do you want some {advice}?\" she asks. \"Close your eyes and think about your favourite {meal}.\"",
+    "The dentist is {careful} and {explains} everything. Hakan closes his eyes. He thinks about his grandmother's rice. After ten minutes the dentist says, \"We have {finished}.\"",
+    "Hakan comes out with a smile. \"I {remembered} your advice,\" he tells the girl. \"Thank you. You are {probably} the bravest person here.\"",
+    "\"I'm not brave,\" she says. \"My mum is the dentist.\""
+   ],
+   "paragraphsTr": [
+    "Hakan bir itfaiyeci. Ne ateşten ne de tehlikeli binalardan korkar. Ama bugün diş hekiminde randevusu var ve yüzü bembeyaz.",
+    "Bekleme odasında küçük bir kız var. \"Bir tavsiye ister misin?\" diye soruyor. \"Gözlerini kapat ve en sevdiğin yemeği düşün.\"",
+    "Diş hekimi dikkatli davranıyor ve her şeyi açıklıyor. Hakan gözlerini kapatıyor. Büyükannesinin pilavını düşünüyor. On dakika sonra hekim, \"Bitti,\" diyor.",
+    "Hakan gülümseyerek çıkıyor. \"Tavsiyeni hatırladım,\" diyor kıza. \"Teşekkür ederim. Buradaki en cesur kişi muhtemelen sensin.\"",
+    "\"Ben cesur değilim,\" diyor kız. \"Diş hekimi benim annem.\""
+   ],
+   "questions": [
+    {
+     "q": "What is Hakan afraid of?",
+     "options": [
+      "The dentist",
+      "Fire",
+      "Old buildings"
+     ],
+     "explanation": "He is not afraid of fire, but his face is white today."
+    },
+    {
+     "q": "What does Hakan think about in the chair?",
+     "options": [
+      "Rice",
+      "His job",
+      "A little girl in a burning building"
+     ],
+     "explanation": "He thinks about his grandmother's rice."
+    },
+    {
+     "q": "Why does the girl know the place well?",
+     "options": [
+      "Her mother works there",
+      "She has bad teeth",
+      "She lives in the waiting room"
+     ],
+     "explanation": "\"My mum is the dentist.\""
+    }
+   ]
+  },
+  {
+   "id": "s-bank-bakery",
+   "level": "B1",
+   "title": "Yesterday's Bread",
+   "words": [
+    "customer",
+    "recently",
+    "reduce",
+    "consider",
+    "quality",
+    "local",
+    "recommend",
+    "eventually",
+    "disappointed",
+    "especially"
+   ],
+   "paragraphs": [
+    "Sevgi's bakery had good bread but not many {customers}. A big supermarket had {recently} opened across the road, and its bread was half the price.",
+    "Her son told her to {reduce} the price and use cheaper flour. Sevgi {considered} it for a night, but she did not want to change the {quality} of her bread.",
+    "Instead, she put a table outside every evening with the bread she had not sold. A sign said: \"Yesterday's bread tomorrow. Free tonight.\"",
+    "{Local} students came first. Then a nurse came after her night shift. People ate, talked and {recommended} the bakery to their friends.",
+    "{Eventually} there was no bread left for the table, because Sevgi sold everything by noon. She was a little {disappointed}. So now she bakes ten extra loaves, {especially} for the evening."
+   ],
+   "paragraphsTr": [
+    "Sevgi'nin fırınının ekmeği iyiydi ama müşterisi azdı. Yolun karşısında yakın zamanda büyük bir market açılmıştı ve oradaki ekmek yarı fiyatınaydı.",
+    "Oğlu ona fiyatı düşürmesini ve daha ucuz un kullanmasını söyledi. Sevgi bunu bir gece boyunca düşündü ama ekmeğinin kalitesini değiştirmek istemedi.",
+    "Bunun yerine her akşam, satamadığı ekmeklerle dışarıya bir masa koydu. Tabelada şöyle yazıyordu: \"Yarın bayat olacak. Bu akşam bedava.\"",
+    "Önce mahalledeki öğrenciler geldi. Ardından gece vardiyasından çıkan bir hemşire geldi. İnsanlar yedi, sohbet etti ve fırını arkadaşlarına önerdi.",
+    "Sonunda masaya ekmek kalmadı, çünkü Sevgi her şeyi öğlene kadar satıyordu. Biraz hayal kırıklığına uğradı. Bu yüzden şimdi özellikle akşam için on ekmek fazla pişiriyor."
+   ],
+   "questions": [
+    {
+     "q": "What problem did Sevgi have at first?",
+     "options": [
+      "A cheaper shop had opened nearby",
+      "Her bread was not good enough",
+      "Her son wanted to leave the bakery"
+     ],
+     "explanation": "A supermarket across the road sold bread at half the price."
+    },
+    {
+     "q": "What did her son suggest?",
+     "options": [
+      "Using cheaper flour",
+      "Giving bread away",
+      "Moving the shop"
+     ],
+     "explanation": "He told her to reduce the price and use cheaper flour."
+    },
+    {
+     "q": "Why does she bake extra bread now?",
+     "options": [
+      "So that there is some to give away",
+      "Because the students pay more",
+      "To sell it to the supermarket"
+     ],
+     "explanation": "She bakes ten extra loaves especially for the evening table."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-first-speech",
+   "level": "B1",
+   "title": "Three Hundred Chairs",
+   "words": [
+    "prepare",
+    "nervous",
+    "encourage",
+    "audience",
+    "admit",
+    "immediately",
+    "experience",
+    "confident"
+   ],
+   "paragraphs": [
+    "Deniz had to give a short talk at school. She had {prepared} for two weeks, but she was still {nervous}. \"What if three hundred people laugh at me?\" she asked her teacher.",
+    "The teacher tried to {encourage} her. \"Come to the hall an hour early,\" he said. When she arrived, he was sitting alone among three hundred chairs. \"Start,\" he said.",
+    "She forgot her second sentence and wanted to stop. \"Good,\" said the teacher. \"Now you know what it feels like, and you are still alive.\"",
+    "An hour later the {audience} came in. Deniz forgot the same sentence again. This time she laughed and {admitted} it. People {immediately} started to clap.",
+    "It was not a perfect talk. But after that {experience} she felt much more {confident}, and she never found out what the second sentence was."
+   ],
+   "paragraphsTr": [
+    "Deniz'in okulda kısa bir konuşma yapması gerekiyordu. İki hafta hazırlanmıştı ama hâlâ gergindi. \"Ya üç yüz kişi bana gülerse?\" diye sordu öğretmenine.",
+    "Öğretmeni onu yüreklendirmeye çalıştı. \"Salona bir saat erken gel,\" dedi. Deniz geldiğinde öğretmen üç yüz sandalyenin arasında tek başına oturuyordu. \"Başla,\" dedi.",
+    "İkinci cümlesini unuttu ve durmak istedi. \"Güzel,\" dedi öğretmen. \"Artık nasıl bir his olduğunu biliyorsun ve hâlâ hayattasın.\"",
+    "Bir saat sonra dinleyiciler içeri girdi. Deniz yine aynı cümleyi unuttu. Bu kez güldü ve unuttuğunu söyledi. İnsanlar hemen alkışlamaya başladı.",
+    "Kusursuz bir konuşma değildi. Ama bu deneyimden sonra kendine çok daha fazla güveniyordu. İkinci cümlenin ne olduğunu ise hiç hatırlamadı."
+   ],
+   "questions": [
+    {
+     "q": "Why did the teacher ask her to come early?",
+     "options": [
+      "To practise in the empty hall",
+      "To put out the chairs",
+      "To write a better second sentence"
+     ],
+     "explanation": "She gave the talk to him alone first."
+    },
+    {
+     "q": "What did Deniz do when she forgot her sentence in front of everyone?",
+     "options": [
+      "She laughed and said so",
+      "She left",
+      "She read it from a paper"
+     ],
+     "explanation": "This time she laughed and admitted it."
+    },
+    {
+     "q": "How did she feel afterwards?",
+     "options": [
+      "Surer of herself",
+      "Angry with the teacher",
+      "Sorry that she had not prepared"
+     ],
+     "explanation": "After that experience she felt much more confident."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-last-bus",
+   "level": "B1",
+   "title": "The Last Bus",
+   "words": [
+    "cancel",
+    "schedule",
+    "argue",
+    "responsible",
+    "available",
+    "discover",
+    "convenient",
+    "solution"
+   ],
+   "paragraphs": [
+    "At nine o'clock a message appeared on the screen: the last bus was {cancelled}. Eleven people were standing at the stop, and the next one on the {schedule} was at six in the morning.",
+    "Some of them began to {argue} about who was {responsible}. Others called taxis, but there were none {available}.",
+    "A quiet woman took out a notebook. \"Who lives where?\" she asked. She drew a small map and {discovered} that all of them lived along the same road.",
+    "One man had a delivery van. It was not very {convenient}, but it was a {solution}. They sat between boxes of oranges and sang all the way.",
+    "The next evening the bus came on time. For the first time, everybody at the stop said hello."
+   ],
+   "paragraphsTr": [
+    "Saat dokuzda ekranda bir mesaj belirdi: Son otobüs iptal edilmişti. Durakta on bir kişi vardı ve tarifedeki bir sonraki otobüs sabah altıdaydı.",
+    "Bazıları kimin sorumlu olduğu konusunda tartışmaya başladı. Diğerleri taksi çağırdı ama hiç boş taksi yoktu.",
+    "Sessiz bir kadın defterini çıkardı. \"Kim nerede oturuyor?\" diye sordu. Küçük bir harita çizdi ve hepsinin aynı yol üzerinde oturduğunu fark etti.",
+    "Bir adamın teslimat kamyoneti vardı. Pek rahat değildi ama bir çözümdü. Portakal kasalarının arasına oturdular ve yol boyunca şarkı söylediler.",
+    "Ertesi akşam otobüs vaktinde geldi. Duraktaki herkes ilk kez birbirine selam verdi."
+   ],
+   "questions": [
+    {
+     "q": "Why couldn't the people take taxis?",
+     "options": [
+      "There were no free ones",
+      "They were too expensive",
+      "The road was closed"
+     ],
+     "explanation": "There were none available."
+    },
+    {
+     "q": "What did the woman find out?",
+     "options": [
+      "They all lived on one road",
+      "The bus was only late",
+      "The man had stolen the oranges"
+     ],
+     "explanation": "She discovered that all of them lived along the same road."
+    },
+    {
+     "q": "What changed the next day?",
+     "options": [
+      "People greeted each other",
+      "The bus was cancelled again",
+      "Everyone travelled by van"
+     ],
+     "explanation": "For the first time, everybody at the stop said hello."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-river",
+   "level": "B1",
+   "title": "The Clean River",
+   "words": [
+    "protect",
+    "environment",
+    "goal",
+    "habit",
+    "support",
+    "damage",
+    "prevent",
+    "behaviour"
+   ],
+   "paragraphs": [
+    "When Kerem was a child, he swam in the river behind his house. Now it was full of plastic. \"We must {protect} the {environment},\" people said, and then they went home.",
+    "Kerem set himself a {goal}: one bag of rubbish a day, before breakfast. It was a small {habit}, and his neighbours thought it was funny.",
+    "After a month, a boy asked if he could join. After three months, there were twenty people, and the baker {supported} them with free tea.",
+    "They could not repair all the {damage}. But they put bins on the bridge to {prevent} new rubbish, and people's {behaviour} slowly changed.",
+    "Last Sunday Kerem did not find anything for his bag. He put it back in his pocket, took off his shoes and went for a swim."
+   ],
+   "paragraphsTr": [
+    "Kerem çocukken evinin arkasındaki nehirde yüzerdi. Şimdi nehir plastik doluydu. \"Çevreyi korumalıyız,\" diyordu insanlar, sonra da evlerine gidiyorlardı.",
+    "Kerem kendine bir hedef koydu: Kahvaltıdan önce günde bir torba çöp. Küçük bir alışkanlıktı ve komşuları bunu komik buluyordu.",
+    "Bir ay sonra bir çocuk katılıp katılamayacağını sordu. Üç ay sonra yirmi kişiydiler ve fırıncı onlara bedava çay vererek destek oluyordu.",
+    "Bütün zararı gideremediler. Ama yeni çöpleri önlemek için köprüye çöp kutuları koydular ve insanların davranışı yavaş yavaş değişti.",
+    "Geçen pazar Kerem torbasına koyacak hiçbir şey bulamadı. Torbayı cebine geri koydu, ayakkabılarını çıkardı ve yüzmeye gitti."
+   ],
+   "questions": [
+    {
+     "q": "What did Kerem decide to do?",
+     "options": [
+      "Collect a little rubbish daily",
+      "Build a new bridge",
+      "Ask people to stay at home"
+     ],
+     "explanation": "His goal was one bag of rubbish a day."
+    },
+    {
+     "q": "How did the baker help?",
+     "options": [
+      "With free tea",
+      "With empty bags",
+      "By putting bins on the bridge"
+     ],
+     "explanation": "The baker supported them with free tea."
+    },
+    {
+     "q": "Why did Kerem put the bag in his pocket?",
+     "options": [
+      "There was no rubbish to collect",
+      "It had a hole in it",
+      "He was too tired"
+     ],
+     "explanation": "He did not find anything for his bag."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-bridge",
+   "level": "B2",
+   "title": "The Bridge Nobody Finished",
+   "words": [
+    "estimate",
+    "approximately",
+    "budget",
+    "shortage",
+    "postpone",
+    "temporary",
+    "genuine",
+    "consequence",
+    "priority"
+   ],
+   "paragraphs": [
+    "The town needed a new bridge, and the engineers {estimated} that it would take {approximately} two years. The mayor promised it in one.",
+    "By spring, half of the {budget} was gone and there was a serious {shortage} of steel. The opening was {postponed} twice. As a {temporary} measure, the town paid an old ferryman named Rıza to carry people across.",
+    "Rıza knew every rock in the river. While he rowed, strangers began to talk. A teacher found a job for a passenger's son. Two families ended an old argument.",
+    "When the bridge finally opened, it was {genuine} progress: an ambulance could now cross in one minute. But it had a {consequence} that nobody had planned. People crossed quickly, and alone.",
+    "The next year the council made a small boat its first {priority}. It runs on Sundays only, takes twenty minutes, and is always full."
+   ],
+   "paragraphsTr": [
+    "Kasabanın yeni bir köprüye ihtiyacı vardı ve mühendisler bunun yaklaşık iki yıl süreceğini tahmin ediyordu. Belediye başkanı bir yılda bitirme sözü verdi.",
+    "İlkbahara gelindiğinde bütçenin yarısı bitmişti ve ciddi bir çelik sıkıntısı vardı. Açılış iki kez ertelendi. Kasaba geçici bir önlem olarak Rıza adındaki yaşlı bir kayıkçıya insanları karşıya geçirmesi için para verdi.",
+    "Rıza nehirdeki her kayayı tanıyordu. O kürek çekerken yabancılar sohbet etmeye başladı. Bir öğretmen, bir yolcunun oğluna iş buldu. İki aile eski bir kavgayı bitirdi.",
+    "Köprü sonunda açıldığında bu gerçek bir ilerlemeydi: Bir ambulans artık bir dakikada geçebiliyordu. Ama kimsenin planlamadığı bir sonucu vardı. İnsanlar hızlı ve yalnız geçiyordu.",
+    "Ertesi yıl belediye meclisi küçük bir tekneyi ilk önceliği yaptı. Yalnızca pazar günleri çalışıyor, yirmi dakika sürüyor ve hep dolu."
+   ],
+   "questions": [
+    {
+     "q": "Why did the town pay Rıza?",
+     "options": [
+      "The bridge was not ready",
+      "The bridge was dangerous",
+      "He had lent the town money"
+     ],
+     "explanation": "He carried people across as a temporary measure."
+    },
+    {
+     "q": "What unplanned effect did the bridge have?",
+     "options": [
+      "People stopped meeting each other",
+      "The steel ran out",
+      "Ambulances became slower"
+     ],
+     "explanation": "People crossed quickly, and alone."
+    },
+    {
+     "q": "What does the Sunday boat suggest about the town?",
+     "options": [
+      "It missed the conversations",
+      "It regretted building the bridge",
+      "It needed a faster way to cross the river"
+     ],
+     "explanation": "The boat is slow, yet always full: people valued the time together."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-salt",
+   "level": "B2",
+   "title": "A Kitchen without Salt",
+   "words": [
+    "restrict",
+    "barely",
+    "resist",
+    "adapt",
+    "essential",
+    "flexible",
+    "affect",
+    "maintain"
+   ],
+   "paragraphs": [
+    "After his illness, the chef Orhan was told to {restrict} salt to one small spoon a day. For a man who had cooked for thirty years, it felt like losing a colour.",
+    "For the first week he {barely} ate. Everything tasted of paper. He tried to {resist} the salt jar, and some nights he failed.",
+    "Then his daughter gave him a challenge: \"Pretend that salt has never existed.\" Slowly, he {adapted}. Lemon, smoke and roasted garlic became {essential}. He had to be {flexible}, because recipes he had trusted for years no longer worked.",
+    "He worried that the change would {affect} his restaurant, so he said nothing. A month later a regular guest asked to see him. \"I have eaten here for ten years,\" she said. \"Why are you only now learning to cook?\"",
+    "Orhan has {maintained} his one spoon a day ever since. The salt jar still stands in the kitchen. It holds pens."
+   ],
+   "paragraphsTr": [
+    "Hastalığından sonra şef Orhan'a tuzu günde bir küçük kaşıkla sınırlaması söylendi. Otuz yıldır yemek yapan bir adam için bu, bir rengi kaybetmek gibiydi.",
+    "İlk hafta neredeyse hiç yemedi. Her şeyin tadı kâğıt gibiydi. Tuz kavanozuna direnmeye çalıştı, bazı geceler başaramadı.",
+    "Sonra kızı ona bir görev verdi: \"Tuz hiç var olmamış gibi davran.\" Yavaş yavaş uyum sağladı. Limon, is ve közlenmiş sarımsak vazgeçilmez oldu. Esnek olmak zorundaydı, çünkü yıllardır güvendiği tarifler artık işe yaramıyordu.",
+    "Bu değişikliğin restoranını etkileyeceğinden endişelendi, bu yüzden hiçbir şey söylemedi. Bir ay sonra sürekli gelen bir müşteri onu görmek istedi. \"On yıldır burada yiyorum,\" dedi. \"Yemek yapmayı neden daha yeni öğreniyorsunuz?\"",
+    "Orhan o günden beri günde bir kaşık kuralını sürdürüyor. Tuz kavanozu hâlâ mutfakta duruyor. İçinde kalemler var."
+   ],
+   "questions": [
+    {
+     "q": "Why did Orhan stop using much salt?",
+     "options": [
+      "For his health",
+      "To save money",
+      "Because guests had complained"
+     ],
+     "explanation": "He was told to restrict it after his illness."
+    },
+    {
+     "q": "What did his daughter's challenge do?",
+     "options": [
+      "It made him look for other flavours",
+      "It made him close the restaurant",
+      "It brought back his old recipes"
+     ],
+     "explanation": "He started to use lemon, smoke and roasted garlic."
+    },
+    {
+     "q": "What did the guest mean?",
+     "options": [
+      "The food had become better",
+      "The food had always been bad",
+      "She wanted cooking lessons"
+     ],
+     "explanation": "Her question was a joke: she thought his cooking had improved."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-photograph",
+   "level": "B2",
+   "title": "The Famous Photograph",
+   "words": [
+    "claim",
+    "evidence",
+    "assumption",
+    "controversial",
+    "reveal",
+    "expose",
+    "accurate"
+   ],
+   "paragraphs": [
+    "A museum bought a photograph of a village wedding from 1912. The seller {claimed} it was the oldest colour picture in the country, and newspapers loved the story.",
+    "Nil, a young assistant, was the only one who asked for {evidence}. \"Everyone is making the same {assumption},\" she said. \"Nobody has checked the date.\"",
+    "Her question was {controversial}, because the museum had already printed posters. She worked at night with a strong lamp. In one corner, the light {revealed} a tiny shape on a guest's wrist: a digital watch.",
+    "The museum could have hidden the mistake. Instead it {exposed} the fake in public and hung the photograph beside an {accurate} explanation of how it had been made.",
+    "It is now the most visited picture in the building. Children run straight to it and look for the watch."
+   ],
+   "paragraphsTr": [
+    "Bir müze 1912 yılına ait bir köy düğünü fotoğrafı satın aldı. Satıcı bunun ülkedeki en eski renkli fotoğraf olduğunu iddia etti, gazeteler de bu hikâyeye bayıldı.",
+    "Kanıt isteyen tek kişi genç asistan Nil'di. \"Herkes aynı varsayımda bulunuyor,\" dedi. \"Tarihi kimse kontrol etmedi.\"",
+    "Sorusu tartışma yarattı, çünkü müze afişleri çoktan bastırmıştı. Geceleri güçlü bir lambayla çalıştı. Bir köşede ışık, bir davetlinin bileğindeki minicik bir şekli ortaya çıkardı: dijital bir saat.",
+    "Müze hatayı gizleyebilirdi. Bunun yerine sahte eseri herkesin önünde ortaya koydu ve fotoğrafı, nasıl yapıldığını doğru biçimde anlatan bir açıklamanın yanına astı.",
+    "Şimdi binanın en çok ziyaret edilen resmi o. Çocuklar doğruca ona koşup saati arıyor."
+   ],
+   "questions": [
+    {
+     "q": "What made Nil different from the others?",
+     "options": [
+      "She wanted proof",
+      "She knew the seller",
+      "She disliked colour photographs"
+     ],
+     "explanation": "She was the only one who asked for evidence."
+    },
+    {
+     "q": "How did she know the photograph was fake?",
+     "options": [
+      "A guest wore a modern watch",
+      "The colours were too strong",
+      "The seller had changed the date on the back"
+     ],
+     "explanation": "The light revealed a digital watch."
+    },
+    {
+     "q": "What did the museum do in the end?",
+     "options": [
+      "It showed the fake honestly",
+      "It hid the photograph",
+      "It sued the seller"
+     ],
+     "explanation": "It exposed the fake and explained how it had been made."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-two-sisters",
+   "level": "B2",
+   "title": "Two Sisters, One House",
+   "words": [
+    "burden",
+    "conflict",
+    "negotiate",
+    "nevertheless",
+    "acknowledge",
+    "perspective",
+    "compromise",
+    "permanent"
+   ],
+   "paragraphs": [
+    "When their father died, Aylin and Suna inherited his house by the sea. Aylin wanted to sell it. For her, it was a {burden}: old pipes, high taxes, a six-hour drive. For Suna, it was their childhood.",
+    "The {conflict} lasted all winter. They {negotiated} by email, like two companies. {Nevertheless}, they agreed to spend one last week there together.",
+    "On the third day a pipe broke. They spent the night on their knees with towels, laughing like children. At four in the morning Suna {acknowledged} that the house really was too much work. Aylin admitted that she had missed the sound of the waves.",
+    "Once each of them had seen the other's {perspective}, a {compromise} was easy. They rent the house to a family for ten months of the year, and the rent pays for the pipes.",
+    "Nothing about the arrangement is {permanent}, they say. But every August, two grown women fight over the bed by the window."
+   ],
+   "paragraphsTr": [
+    "Babaları ölünce Aylin ile Suna'ya deniz kıyısındaki evi miras kaldı. Aylin onu satmak istiyordu. Onun için ev bir yüktü: eski borular, yüksek vergiler, altı saatlik yol. Suna içinse çocukluklarıydı.",
+    "Anlaşmazlık bütün kış sürdü. İki şirket gibi e-postayla pazarlık ettiler. Yine de orada birlikte son bir hafta geçirmekte anlaştılar.",
+    "Üçüncü gün bir boru patladı. Geceyi havlularla dizlerinin üzerinde, çocuklar gibi gülerek geçirdiler. Sabahın dördünde Suna evin gerçekten çok iş çıkardığını kabul etti. Aylin de dalga sesini özlediğini itiraf etti.",
+    "Her biri ötekinin bakış açısını görünce uzlaşmak kolay oldu. Evi yılın on ayı bir aileye kiraya veriyorlar, kira da boruların masrafını karşılıyor.",
+    "Bu düzenin hiçbir yanı kalıcı değil, diyorlar. Ama her ağustosta iki yetişkin kadın pencerenin yanındaki yatak için kavga ediyor."
+   ],
+   "questions": [
+    {
+     "q": "Why did Aylin want to sell?",
+     "options": [
+      "The house cost effort and money",
+      "She needed to move abroad",
+      "She had bad memories of it"
+     ],
+     "explanation": "For her it was a burden: pipes, taxes and a long drive."
+    },
+    {
+     "q": "What changed during the week?",
+     "options": [
+      "Each understood the other",
+      "They found a buyer",
+      "The pipes were finally replaced for free"
+     ],
+     "explanation": "Each of them saw the other's perspective."
+    },
+    {
+     "q": "What is the arrangement now?",
+     "options": [
+      "The house is rented for most of the year",
+      "Suna lives there alone",
+      "They sold it to a family"
+     ],
+     "explanation": "They rent it to a family for ten months of the year."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-missing-pages",
+   "level": "C1",
+   "title": "The Missing Pages",
+   "words": [
+    "compile",
+    "meticulous",
+    "discrepancy",
+    "dismiss",
+    "inadvertently",
+    "explicit",
+    "scrutiny",
+    "disclose"
+   ],
+   "paragraphs": [
+    "For eleven years, Tomris had {compiled} the records of a small hospital. Her work was {meticulous}; she could tell from the ink which doctor had been in a hurry.",
+    "One evening she noticed a {discrepancy}. The pharmacy had sent out forty boxes of a medicine, but the patient files accounted for thirty-one. Her manager {dismissed} it. \"Someone has {inadvertently} skipped a page,\" he said.",
+    "There were no {explicit} rules about what to do next, so Tomris simply kept counting. By March, the difference had grown to sixty. When the accounts finally came under outside {scrutiny}, hers was the only notebook that made sense.",
+    "The truth was less dramatic than the newspapers had hoped. A retired nurse had been taking the boxes to a village with no pharmacy, and had written every name down.",
+    "The hospital {disclosed} everything, apologised, and opened a small pharmacy in the village. The nurse was asked to run it. Her first request was for a bookkeeper like Tomris."
+   ],
+   "paragraphsTr": [
+    "Tomris on bir yıl boyunca küçük bir hastanenin kayıtlarını derlemişti. İşi son derece titizdi; mürekkebe bakarak hangi doktorun acelesi olduğunu anlayabilirdi.",
+    "Bir akşam bir tutarsızlık fark etti. Eczane bir ilaçtan kırk kutu göndermişti ama hasta dosyaları otuz bir kutuyu gösteriyordu. Müdürü bunu önemsemedi. \"Biri farkında olmadan bir sayfa atlamıştır,\" dedi.",
+    "Bundan sonra ne yapılacağına dair açık bir kural yoktu, Tomris de yalnızca saymaya devam etti. Mart ayında fark altmışa çıkmıştı. Hesaplar sonunda dışarıdan incelemeye alındığında anlamlı olan tek defter onunkiydi.",
+    "Gerçek, gazetelerin umduğu kadar heyecanlı değildi. Emekli bir hemşire, kutuları eczanesi olmayan bir köye götürüyor ve her ismi yazıyordu.",
+    "Hastane her şeyi açıkladı, özür diledi ve köyde küçük bir eczane açtı. Başına geçmesi hemşireden istendi. Onun ilk isteği Tomris gibi bir kayıt memuruydu."
+   ],
+   "questions": [
+    {
+     "q": "How did the manager explain the difference?",
+     "options": [
+      "As a careless mistake",
+      "As a theft",
+      "As a fault in the pharmacy's computer"
+     ],
+     "explanation": "He thought someone had inadvertently skipped a page."
+    },
+    {
+     "q": "Why was Tomris's notebook important?",
+     "options": [
+      "It was the only clear record",
+      "It named the thief",
+      "It proved that the manager was guilty"
+     ],
+     "explanation": "When the accounts were examined, only hers made sense."
+    },
+    {
+     "q": "What had happened to the medicine?",
+     "options": [
+      "It had gone to people who needed it",
+      "It had been sold in the city",
+      "It had never left the pharmacy"
+     ],
+     "explanation": "The nurse had been taking it to a village with no pharmacy."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-library",
+   "level": "C1",
+   "title": "The Library That Would Not Close",
+   "words": [
+    "abolish",
+    "viable",
+    "contentious",
+    "advocate",
+    "momentum",
+    "incentive",
+    "prevail",
+    "legacy"
+   ],
+   "paragraphs": [
+    "The council called its plan \"modernisation\". In practice, it meant to {abolish} the town's last library, on the grounds that keeping it open was no longer financially {viable}.",
+    "The decision was {contentious} from the first day. Sıtkı, a retired bus driver who had {advocated} for longer opening hours for years, proposed something oddly simple: that everyone should borrow the maximum number of books at once.",
+    "Within a week, the idea had gathered {momentum}. The shelves emptied. Nobody could close a library whose books were in four thousand kitchens, and the law gave readers every {incentive} to be patient: loans could be renewed five times.",
+    "Common sense eventually {prevailed}. The council withdrew the plan, and on one Saturday the books came home in prams, wheelbarrows and a single ambulance.",
+    "Sıtkı's {legacy} is a small brass sign by the entrance: \"Empty shelves saved this place.\""
+   ],
+   "paragraphsTr": [
+    "Meclis planına \"modernleşme\" diyordu. Uygulamadaysa bu, kasabanın son kütüphanesini kaldırmak demekti; gerekçe, açık tutmanın artık mali olarak sürdürülebilir olmamasıydı.",
+    "Karar daha ilk günden tartışma yarattı. Yıllardır daha uzun çalışma saatlerini savunan emekli otobüs şoförü Sıtkı, tuhaf derecede basit bir şey önerdi: Herkes aynı anda alabildiği kadar kitap ödünç alsın.",
+    "Bir hafta içinde fikir hız kazandı. Raflar boşaldı. Kitapları dört bin mutfağa dağılmış bir kütüphaneyi kimse kapatamazdı; yasa da okurların sabırlı olması için her türlü teşviki veriyordu: Ödünç alma süresi beş kez uzatılabiliyordu.",
+    "Sonunda sağduyu galip geldi. Meclis planı geri çekti ve bir cumartesi günü kitaplar bebek arabalarıyla, el arabalarıyla ve bir ambulansla eve döndü.",
+    "Sıtkı'dan geriye kalan, girişteki küçük pirinç levha: \"Burayı boş raflar kurtardı.\""
+   ],
+   "questions": [
+    {
+     "q": "What reason did the council give?",
+     "options": [
+      "The library cost too much",
+      "The books were out of date",
+      "Nobody was borrowing books"
+     ],
+     "explanation": "It said keeping it open was no longer financially viable."
+    },
+    {
+     "q": "How did people stop the plan?",
+     "options": [
+      "By taking all the books home",
+      "By refusing to leave the building",
+      "By collecting money for new shelves"
+     ],
+     "explanation": "A library whose books were in four thousand kitchens could not be closed."
+    },
+    {
+     "q": "What does the sign mean?",
+     "options": [
+      "The readers' borrowing kept it open",
+      "The library needs more books",
+      "The council sold the shelves"
+     ],
+     "explanation": "The empty shelves were the protest that worked."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-ward-four",
+   "level": "C1",
+   "title": "The Robot in Ward Four",
+   "words": [
+    "alleviate",
+    "superficial",
+    "nuance",
+    "obsolete",
+    "convey",
+    "subtle",
+    "profound"
+   ],
+   "paragraphs": [
+    "The hospital introduced the robot to {alleviate} the pressure on its nurses. It could carry trays, read charts and wish patients good morning in nine languages.",
+    "On paper it was a success. Yet Nurse Gül found its kindness {superficial}. When an old man said he was \"fine\", the robot wrote down \"fine\". It missed the {nuance}: the pause, the untouched soup.",
+    "Some colleagues wanted to declare it {obsolete} within a month. Gül disagreed. She began to {convey} what she noticed in short notes: \"If the soup is cold, ask about his dog.\"",
+    "The change was {subtle} at first. The robot started to wait two seconds longer. It asked about the dog. The old man, who had not spoken for days, talked for an hour.",
+    "No one would claim that the machine cared. But it had been taught by someone who did, and for the patients in Ward Four the difference was {profound}."
+   ],
+   "paragraphsTr": [
+    "Hastane robotu hemşirelerin üzerindeki baskıyı hafifletmek için getirmişti. Tepsi taşıyabiliyor, çizelgeleri okuyabiliyor ve hastalara dokuz dilde günaydın diyebiliyordu.",
+    "Kâğıt üzerinde bir başarıydı. Yine de Hemşire Gül onun nezaketini yüzeysel buluyordu. Yaşlı bir adam \"iyiyim\" dediğinde robot \"iyi\" diye yazıyordu. İnce ayrıntıyı kaçırıyordu: duraksamayı, dokunulmamış çorbayı.",
+    "Bazı meslektaşları onu bir ay içinde hurdaya çıkarmak istedi. Gül aynı fikirde değildi. Fark ettiklerini kısa notlarla aktarmaya başladı: \"Çorba soğumuşsa köpeğini sor.\"",
+    "Değişim başta belli belirsizdi. Robot iki saniye daha uzun beklemeye başladı. Köpeği sordu. Günlerdir konuşmayan yaşlı adam bir saat boyunca anlattı.",
+    "Makinenin gerçekten umursadığını kimse iddia edemezdi. Ama ona öğreten kişi umursuyordu ve dördüncü koğuştaki hastalar için bu fark derindi."
+   ],
+   "questions": [
+    {
+     "q": "What was wrong with the robot at first?",
+     "options": [
+      "It took people's words literally",
+      "It spoke too many languages",
+      "It dropped the patients' trays"
+     ],
+     "explanation": "When a patient said \"fine\", it wrote down \"fine\" and noticed nothing else."
+    },
+    {
+     "q": "What did Gül do about it?",
+     "options": [
+      "She wrote it hints",
+      "She had it removed",
+      "She asked for a newer model"
+     ],
+     "explanation": "She conveyed what she noticed in short notes."
+    },
+    {
+     "q": "What is the main idea?",
+     "options": [
+      "Attention can be passed on",
+      "Machines will replace nurses",
+      "Old people prefer robots"
+     ],
+     "explanation": "The robot helped because someone who cared had taught it."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-flood-town",
+   "level": "C1",
+   "title": "After the Flood",
+   "words": [
+    "unprecedented",
+    "detrimental",
+    "jeopardise",
+    "inadequate",
+    "setback",
+    "deteriorate",
+    "adversity",
+    "mitigate",
+    "resilient"
+   ],
+   "paragraphs": [
+    "The storm that hit the valley in June was {unprecedented}: a month of rain fell in nine hours. By morning, the lower half of the town had disappeared under brown water.",
+    "Experts had warned for years that cutting down the forest was {detrimental} to the hillside and would {jeopardise} the houses below. Their report had been described as {inadequate} and put in a drawer. The drawer, too, was now under water.",
+    "There were {setbacks}. Money arrived late, and tempers {deteriorated} faster than the roads. But {adversity} also made people practical. The school became a kitchen; the butcher learned to drive a digger.",
+    "To {mitigate} the next flood, they planted eleven thousand trees, one for every resident. Each tree carries a name tag, and children visit theirs as if it were a relative.",
+    "\"We are not {resilient} by nature,\" the mayor said on the first anniversary. \"We have simply stopped putting reports in drawers.\""
+   ],
+   "paragraphsTr": [
+    "Haziranda vadiyi vuran fırtınanın benzeri görülmemişti: Bir aylık yağmur dokuz saatte yağdı. Sabaha kadar kasabanın aşağı yarısı kahverengi suyun altında kaybolmuştu.",
+    "Uzmanlar ormanı kesmenin yamaca zarar verdiği ve aşağıdaki evleri tehlikeye atacağı konusunda yıllardır uyarıyordu. Raporları yetersiz diye nitelenip bir çekmeceye konmuştu. O çekmece de artık su altındaydı.",
+    "Aksilikler oldu. Para geç geldi, sinirler yollardan daha hızlı bozuldu. Ama zorluk insanları iş bilir de yaptı. Okul bir mutfağa dönüştü; kasap iş makinesi kullanmayı öğrendi.",
+    "Bir sonraki selin etkisini azaltmak için her sakin adına bir tane olmak üzere on bir bin ağaç diktiler. Her ağacın bir isim etiketi var ve çocuklar kendi ağaçlarını bir akraba gibi ziyaret ediyor.",
+    "\"Doğuştan dayanıklı değiliz,\" dedi belediye başkanı ilk yıl dönümünde. \"Yalnızca raporları çekmecelere koymayı bıraktık.\""
+   ],
+   "questions": [
+    {
+     "q": "What had the experts warned about?",
+     "options": [
+      "The loss of the forest",
+      "The age of the school",
+      "The amount of rain in June"
+     ],
+     "explanation": "They said that cutting down the forest would put the houses at risk."
+    },
+    {
+     "q": "Why did they plant trees?",
+     "options": [
+      "To make the next flood less serious",
+      "To replace the lost farms",
+      "To remember the people who had died"
+     ],
+     "explanation": "They planted them to mitigate the next flood."
+    },
+    {
+     "q": "What does the mayor mean by the last sentence?",
+     "options": [
+      "They now act on warnings",
+      "They no longer write reports",
+      "They keep the reports in a safer place"
+     ],
+     "explanation": "Ignoring the report had been the mistake."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-critic",
+   "level": "C2",
+   "title": "The Critic",
+   "words": [
+    "penchant",
+    "laconic",
+    "denigrate",
+    "platitude",
+    "belie",
+    "vindicate",
+    "brazen",
+    "magnanimous"
+   ],
+   "paragraphs": [
+    "Vedat Sorgun had a {penchant} for destroying first novels. His reviews were {laconic}, rarely more than three lines, and he was rumoured to enjoy them more than his meals.",
+    "He {denigrated} one young author, Elif Tan, in a single sentence: \"Miss Tan has discovered the {platitude} and cannot be parted from it.\" The quotation followed her for years.",
+    "Her gentle manner {belied} a stubborn mind. She wrote on. Her fourth book won the prize that Vedat himself had coveted, and the critics who had laughed now queued to be photographed with her. She had been {vindicated}.",
+    "At the ceremony Vedat approached her with {brazen} cheerfulness, as though they were old friends. The room fell silent, hoping for blood.",
+    "Elif was {magnanimous}. She thanked him for the best editing advice she had ever received, and signed his copy: \"Three lines were enough.\""
+   ],
+   "paragraphsTr": [
+    "Vedat Sorgun'un ilk romanları yerle bir etmeye özel bir düşkünlüğü vardı. Eleştirileri özlüydü, nadiren üç satırı geçerdi; yemeklerinden çok bunlardan keyif aldığı söylenirdi.",
+    "Genç yazar Elif Tan'ı tek cümleyle küçümsedi: \"Bayan Tan basmakalıp sözü keşfetmiş, ondan ayrılamıyor.\" Bu alıntı yıllarca peşini bırakmadı.",
+    "Yumuşak tavrı inatçı bir zihni gizliyordu. Yazmaya devam etti. Dördüncü kitabı, Vedat'ın bizzat göz diktiği ödülü kazandı; bir zamanlar gülen eleştirmenler şimdi onunla fotoğraf çektirmek için sıraya giriyordu. Haklı çıkmıştı.",
+    "Törende Vedat, sanki eski dostlarmış gibi yüzsüz bir neşeyle ona yaklaştı. Salon, kan dökülmesini umarak sessizliğe gömüldü.",
+    "Elif yüce gönüllü davrandı. Ona aldığı en iyi düzeltme tavsiyesi için teşekkür etti ve kitabını şöyle imzaladı: \"Üç satır yetti.\""
+   ],
+   "questions": [
+    {
+     "q": "What was Vedat's review of Elif accusing her of?",
+     "options": [
+      "Being unoriginal",
+      "Being too young",
+      "Copying his own work"
+     ],
+     "explanation": "He said she could not be parted from the platitude, an empty, overused remark."
+    },
+    {
+     "q": "What did the guests expect at the ceremony?",
+     "options": [
+      "An ugly scene",
+      "A long speech",
+      "An announcement about her next book"
+     ],
+     "explanation": "The room fell silent, hoping for blood."
+    },
+    {
+     "q": "How did Elif treat Vedat?",
+     "options": [
+      "With generosity",
+      "With cold silence",
+      "With the contempt that he had shown her"
+     ],
+     "explanation": "She was magnanimous and thanked him."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-treaty",
+   "level": "C2",
+   "title": "The Olive Tree Treaty",
+   "words": [
+    "schism",
+    "acrimonious",
+    "intransigent",
+    "relinquish",
+    "tenuous",
+    "impasse",
+    "placate",
+    "capitulate"
+   ],
+   "paragraphs": [
+    "The {schism} between Upper and Lower Karaca began with an olive tree and lasted sixty years. The tree stood exactly on the boundary, and both villages claimed its fruit.",
+    "Successive meetings were {acrimonious} and pointless. Each side was as {intransigent} as the other; to {relinquish} a single branch would have been an insult to the dead. Peace, where it existed, was {tenuous}.",
+    "The {impasse} was broken by two eleven-year-olds. They had been selling the oil secretly, in unmarked bottles, to both villages. When this came to light, the elders tried first to punish them and then to {placate} each other.",
+    "But it is hard to stay furious at oil you have praised at your own table. One by one, the families {capitulated}. The treaty is a single sentence: \"The tree belongs to whoever waters it.\"",
+    "It has never been so well watered. In fact, the experts say, it is slowly drowning."
+   ],
+   "paragraphsTr": [
+    "Yukarı ve Aşağı Karaca arasındaki bölünme bir zeytin ağacıyla başladı ve altmış yıl sürdü. Ağaç tam sınırın üstündeydi ve iki köy de meyvesinde hak iddia ediyordu.",
+    "Birbiri ardına yapılan toplantılar hırçın ve faydasızdı. İki taraf da aynı ölçüde uzlaşmazdı; tek bir daldan vazgeçmek bile ölülere hakaret sayılırdı. Barış, var olduğu yerde, pamuk ipliğine bağlıydı.",
+    "Çıkmazı on bir yaşındaki iki çocuk çözdü. Yağı gizlice, etiketsiz şişelerde iki köye birden satıyorlardı. Bu ortaya çıkınca yaşlılar önce onları cezalandırmaya, sonra birbirlerini yatıştırmaya çalıştı.",
+    "Ama kendi sofranda övdüğün bir yağa öfkeli kalmak zordur. Aileler birer birer pes etti. Antlaşma tek bir cümleden ibaret: \"Ağaç, onu sulayanındır.\"",
+    "Ağaç hiç bu kadar iyi sulanmamıştı. Hatta uzmanlara göre yavaş yavaş boğuluyor."
+   ],
+   "questions": [
+    {
+     "q": "What kept the two villages apart?",
+     "options": [
+      "Neither would give anything up",
+      "They spoke different languages",
+      "The children had stolen the fruit"
+     ],
+     "explanation": "Each side was as intransigent as the other."
+    },
+    {
+     "q": "Why did the anger fade?",
+     "options": [
+      "Both had been enjoying the same oil",
+      "The tree had died",
+      "A court had divided the fruit equally"
+     ],
+     "explanation": "It is hard to stay furious at oil you have praised at your own table."
+    },
+    {
+     "q": "What is ironic about the ending?",
+     "options": [
+      "Too much care is harming the tree",
+      "Nobody waters the tree",
+      "The children now own both villages"
+     ],
+     "explanation": "Everyone waters it, so it is slowly drowning."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-miracle-tea",
+   "level": "C2",
+   "title": "Miracle Tea",
+   "words": [
+    "nebulous",
+    "panacea",
+    "spurious",
+    "pernicious",
+    "astute",
+    "debunk",
+    "caveat",
+    "corroborate"
+   ],
+   "paragraphs": [
+    "The advertisement was deliberately {nebulous}. Dr Pars's tea, it said, \"restored balance\". By autumn it was being sold as a {panacea} for insomnia, heartbreak and hair loss.",
+    "The statistics on the box were {spurious}, but they had decimal points, which people find reassuring. What made the business truly {pernicious} was quieter: patients had begun to throw away their real medicine.",
+    "Meral, an {astute} pharmacist, knew that an attempt to {debunk} the tea would only advertise it. So she put a jar on her own counter. The label read: \"Ordinary tea. Does nothing. Pleasant with a friend.\"",
+    "Customers laughed, asked, and listened. She added one {caveat} to every cup: keep taking your tablets. Within months, a laboratory {corroborated} what her label had said about the rival tea as well.",
+    "Dr Pars moved to another city and another product. Meral still sells the jar. It is, she insists, the only honest thing in the shop window."
+   ],
+   "paragraphsTr": [
+    "Reklam bilerek muğlak bırakılmıştı. Dr. Pars'ın çayının \"dengeyi geri getirdiği\" söyleniyordu. Sonbahara gelindiğinde uykusuzluğa, kalp kırıklığına ve saç dökülmesine karşı her derde deva diye satılıyordu.",
+    "Kutudaki istatistikler uydurmaydı ama ondalıklıydı, bu da insanlara güven verir. İşi asıl zararlı kılan şey daha sessizdi: Hastalar gerçek ilaçlarını atmaya başlamıştı.",
+    "Keskin zekâlı bir eczacı olan Meral, çayın foyasını ortaya çıkarmaya çalışmanın onu ancak daha da tanıtacağını biliyordu. Bu yüzden kendi tezgâhına bir kavanoz koydu. Etiketinde \"Sıradan çay. Hiçbir işe yaramaz. Dostla güzel gider,\" yazıyordu.",
+    "Müşteriler güldü, sordu ve dinledi. Her fincana tek bir uyarı ekliyordu: İlaçlarınızı almaya devam edin. Birkaç ay içinde bir laboratuvar, etiketinde yazanın rakip çay için de geçerli olduğunu doğruladı.",
+    "Dr. Pars başka bir şehre ve başka bir ürüne geçti. Meral hâlâ o kavanozu satıyor. Vitrindeki tek dürüst şeyin o olduğunda ısrar ediyor."
+   ],
+   "questions": [
+    {
+     "q": "What was the most serious harm?",
+     "options": [
+      "People stopped their treatment",
+      "The tea tasted unpleasant",
+      "The box contained decimal points"
+     ],
+     "explanation": "Patients had begun to throw away their real medicine."
+    },
+    {
+     "q": "Why didn't Meral attack the tea openly?",
+     "options": [
+      "It would have given it publicity",
+      "She was afraid of Dr Pars",
+      "She sold the same tea herself"
+     ],
+     "explanation": "She knew that an attempt to debunk it would only advertise it."
+    },
+    {
+     "q": "What did the laboratory find?",
+     "options": [
+      "The rival tea did nothing",
+      "Meral's tea was dangerous",
+      "Dr Pars's statistics were correct"
+     ],
+     "explanation": "It corroborated her label, \"Does nothing\", for the rival tea."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-silent-school",
+   "level": "C2",
+   "title": "The Rule of Silence",
+   "words": [
+    "draconian",
+    "austere",
+    "recalcitrant",
+    "admonish",
+    "circumvent",
+    "surreptitiously",
+    "tacitly",
+    "stymie"
+   ],
+   "paragraphs": [
+    "The new headmaster believed in silence. His first rule was {draconian}: no talking in the corridors, at meals, or in the garden. The {austere} posters announcing it were, fittingly, in grey.",
+    "He expected a few {recalcitrant} pupils and was ready to {admonish} them. Instead, he met perfect obedience. It took him a term to realise that this was the problem.",
+    "The pupils had found a way to {circumvent} the rule without breaking it. They had learned sign language. {Surreptitiously} at first, then openly, whole tables argued about football with their hands.",
+    "Several teachers had {tacitly} approved; two were giving lessons at lunch. Every attempt to {stymie} it failed, since there was nothing to hear and nothing to forbid.",
+    "On the last day of term a deaf boy, who had eaten alone for three years, stood up and told a joke. The whole hall laughed aloud. The headmaster took the posters down himself."
+   ],
+   "paragraphsTr": [
+    "Yeni müdür sessizliğe inanıyordu. İlk kuralı aşırı sertti: Koridorlarda, yemekte ve bahçede konuşmak yoktu. Bunu duyuran sade posterler de, yakışır biçimde, griydi.",
+    "Birkaç dik başlı öğrenci bekliyordu ve onları azarlamaya hazırdı. Bunun yerine kusursuz bir itaatle karşılaştı. Asıl sorunun bu olduğunu anlaması bir dönem sürdü.",
+    "Öğrenciler kuralı çiğnemeden etrafından dolaşmanın bir yolunu bulmuştu. İşaret dilini öğrenmişlerdi. Önce gizlice, sonra açıkça, bütün masalar elleriyle futbol tartışıyordu.",
+    "Birkaç öğretmen bunu sessizce onaylamıştı; ikisi öğle arasında ders veriyordu. Bunu engellemeye yönelik her girişim başarısız oldu, çünkü ortada ne duyulacak ne de yasaklanacak bir şey vardı.",
+    "Dönemin son günü, üç yıldır tek başına yemek yiyen işitme engelli bir çocuk ayağa kalkıp bir fıkra anlattı. Bütün salon kahkahayla güldü. Müdür posterleri kendi elleriyle indirdi."
+   ],
+   "questions": [
+    {
+     "q": "How did the pupils get round the rule?",
+     "options": [
+      "They used sign language",
+      "They passed written notes",
+      "They met outside the school"
+     ],
+     "explanation": "They had learned sign language."
+    },
+    {
+     "q": "What was the teachers' attitude?",
+     "options": [
+      "Some quietly supported it",
+      "They were unaware of it",
+      "They reported it to the headmaster"
+     ],
+     "explanation": "Several had tacitly approved, and two gave lessons."
+    },
+    {
+     "q": "Why was the deaf boy's joke important?",
+     "options": [
+      "At last he was part of the group",
+      "He had broken his first rule",
+      "It made fun of the headmaster"
+     ],
+     "explanation": "He had eaten alone for three years; now everyone understood him."
+    }
+   ]
+  }
+ ]
+}

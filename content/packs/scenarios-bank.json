@@ -1,0 +1,1293 @@
+{
+ "id": "bank-scenarios",
+ "kind": "scenarios",
+ "title": "Dialogues with your words",
+ "version": 1,
+ "license": "Original LEXORA content, CC BY 4.0",
+ "scenarios": [
+  {
+   "id": "sc-bank-bakery-talk",
+   "level": "A1",
+   "title": "At the Bakery",
+   "setting": "You are at a small bakery in the morning. A woman is behind the counter.",
+   "settingTr": "Sabah küçük bir fırındasın. Tezgâhın arkasında bir kadın var.",
+   "words": [
+    "morning",
+    "warm",
+    "old",
+    "drink",
+    "sit",
+    "beautiful"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Baker",
+     "line": "Good {morning}! What would you like?",
+     "lineTr": "Günaydın! Ne istersiniz?",
+     "choices": [
+      {
+       "text": "Two rolls, please. Are they still {warm}?",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "Short, polite and natural.",
+       "feedbackTr": "Kısa, kibar ve doğal."
+      },
+      {
+       "text": "I want two rolls.",
+       "next": "n2",
+       "quality": "ok",
+       "feedback": "Clear, but “I'd like” is more polite than “I want”.",
+       "feedbackTr": "Anlaşılır ama “I'd like”, “I want”tan daha kibar."
+      },
+      {
+       "text": "Bread. Two.",
+       "next": "n2",
+       "quality": "awkward",
+       "feedback": "One word is not enough here. Say: “Two rolls, please.”",
+       "feedbackTr": "Burada tek kelime yetmez. Şöyle de: “Two rolls, please.”"
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Baker",
+     "line": "Yes, they are ten minutes {old}. Do you want a {drink} too?",
+     "lineTr": "Evet, on dakika önce çıktı. İçecek de ister misiniz?",
+     "choices": [
+      {
+       "text": "Yes, please. A tea with no sugar.",
+       "next": "n3a",
+       "quality": "great",
+       "feedback": "“Yes, please” is the best way to accept.",
+       "feedbackTr": "Bir teklifi kabul etmenin en iyi yolu “Yes, please”."
+      },
+      {
+       "text": "No, thank you. That's all.",
+       "next": "n3b",
+       "quality": "great",
+       "feedback": "“That's all” tells her you are finished.",
+       "feedbackTr": "“That's all” başka bir şey istemediğini anlatır."
+      },
+      {
+       "text": "No.",
+       "next": "n3b",
+       "quality": "awkward",
+       "feedback": "Only “No” sounds cold. Add “thank you”.",
+       "feedbackTr": "Yalnızca “No” soğuk durur. “Thank you” ekle."
+      }
+     ]
+    },
+    "n3a": {
+     "speaker": "Baker",
+     "line": "You can {sit} by the window. It's a {beautiful} day.",
+     "lineTr": "Pencerenin yanına oturabilirsiniz. Hava çok güzel.",
+     "choices": [
+      {
+       "text": "Thank you. How much is it?",
+       "next": "n4",
+       "quality": "great",
+       "feedback": "Good. “How much is it?” is the question for the price.",
+       "feedbackTr": "Güzel. Fiyatı “How much is it?” ile sorarsın."
+      },
+      {
+       "text": "How many is it?",
+       "next": "n4",
+       "quality": "awkward",
+       "feedback": "We use “how much” for prices.",
+       "feedbackTr": "Fiyat için “how much” kullanılır."
+      }
+     ]
+    },
+    "n3b": {
+     "speaker": "Baker",
+     "line": "That's three pounds, please.",
+     "lineTr": "Üç sterlin lütfen.",
+     "choices": [
+      {
+       "text": "Here you are.",
+       "next": "n4",
+       "quality": "great",
+       "feedback": "You say this when you give something to a person.",
+       "feedbackTr": "Birine bir şey uzatırken bunu dersin."
+      },
+      {
+       "text": "Take.",
+       "next": "n4",
+       "quality": "ok",
+       "feedback": "People understand, but “Here you are” is the normal phrase.",
+       "feedbackTr": "Anlaşılır ama normal kalıp “Here you are”."
+      }
+     ]
+    },
+    "n4": {
+     "speaker": "Baker",
+     "line": "Thank you. See you tomorrow!",
+     "lineTr": "Teşekkürler. Yarın görüşürüz!",
+     "choices": []
+    }
+   }
+  },
+  {
+   "id": "sc-bank-new-colleague",
+   "level": "A1",
+   "title": "First Day at Work",
+   "setting": "It is your first day at a new job. Lucy works at the next table.",
+   "settingTr": "Yeni işinde ilk günün. Lucy yan masada çalışıyor.",
+   "words": [
+    "new",
+    "speak",
+    "learn",
+    "usually",
+    "sometimes",
+    "walk"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Lucy",
+     "line": "Hi, I'm Lucy. Are you {new} here?",
+     "lineTr": "Merhaba, ben Lucy. Burada yeni misin?",
+     "choices": [
+      {
+       "text": "Yes, it's my first day. Nice to meet you, Lucy.",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "Friendly, and you use her name.",
+       "feedbackTr": "Samimi, üstelik adını da kullandın."
+      },
+      {
+       "text": "Yes.",
+       "next": "n2",
+       "quality": "ok",
+       "feedback": "Correct, but give a little more: “It's my first day.”",
+       "feedbackTr": "Doğru ama biraz daha söyle: “It's my first day.”"
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Lucy",
+     "line": "Welcome! Do you {speak} Turkish?",
+     "lineTr": "Hoş geldin! Türkçe konuşuyor musun?",
+     "choices": [
+      {
+       "text": "Yes, I do. And I {learn} English every evening.",
+       "next": "n3",
+       "quality": "great",
+       "feedback": "“Yes, I do” is the short answer to “Do you…?”",
+       "feedbackTr": "“Do you…?” sorusunun kısa cevabı “Yes, I do”."
+      },
+      {
+       "text": "Yes, I am.",
+       "next": "n3",
+       "quality": "awkward",
+       "feedback": "For “Do you…?” we say “Yes, I do”.",
+       "feedbackTr": "“Do you…?” sorusuna “Yes, I do” denir."
+      }
+     ]
+    },
+    "n3": {
+     "speaker": "Lucy",
+     "line": "Great. I {usually} have lunch at twelve. Do you want to come?",
+     "lineTr": "Harika. Öğle yemeğini genelde on ikide yerim. Gelmek ister misin?",
+     "choices": [
+      {
+       "text": "I'd love to. Where do you go?",
+       "next": "n4",
+       "quality": "great",
+       "feedback": "“I'd love to” is a warm yes. A question keeps the talk going.",
+       "feedbackTr": "“I'd love to” sıcak bir evettir. Soru sormak sohbeti sürdürür."
+      },
+      {
+       "text": "Sorry, I can't today. {Sometimes} I eat at home. Tomorrow?",
+       "next": "n5",
+       "quality": "great",
+       "feedback": "A kind no: you say sorry and give another day.",
+       "feedbackTr": "Kibar bir hayır: özür diledin ve başka gün önerdin."
+      },
+      {
+       "text": "I don't want.",
+       "next": "n5",
+       "quality": "awkward",
+       "feedback": "This sounds rude. Try: “Sorry, I can't today.”",
+       "feedbackTr": "Kaba duruyor. Şöyle de: “Sorry, I can't today.”"
+      }
+     ]
+    },
+    "n4": {
+     "speaker": "Lucy",
+     "line": "There's a small place near the park. We can {walk} there.",
+     "lineTr": "Parkın yakınında küçük bir yer var. Oraya yürüyebiliriz.",
+     "choices": []
+    },
+    "n5": {
+     "speaker": "Lucy",
+     "line": "No problem. See you tomorrow, then!",
+     "lineTr": "Sorun değil. O zaman yarın görüşürüz!",
+     "choices": []
+    }
+   }
+  },
+  {
+   "id": "sc-bank-hotel-room",
+   "level": "A2",
+   "title": "A Noisy Hotel Room",
+   "setting": "You are at a hotel. Your room is next to the lift and you cannot sleep.",
+   "settingTr": "Bir oteldesin. Odan asansörün yanında ve uyuyamıyorsun.",
+   "words": [
+    "change",
+    "price",
+    "prefer",
+    "bill",
+    "luggage",
+    "comfortable"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Receptionist",
+     "line": "Good evening. How can I help?",
+     "lineTr": "İyi akşamlar. Nasıl yardımcı olabilirim?",
+     "choices": [
+      {
+       "text": "I'm sorry, but my room is very noisy. Could I {change} it, please?",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "Problem first, then a polite request. Very good.",
+       "feedbackTr": "Önce sorun, sonra kibar bir istek. Çok iyi."
+      },
+      {
+       "text": "My room is bad.",
+       "next": "n2",
+       "quality": "ok",
+       "feedback": "Say what the problem is, so that she can help.",
+       "feedbackTr": "Yardım edebilmesi için sorunun ne olduğunu söyle."
+      },
+      {
+       "text": "Give me another room now!",
+       "next": "n2",
+       "quality": "awkward",
+       "feedback": "Too strong. Start with “Could I…?”",
+       "feedbackTr": "Fazla sert. “Could I…?” ile başla."
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Receptionist",
+     "line": "I'm sorry about that. We have a quiet room, but the {price} is a little higher.",
+     "lineTr": "Bunun için üzgünüm. Sessiz bir odamız var ama fiyatı biraz daha yüksek.",
+     "choices": [
+      {
+       "text": "I would {prefer} not to pay more. Is there another room?",
+       "next": "n3a",
+       "quality": "great",
+       "feedback": "“I would prefer not to…” is polite and clear.",
+       "feedbackTr": "“I would prefer not to…” hem kibar hem net."
+      },
+      {
+       "text": "That's fine. Can you add it to my {bill}?",
+       "next": "n3b",
+       "quality": "great",
+       "feedback": "A natural way to accept and pay later.",
+       "feedbackTr": "Kabul edip sonra ödemenin doğal yolu."
+      }
+     ]
+    },
+    "n3a": {
+     "speaker": "Receptionist",
+     "line": "Let me look. Yes, there is one on the top floor for the same price.",
+     "lineTr": "Bir bakayım. Evet, en üst katta aynı fiyata bir oda var.",
+     "choices": [
+      {
+       "text": "Perfect, thank you. Could somebody help me with my {luggage}?",
+       "next": "n4",
+       "quality": "great",
+       "feedback": "“Could somebody…?” is a soft way to ask for help.",
+       "feedbackTr": "“Could somebody…?” yardım istemenin yumuşak bir yolu."
+      },
+      {
+       "text": "Take my luggages.",
+       "next": "n4",
+       "quality": "awkward",
+       "feedback": "“Luggage” has no plural. Ask: “Could somebody help me with my luggage?”",
+       "feedbackTr": "“Luggage” çoğul olmaz. Şöyle sor: “Could somebody help me with my luggage?”"
+      }
+     ]
+    },
+    "n3b": {
+     "speaker": "Receptionist",
+     "line": "Of course. The bed there is very {comfortable}.",
+     "lineTr": "Elbette. Oradaki yatak çok rahattır.",
+     "choices": [
+      {
+       "text": "I'm glad to hear that. Good night!",
+       "next": "n4",
+       "quality": "great",
+       "feedback": "A friendly way to finish.",
+       "feedbackTr": "Sohbeti bitirmek için samimi bir cümle."
+      },
+      {
+       "text": "OK, bye.",
+       "next": "n4",
+       "quality": "ok",
+       "feedback": "Fine, but “Thank you, good night” is warmer.",
+       "feedbackTr": "Olur ama “Thank you, good night” daha sıcak."
+      }
+     ]
+    },
+    "n4": {
+     "speaker": "Receptionist",
+     "line": "Here is your new key. Sleep well!",
+     "lineTr": "İşte yeni anahtarınız. İyi uykular!",
+     "choices": []
+    }
+   }
+  },
+  {
+   "id": "sc-bank-lost-way",
+   "level": "A2",
+   "title": "Finding the Museum",
+   "setting": "You are in a city that you do not know. You stop a woman in the street.",
+   "settingTr": "Bilmediğin bir şehirdesin. Sokakta bir kadını durduruyorsun.",
+   "words": [
+    "corner",
+    "miss",
+    "nearly",
+    "visit",
+    "quickly",
+    "famous"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Woman",
+     "line": "Yes? Can I help you?",
+     "lineTr": "Evet? Yardım edebilir miyim?",
+     "choices": [
+      {
+       "text": "Excuse me, I'm looking for the museum. Is it far?",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "“I'm looking for…” is the most natural way to ask.",
+       "feedbackTr": "Sormanın en doğal yolu “I'm looking for…”."
+      },
+      {
+       "text": "Where museum?",
+       "next": "n2",
+       "quality": "awkward",
+       "feedback": "Use a full question: “Where is the museum?”",
+       "feedbackTr": "Tam soru kur: “Where is the museum?”"
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Woman",
+     "line": "Not really. Go to the {corner} and turn left. You can't {miss} it.",
+     "lineTr": "Pek sayılmaz. Köşeye kadar gidip sola dönün. Görmemeniz imkânsız.",
+     "choices": [
+      {
+       "text": "So I go to the corner and turn left. Is that right?",
+       "next": "n3",
+       "quality": "great",
+       "feedback": "Repeating the way is a good habit. She can correct you.",
+       "feedbackTr": "Yolu tekrarlamak iyi bir alışkanlık. Yanlışsa düzeltir."
+      },
+      {
+       "text": "What?",
+       "next": "n3",
+       "quality": "ok",
+       "feedback": "“Sorry, could you say that again?” is much more polite.",
+       "feedbackTr": "“Sorry, could you say that again?” çok daha kibar."
+      }
+     ]
+    },
+    "n3": {
+     "speaker": "Woman",
+     "line": "Exactly. But it's {nearly} five o'clock. I think it closes at five.",
+     "lineTr": "Aynen. Ama saat neredeyse beş. Sanırım beşte kapanıyor.",
+     "choices": [
+      {
+       "text": "Oh no! Then I'll {visit} it tomorrow. Is there a nice café near here?",
+       "next": "n4a",
+       "quality": "great",
+       "feedback": "“I'll…” is right for a decision you make now.",
+       "feedbackTr": "O anda verdiğin karar için “I'll…” doğru."
+      },
+      {
+       "text": "Then I'll go {quickly}. Thank you so much!",
+       "next": "n4b",
+       "quality": "great",
+       "feedback": "Good: a fast decision and a warm thank you.",
+       "feedbackTr": "Güzel: hızlı bir karar ve sıcak bir teşekkür."
+      },
+      {
+       "text": "I go tomorrow.",
+       "next": "n4a",
+       "quality": "awkward",
+       "feedback": "For a decision you make now, say “I'll go tomorrow”.",
+       "feedbackTr": "Şimdi verdiğin karar için “I'll go tomorrow” de."
+      }
+     ]
+    },
+    "n4a": {
+     "speaker": "Woman",
+     "line": "Yes, next to the park. It's {famous} for its apple cake.",
+     "lineTr": "Evet, parkın yanında. Elmalı pastasıyla ünlüdür.",
+     "choices": []
+    },
+    "n4b": {
+     "speaker": "Woman",
+     "line": "You're welcome. Good luck!",
+     "lineTr": "Rica ederim. İyi şanslar!",
+     "choices": []
+    }
+   }
+  },
+  {
+   "id": "sc-bank-late-parcel",
+   "level": "B1",
+   "title": "A Parcel That Never Came",
+   "setting": "You ordered a lamp three weeks ago. You call the shop.",
+   "settingTr": "Üç hafta önce bir lamba sipariş ettin. Mağazayı arıyorsun.",
+   "words": [
+    "deliver",
+    "previous",
+    "mention",
+    "manage",
+    "honest",
+    "patient"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Agent",
+     "line": "Customer service, how can I help you?",
+     "lineTr": "Müşteri hizmetleri, nasıl yardımcı olabilirim?",
+     "choices": [
+      {
+       "text": "Hello. I ordered a lamp three weeks ago, and it hasn't been {delivered} yet.",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "Clear facts and the right tense: “hasn't been delivered yet”.",
+       "feedbackTr": "Net bilgi ve doğru zaman: “hasn't been delivered yet”."
+      },
+      {
+       "text": "My lamp is not here.",
+       "next": "n2",
+       "quality": "ok",
+       "feedback": "Add when you ordered it. It saves time.",
+       "feedbackTr": "Ne zaman sipariş ettiğini de söyle. Zaman kazandırır."
+      },
+      {
+       "text": "You are terrible! Where is my lamp?",
+       "next": "n2",
+       "quality": "awkward",
+       "feedback": "The agent did not lose your parcel. Start calmly.",
+       "feedbackTr": "Paketi kaybeden o kişi değil. Sakin başla."
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Agent",
+     "line": "I'm sorry. Your {previous} address is still in our system. Did you move?",
+     "lineTr": "Özür dilerim. Sistemimizde hâlâ eski adresiniz var. Taşındınız mı?",
+     "choices": [
+      {
+       "text": "Yes, last month. I'm sure I {mentioned} it when I ordered.",
+       "next": "n3",
+       "quality": "great",
+       "feedback": "Firm but polite. “I'm sure I mentioned…” does not blame anyone.",
+       "feedbackTr": "Kararlı ama kibar. “I'm sure I mentioned…” kimseyi suçlamaz."
+      },
+      {
+       "text": "Yes, I moved.",
+       "next": "n3",
+       "quality": "ok",
+       "feedback": "Correct. You could add that you told them.",
+       "feedbackTr": "Doğru. Bunu onlara söylediğini de ekleyebilirsin."
+      }
+     ]
+    },
+    "n3": {
+     "speaker": "Agent",
+     "line": "You're right, I can see the note. We can send a new lamp or return your money.",
+     "lineTr": "Haklısınız, notu görüyorum. Yeni bir lamba gönderebilir ya da paranızı iade edebiliriz.",
+     "choices": [
+      {
+       "text": "A new lamp, please. Would you {manage} to send it this week?",
+       "next": "n4a",
+       "quality": "great",
+       "feedback": "A polite question about time.",
+       "feedbackTr": "Zamanı kibarca sordun."
+      },
+      {
+       "text": "I'd rather have my money back, to be {honest}.",
+       "next": "n4b",
+       "quality": "great",
+       "feedback": "“I'd rather…, to be honest” is direct and friendly at once.",
+       "feedbackTr": "“I'd rather…, to be honest” hem açık hem dostça."
+      },
+      {
+       "text": "I want both.",
+       "next": "n4b",
+       "quality": "awkward",
+       "feedback": "That is not a real option. Choose one and explain why.",
+       "feedbackTr": "Böyle bir seçenek yok. Birini seç ve nedenini söyle."
+      }
+     ]
+    },
+    "n4a": {
+     "speaker": "Agent",
+     "line": "I'll make sure it leaves tomorrow. Thank you for being so {patient}.",
+     "lineTr": "Yarın yola çıkmasını sağlayacağım. Bu kadar sabırlı olduğunuz için teşekkür ederim.",
+     "choices": []
+    },
+    "n4b": {
+     "speaker": "Agent",
+     "line": "Of course. The money will be in your account within three days.",
+     "lineTr": "Elbette. Para üç gün içinde hesabınızda olur.",
+     "choices": []
+    }
+   }
+  },
+  {
+   "id": "sc-bank-flatmates",
+   "level": "B1",
+   "title": "The Dirty Kitchen",
+   "setting": "Your flatmate Tom never cleans the kitchen. Tonight you want to talk about it.",
+   "settingTr": "Ev arkadaşın Tom mutfağı hiç temizlemiyor. Bu akşam bunu konuşmak istiyorsun.",
+   "words": [
+    "obvious",
+    "deadline",
+    "rely",
+    "attitude",
+    "agreement",
+    "generous"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Tom",
+     "line": "Hey! You look serious. Is everything OK?",
+     "lineTr": "Selam! Ciddi görünüyorsun. Her şey yolunda mı?",
+     "choices": [
+      {
+       "text": "Can we talk about the kitchen? It's {obvious} that we see it differently.",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "“We see it differently” opens the topic without an attack.",
+       "feedbackTr": "“We see it differently” konuyu saldırmadan açar."
+      },
+      {
+       "text": "The kitchen is dirty again.",
+       "next": "n2",
+       "quality": "ok",
+       "feedback": "True, but it can sound like an attack.",
+       "feedbackTr": "Doğru ama saldırı gibi algılanabilir."
+      },
+      {
+       "text": "You are the dirtiest person I know.",
+       "next": "n2b",
+       "quality": "awkward",
+       "feedback": "Talk about the problem, not about the person.",
+       "feedbackTr": "Kişiden değil, sorundan söz et."
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Tom",
+     "line": "I know, I know. I had a {deadline} this week and I didn't do anything.",
+     "lineTr": "Biliyorum, biliyorum. Bu hafta yetiştirmem gereken bir iş vardı ve hiçbir şey yapmadım.",
+     "choices": [
+      {
+       "text": "I understand. But I can't always {rely} on “next week”. Could we make a plan?",
+       "next": "n3",
+       "quality": "great",
+       "feedback": "You show understanding first, then you ask for a change.",
+       "feedbackTr": "Önce anlayış gösterdin, sonra değişiklik istedin."
+      },
+      {
+       "text": "You always say that.",
+       "next": "n3",
+       "quality": "ok",
+       "feedback": "“Always” makes people defend themselves. Use an example.",
+       "feedbackTr": "“Always” insanı savunmaya iter. Bir örnek ver."
+      }
+     ]
+    },
+    "n2b": {
+     "speaker": "Tom",
+     "line": "Wow. That's not a very nice way to start.",
+     "lineTr": "Vay. Söze başlamak için pek hoş bir yol değil.",
+     "choices": [
+      {
+       "text": "You're right, I'm sorry. Let me start again. Could we make a plan for the kitchen?",
+       "next": "n3",
+       "quality": "great",
+       "feedback": "An apology and a new start. Excellent.",
+       "feedbackTr": "Bir özür ve yeni bir başlangıç. Harika."
+      },
+      {
+       "text": "It's the truth.",
+       "next": "n3",
+       "quality": "awkward",
+       "feedback": "This closes the conversation. An apology opens it again.",
+       "feedbackTr": "Bu, konuşmayı kapatır. Özür dilemek yeniden açar."
+      }
+     ]
+    },
+    "n3": {
+     "speaker": "Tom",
+     "line": "Fair enough. I could cook, and you could clean. You know my {attitude} to washing up!",
+     "lineTr": "Haklısın. Ben yemek yapayım, sen temizle. Bulaşıkla aramı biliyorsun!",
+     "choices": [
+      {
+       "text": "Deal, but we swap every Sunday. Then the {agreement} is fair for both of us.",
+       "next": "n4",
+       "quality": "great",
+       "feedback": "You accept and add a condition. That is real negotiation.",
+       "feedbackTr": "Kabul edip bir koşul ekledin. Gerçek pazarlık budur."
+      },
+      {
+       "text": "No.",
+       "next": "n4",
+       "quality": "ok",
+       "feedback": "Say why, or offer something else.",
+       "feedbackTr": "Nedenini söyle ya da başka bir şey öner."
+      }
+     ]
+    },
+    "n4": {
+     "speaker": "Tom",
+     "line": "OK, every Sunday. I'll even buy new sponges. Look how {generous} I am!",
+     "lineTr": "Tamam, her pazar. Yeni sünger bile alırım. Bak ne kadar cömerdim!",
+     "choices": []
+    }
+   }
+  },
+  {
+   "id": "sc-bank-more-time",
+   "level": "B2",
+   "title": "Asking for More Time",
+   "setting": "Your team cannot finish a project by Friday. You talk to your manager, Ms Reed.",
+   "settingTr": "Ekibin projeyi cumaya yetiştiremiyor. Yöneticin Bayan Reed ile konuşuyorsun.",
+   "words": [
+    "assess",
+    "feasible",
+    "justify",
+    "ensure",
+    "consistent",
+    "anticipate"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Ms Reed",
+     "line": "You wanted to see me. Is this about Friday?",
+     "lineTr": "Beni görmek istemişsin. Konu cuma mı?",
+     "choices": [
+      {
+       "text": "Yes. We've {assessed} what is left, and Friday is no longer {feasible}.",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "You give the bad news early and clearly, based on facts.",
+       "feedbackTr": "Kötü haberi erken, açık ve bilgiye dayanarak verdin."
+      },
+      {
+       "text": "Yes, we have a small problem.",
+       "next": "n2",
+       "quality": "ok",
+       "feedback": "Too vague. Tell her at once what the problem is.",
+       "feedbackTr": "Fazla belirsiz. Sorunun ne olduğunu hemen söyle."
+      },
+      {
+       "text": "It's not my fault, but we'll be late.",
+       "next": "n2",
+       "quality": "awkward",
+       "feedback": "Starting with blame weakens your message.",
+       "feedbackTr": "Suçu üstünden atarak başlamak mesajını zayıflatır."
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Ms Reed",
+     "line": "I see. How do you {justify} asking for another week?",
+     "lineTr": "Anlıyorum. Bir hafta daha istemeyi nasıl gerekçelendiriyorsun?",
+     "choices": [
+      {
+       "text": "Testing found two faults. If we rush, customers will find the next ones.",
+       "next": "n3",
+       "quality": "great",
+       "feedback": "A reason and a consequence in two short sentences.",
+       "feedbackTr": "İki kısa cümlede bir neden ve bir sonuç."
+      },
+      {
+       "text": "We worked very hard.",
+       "next": "n3",
+       "quality": "ok",
+       "feedback": "Effort is not a reason. Explain the risk.",
+       "feedbackTr": "Çok çalışmak gerekçe değildir. Riski anlat."
+      }
+     ]
+    },
+    "n3": {
+     "speaker": "Ms Reed",
+     "line": "That's a fair point. What would I tell the client?",
+     "lineTr": "Haklı bir nokta. Müşteriye ne diyeceğim?",
+     "choices": [
+      {
+       "text": "That we can show a working part on Friday, to {ensure} they see progress.",
+       "next": "n4a",
+       "quality": "great",
+       "feedback": "You bring a solution, not only a problem.",
+       "feedbackTr": "Yalnızca sorun değil, çözüm de getirdin."
+      },
+      {
+       "text": "I'd be happy to call them myself. They've always valued {consistent} communication.",
+       "next": "n4b",
+       "quality": "great",
+       "feedback": "Taking responsibility builds trust.",
+       "feedbackTr": "Sorumluluk almak güven kazandırır."
+      },
+      {
+       "text": "That's your job.",
+       "next": "n4b",
+       "quality": "awkward",
+       "feedback": "Rude to anyone, and unwise with a manager.",
+       "feedbackTr": "Herkese karşı kaba, yöneticiye karşı da akılsızca."
+      }
+     ]
+    },
+    "n4a": {
+     "speaker": "Ms Reed",
+     "line": "Good. An extra week, then, but I {anticipate} no further delays.",
+     "lineTr": "İyi. O zaman bir hafta daha, ama başka gecikme beklemiyorum.",
+     "choices": []
+    },
+    "n4b": {
+     "speaker": "Ms Reed",
+     "line": "Let's call them together. You have your week.",
+     "lineTr": "Birlikte arayalım. Bir haftan var.",
+     "choices": []
+    }
+   }
+  },
+  {
+   "id": "sc-bank-landlord",
+   "level": "B2",
+   "title": "The Cold Flat",
+   "setting": "The heating has not worked for five days. You call your landlord, Mr Hale.",
+   "settingTr": "Kalorifer beş gündür çalışmıyor. Ev sahibin Bay Hale'i arıyorsun.",
+   "words": [
+    "severe",
+    "cope",
+    "ambiguous",
+    "relevant",
+    "aware"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Mr Hale",
+     "line": "Hello, is this urgent? I'm rather busy.",
+     "lineTr": "Alo, acil mi? Biraz meşgulüm.",
+     "choices": [
+      {
+       "text": "I'm afraid it is. The heating has been off for five days, and the cold is {severe}.",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "“I'm afraid it is” is polite and does not give way.",
+       "feedbackTr": "“I'm afraid it is” hem kibar hem de geri adım atmıyor."
+      },
+      {
+       "text": "It's cold in here.",
+       "next": "n2",
+       "quality": "ok",
+       "feedback": "He may not understand how serious it is. Give the facts.",
+       "feedbackTr": "Ne kadar ciddi olduğunu anlamayabilir. Bilgi ver."
+      },
+      {
+       "text": "You are never there when I need you!",
+       "next": "n2",
+       "quality": "awkward",
+       "feedback": "It may be true, but it does not get the heating repaired.",
+       "feedbackTr": "Doğru olabilir ama kaloriferi tamir ettirmez."
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Mr Hale",
+     "line": "Can't you {cope} until Monday? I could bring a small heater.",
+     "lineTr": "Pazartesiye kadar idare edemez misiniz? Küçük bir ısıtıcı getirebilirim.",
+     "choices": [
+      {
+       "text": "A heater would help tonight, but the contract says repairs must be made within three days.",
+       "next": "n3",
+       "quality": "great",
+       "feedback": "You accept the offer and still name the rule.",
+       "feedbackTr": "Teklifi kabul ettin, kuralı da hatırlattın."
+      },
+      {
+       "text": "OK, Monday is fine.",
+       "next": "n4b",
+       "quality": "awkward",
+       "feedback": "You gave up your right too quickly.",
+       "feedbackTr": "Hakkından fazla çabuk vazgeçtin."
+      }
+     ]
+    },
+    "n3": {
+     "speaker": "Mr Hale",
+     "line": "The contract is a little {ambiguous} about that, isn't it?",
+     "lineTr": "Sözleşme bu konuda biraz belirsiz, değil mi?",
+     "choices": [
+      {
+       "text": "I don't think so. Shall I send you the {relevant} page?",
+       "next": "n4a",
+       "quality": "great",
+       "feedback": "Calm, firm and helpful at the same time.",
+       "feedbackTr": "Aynı anda sakin, kararlı ve yardımcı."
+      },
+      {
+       "text": "No, it isn't!",
+       "next": "n4b",
+       "quality": "ok",
+       "feedback": "You are right, but proof is stronger than volume.",
+       "feedbackTr": "Haklısın ama kanıt, yüksek sesten güçlüdür."
+      }
+     ]
+    },
+    "n4a": {
+     "speaker": "Mr Hale",
+     "line": "No need. I'm {aware} of what it says. An engineer will come tomorrow morning.",
+     "lineTr": "Gerek yok. Ne yazdığını biliyorum. Yarın sabah bir usta gelecek.",
+     "choices": []
+    },
+    "n4b": {
+     "speaker": "Mr Hale",
+     "line": "Fine, I'll see what I can do.",
+     "lineTr": "Peki, ne yapabileceğime bakarım.",
+     "choices": []
+    }
+   }
+  },
+  {
+   "id": "sc-bank-budget-meeting",
+   "level": "C1",
+   "title": "Cutting the Budget",
+   "setting": "You lead a small museum team. The finance director wants to cut your exhibition.",
+   "settingTr": "Küçük bir müze ekibini yönetiyorsun. Mali işler müdürü sergini iptal etmek istiyor.",
+   "words": [
+    "allocate",
+    "scope",
+    "refrain",
+    "pragmatic",
+    "drawback",
+    "tentative"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Director",
+     "line": "I'll be brief. We can't {allocate} anything to the autumn exhibition.",
+     "lineTr": "Kısa keseceğim. Sonbahar sergisine hiç kaynak ayıramıyoruz.",
+     "choices": [
+      {
+       "text": "I appreciate the pressure you're under. Before we rule it out, could we look at its {scope}?",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "You recognise the problem and keep the door open.",
+       "feedbackTr": "Sorunu kabul edip kapıyı açık tuttun."
+      },
+      {
+       "text": "That would be a mistake.",
+       "next": "n2",
+       "quality": "ok",
+       "feedback": "Direct, but give a reason or an alternative at once.",
+       "feedbackTr": "Açık sözlü ama hemen bir neden ya da seçenek sun."
+      },
+      {
+       "text": "You people only care about money.",
+       "next": "n2",
+       "quality": "awkward",
+       "feedback": "An insult makes it easy to refuse you.",
+       "feedbackTr": "Hakaret, seni reddetmeyi kolaylaştırır."
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Director",
+     "line": "I'm listening. But please {refrain} from telling me that art is priceless.",
+     "lineTr": "Dinliyorum. Ama lütfen sanata paha biçilemez demekten kaçının.",
+     "choices": [
+      {
+       "text": "Agreed. In {pragmatic} terms, last year's show paid for itself in nine weeks.",
+       "next": "n3",
+       "quality": "great",
+       "feedback": "You adopt the director's language: numbers.",
+       "feedbackTr": "Müdürün dilini kullandın: rakamlar."
+      },
+      {
+       "text": "But it is priceless!",
+       "next": "n3",
+       "quality": "awkward",
+       "feedback": "That is the one argument you were asked to avoid.",
+       "feedbackTr": "Kullanmaman istenen tek argüman buydu."
+      }
+     ]
+    },
+    "n3": {
+     "speaker": "Director",
+     "line": "True. The {drawback} is that we'd have to pay in advance, and we have no cash.",
+     "lineTr": "Doğru. Sıkıntı şu ki ödemeyi önceden yapmamız gerekir ve nakdimiz yok.",
+     "choices": [
+      {
+       "text": "Then let's open with one room and add the second only if ticket sales allow it.",
+       "next": "n4a",
+       "quality": "great",
+       "feedback": "A step-by-step plan lowers the risk for the other side.",
+       "feedbackTr": "Adım adım bir plan karşı tarafın riskini azaltır."
+      },
+      {
+       "text": "Two sponsors have shown interest. I could bring you their written offers by Thursday.",
+       "next": "n4b",
+       "quality": "great",
+       "feedback": "A concrete offer with a date is hard to refuse.",
+       "feedbackTr": "Tarihi belli, somut bir öneriyi reddetmek zordur."
+      },
+      {
+       "text": "We could ask someone for money.",
+       "next": "n4b",
+       "quality": "ok",
+       "feedback": "A good direction, but too vague to persuade.",
+       "feedbackTr": "Yönü doğru ama ikna etmek için fazla belirsiz."
+      }
+     ]
+    },
+    "n4a": {
+     "speaker": "Director",
+     "line": "One room. That I can defend. Consider this a {tentative} yes.",
+     "lineTr": "Tek oda. Bunu savunabilirim. Şimdilik evet diyelim.",
+     "choices": []
+    },
+    "n4b": {
+     "speaker": "Director",
+     "line": "Bring me something in writing, and we'll talk again.",
+     "lineTr": "Bana yazılı bir şey getirin, yeniden konuşalım.",
+     "choices": []
+    }
+   }
+  },
+  {
+   "id": "sc-bank-press-interview",
+   "level": "C1",
+   "title": "A Difficult Interview",
+   "setting": "You speak for a water company after a leak. A journalist interviews you live.",
+   "settingTr": "Bir sızıntıdan sonra bir su şirketi adına konuşuyorsun. Bir gazeteci canlı yayında soru soruyor.",
+   "words": [
+    "transparency",
+    "contradict",
+    "elaborate",
+    "accountability"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Journalist",
+     "line": "Your company knew about the leak for two days. Why the silence?",
+     "lineTr": "Şirketiniz sızıntıyı iki gündür biliyordu. Neden sustunuz?",
+     "choices": [
+      {
+       "text": "We should have spoken sooner, and I apologise. People were owed {transparency}.",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "A clear apology with no excuse. It takes the heat out of the question.",
+       "feedbackTr": "Bahanesiz, açık bir özür. Sorunun gerginliğini alır."
+      },
+      {
+       "text": "We were still collecting information.",
+       "next": "n2",
+       "quality": "ok",
+       "feedback": "Reasonable, but without an apology it sounds like an excuse.",
+       "feedbackTr": "Makul ama özür olmadan bahane gibi durur."
+      },
+      {
+       "text": "No comment.",
+       "next": "n2",
+       "quality": "awkward",
+       "feedback": "Listeners hear “no comment” as “yes, it's true”.",
+       "feedbackTr": "Dinleyenler “no comment”i “evet, doğru” diye duyar."
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Journalist",
+     "line": "Your first statement said that no homes were affected. Residents {contradict} that.",
+     "lineTr": "İlk açıklamanızda hiçbir evin etkilenmediği söyleniyordu. Bölge sakinleri bunun aksini söylüyor.",
+     "choices": [
+      {
+       "text": "They're right. Our first figures were incomplete: forty homes were affected.",
+       "next": "n3",
+       "quality": "great",
+       "feedback": "Correcting yourself openly is more credible than defending a mistake.",
+       "feedbackTr": "Kendini açıkça düzeltmek, hatayı savunmaktan daha inandırıcıdır."
+      },
+      {
+       "text": "The residents are confused.",
+       "next": "n3",
+       "quality": "awkward",
+       "feedback": "Blaming the people who were harmed is the worst choice.",
+       "feedbackTr": "Zarar görenleri suçlamak en kötü seçimdir."
+      }
+     ]
+    },
+    "n3": {
+     "speaker": "Journalist",
+     "line": "Could you {elaborate}? What happens to those families tonight?",
+     "lineTr": "Biraz açar mısınız? O aileler bu gece ne yapacak?",
+     "choices": [
+      {
+       "text": "Each family has a hotel room and one named contact who answers day and night.",
+       "next": "n4",
+       "quality": "great",
+       "feedback": "Specific details show that something is really being done.",
+       "feedbackTr": "Somut ayrıntılar gerçekten bir şey yapıldığını gösterir."
+      },
+      {
+       "text": "We are doing everything we can.",
+       "next": "n4",
+       "quality": "ok",
+       "feedback": "An empty phrase. Say what exactly is being done.",
+       "feedbackTr": "İçi boş bir söz. Tam olarak ne yapıldığını söyle."
+      }
+     ]
+    },
+    "n4": {
+     "speaker": "Journalist",
+     "line": "And who will take the blame? Viewers want {accountability}.",
+     "lineTr": "Peki suçu kim üstlenecek? İzleyiciler hesap verilmesini istiyor.",
+     "choices": [
+      {
+       "text": "An independent report will be published in full on 1 June, whatever it says about us.",
+       "next": "n5",
+       "quality": "great",
+       "feedback": "“Whatever it says about us” makes the promise believable.",
+       "feedbackTr": "“Whatever it says about us” sözü inandırıcı kılıyor."
+      },
+      {
+       "text": "It's too early for that sort of question.",
+       "next": "n5",
+       "quality": "awkward",
+       "feedback": "It sounds as if you are hiding something.",
+       "feedbackTr": "Bir şey saklıyormuşsun gibi duruyor."
+      }
+     ]
+    },
+    "n5": {
+     "speaker": "Journalist",
+     "line": "We will hold you to that date. Thank you for your time.",
+     "lineTr": "O tarihin takipçisi olacağız. Zaman ayırdığınız için teşekkürler.",
+     "choices": []
+    }
+   }
+  },
+  {
+   "id": "sc-bank-panel",
+   "level": "C2",
+   "title": "On the Panel",
+   "setting": "You are on a panel about artificial intelligence in schools. Professor Lind disagrees with you.",
+   "settingTr": "Okullarda yapay zekâ üzerine bir paneldesin. Profesör Lind seninle aynı fikirde değil.",
+   "words": [
+    "convoluted",
+    "extrapolate",
+    "conundrum",
+    "reconcile",
+    "cogent"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Prof. Lind",
+     "line": "With respect, your proposal is {convoluted}. Teachers want simplicity.",
+     "lineTr": "Kusura bakmayın ama öneriniz fazla dolambaçlı. Öğretmenler sadelik ister.",
+     "choices": [
+      {
+       "text": "That's a fair criticism, so let me put it in one sentence: pupils draft alone, and the machine comments afterwards.",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "You accept the point and answer it at the same moment.",
+       "feedbackTr": "Eleştiriyi kabul ederken aynı anda cevapladın."
+      },
+      {
+       "text": "It isn't that complicated.",
+       "next": "n2",
+       "quality": "ok",
+       "feedback": "Denial is weaker than showing how simple it is.",
+       "feedbackTr": "İnkâr etmek, ne kadar basit olduğunu göstermekten zayıftır."
+      },
+      {
+       "text": "Perhaps you didn't read it.",
+       "next": "n2",
+       "quality": "awkward",
+       "feedback": "A personal remark costs you the audience.",
+       "feedbackTr": "Kişisel bir söz sana dinleyicileri kaybettirir."
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Prof. Lind",
+     "line": "Better. But you {extrapolate} from a single school of ninety pupils.",
+     "lineTr": "Daha iyi. Ama doksan öğrencili tek bir okuldan genelleme yapıyorsunuz.",
+     "choices": [
+      {
+       "text": "I do, and I'd call it a promising sign rather than proof. That's precisely why we need a larger trial.",
+       "next": "n3",
+       "quality": "great",
+       "feedback": "You limit your own claim. That makes the rest more credible.",
+       "feedbackTr": "Kendi iddianı sınırladın. Bu, geri kalanı daha inandırıcı yapar."
+      },
+      {
+       "text": "Ninety is a lot.",
+       "next": "n3",
+       "quality": "awkward",
+       "feedback": "Not in this company. Admit the limit and use it.",
+       "feedbackTr": "Bu ortamda değil. Sınırı kabul et ve lehine kullan."
+      }
+     ]
+    },
+    "n3": {
+     "speaker": "Prof. Lind",
+     "line": "Then here is the real {conundrum}: how do you {reconcile} help with independence?",
+     "lineTr": "O hâlde asıl bilmece şu: Yardımla bağımsızlığı nasıl bağdaştırıyorsunuz?",
+     "choices": [
+      {
+       "text": "By taking the help away on a schedule, the way we remove the small wheels from a child's bicycle.",
+       "next": "n4a",
+       "quality": "great",
+       "feedback": "A concrete image explains more than an abstract argument.",
+       "feedbackTr": "Somut bir benzetme, soyut bir savdan daha çok şey anlatır."
+      },
+      {
+       "text": "I'm not sure one can entirely. I'd rather measure what pupils can do without it.",
+       "next": "n4b",
+       "quality": "great",
+       "feedback": "Honest doubt with a method attached is persuasive at this level.",
+       "feedbackTr": "Dürüst bir kuşkunun yanında yöntem sunmak bu düzeyde ikna eder."
+      },
+      {
+       "text": "It depends.",
+       "next": "n4b",
+       "quality": "ok",
+       "feedback": "It always does. Say on what.",
+       "feedbackTr": "Her zaman öyledir. Neye bağlı olduğunu söyle."
+      }
+     ]
+    },
+    "n4a": {
+     "speaker": "Prof. Lind",
+     "line": "Now that is a {cogent} answer. I shall steal the bicycle.",
+     "lineTr": "İşte bu ikna edici bir cevap. Bisikleti çalacağım.",
+     "choices": []
+    },
+    "n4b": {
+     "speaker": "Prof. Lind",
+     "line": "Then we agree on the question, at least. That is rarer than you think.",
+     "lineTr": "O hâlde en azından soru üzerinde anlaşıyoruz. Bu, sandığınızdan daha nadirdir.",
+     "choices": []
+    }
+   }
+  },
+  {
+   "id": "sc-bank-old-friends",
+   "level": "C2",
+   "title": "What You Said at Dinner",
+   "setting": "Last night you joked about Nora's failed business. She has come to talk.",
+   "settingTr": "Dün gece Nora'nın batan işiyle ilgili şaka yaptın. Konuşmaya geldi.",
+   "words": [
+    "euphemism",
+    "equivocal",
+    "repudiate",
+    "hubris",
+    "assuage"
+   ],
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "speaker": "Nora",
+     "line": "You called it my “learning experience”. We both know that was a {euphemism}.",
+     "lineTr": "Buna “öğrenme deneyimim” dedin. Bunun kibar bir kılıf olduğunu ikimiz de biliyoruz.",
+     "choices": [
+      {
+       "text": "It was, and it was unkind. I made a joke out of something that hurt you.",
+       "next": "n2",
+       "quality": "great",
+       "feedback": "You name what you did instead of explaining it away.",
+       "feedbackTr": "Bahane bulmak yerine ne yaptığını adıyla söyledin."
+      },
+      {
+       "text": "I'm sorry if you were offended.",
+       "next": "n2",
+       "quality": "ok",
+       "feedback": "“If” puts the problem on her. Apologise for what you said.",
+       "feedbackTr": "“If” sorunu ona yükler. Söylediğin şey için özür dile."
+      },
+      {
+       "text": "You're too sensitive.",
+       "next": "n2",
+       "quality": "awkward",
+       "feedback": "This turns a small wound into a large one.",
+       "feedbackTr": "Bu, küçük bir yarayı büyütür."
+      }
+     ]
+    },
+    "n2": {
+     "speaker": "Nora",
+     "line": "And when Paul asked what you meant, you were so {equivocal} that it was worse.",
+     "lineTr": "Paul ne demek istediğini sorunca da öyle kaçamak konuştun ki daha kötü oldu.",
+     "choices": [
+      {
+       "text": "I know. I should have {repudiated} it there and then, in front of everyone.",
+       "next": "n3",
+       "quality": "great",
+       "feedback": "You accept the second fault too, without being pushed.",
+       "feedbackTr": "Zorlanmadan ikinci hatanı da kabul ettin."
+      },
+      {
+       "text": "Paul likes to cause trouble.",
+       "next": "n3",
+       "quality": "awkward",
+       "feedback": "Changing the subject to Paul avoids your own part.",
+       "feedbackTr": "Konuyu Paul'a çekmek kendi payından kaçmaktır."
+      }
+     ]
+    },
+    "n3": {
+     "speaker": "Nora",
+     "line": "Perhaps I was to blame as well. Opening three shops in a year was pure {hubris}.",
+     "lineTr": "Belki benim de suçum vardı. Bir yılda üç dükkân açmak düpedüz kibirdi.",
+     "choices": [
+      {
+       "text": "It was brave. Most of us never risk being wrong on that scale.",
+       "next": "n4",
+       "quality": "great",
+       "feedback": "Generous without lying: you do not deny the failure.",
+       "feedbackTr": "Yalan söylemeden cömertsin: başarısızlığı inkâr etmiyorsun."
+      },
+      {
+       "text": "Well, yes, it was rather.",
+       "next": "n4",
+       "quality": "ok",
+       "feedback": "Honest, but badly timed.",
+       "feedbackTr": "Dürüst ama zamanlaması kötü."
+      }
+     ]
+    },
+    "n4": {
+     "speaker": "Nora",
+     "line": "If that was meant to {assuage} my pride, it worked. Shall we order?",
+     "lineTr": "Bunu gururumu okşamak için söylediysen işe yaradı. Sipariş verelim mi?",
+     "choices": []
+    }
+   }
+  }
+ ]
+}
