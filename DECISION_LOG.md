@@ -212,3 +212,7 @@ Explain the rule in Turkish next to the English one. A learner at A1 cannot lear
 ## v0.22.0 · Longer listening texts, one speaker each
 
 Most listening items were one sentence, which tests a detail and not understanding. New texts have several sentences and at least one tempting detail that is not the answer. Each has one speaker because each accent has one recorded voice; a dialogue read by one voice would be confusing.
+
+## v0.23.0 · New dialogues use words no text had used
+
+Planned recall in a text only works for words that some text carries. New dialogues therefore take their marked words from those no story or dialogue carried yet, at the level of the dialogue. Words of the running teaching trial stay out.
