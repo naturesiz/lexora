@@ -711,7 +711,7 @@
       "options": [
         "plays → play",
         "can → cans",
-        "the → a lot"
+        "the → an"
       ],
       "explanation": "After can, the verb has no -s: He can play the guitar.",
       "why": [
@@ -1251,13 +1251,13 @@
       "options": [
         "quietly",
         "quiet",
-        "quieting"
+        "quietness"
       ],
       "explanation": "An adverb tells us how to speak.",
       "why": [
         null,
         "'Quiet' is an adjective.",
-        "This is not the adverb."
+        "'Quietness' is a noun."
       ]
     },
     {
@@ -1646,13 +1646,13 @@
       "prompt": "She fell asleep while she ___.",
       "options": [
         "was reading",
-        "read out",
+        "reads",
         "has read"
       ],
       "explanation": "While introduces the longer action.",
       "why": [
         null,
-        "This means to read aloud and does not show an action in progress.",
+        "The present does not fit this past story.",
         "The present perfect does not fit this past story."
       ]
     },
@@ -1664,13 +1664,13 @@
       "prompt": "It was a lovely morning. The birds ___ and the sea was calm.",
       "options": [
         "were singing",
-        "sang once",
+        "have sung",
         "are singing"
       ],
       "explanation": "Use the past continuous to describe the background of a story.",
       "why": [
         null,
-        "One short song is not a background.",
+        "The present perfect does not fit this past story.",
         "The story is in the past."
       ]
     },
@@ -2043,7 +2043,7 @@
       "options": [
         "Have you finished",
         "Did you finished",
-        "Are you finished with do"
+        "Are you finish"
       ],
       "explanation": "Yet goes with the present perfect.",
       "why": [
@@ -2153,7 +2153,7 @@
         "speaks",
         "is speaking"
       ],
-      "explanation": "Nobody speaks all of it; the action matters: is + participle.",
+      "explanation": "It isn't important who speaks it, so use the passive: is + participle.",
       "why": [
         null,
         "English does not speak.",
