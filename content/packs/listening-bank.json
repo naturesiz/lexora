@@ -1,0 +1,873 @@
+{
+  "id": "bank-listening",
+  "kind": "listening",
+  "title": "Listening Bank A1–C2",
+  "version": 1,
+  "license": "Original LEXORA content, CC BY 4.0",
+  "items": [
+    {
+      "id": "l-a1-long-1",
+      "level": "A1",
+      "audio": "Hello, this is Maria from the dentist's. Your appointment is on Wednesday at ten o'clock, not on Tuesday. See you then!",
+      "q": "When is the appointment?",
+      "options": [
+        "On Wednesday",
+        "On Tuesday",
+        "At two o'clock"
+      ],
+      "explanation": "“On Wednesday at ten o'clock, not on Tuesday.”"
+    },
+    {
+      "id": "l-a1-long-2",
+      "level": "A1",
+      "audio": "Good morning, class. Today we are going to the museum. Please bring your lunch and some water. You don't need your books.",
+      "q": "What should the children bring?",
+      "options": [
+        "Food and water",
+        "Their books",
+        "Money for the bus"
+      ],
+      "explanation": "“Please bring your lunch and some water.”"
+    },
+    {
+      "id": "l-a1-long-3",
+      "level": "A1",
+      "audio": "This is my family. My father is a cook, my mother is a teacher, and my brother is still at school.",
+      "q": "What is the mother's job?",
+      "options": [
+        "She is a teacher",
+        "She is a cook",
+        "She works in a shop"
+      ],
+      "explanation": "“My mother is a teacher.” The father is the cook."
+    },
+    {
+      "id": "l-a1-long-4",
+      "level": "A1",
+      "audio": "I get up at seven, but on Sundays I stay in bed until ten. Then I have a big breakfast with my friends.",
+      "q": "What does the speaker do on Sundays?",
+      "options": [
+        "Gets up late",
+        "Works in the morning",
+        "Has breakfast alone"
+      ],
+      "explanation": "“On Sundays I stay in bed until ten.”"
+    },
+    {
+      "id": "l-a1-long-5",
+      "level": "A1",
+      "audio": "Go straight on, then turn left at the bank. The post office is next to the bakery. You can't miss it.",
+      "q": "What is the person looking for?",
+      "options": [
+        "The post office",
+        "The bank",
+        "The bakery"
+      ],
+      "explanation": "“The post office is next to the bakery.” The bank and the bakery only help you to find it."
+    },
+    {
+      "id": "l-a1-long-6",
+      "level": "A1",
+      "audio": "Welcome to Tony's Café! Today we have tomato soup, cheese sandwiches and apple cake. Sorry, there is no fish today.",
+      "q": "What can you not eat there today?",
+      "options": [
+        "Fish",
+        "Soup",
+        "Cake"
+      ],
+      "explanation": "“Sorry, there is no fish today.”"
+    },
+    {
+      "id": "l-a1-long-7",
+      "level": "A1",
+      "audio": "It's sunny this morning, but it's going to rain in the afternoon. Take an umbrella with you, and don't wear your new shoes!",
+      "q": "What will the weather be like later?",
+      "options": [
+        "Wet",
+        "Sunny",
+        "Very hot"
+      ],
+      "explanation": "“It's going to rain in the afternoon.”"
+    },
+    {
+      "id": "l-a1-long-8",
+      "level": "A1",
+      "audio": "I'd like two tickets to Brighton, please. One adult and one child. My son is only six years old.",
+      "q": "Who is going to Brighton?",
+      "options": [
+        "A parent and a child",
+        "Two children",
+        "Six people"
+      ],
+      "explanation": "“One adult and one child. My son is only six.”"
+    },
+    {
+      "id": "l-a1-long-9",
+      "level": "A1",
+      "audio": "My flat is small, but I love it. It has one bedroom and a kitchen. There isn't a garden, but there is a park across the street.",
+      "q": "What does the flat not have?",
+      "options": [
+        "A garden",
+        "A kitchen",
+        "A bedroom"
+      ],
+      "explanation": "“There isn't a garden.” The park is across the street."
+    },
+    {
+      "id": "l-a1-long-10",
+      "level": "A1",
+      "audio": "Hi Sam, it's Lucy. I can't come to the cinema tonight. I have a bad cold and I'm staying at home. Sorry!",
+      "q": "Why can't Lucy go out?",
+      "options": [
+        "She is ill",
+        "She is working",
+        "She doesn't like films"
+      ],
+      "explanation": "“I have a bad cold and I'm staying at home.”"
+    },
+    {
+      "id": "l-a1-long-11",
+      "level": "A1",
+      "audio": "The blue T-shirt is fifteen pounds and the white one is twelve. The black one is only eight pounds today.",
+      "q": "How much is the white T-shirt?",
+      "options": [
+        "Twelve pounds",
+        "Fifteen pounds",
+        "Eight pounds"
+      ],
+      "explanation": "“The white one is twelve.”"
+    },
+    {
+      "id": "l-a1-long-12",
+      "level": "A1",
+      "audio": "My grandfather is eighty, but he is very active. He swims every morning, and he walks to the shops. He doesn't have a car.",
+      "q": "How does he go to the shops?",
+      "options": [
+        "On foot",
+        "By car",
+        "By bus"
+      ],
+      "explanation": "“He walks to the shops.”"
+    },
+    {
+      "id": "l-a2-long-1",
+      "level": "A2",
+      "audio": "Hi, it's Kate. I'm calling about the bike you're selling. Is it still for sale? I can come and see it on Saturday, but I'm working on Sunday. Call me back, please.",
+      "q": "Why is Kate calling?",
+      "options": [
+        "She wants to buy a bike",
+        "She wants to sell her bike",
+        "She can't work on Saturday"
+      ],
+      "explanation": "She is calling “about the bike you're selling” and asks if it is still for sale."
+    },
+    {
+      "id": "l-a2-long-2",
+      "level": "A2",
+      "audio": "Attention, please. The swimming pool will close at five today instead of eight. The gym and the café will stay open as usual. We're sorry for any trouble.",
+      "q": "What is different today?",
+      "options": [
+        "The pool closes earlier",
+        "The café is closed",
+        "The gym opens later"
+      ],
+      "explanation": "“The swimming pool will close at five today instead of eight.”"
+    },
+    {
+      "id": "l-a2-long-3",
+      "level": "A2",
+      "audio": "First, cut the onions and fry them for five minutes. Then add the rice and the water. Don't put the salt in yet. You do that at the very end.",
+      "q": "When do you add the salt?",
+      "options": [
+        "Last of all",
+        "With the rice",
+        "Before the onions"
+      ],
+      "explanation": "“You do that at the very end.”"
+    },
+    {
+      "id": "l-a2-long-4",
+      "level": "A2",
+      "audio": "Last summer we planned to camp by the sea. It rained so much on the first night that we moved to a small hotel. We stayed there for the rest of the week.",
+      "q": "Where did they spend most of the week?",
+      "options": [
+        "In a hotel",
+        "In a tent",
+        "At a friend's house"
+      ],
+      "explanation": "After one night they moved to a hotel and “stayed there for the rest of the week.”"
+    },
+    {
+      "id": "l-a2-long-5",
+      "level": "A2",
+      "audio": "I started learning the guitar two years ago because my sister plays it. She stopped after a few months, but I still practise every evening.",
+      "q": "Who plays the guitar now?",
+      "options": [
+        "Only the speaker",
+        "Only the sister",
+        "Both of them"
+      ],
+      "explanation": "The sister “stopped after a few months, but I still practise every evening.”"
+    },
+    {
+      "id": "l-a2-long-6",
+      "level": "A2",
+      "audio": "Your parcel is too big for the letter box, so I left it with your neighbour at number twelve. You don't need to go to the post office.",
+      "q": "Where is the parcel now?",
+      "options": [
+        "At a neighbour's house",
+        "In the letter box",
+        "At the post office"
+      ],
+      "explanation": "“I left it with your neighbour at number twelve.”"
+    },
+    {
+      "id": "l-a2-long-7",
+      "level": "A2",
+      "audio": "This is a message for all visitors. Someone has left a small brown bag near the entrance. If it is yours, please come to the information desk with your name and phone number.",
+      "q": "What is the message about?",
+      "options": [
+        "A lost bag",
+        "A missing child",
+        "A new entrance"
+      ],
+      "explanation": "“Someone has left a small brown bag near the entrance.”"
+    },
+    {
+      "id": "l-a2-long-8",
+      "level": "A2",
+      "audio": "I like my new job. The people are friendly and the work is interesting. The only problem is the journey. It takes me an hour and a half to get there.",
+      "q": "What does the speaker not like?",
+      "options": [
+        "The long journey",
+        "The other workers",
+        "The boring work"
+      ],
+      "explanation": "“The only problem is the journey.”"
+    },
+    {
+      "id": "l-a2-long-9",
+      "level": "A2",
+      "audio": "We have three rooms left. The one on the first floor is the largest, but it's noisy. If you want to sleep well, take the one at the back on the third floor.",
+      "q": "Why is the third-floor room better?",
+      "options": [
+        "It is quieter",
+        "It is bigger",
+        "It costs less"
+      ],
+      "explanation": "The larger room is noisy. “If you want to sleep well,” take the one at the back."
+    },
+    {
+      "id": "l-a2-long-10",
+      "level": "A2",
+      "audio": "Take one of these tablets three times a day after food. If you don't feel better by Friday, come back and see me. And try to drink more water.",
+      "q": "Who is probably speaking?",
+      "options": [
+        "A doctor",
+        "A cook",
+        "A sports teacher"
+      ],
+      "explanation": "The speaker talks about tablets and asks the listener to “come back and see me.”"
+    },
+    {
+      "id": "l-a2-long-11",
+      "level": "A2",
+      "audio": "The match starts at three, but let's meet at two outside the station. It's a twenty-minute walk to the stadium, and I want to buy a drink first.",
+      "q": "What time are they meeting?",
+      "options": [
+        "Two o'clock",
+        "Three o'clock",
+        "Twenty past two"
+      ],
+      "explanation": "“Let's meet at two outside the station.” The match starts at three."
+    },
+    {
+      "id": "l-a2-long-12",
+      "level": "A2",
+      "audio": "I bought this phone here last week. It worked well for two days, and then the screen went black. I don't want a new one. I'd like my money back, please.",
+      "q": "What does the customer want?",
+      "options": [
+        "A refund",
+        "A new phone",
+        "A repair"
+      ],
+      "explanation": "“I don't want a new one. I'd like my money back.”"
+    },
+    {
+      "id": "l-b1-long-1",
+      "level": "B1",
+      "audio": "Welcome back to the show. My guest today gave up a well-paid job in a bank to open a bakery in her village. She works longer hours now and earns less, but she says she has never slept better.",
+      "q": "How does the guest feel about her decision?",
+      "options": [
+        "Happy with it",
+        "Worried about the money",
+        "Tired of the village"
+      ],
+      "explanation": "She earns less and works more, “but she says she has never slept better.”"
+    },
+    {
+      "id": "l-b1-long-2",
+      "level": "B1",
+      "audio": "Hi, it's your landlord. The plumber can't come tomorrow after all. He's free on Thursday morning or Friday afternoon. Could you let me know which suits you, so that somebody is at home to open the door?",
+      "q": "What does the landlord need from the listener?",
+      "options": [
+        "A choice of day",
+        "The plumber's number",
+        "A payment for the repair"
+      ],
+      "explanation": "“Could you let me know which suits you?”"
+    },
+    {
+      "id": "l-b1-long-3",
+      "level": "B1",
+      "audio": "I used to buy a coffee on the way to work every day. When I added it up, it came to almost seven hundred pounds a year. Now I bring one from home and put the difference into a holiday account.",
+      "q": "Why did the speaker change this habit?",
+      "options": [
+        "To save money",
+        "To sleep better",
+        "To get to work on time"
+      ],
+      "explanation": "The coffee cost almost seven hundred pounds a year, and now the money goes into a holiday account."
+    },
+    {
+      "id": "l-b1-long-4",
+      "level": "B1",
+      "audio": "Before we start the tour, a few words about the caves. It's cold down there, even in August, so keep your jackets on. You can take photos, but please don't use a flash, because it disturbs the bats.",
+      "q": "What are visitors asked not to do?",
+      "options": [
+        "Use a flash",
+        "Take any photos",
+        "Wear their jackets"
+      ],
+      "explanation": "Photos are allowed, “but please don't use a flash.”"
+    },
+    {
+      "id": "l-b1-long-5",
+      "level": "B1",
+      "audio": "I nearly didn't go to the party because I didn't know anyone except the host. In the end I got talking to a woman who grew up two streets away from me. We're going hiking together next week.",
+      "q": "What happened at the party?",
+      "options": [
+        "The speaker made a friend",
+        "The speaker met an old classmate",
+        "The speaker left early"
+      ],
+      "explanation": "The speaker met someone new, and they are “going hiking together next week.”"
+    },
+    {
+      "id": "l-b1-long-6",
+      "level": "B1",
+      "audio": "The online course is flexible, which is great if you have children. On the other hand, nobody reminds you to study. Half of the people in my group had given up by the third month.",
+      "q": "What is the disadvantage of the course?",
+      "options": [
+        "You must organise yourself",
+        "You have to travel far",
+        "It isn't suitable for parents"
+      ],
+      "explanation": "“Nobody reminds you to study,” so many people gave up."
+    },
+    {
+      "id": "l-b1-long-7",
+      "level": "B1",
+      "audio": "This is a passenger announcement. Because of a fallen tree on the line, trains to Oxford are running about forty minutes late. Passengers with a ticket for today may also use it tomorrow at no extra cost.",
+      "q": "What can passengers do?",
+      "options": [
+        "Travel a day later for free",
+        "Get a taxi for free",
+        "Take another line to Oxford"
+      ],
+      "explanation": "Today's tickets are also good “tomorrow at no extra cost.”"
+    },
+    {
+      "id": "l-b1-long-8",
+      "level": "B1",
+      "audio": "My son wanted a dog for years. We finally agreed, on condition that he walked it every day. That lasted about two weeks. Now guess who is out in the rain at six every morning!",
+      "q": "Who walks the dog now?",
+      "options": [
+        "The speaker",
+        "The son",
+        "A neighbour"
+      ],
+      "explanation": "The son did it for about two weeks. “Now guess who” means that the parent does it."
+    },
+    {
+      "id": "l-b1-long-9",
+      "level": "B1",
+      "audio": "If you're looking for the changing rooms, they've moved upstairs while we paint this floor. The lift is out of order today, I'm afraid, but there's an escalator just behind the shoe department.",
+      "q": "How can customers get to the changing rooms?",
+      "options": [
+        "By the escalator",
+        "By the lift",
+        "Through the shoe shop next door"
+      ],
+      "explanation": "The lift is out of order, “but there's an escalator just behind the shoe department.”"
+    },
+    {
+      "id": "l-b1-long-10",
+      "level": "B1",
+      "audio": "I read the book before I saw the film, and for once I preferred the film. The book spends a hundred pages on the war, while the film goes straight to the two sisters, and that's the best part of the story.",
+      "q": "Why did the speaker prefer the film?",
+      "options": [
+        "It focuses on the sisters",
+        "It shows more of the war",
+        "It has a happier ending"
+      ],
+      "explanation": "“The film goes straight to the two sisters, and that's the best part.”"
+    },
+    {
+      "id": "l-b1-long-11",
+      "level": "B1",
+      "audio": "We were supposed to land in Rome at noon, but there was a storm, so they sent us to Naples instead. The airline put us on a coach, and we finally reached our hotel in Rome just before midnight.",
+      "q": "How did they travel from Naples to Rome?",
+      "options": [
+        "By coach",
+        "By plane",
+        "By train"
+      ],
+      "explanation": "“The airline put us on a coach.”"
+    },
+    {
+      "id": "l-b1-long-12",
+      "level": "B1",
+      "audio": "Thanks for your application. We were impressed by your experience, but we need somebody who can start in March, and you told us you're not free until June. We'd like to keep your details for the future.",
+      "q": "Why didn't the person get the job?",
+      "options": [
+        "They can't start soon enough",
+        "They have too little experience",
+        "They applied after the closing date"
+      ],
+      "explanation": "The company needs somebody in March, and the person is “not free until June.”"
+    },
+    {
+      "id": "l-b2-long-1",
+      "level": "B2",
+      "audio": "People assume that I must hate getting up at four to bake. Honestly, that's the part I'd miss most. The streets are empty, the ovens are warm, and nobody wants anything from me for two whole hours.",
+      "q": "What does the baker like about the early start?",
+      "options": [
+        "The peace and quiet",
+        "The higher pay",
+        "Meeting the first customers"
+      ],
+      "explanation": "“Nobody wants anything from me for two whole hours.”"
+    },
+    {
+      "id": "l-b2-long-2",
+      "level": "B2",
+      "audio": "I know we agreed to share the driving, but after what happened at the roundabout, I think I'd better take over. You can choose the music, and we'll say no more about it.",
+      "q": "What does the speaker mean but not say?",
+      "options": [
+        "The listener's driving was unsafe",
+        "The listener chose a bad route",
+        "The car needs to be repaired"
+      ],
+      "explanation": "“After what happened at the roundabout, I think I'd better take over.”"
+    },
+    {
+      "id": "l-b2-long-3",
+      "level": "B2",
+      "audio": "The council says that the new cycle lanes have cut traffic by a fifth. What it doesn't mention is that the measurements were taken in July, when the schools are closed and half the city is on holiday.",
+      "q": "What does the speaker think of the council's claim?",
+      "options": [
+        "It is based on unusual conditions",
+        "It is too modest",
+        "It proves that the lanes work"
+      ],
+      "explanation": "In July the traffic is lighter anyway, so the figures may mislead."
+    },
+    {
+      "id": "l-b2-long-4",
+      "level": "B2",
+      "audio": "When I moved to Finland, I took the silence at meetings for disapproval. It took me months to realise that people were simply thinking. Now I find it hard to listen to people who answer at once.",
+      "q": "What did the speaker misunderstand at first?",
+      "options": [
+        "The meaning of silence",
+        "The language of the meetings",
+        "The rules about being on time"
+      ],
+      "explanation": "“I took the silence at meetings for disapproval,” but people were thinking."
+    },
+    {
+      "id": "l-b2-long-5",
+      "level": "B2",
+      "audio": "We tested the app with twenty users. Nobody had a problem, and I was ready to celebrate, until I noticed that only three of them had opened it after the first day. Silence isn't the same as satisfaction.",
+      "q": "What did the speaker learn?",
+      "options": [
+        "No bad news doesn't mean success",
+        "Users prefer simple apps",
+        "Twenty users are far too many"
+      ],
+      "explanation": "Nobody reported a problem, but most of the users had stopped using the app."
+    },
+    {
+      "id": "l-b2-long-6",
+      "level": "B2",
+      "audio": "You'll hear that you should drink eight glasses of water a day. There's little evidence for that number. For most healthy people, thirst is a reliable guide, although older people may need a reminder.",
+      "q": "What does the speaker advise most people to do?",
+      "options": [
+        "Drink when they feel thirsty",
+        "Drink eight glasses a day",
+        "Set a reminder every hour"
+      ],
+      "explanation": "“For most healthy people, thirst is a reliable guide.”"
+    },
+    {
+      "id": "l-b2-long-7",
+      "level": "B2",
+      "audio": "I'd recommend the flat, with one reservation. The kitchen is new and the neighbours are lovely, but the bedroom looks onto a bus stop. If you're a light sleeper, think twice before you sign anything.",
+      "q": "Who should be careful about the flat?",
+      "options": [
+        "People who wake up easily",
+        "People who love cooking",
+        "People who travel by bus"
+      ],
+      "explanation": "The bedroom looks onto a bus stop, so “a light sleeper” should think twice."
+    },
+    {
+      "id": "l-b2-long-8",
+      "level": "B2",
+      "audio": "Our sales fell in the spring, and the obvious explanation was the price rise. Yet when we spoke to customers, hardly anyone had noticed it. What annoyed them was that we'd moved the products they always buy.",
+      "q": "Why did sales actually fall?",
+      "options": [
+        "Customers couldn't find things",
+        "Prices had gone up too much",
+        "The products were of poor quality"
+      ],
+      "explanation": "Hardly anyone noticed the price. The company had “moved the products they always buy.”"
+    },
+    {
+      "id": "l-b2-long-9",
+      "level": "B2",
+      "audio": "Before you send that email, read it once more in the morning. I've never regretted waiting a night. I have, more than once, regretted a clever sentence that I wrote at eleven in the evening.",
+      "q": "What is the speaker's advice?",
+      "options": [
+        "Don't reply while you're upset or tired",
+        "Write shorter emails",
+        "Answer all your emails in the evening"
+      ],
+      "explanation": "Late messages can be regretted, so wait a night and read the email again."
+    },
+    {
+      "id": "l-b2-long-10",
+      "level": "B2",
+      "audio": "The guide told us that the bridge was built in a single summer. It's a charming story, but the records in the town hall show payments to the builders over eleven years. I didn't have the heart to correct him.",
+      "q": "Why did the speaker say nothing to the guide?",
+      "options": [
+        "Out of kindness",
+        "Out of uncertainty",
+        "To keep a secret"
+      ],
+      "explanation": "“I didn't have the heart to correct him” means that the speaker did not want to hurt him."
+    },
+    {
+      "id": "l-b2-long-11",
+      "level": "B2",
+      "audio": "I'm not saying that homework is useless. What I object to is homework that a child can't do alone, because then you're not testing the child. You're testing how much time the parents have.",
+      "q": "What kind of homework does the speaker criticise?",
+      "options": [
+        "Tasks that need a parent's help",
+        "Tasks that take a few minutes",
+        "Tasks that children find boring"
+      ],
+      "explanation": "The speaker objects to “homework that a child can't do alone.”"
+    },
+    {
+      "id": "l-b2-long-12",
+      "level": "B2",
+      "audio": "We could repair the old boiler for three hundred pounds, and it might last another winter. Or we replace it now for two thousand and stop worrying. Given that we're selling the house in the spring, I know what I'd do.",
+      "q": "What does the speaker probably prefer?",
+      "options": [
+        "Repairing the boiler",
+        "Buying a new boiler",
+        "Keeping the house for longer"
+      ],
+      "explanation": "The house will be sold in spring, so one more winter is enough."
+    },
+    {
+      "id": "l-c1-long-1",
+      "level": "C1",
+      "audio": "I've been asked whether I regret turning the offer down. Regret isn't quite the word. I'm curious about the life I'd have had, in the way you're curious about a house you once nearly bought. But I wouldn't swap.",
+      "q": "How does the speaker feel about the decision?",
+      "options": [
+        "Curious but content",
+        "Bitter and disappointed",
+        "Eager to try again"
+      ],
+      "explanation": "The speaker wonders about the other life, “but I wouldn't swap.”"
+    },
+    {
+      "id": "l-c1-long-2",
+      "level": "C1",
+      "audio": "The museum's new wing has been praised for its light, and rightly so. It's just a pity that nobody seems to have asked the people who look after the watercolours, which now have to be kept in the basement.",
+      "q": "What problem does the speaker point out?",
+      "options": [
+        "The light harms some of the works",
+        "The new wing is too dark",
+        "The basement is open to visitors"
+      ],
+      "explanation": "Watercolours are damaged by light, so they “now have to be kept in the basement.”"
+    },
+    {
+      "id": "l-c1-long-3",
+      "level": "C1",
+      "audio": "Much of what we call multitasking is really switching. Each switch costs only a fraction of a second, which is why we don't notice it. Over a working day, though, those fractions quietly add up to the hour we can't account for.",
+      "q": "What is the speaker's main point?",
+      "options": [
+        "Small interruptions add up",
+        "Multitasking saves an hour a day",
+        "People should work fewer hours"
+      ],
+      "explanation": "Each switch is short, but together they “add up to the hour we can't account for.”"
+    },
+    {
+      "id": "l-c1-long-4",
+      "level": "C1",
+      "audio": "I'd be the last person to defend the old system. It was slow, and it was unfair to newcomers. But when it failed, at least you knew whose door to knock on. With this one, you get a reference number.",
+      "q": "What does the speaker miss about the old system?",
+      "options": [
+        "Clear responsibility",
+        "Its speed",
+        "Its fairness to newcomers"
+      ],
+      "explanation": "“You knew whose door to knock on”: a person could be held responsible."
+    },
+    {
+      "id": "l-c1-long-5",
+      "level": "C1",
+      "audio": "My editor returned the first chapter with a single comment: “Where are you in all this?” I was furious for a day. Then I reread it and saw that I had written forty pages without risking an opinion.",
+      "q": "What did the editor mean?",
+      "options": [
+        "The writer's own view was missing",
+        "The chapter was too short",
+        "The story was set in the wrong place"
+      ],
+      "explanation": "The writer saw “forty pages without risking an opinion.”"
+    },
+    {
+      "id": "l-c1-long-6",
+      "level": "C1",
+      "audio": "The figures on loneliness are often quoted as though it were a disease of the old. In our survey, it was people in their early twenties who reported it most. They have hundreds of contacts, and nobody to ring at two in the morning.",
+      "q": "What did the survey show?",
+      "options": [
+        "Young adults felt loneliest",
+        "Older people had more contacts",
+        "Loneliness is falling among the young"
+      ],
+      "explanation": "“It was people in their early twenties who reported it most.”"
+    },
+    {
+      "id": "l-c1-long-7",
+      "level": "C1",
+      "audio": "She thanked the committee for its patience, for its generosity, and above all for its very detailed questions, some of which, she noted, she had already answered in the document in front of them.",
+      "q": "What was she really saying?",
+      "options": [
+        "The committee hadn't read the document properly",
+        "The committee had been very generous",
+        "She needed more time to answer"
+      ],
+      "explanation": "Her thanks are ironic: the answers were “in the document in front of them.”"
+    },
+    {
+      "id": "l-c1-long-8",
+      "level": "C1",
+      "audio": "Learning a language as an adult is humbling. You go from being the funny one at dinner to being the one who smiles and nods. What nobody tells you is that you become a far better listener on the way.",
+      "q": "What benefit does the speaker mention?",
+      "options": [
+        "Listening more carefully",
+        "Becoming funnier",
+        "Making friends at dinner"
+      ],
+      "explanation": "“You become a far better listener on the way.”"
+    },
+    {
+      "id": "l-c1-long-9",
+      "level": "C1",
+      "audio": "If the trial had failed outright, we'd have learned something. What we got instead was a result so faint that both sides now claim it as a victory, and we're no closer to an answer than we were in spring.",
+      "q": "What is wrong with the result?",
+      "options": [
+        "It is inconclusive",
+        "It was kept secret",
+        "It clearly contradicts both sides"
+      ],
+      "explanation": "The effect was “so faint that both sides now claim it as a victory.”"
+    },
+    {
+      "id": "l-c1-long-10",
+      "level": "C1",
+      "audio": "I don't doubt that the machine reads scans faster than I do. My concern is what happens to the next generation. You learn to see the rare case by looking at ten thousand ordinary ones, and those are precisely what we're handing over.",
+      "q": "What worries the doctor?",
+      "options": [
+        "New doctors will get too little practice",
+        "The machine misses ordinary cases",
+        "Scans will take more time to read"
+      ],
+      "explanation": "Skill comes from “ten thousand ordinary” scans, and the machine will now read those."
+    },
+    {
+      "id": "l-c1-long-11",
+      "level": "C1",
+      "audio": "You could argue that the festival has become a victim of its own success. The village that charmed the first visitors now has three car parks and a queue for the church, and the locals leave for the week.",
+      "q": "What has happened to the village?",
+      "options": [
+        "Its popularity has spoiled it",
+        "It has lost its visitors",
+        "It has cancelled the festival"
+      ],
+      "explanation": "“A victim of its own success”: too many visitors destroyed what was charming."
+    },
+    {
+      "id": "l-c1-long-12",
+      "level": "C1",
+      "audio": "I was told to expect a difficult man. What I found was somebody who had simply stopped pretending to agree. Once you realised that his silence was honest and his praise was rare, he was the easiest colleague in the building.",
+      "q": "What did the speaker come to value in the man?",
+      "options": [
+        "His honesty",
+        "His cheerful manner",
+        "His willingness to agree"
+      ],
+      "explanation": "He “had simply stopped pretending to agree,” and his silence was honest."
+    },
+    {
+      "id": "l-c2-long-1",
+      "level": "C2",
+      "audio": "He has, I'm told, a first-rate mind. One would never guess it from the memoir, which circles its subject for four hundred pages like a taxi driver who is paid by the mile and has no wish to alarm the passenger.",
+      "q": "What is the criticism of the memoir?",
+      "options": [
+        "It is long and never gets to the point",
+        "It reveals too much about its subject",
+        "It frightens its readers"
+      ],
+      "explanation": "The taxi image is about needless length: the book “circles its subject for four hundred pages.”"
+    },
+    {
+      "id": "l-c2-long-2",
+      "level": "C2",
+      "audio": "The apology, when it finally came, was a masterpiece of the passive voice. Mistakes had been made; feelings had, regrettably, been hurt. By whom was a matter on which the statement maintained a dignified silence.",
+      "q": "What did the statement fail to do?",
+      "options": [
+        "Name anyone responsible",
+        "Admit that errors had happened",
+        "Express any regret"
+      ],
+      "explanation": "“By whom” is what the statement kept silent about."
+    },
+    {
+      "id": "l-c2-long-3",
+      "level": "C2",
+      "audio": "We like to say that history is written by the victors. It would be truer to say that it's written by those who kept the paperwork. Whole kingdoms have vanished from the story for want of a dry cupboard.",
+      "q": "What does the speaker believe shapes history?",
+      "options": [
+        "Which records survive",
+        "Who wins the wars",
+        "How large a kingdom is"
+      ],
+      "explanation": "History is “written by those who kept the paperwork.”"
+    },
+    {
+      "id": "l-c2-long-4",
+      "level": "C2",
+      "audio": "I have no quarrel with nostalgia, provided it's honest about its dates. The golden age my neighbour longs for ended, as far as I can establish, on the afternoon he turned nineteen.",
+      "q": "What is the speaker implying about the neighbour?",
+      "options": [
+        "He misses his own youth",
+        "He knows a lot about history",
+        "He dislikes younger people"
+      ],
+      "explanation": "The “golden age” ended when he “turned nineteen,” so he really misses being young."
+    },
+    {
+      "id": "l-c2-long-5",
+      "level": "C2",
+      "audio": "The proposal isn't so much wrong as unfinished. It tells us with admirable precision what will be demolished, and then, on the question of what is to replace it, takes refuge in the word “vibrant”.",
+      "q": "What is missing from the proposal?",
+      "options": [
+        "A concrete plan for the new development",
+        "A clear list of buildings to be removed",
+        "A lively style"
+      ],
+      "explanation": "On what comes next it only offers a vague word: it “takes refuge in the word ‘vibrant’.”"
+    },
+    {
+      "id": "l-c2-long-6",
+      "level": "C2",
+      "audio": "She was asked if she'd forgiven him, and she thought about it for longer than the interviewer would have liked. “I've stopped rehearsing the argument,” she said at last. “I suspect that's as near as most of us get.”",
+      "q": "What does her answer show?",
+      "options": [
+        "She has let go without fully forgiving",
+        "She is still preparing for a confrontation",
+        "She forgave him long ago"
+      ],
+      "explanation": "She has “stopped rehearsing the argument,” which is close to forgiveness, but not the same."
+    },
+    {
+      "id": "l-c2-long-7",
+      "level": "C2",
+      "audio": "There's a kind of expert who is never wrong because he is never specific. Markets may fall, he warns, unless they rise. I'd sooner trust somebody with a poor record and the courage to have kept one.",
+      "q": "Whom does the speaker respect more?",
+      "options": [
+        "Those who make clear predictions and sometimes fail",
+        "Those who are never proved wrong",
+        "Those who warn against every risk"
+      ],
+      "explanation": "A “poor record” exists only if somebody made claims that could be checked."
+    },
+    {
+      "id": "l-c2-long-8",
+      "level": "C2",
+      "audio": "Translating a joke is rather like moving a soufflé between houses. It can be done, and there are people who have done it, but what arrives is generally admired for having survived rather than for its taste.",
+      "q": "What does the speaker say about translated jokes?",
+      "options": [
+        "They rarely stay as funny",
+        "They are impossible to translate",
+        "They often improve on the way"
+      ],
+      "explanation": "The joke may survive, but it is not admired “for its taste.”"
+    },
+    {
+      "id": "l-c2-long-9",
+      "level": "C2",
+      "audio": "It was put to me that the delay was a blessing, since it gave us time to reflect. I've reflected. My conclusion is that people who call delays blessings are seldom the ones standing in the unheated hall.",
+      "q": "What is the speaker's attitude to the delay?",
+      "options": [
+        "Annoyed",
+        "Grateful",
+        "Indifferent"
+      ],
+      "explanation": "The remark about “the ones standing in the unheated hall” is sarcastic."
+    },
+    {
+      "id": "l-c2-long-10",
+      "level": "C2",
+      "audio": "The committee didn't reject her findings. It did something far more effective: it welcomed them warmly, commissioned a further study, and scheduled the discussion for a date by which everybody concerned would have retired.",
+      "q": "What did the committee really do?",
+      "options": [
+        "Buried the findings politely",
+        "Acted on the findings quickly",
+        "Rejected the findings openly"
+      ],
+      "explanation": "Warm words and a very late date make sure that nothing will happen."
+    },
+    {
+      "id": "l-c2-long-11",
+      "level": "C2",
+      "audio": "What strikes me about the letters is how little they protest. He mentions the hunger once, in brackets, between a remark about the weather and a question about the roses. You could read them twice and miss it.",
+      "q": "Why does the speaker find the letters moving?",
+      "options": [
+        "They barely mention great suffering",
+        "They tell the story of the war in detail",
+        "They are full of angry protests"
+      ],
+      "explanation": "The hunger is mentioned “once, in brackets,” and could easily be missed."
+    },
+    {
+      "id": "l-c2-long-12",
+      "level": "C2",
+      "audio": "To her admirers she never compromised; to her colleagues she never listened. Both, I think, were talking about the same afternoon in the same room, and neither was being unfair.",
+      "q": "What is the speaker's view of the two opinions?",
+      "options": [
+        "Both are true of the same behaviour",
+        "Only her admirers knew her well",
+        "Her colleagues were being unkind"
+      ],
+      "explanation": "“Neither was being unfair”: a strength and a fault can be the same thing."
+    }
+  ]
+}

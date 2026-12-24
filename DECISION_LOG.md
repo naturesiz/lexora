@@ -208,3 +208,7 @@ Keep two questions per passage, because the daily plan counts two passages of tw
 A topic lesson asks up to eight questions, so fewer than eight meant the same set every time. Fill every topic before adding more topics than needed.
 
 Explain the rule in Turkish next to the English one. A learner at A1 cannot learn a rule from a sentence that is harder than the rule. Questions and answer notes stay in English.
+
+## v0.22.0 · Longer listening texts, one speaker each
+
+Most listening items were one sentence, which tests a detail and not understanding. New texts have several sentences and at least one tempting detail that is not the answer. Each has one speaker because each accent has one recorded voice; a dialogue read by one voice would be confusing.

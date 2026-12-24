@@ -119,7 +119,7 @@ function Feedback({ q, r }: { q: Question; r: AnswerResult }) {
       {!r.correct && q.format !== 'match' && <div><span className="muted">{t('common.answer')}:</span> <strong>{q.answer}</strong></div>}
       {r.typo && <div><span className="muted">{t('common.answer')}:</span> <strong>{q.answer}</strong></div>}
       {why && <div>{why}</div>}
-      <div className="muted">{q.explanation}</div>
+      <div className="muted" style={{ whiteSpace: 'pre-line' }}>{q.explanation}</div>
       <TrReveal text={q.translation} />
     </div>
   )

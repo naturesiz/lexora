@@ -91,9 +91,9 @@ it('repeats the longest unseen passages once everything near the level is read',
 it('prefers listening items that were not heard yet', () => {
   data.profile.level.listening = 'B1'
   const own = content.listening.filter(l => l.level === 'B1').map(l => l.id)
-  const heard = own.slice(0, 2)
+  const heard = own.slice(0, -6)
   const ids = ask('listening', heard.map(id => answered(id, 'listening', 1))).map(q => q.itemId)
-  expect(ids.sort()).toEqual(own.slice(2).sort())
+  expect(ids.sort()).toEqual(own.slice(-6).sort())
 })
 
 it('fills a grammar lesson and stops repeating a mistake once it is corrected', () => {

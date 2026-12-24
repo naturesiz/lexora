@@ -96,3 +96,12 @@ it('every word outside the teaching trial has six contexts, each used once in th
   // The words of the trial must not change while it runs.
   for (const id of frozen) expect(content.wordById.get(id)!.examples, id).toHaveLength(2)
 })
+
+it('offers twenty listening texts at every level, half of them longer than a sentence or two', () => {
+  for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
+    const items = content.listening.filter(l => l.level === level)
+    expect(items.length, level).toBeGreaterThanOrEqual(20)
+    expect(items.filter(l => l.audio.split(' ').length >= 18).length, level).toBeGreaterThanOrEqual(10)
+  }
+  expect(new Set(content.listening.map(l => l.audio)).size).toBe(content.listening.length)
+})
