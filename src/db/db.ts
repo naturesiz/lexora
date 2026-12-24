@@ -52,10 +52,13 @@ export class LexoraDB extends Dexie {
     this.version(6).stores({}).upgrade(() => {
       // natureStreak starts with the next review. Guessing it from old answers could hide a word too early.
     })
+    this.version(7).stores({}).upgrade(() => {
+      // relearn is set only when the learner adds a word to the Lasting tab.
+    })
   }
 }
 
-export const DB_SCHEMA_VERSION = 6
+export const DB_SCHEMA_VERSION = 7
 
 export let db = new LexoraDB()
 

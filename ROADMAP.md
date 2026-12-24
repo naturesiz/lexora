@@ -121,3 +121,7 @@ Have a bilingual editor read the new sentences. Extend the winning lesson of the
 ## v0.13.0 follow-up
 
 On iPad, check that the backup file can be saved to Files from the installed app. Compare delayed recall of spaced and daily Nature words once both have 7-day results.
+
+## v0.25.0 follow-up
+
+On iPad, check the six tabs at enlarged text size and a full session offline. After ten delayed answers, compare the first-try result with Nature's day-one and day-seven recall before promoting the method.

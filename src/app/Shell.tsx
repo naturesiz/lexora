@@ -1,9 +1,11 @@
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
-import { BarChart3, BookOpen, Compass, Home, Library, Settings, Users } from 'lucide-react'
+import { BarChart3, BookOpen, Compass, Home, Repeat2, Library, Settings, Users } from 'lucide-react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useProfile, useT } from '../state/hooks'
 import { Avatar, SettingsButton } from '../components/ui'
 import { db } from '../db/db'
+import { isRelearnDue } from '../engine/relearn'
+import { dateKey } from '../lib/date'
 import { useApp } from '../state/app'
 
 export function BrandMark({ size = 26 }: { size?: number }) {
@@ -27,9 +29,14 @@ export function Shell() {
     () => db.wordStates.where('[profileId+due]').between([p.id, 0], [p.id, Date.now()], true, true).filter((s) => s.status === 'review' || s.status === 'learning').count(),
     [p.id],
   )
+  const lasting = useLiveQuery(
+    () => db.wordStates.where('profileId').equals(p.id).filter(s => isRelearnDue(s, dateKey())).count(),
+    [p.id, pathname],
+  )
   const items = [
     { to: '/', icon: Home, label: t('nav.today'), end: true },
     { to: '/learn', icon: BookOpen, label: t('nav.learn'), count: due || undefined },
+    { to: '/lasting', icon: Repeat2, label: t('nav.lasting'), count: lasting || undefined },
     { to: '/practice', icon: Compass, label: t('nav.practice') },
     { to: '/progress', icon: BarChart3, label: t('nav.progress') },
     { to: '/words', icon: Library, label: t('nav.words') },

@@ -6,6 +6,8 @@ import type {
 } from './types'
 import { uid } from '../lib/id'
 import { dateKey } from '../lib/date'
+import { reviewGrade } from './reviewGrade'
+import { relearnAfter } from '../engine/relearn'
 import { updateDna } from '../engine/dna'
 import { newCard, retrievability, review as fsrsReview, type ReviewRating } from '../engine/fsrs'
 import type { AnswerResult, Question } from '../engine/questions/types'
@@ -266,6 +268,38 @@ export async function reviewWord(profileId: string, wordId: string, rating: Revi
     await db.reviewLogs.add(entry)
     await bumpDaily(profileId, { reviews: 1, activeMs: Math.min(ms, MAX_ACTIVE_MS) }, now)
     return next
+  })
+}
+
+/* ------------------------------------------------------------------ lasting tab */
+
+export async function startRelearn(profileId: string, wordId: string, cue: string) {
+  const text = cue.trim()
+  await patchState(profileId, wordId, s => ({ relearn: { sessions: [], ...s.relearn, cue: text || undefined } }))
+}
+
+/** Leaves the review schedule and answers of the word untouched. */
+export async function stopRelearn(profileId: string, wordId: string) {
+  await patchState(profileId, wordId, () => ({ relearn: undefined }))
+}
+
+/**
+ * One answer in the Lasting tab. A new word enters FSRS with its first success.
+ * On later days the first answer counts as a review; retries follow the shown answer and never do.
+ */
+export async function answerRelearn(profileId: string, q: Question, r: AnswerResult) {
+  const wordId = q.wordId!
+  const today = dateKey()
+  const before = await getState(profileId, wordId)
+  const relearn = before.relearn ?? { sessions: [] }
+  const recalled = r.correct && !r.hintUsed
+  const missed = relearn.missed === today
+  const context = !before.card ? 'learn' : missed || !relearn.sessions.length ? 'practice' : 'review'
+  const rating = context === 'review' ? await reviewGrade(profileId, q, r) : null
+  await recordAnswer(profileId, q, r, context, async () => {
+    await patchState(profileId, wordId, () => ({ relearn: relearnAfter(relearn, recalled, today) }))
+    if (rating) await reviewWord(profileId, wordId, rating, r.ms)
+    else if (context === 'learn' && recalled) await graduateWord(profileId, wordId, missed ? 2 : 3)
   })
 }
 

@@ -12,7 +12,7 @@
   position: fixed; inset: auto 0 0 0; z-index: 40;
   height: calc(var(--tabbar-height) + var(--safe-bottom));
   padding: 0 calc(var(--safe-right) + var(--space-2)) var(--safe-bottom) calc(var(--safe-left) + var(--space-2));
-  display: grid; grid-template-columns: repeat(5, 1fr);
+  display: grid; grid-template-columns: repeat(6, 1fr);
   background: color-mix(in srgb, var(--c-bg-elevated) 86%, transparent);
   backdrop-filter: saturate(1.6) blur(18px); -webkit-backdrop-filter: saturate(1.6) blur(18px);
   border-top: 1px solid var(--c-border);
@@ -222,3 +222,7 @@ dialog.overlay::backdrop { background: transparent; }
 @media (max-width: 899px) { .main .page > .page-header:first-child, .main .page > .row-between:first-child, .main .page > .row:first-child { padding-right: var(--touch); } }
 
 .voice-options { width: 100%; min-width: 0; text-overflow: ellipsis; }
+
+/* Numbered steps of the Lasting tab */
+.lasting-steps { margin: 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+.list-row input[type='checkbox'] { width: 22px; height: 22px; flex: none; accent-color: var(--c-ink); }
