@@ -23,6 +23,8 @@ const PlacementSession = lazy(() => import('../features/placement/PlacementSessi
 const QuizSession = lazy(() => import('../features/practice/QuizSession').then(m => ({ default: m.QuizSession })))
 
 // Secondary screens are code-split to keep first load fast.
+const LastingScreen = lazy(() => import('../features/lasting/LastingScreen'))
+const LastingSession = lazy(() => import('../features/lasting/LastingSession'))
 const PracticeScreen = lazy(() => import('../features/practice/PracticeScreen'))
 const MistakeLab = lazy(() => import('../features/practice/MistakeLab'))
 const RadarScreen = lazy(() => import('../features/practice/RadarScreen'))
@@ -75,9 +77,11 @@ export function App() {
                 <Route path="/session/learn" element={<LearnSession />} />
                 <Route path="/session/review" element={<ReviewSession />} />
                 <Route path="/session/quiz" element={<QuizSession />} />
+                <Route path="/session/lasting" element={<LastingSession />} />
                 <Route element={<Shell />}>
                   <Route index element={<TodayScreen />} />
                   <Route path="/learn" element={<LearnScreen />} />
+                  <Route path="/lasting" element={<LastingScreen />} />
                   <Route path="/practice" element={<PracticeScreen />} />
                   <Route path="/practice/mistakes" element={<MistakeLab />} />
                   <Route path="/practice/radar" element={<RadarScreen />} />

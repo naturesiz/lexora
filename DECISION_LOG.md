@@ -220,3 +220,11 @@ Planned recall in a text only works for words that some text carries. New dialog
 ## v0.24.0 · Every word occurs in a story or dialogue
 
 A learner should meet each word outside its own lesson. New words added to the vocabulary therefore need a story or dialogue in the same release; the test fails otherwise. The words of the running teaching trial are the only exception.
+
+## v0.25.0 · Successive relearning in its own tab
+
+Chosen because it combines the two effects with the best support, recall and spacing, and adds a rule the app lacked: a missed word returns the same day until it is recalled. Rawson and Dunlosky (2022) report 68% against 26% after a week for spaced and massed recall. Guessing before learning was rejected because it hurt cued recall in three experiments with foreign words (PMC8673917). The learner writes their own link because links with recall beat rereading in Qu et al. (2024).
+
+The gaps of 1, 3 and 7 days are a product choice. A meta-analysis found equal and expanding gaps equivalent.
+
+Keep it apart from Learn and Nature, so neither changes. Store the days in the word state, because a hint or a mistake must survive leaving the session. Only the first answer of a later day counts as a review. A retry follows the shown answer.
