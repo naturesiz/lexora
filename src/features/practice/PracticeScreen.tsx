@@ -3,11 +3,12 @@ import { BookText, ChevronRight, ClipboardCheck, Headphones, Map, MessagesSquare
 import { content } from '../../content/study'
 import { CEFR_LEVELS } from '../../content/schema'
 import { PageHeader, LevelBadge } from '../../components/ui'
-import { useProfile, useT } from '../../state/hooks'
+import { useLang, useProfile, useT } from '../../state/hooks'
 
 export default function PracticeScreen() {
   const t = useT()
   const p = useProfile()
+  const lang = useLang()
   const modules = [
     { to: '/practice/exam', icon: ClipboardCheck, title: t('practice.exam'), sub: t('practice.examSub') },
     { to: '/practice/mistakes', icon: Wrench, title: t('practice.mistakes'), sub: t('practice.mistakesSub') },
@@ -51,7 +52,10 @@ export default function PracticeScreen() {
           {CEFR_LEVELS.flatMap((l) => content.grammarTopics.filter((g) => g.level === l)).map((g) => (
             <Link key={g.id} to={`/session/quiz?preset=topic&topic=${g.id}`} className="list-row list-row-link">
               <LevelBadge level={g.level} />
-              <span className="grow">{g.title}</span>
+              <span className="grow">
+                {g.title}
+                {lang === 'tr' && <span className="subtle" style={{ display: 'block', fontSize: 'var(--text-xs)' }}>{g.titleTr}</span>}
+              </span>
               <span className="subtle" style={{ fontSize: 'var(--text-xs)' }}>{content.grammarItems.filter((i) => i.topic === g.id).length}</span>
               <ChevronRight size={16} className="subtle" />
             </Link>

@@ -291,3 +291,13 @@ There are 40 reading passages instead of 10: at least six per level, where A1 to
 Reading practice and the mixed exam offer unread passages of the learner's level first, then unread ones of the neighbouring levels, then the longest unseen. Before, the choice was random and repeated the same text. Listening practice follows the same order.
 
 The placement test draws from the same passages. Not verified: physical iPad behavior and review by a bilingual editor.
+
+## Grammar (v0.21.0)
+
+There are 34 grammar topics instead of 18, and each has eight questions; most had three to five. That makes 272 questions instead of 80. The new topics include the present continuous, can, prepositions of time, future forms, obligation, used to, wish, the causative, contrast linkers and past modals.
+
+Every topic has a short Turkish explanation in the Turkish interface, and the topic list shows Turkish names.
+
+Grammar practice asks questions whose last answer was wrong first, then new ones, then the longest unseen. Before, a mistake stayed at the front even after it was corrected.
+
+The mixed exam and the placement test draw from the same questions. Not verified: physical iPad behavior and review by a bilingual editor.

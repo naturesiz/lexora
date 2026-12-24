@@ -63,6 +63,7 @@ export const grammarTopicSchema = z.object({
   title: z.string(),
   titleTr: z.string(),
   summary: z.string(),
+  summaryTr: z.string().optional(),
   rules: z.array(z.string()),
   examples: z.array(z.string()),
 })

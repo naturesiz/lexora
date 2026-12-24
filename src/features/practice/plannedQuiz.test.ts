@@ -95,3 +95,20 @@ it('prefers listening items that were not heard yet', () => {
   const ids = ask('listening', heard.map(id => answered(id, 'listening', 1))).map(q => q.itemId)
   expect(ids.sort()).toEqual(own.slice(2).sort())
 })
+
+it('fills a grammar lesson and stops repeating a mistake once it is corrected', () => {
+  for (const topic of content.grammarTopics) {
+    const quiz = buildQuiz(new URLSearchParams('preset=topic&topic=' + topic.id), data)
+    expect(quiz.questions, topic.id).toHaveLength(8)
+    expect(topic.summaryTr, topic.id).toBeTruthy()
+  }
+  data.profile.level.grammar = 'B1'
+  const [wrong, corrected] = content.grammarItems.filter(g => g.level === 'B1').map(g => g.id) as [string, string]
+  const miss = (id: string) => ({ ...answered(id, 'grammar', 1), correct: false })
+  const attempts = [answered(corrected, 'grammar', 2), miss(corrected), miss(wrong)]
+  for (let i = 0; i < 20; i++) {
+    const ids = ask('grammar', attempts).map(q => q.itemId)
+    expect(ids[0]).toBe(wrong)
+    expect(ids).not.toContain(corrected)
+  }
+})
