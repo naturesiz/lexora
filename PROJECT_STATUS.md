@@ -333,3 +333,11 @@ A new main tab teaches up to five chosen words by successive relearning. Day one
 Words of the teaching trial cannot be added. Nature keeps its three words and daily review. Words started in the tab are not taught again in Learn and do not join the daily Nature review.
 
 Checked with unit tests and Chromium E2E on desktop and iPhone 13 sizes. Not verified: physical iPad behavior and whether the method works better for this learner.
+
+## New words (v0.26.0)
+
+The word bank has 663 words instead of 603: ten new ones at each level from A1 to C2. Each has a definition, a Turkish meaning, six example sentences with translations, a check question, a drawn scene and recordings in both voices. The B2 words also have a contrast pair. Six new stories, one per level, use all sixty, which makes 98 stories.
+
+A word that the learner had added to their own list before it joined the bank keeps its own card, examples and progress.
+
+Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to every new recording.

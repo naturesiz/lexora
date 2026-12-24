@@ -17,7 +17,7 @@ Personal vocabulary uses contextual examples for study. Further work includes fe
 | 0 | Architecture, tooling, git | ✅ done |
 | 1 | PWA infrastructure, design system | ✅ done |
 | 2 | Multi-user profiles | ✅ done — profile reset includes levels and progress in one transaction |
-| 3 | Flashcards, word bank (603 words) | ✅ done |
+| 3 | Flashcards, word bank (663 words) | ✅ done |
 | 4 | FSRS + learning algorithm (DNA, score) | ✅ done — retries respect prerequisites and resume includes prior mistakes |
 | 5 | Adaptive placement test | Optional upper-band checks and per-skill uncertainty. Independent calibration pending. |
 | 6 | Adaptive question engine | ✅ done — all answer positions allowed by Fisher–Yates. Practice and exam targets exclude suspended words |
