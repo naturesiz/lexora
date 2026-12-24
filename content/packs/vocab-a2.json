@@ -2,7 +2,7 @@
   "id": "core-vocab-a2",
   "kind": "vocabulary",
   "title": "Core Vocabulary A2",
-  "version": 3,
+  "version": 4,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -3649,6 +3649,1126 @@
           "She was asleep on a seat"
         ],
         "ex": 3
+      }
+    },
+    {
+      "id": "bring",
+      "word": "bring",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/brɪŋ/",
+      "tr": "getirmek",
+      "definition": "to take something with you to a place",
+      "examples": [
+        "You can {bring} a friend to the party.",
+        "She {brought} me soup when I was ill.",
+        "{Bring} your passport to the airport.",
+        "The waiter {brought} the wrong plate."
+      ],
+      "examplesTr": [
+        "Partiye bir arkadaşını getirebilirsin.",
+        "Ben hastayken bana çorba getirdi.",
+        "Havaalanına pasaportunu getir.",
+        "Garson yanlış tabağı getirdi."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "take"
+      ],
+      "family": [
+        "brought (v, past)"
+      ],
+      "collocations": [
+        "bring a friend",
+        "bring back"
+      ],
+      "check": {
+        "q": "What mistake did the waiter make?",
+        "options": [
+          "He brought the wrong plate",
+          "He forgot the soup",
+          "He took a passport"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "break",
+      "word": "break",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/breɪk/",
+      "tr": "kırmak, kırılmak",
+      "definition": "to make something go into pieces or stop working",
+      "examples": [
+        "Be careful, or you will {break} the glass.",
+        "He {broke} his arm when he fell off his bike.",
+        "The washing machine {broke} last night.",
+        "Eggs {break} very easily."
+      ],
+      "examplesTr": [
+        "Dikkat et, yoksa bardağı kıracaksın.",
+        "Bisikletten düşünce kolunu kırdı.",
+        "Çamaşır makinesi dün gece bozuldu.",
+        "Yumurtalar çok kolay kırılır."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "repair"
+      ],
+      "family": [
+        "broke (v, past)",
+        "broken (adj)"
+      ],
+      "collocations": [
+        "break a glass",
+        "break your arm"
+      ],
+      "check": {
+        "q": "How did he break his arm?",
+        "options": [
+          "He fell off his bike",
+          "He dropped a glass",
+          "At work in the night"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "fall",
+      "word": "fall",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/fɔːl/",
+      "tr": "düşmek",
+      "definition": "to go down quickly to the ground",
+      "examples": [
+        "The leaves {fall} from the trees in autumn.",
+        "She {fell} on the ice and laughed.",
+        "Don't put the cup there, it will {fall}.",
+        "The picture {fell} off the wall in the storm."
+      ],
+      "examplesTr": [
+        "Sonbaharda ağaçlardan yapraklar düşer.",
+        "Buzda düştü ve güldü.",
+        "Bardağı oraya koyma, düşer.",
+        "Fırtınada tablo duvardan düştü."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "rise"
+      ],
+      "family": [
+        "fell (v, past)"
+      ],
+      "collocations": [
+        "fall down",
+        "fall asleep",
+        "fall off"
+      ],
+      "check": {
+        "q": "What did she do after she fell on the ice?",
+        "options": [
+          "She laughed",
+          "She called a doctor",
+          "She cried for a long time"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "grow",
+      "word": "grow",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "science",
+        "daily"
+      ],
+      "ipa": "/ɡrəʊ/",
+      "tr": "büyümek, yetiştirmek",
+      "definition": "to become bigger, or to help plants do this",
+      "examples": [
+        "My grandparents {grow} tomatoes in their garden.",
+        "Children {grow} very quickly.",
+        "He {grew} five centimetres last year.",
+        "Nothing {grows} on this side of the mountain."
+      ],
+      "examplesTr": [
+        "Büyükannemle büyükbabam bahçelerinde domates yetiştirir.",
+        "Çocuklar çok hızlı büyür.",
+        "Geçen yıl beş santimetre uzadı.",
+        "Dağın bu yanında hiçbir şey yetişmez."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "grew (v, past)",
+        "growth (n)"
+      ],
+      "collocations": [
+        "grow up",
+        "grow vegetables",
+        "grow fast"
+      ],
+      "check": {
+        "q": "What do the grandparents grow?",
+        "options": [
+          "Tomatoes",
+          "Apples",
+          "Flowers for the town market"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "laugh",
+      "word": "laugh",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/lɑːf/",
+      "tr": "gülmek",
+      "definition": "to make a sound because something is funny",
+      "examples": [
+        "We {laughed} at his funny hat.",
+        "My brother always makes me {laugh}.",
+        "She {laughs} at her own jokes.",
+        "Nobody {laughed} when the clown fell into the water."
+      ],
+      "examplesTr": [
+        "Komik şapkasına güldük.",
+        "Erkek kardeşim beni hep güldürür.",
+        "Kendi şakalarına güler.",
+        "Palyaço suya düşünce kimse gülmedi."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "cry"
+      ],
+      "family": [
+        "laughed (v, past)",
+        "laughter (n)"
+      ],
+      "collocations": [
+        "laugh at",
+        "make someone laugh"
+      ],
+      "check": {
+        "q": "What was funny about him?",
+        "options": [
+          "His hat",
+          "His voice",
+          "The way he walked in the water"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "push",
+      "word": "push",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/pʊʃ/",
+      "tr": "itmek",
+      "definition": "to move something away from you with your hands",
+      "examples": [
+        "We had to {push} the car up the hill.",
+        "{Push} this button to open the door.",
+        "A man {pushed} me on the train and said nothing.",
+        "The nurse {pushed} his wheelchair into the sun."
+      ],
+      "examplesTr": [
+        "Arabayı tepeye kadar itmek zorunda kaldık.",
+        "Kapıyı açmak için bu düğmeye bas.",
+        "Trende bir adam beni itti ve hiçbir şey demedi.",
+        "Hemşire tekerlekli sandalyesini güneşe doğru itti."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "pull"
+      ],
+      "family": [
+        "pushed (v, past)"
+      ],
+      "collocations": [
+        "push a button",
+        "push the door",
+        "push hard"
+      ],
+      "check": {
+        "q": "How do you open the door?",
+        "options": [
+          "You push a button",
+          "You use a key",
+          "You ask the nurse"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "wear",
+      "word": "wear",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/weə/",
+      "tr": "giymek, takmak",
+      "definition": "to have clothes or glasses on your body",
+      "examples": [
+        "He {wears} the same blue coat every winter.",
+        "You must {wear} a helmet on a motorbike.",
+        "She {wore} her mother's dress to the wedding.",
+        "I only {wear} glasses when I read."
+      ],
+      "examplesTr": [
+        "Her kış aynı mavi paltoyu giyer.",
+        "Motosiklette kask takmak zorundasın.",
+        "Düğünde annesinin elbisesini giydi.",
+        "Yalnızca okurken gözlük takarım."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wore (v, past)"
+      ],
+      "collocations": [
+        "wear a coat",
+        "wear glasses",
+        "wear a uniform"
+      ],
+      "check": {
+        "q": "Whose dress did she wear?",
+        "options": [
+          "Her mother's",
+          "Her sister's",
+          "One from an expensive shop"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "collect",
+      "word": "collect",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/kəˈlekt/",
+      "tr": "toplamak, biriktirmek",
+      "definition": "to get things and keep them together",
+      "examples": [
+        "My uncle {collects} old radios.",
+        "We {collected} shells on the beach.",
+        "The teacher will {collect} your homework tomorrow.",
+        "The school is {collecting} money for a new library."
+      ],
+      "examplesTr": [
+        "Dayım eski radyoları biriktirir.",
+        "Plajda deniz kabuğu topladık.",
+        "Öğretmen ödevlerinizi yarın toplayacak.",
+        "Okul yeni bir kütüphane için para topluyor."
+      ],
+      "synonyms": [
+        "gather"
+      ],
+      "antonyms": [],
+      "family": [
+        "collection (n)",
+        "collector (n)"
+      ],
+      "collocations": [
+        "collect stamps",
+        "collect money"
+      ],
+      "check": {
+        "q": "Why does the school need money?",
+        "options": [
+          "For a new library",
+          "For old radios",
+          "To clean the beach"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "complete",
+      "word": "complete",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "academic",
+        "daily"
+      ],
+      "ipa": "/kəmˈpliːt/",
+      "tr": "tamamlamak",
+      "definition": "to finish something or add what is missing",
+      "examples": [
+        "Please {complete} this form in blue ink.",
+        "She {completed} the puzzle in one evening.",
+        "{Complete} the sentences with the correct word.",
+        "They {completed} the new road two months early."
+      ],
+      "examplesTr": [
+        "Lütfen bu formu mavi mürekkeple doldurun.",
+        "Yapbozu bir akşamda tamamladı.",
+        "Cümleleri doğru kelimeyle tamamlayın.",
+        "Yeni yolu iki ay erken tamamladılar."
+      ],
+      "synonyms": [
+        "finish"
+      ],
+      "antonyms": [
+        "start"
+      ],
+      "family": [
+        "completely (adv)",
+        "completion (n)"
+      ],
+      "collocations": [
+        "complete a form",
+        "complete a course"
+      ],
+      "check": {
+        "q": "When was the new road ready?",
+        "options": [
+          "Earlier than planned",
+          "Two months late",
+          "In one evening"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "bridge",
+      "word": "bridge",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "travel"
+      ],
+      "ipa": "/brɪdʒ/",
+      "tr": "köprü",
+      "definition": "something built over a river or road so that people can cross it",
+      "examples": [
+        "We walked across the old {bridge}.",
+        "There is a café under the {bridge}.",
+        "The {bridge} is closed because of strong wind.",
+        "Istanbul has famous {bridges} between two continents."
+      ],
+      "examplesTr": [
+        "Eski köprüden yürüyerek geçtik.",
+        "Köprünün altında bir kafe var.",
+        "Köprü kuvvetli rüzgâr yüzünden kapalı.",
+        "İstanbul'un iki kıta arasında ünlü köprüleri var."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bridges (n, plural)"
+      ],
+      "collocations": [
+        "cross a bridge",
+        "stone bridge",
+        "under the bridge"
+      ],
+      "check": {
+        "q": "Why can't people use the bridge?",
+        "options": [
+          "The wind is strong",
+          "It is too old",
+          "There is a café on it"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "country",
+      "word": "country",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "travel"
+      ],
+      "ipa": "/ˈkʌntri/",
+      "tr": "ülke",
+      "definition": "an area of land with its own government",
+      "examples": [
+        "She has friends in every {country} of Europe.",
+        "Which {country} do you want to visit?",
+        "Canada is a very big {country}.",
+        "People from twenty {countries} work in this hotel."
+      ],
+      "examplesTr": [
+        "Avrupa'nın her ülkesinde arkadaşı var.",
+        "Hangi ülkeyi ziyaret etmek istiyorsun?",
+        "Kanada çok büyük bir ülkedir.",
+        "Bu otelde yirmi ülkeden insan çalışıyor."
+      ],
+      "synonyms": [
+        "nation"
+      ],
+      "antonyms": [],
+      "family": [
+        "countries (n, plural)"
+      ],
+      "collocations": [
+        "foreign country",
+        "in this country",
+        "live in another country"
+      ],
+      "check": {
+        "q": "Who works in this hotel?",
+        "options": [
+          "People from many countries",
+          "Only people from Canada",
+          "A family"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "culture",
+      "word": "culture",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "travel",
+        "general"
+      ],
+      "ipa": "/ˈkʌltʃə/",
+      "tr": "kültür",
+      "definition": "the way of life, art and ideas of a group of people",
+      "examples": [
+        "Tea is an important part of our {culture}.",
+        "You learn about a {culture} through its food.",
+        "In some {cultures}, people take off their shoes at the door.",
+        "The museum shows the {culture} of the mountain villages."
+      ],
+      "examplesTr": [
+        "Çay kültürümüzün önemli bir parçası.",
+        "Bir kültürü yemekleri sayesinde tanırsın.",
+        "Bazı kültürlerde insanlar ayakkabılarını kapıda çıkarır.",
+        "Müze dağ köylerinin kültürünü gösteriyor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cultural (adj)"
+      ],
+      "collocations": [
+        "local culture",
+        "food culture",
+        "different cultures"
+      ],
+      "check": {
+        "q": "What can food teach you about?",
+        "options": [
+          "A culture",
+          "Your health",
+          "The price of tea"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "idea",
+      "word": "idea",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/aɪˈdɪə/",
+      "tr": "fikir",
+      "definition": "a thought or plan in your mind",
+      "examples": [
+        "I have an {idea} for your birthday.",
+        "Walking home was a bad {idea} in this rain.",
+        "The best {ideas} come to me in the shower.",
+        "It was my sister's {idea} to paint the door yellow."
+      ],
+      "examplesTr": [
+        "Doğum günün için bir fikrim var.",
+        "Bu yağmurda eve yürümek kötü bir fikirdi.",
+        "En iyi fikirler aklıma duşta gelir.",
+        "Kapıyı sarıya boyamak kız kardeşimin fikriydi."
+      ],
+      "synonyms": [
+        "thought"
+      ],
+      "antonyms": [],
+      "family": [
+        "ideas (n, plural)"
+      ],
+      "collocations": [
+        "good idea",
+        "have an idea",
+        "new idea"
+      ],
+      "check": {
+        "q": "Where does the speaker think best?",
+        "options": [
+          "In the shower",
+          "On long walks in the rain",
+          "At work"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "mistake",
+      "word": "mistake",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "academic",
+        "daily"
+      ],
+      "ipa": "/mɪˈsteɪk/",
+      "tr": "hata",
+      "definition": "something that is not right",
+      "examples": [
+        "I made a {mistake} on the first page.",
+        "He took my coat by {mistake}.",
+        "Everybody makes {mistakes} when they learn a language.",
+        "There is a {mistake} in the bill. We didn't order fish."
+      ],
+      "examplesTr": [
+        "İlk sayfada bir hata yaptım.",
+        "Yanlışlıkla benim paltomu aldı.",
+        "Dil öğrenirken herkes hata yapar.",
+        "Hesapta bir hata var. Biz balık sipariş etmedik."
+      ],
+      "synonyms": [
+        "error"
+      ],
+      "antonyms": [],
+      "family": [
+        "mistakes (n, plural)",
+        "mistaken (adj)"
+      ],
+      "collocations": [
+        "make a mistake",
+        "by mistake",
+        "spelling mistake"
+      ],
+      "check": {
+        "q": "What is wrong with the bill?",
+        "options": [
+          "It has fish on it",
+          "It is on the first page",
+          "It is too cheap"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "future",
+      "word": "future",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈfjuːtʃə/",
+      "tr": "gelecek",
+      "definition": "the time that will come after now",
+      "examples": [
+        "Nobody knows the {future}.",
+        "In the {future}, cars may drive themselves.",
+        "They are saving money for their children's {future}.",
+        "She wants to be a pilot in the {future}."
+      ],
+      "examplesTr": [
+        "Geleceği kimse bilemez.",
+        "Gelecekte arabalar kendi kendine gidebilir.",
+        "Çocuklarının geleceği için para biriktiriyorlar.",
+        "Gelecekte pilot olmak istiyor."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "past"
+      ],
+      "family": [
+        "futures (n, plural)"
+      ],
+      "collocations": [
+        "in the future",
+        "plan for the future",
+        "bright future"
+      ],
+      "check": {
+        "q": "What are the parents saving for?",
+        "options": [
+          "Their children's future",
+          "A car that drives itself",
+          "A flight"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "example",
+      "word": "example",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ɪɡˈzɑːmpl/",
+      "tr": "örnek",
+      "definition": "one thing that shows what others are like",
+      "examples": [
+        "Can you give me an {example}?",
+        "This house is a good {example} of old Turkish style.",
+        "The dictionary has three {examples} for each word.",
+        "For {example}, you can cycle to work instead of driving."
+      ],
+      "examplesTr": [
+        "Bana bir örnek verebilir misin?",
+        "Bu ev eski Türk tarzının iyi bir örneği.",
+        "Sözlükte her kelime için üç örnek var.",
+        "Örneğin işe arabayla gitmek yerine bisikletle gidebilirsin."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "examples (n, plural)"
+      ],
+      "collocations": [
+        "for example",
+        "give an example",
+        "good example"
+      ],
+      "check": {
+        "q": "What does the dictionary give for each word?",
+        "options": [
+          "Three examples",
+          "A picture",
+          "One long story in old Turkish"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "adventure",
+      "word": "adventure",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "travel"
+      ],
+      "ipa": "/ədˈventʃə/",
+      "tr": "macera",
+      "definition": "an exciting trip or experience",
+      "examples": [
+        "Our trip to the desert was a real {adventure}.",
+        "She writes {adventure} stories for children.",
+        "He left his job and went to look for {adventure}.",
+        "Missing the last train became a small {adventure}."
+      ],
+      "examplesTr": [
+        "Çöl gezimiz gerçek bir maceraydı.",
+        "Çocuklar için macera hikâyeleri yazıyor.",
+        "İşini bıraktı ve macera aramaya gitti.",
+        "Son treni kaçırmak küçük bir maceraya dönüştü."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "adventurous (adj)"
+      ],
+      "collocations": [
+        "have an adventure",
+        "adventure film"
+      ],
+      "check": {
+        "q": "What did he do before he looked for adventure?",
+        "options": [
+          "He left his job",
+          "He wrote a story",
+          "He missed the last train"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "boring",
+      "word": "boring",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈbɔːrɪŋ/",
+      "tr": "sıkıcı",
+      "definition": "not interesting",
+      "examples": [
+        "The film was so {boring} that I fell asleep.",
+        "Sundays are never {boring} at my grandmother's house.",
+        "He has a {boring} job, but the money is good.",
+        "Eating the same lunch every day gets {boring}."
+      ],
+      "examplesTr": [
+        "Film o kadar sıkıcıydı ki uyuyakaldım.",
+        "Büyükannemin evinde pazar günleri hiç sıkıcı değildir.",
+        "İşi sıkıcı ama parası iyi.",
+        "Her gün aynı öğle yemeğini yemek sıkıcı oluyor."
+      ],
+      "synonyms": [
+        "dull"
+      ],
+      "antonyms": [
+        "interesting"
+      ],
+      "family": [
+        "bored (adj)",
+        "boredom (n)"
+      ],
+      "collocations": [
+        "boring film",
+        "boring job",
+        "get boring"
+      ],
+      "check": {
+        "q": "What is good about his job?",
+        "options": [
+          "The money",
+          "The long holidays",
+          "His lunch every day"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "different",
+      "word": "different",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈdɪfrənt/",
+      "tr": "farklı",
+      "definition": "not the same",
+      "examples": [
+        "My sister and I are very {different}.",
+        "He wears a {different} tie every day.",
+        "City life is {different} from life in a village.",
+        "We tried six {different} kinds of cheese."
+      ],
+      "examplesTr": [
+        "Kız kardeşimle ben çok farklıyız.",
+        "Her gün farklı bir kravat takar.",
+        "Şehir hayatı köy hayatından farklıdır.",
+        "Altı farklı peynir çeşidi denedik."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "same"
+      ],
+      "family": [
+        "difference (n)",
+        "differently (adv)"
+      ],
+      "collocations": [
+        "different from",
+        "completely different"
+      ],
+      "check": {
+        "q": "What does he change every day?",
+        "options": [
+          "His tie",
+          "His shirt",
+          "The kind of cheese he eats"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "friendly",
+      "word": "friendly",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈfrendli/",
+      "tr": "cana yakın, dostça",
+      "definition": "kind and pleasant to other people",
+      "examples": [
+        "The people in this village are very {friendly}.",
+        "Don't worry, my dog is {friendly}.",
+        "A {friendly} driver helped us with our bags.",
+        "She gave me a {friendly} smile on my first day."
+      ],
+      "examplesTr": [
+        "Bu köyün insanları çok cana yakın.",
+        "Merak etme, köpeğim cana yakındır.",
+        "Cana yakın bir şoför çantalarımıza yardım etti.",
+        "İlk günümde bana dostça gülümsedi."
+      ],
+      "synonyms": [
+        "kind"
+      ],
+      "antonyms": [
+        "unfriendly"
+      ],
+      "family": [
+        "friend (n)",
+        "friendship (n)"
+      ],
+      "collocations": [
+        "friendly people",
+        "friendly face",
+        "friendly to"
+      ],
+      "check": {
+        "q": "How did the driver help?",
+        "options": [
+          "With the bags",
+          "With a map",
+          "He gave them his dog"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "important",
+      "word": "important",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ɪmˈpɔːtnt/",
+      "tr": "önemli",
+      "definition": "that matters a lot",
+      "examples": [
+        "Sleep is {important} for your health.",
+        "I have an {important} meeting this morning.",
+        "It is {important} to drink water in hot weather.",
+        "Keep this letter. It is very {important}."
+      ],
+      "examplesTr": [
+        "Uyku sağlığın için önemlidir.",
+        "Bu sabah önemli bir toplantım var.",
+        "Sıcak havada su içmek önemlidir.",
+        "Bu mektubu sakla. Çok önemli."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "unimportant"
+      ],
+      "family": [
+        "importance (n)"
+      ],
+      "collocations": [
+        "important question",
+        "very important",
+        "important meeting"
+      ],
+      "check": {
+        "q": "What is important in hot weather?",
+        "options": [
+          "Drinking water",
+          "Sleeping more",
+          "Going to meetings early"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "lonely",
+      "word": "lonely",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈləʊnli/",
+      "tr": "yalnız",
+      "definition": "sad because you are not with other people",
+      "examples": [
+        "He felt {lonely} in the new city.",
+        "The old man is {lonely}, so I visit him on Fridays.",
+        "Are you ever {lonely} when you travel alone?",
+        "It is a {lonely} house on top of a hill."
+      ],
+      "examplesTr": [
+        "Yeni şehirde kendini yalnız hissediyordu.",
+        "Yaşlı adam yalnız, bu yüzden cuma günleri onu ziyaret ederim.",
+        "Tek başına seyahat ederken hiç yalnızlık çeker misin?",
+        "Bir tepenin üstünde ıssız bir ev."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "loneliness (n)"
+      ],
+      "collocations": [
+        "feel lonely",
+        "lonely life"
+      ],
+      "check": {
+        "q": "Why does the speaker visit the old man?",
+        "options": [
+          "He has no company",
+          "He is ill",
+          "He lives on top of a hill"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "ready",
+      "word": "ready",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈredi/",
+      "tr": "hazır",
+      "definition": "prepared so that you can start or use something",
+      "examples": [
+        "Dinner will be {ready} in ten minutes.",
+        "Are you {ready} to leave?",
+        "It takes him an hour to get {ready}.",
+        "Your car will be {ready} on Thursday, after the repair."
+      ],
+      "examplesTr": [
+        "Akşam yemeği on dakikaya hazır olur.",
+        "Çıkmaya hazır mısın?",
+        "Hazırlanması bir saat sürer.",
+        "Arabanız tamirden sonra perşembe günü hazır olacak."
+      ],
+      "synonyms": [
+        "prepared"
+      ],
+      "antonyms": [],
+      "family": [
+        "readiness (n)"
+      ],
+      "collocations": [
+        "get ready",
+        "ready to go",
+        "dinner is ready"
+      ],
+      "check": {
+        "q": "What happens before Thursday?",
+        "options": [
+          "The car is repaired",
+          "Dinner is cooked",
+          "He gets a new car"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "perhaps",
+      "word": "perhaps",
+      "pos": "adverb",
+      "level": "A2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/pəˈhæps/",
+      "tr": "belki",
+      "definition": "it is possible, but not sure",
+      "examples": [
+        "{Perhaps} she didn't hear the phone.",
+        "{Perhaps} we should ask somebody for help.",
+        "It will take two or {perhaps} three hours.",
+        "He is late. {Perhaps} his bus broke down."
+      ],
+      "examplesTr": [
+        "Belki telefonu duymamıştır.",
+        "Belki birinden yardım istemeliyiz.",
+        "İki, belki de üç saat sürecek.",
+        "Geç kaldı. Belki otobüsü bozulmuştur."
+      ],
+      "synonyms": [
+        "maybe"
+      ],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "perhaps not",
+        "perhaps later"
+      ],
+      "check": {
+        "q": "What may be the reason that he is late?",
+        "options": [
+          "A problem with the bus",
+          "A long phone call",
+          "He is asleep"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "carefully",
+      "word": "carefully",
+      "pos": "adverb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈkeəfəli/",
+      "tr": "dikkatle",
+      "definition": "with a lot of attention",
+      "examples": [
+        "Read the question {carefully} before you answer.",
+        "She {carefully} carried the cake to the table.",
+        "Please drive {carefully}. There is ice on the road.",
+        "He {carefully} opened the box with the kitten inside."
+      ],
+      "examplesTr": [
+        "Cevaplamadan önce soruyu dikkatle oku.",
+        "Pastayı dikkatle masaya taşıdı.",
+        "Lütfen dikkatli sür. Yolda buz var.",
+        "İçinde yavru kedi olan kutuyu dikkatle açtı."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "carelessly"
+      ],
+      "family": [
+        "careful (adj)",
+        "care (n)"
+      ],
+      "collocations": [
+        "listen carefully",
+        "drive carefully",
+        "read carefully"
+      ],
+      "check": {
+        "q": "Why should you drive carefully?",
+        "options": [
+          "The road has ice on it",
+          "There is a cat in the car",
+          "It is dark"
+        ],
+        "ex": 2
       }
     }
   ]

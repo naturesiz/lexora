@@ -186,3 +186,9 @@ Rereading feels like knowing. Hide the text and ask for the words, and offer thi
 Plan the recall from existing attempts (`textId@wordId`) instead of a new table, so backups and old versions keep working. Keep it apart from FSRS: a story is extra practice and must not move a word's review date.
 
 Mark target forms in the content instead of guessing them from the spelling. Guessing missed irregular forms such as "forgot".
+
+## v0.18.0 · Same shape for every new word
+
+Keep the package from v0.16.0 (four sentences, Turkish lines, check question, scene, both voices) instead of adding thinner entries. A word without contexts cannot be taught by the current lesson.
+
+List accepted sentence orders by hand and test that the tiles can spell them. A general rule for moving adverbs would also accept wrong English.

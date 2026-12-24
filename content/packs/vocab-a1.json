@@ -2,7 +2,7 @@
   "id": "core-vocab-a1",
   "kind": "vocabulary",
   "title": "Core Vocabulary A1",
-  "version": 3,
+  "version": 4,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -3666,6 +3666,1123 @@
           "The children",
           "Her neighbours",
           "The people at work"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "bed",
+      "word": "bed",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/bed/",
+      "tr": "yatak",
+      "definition": "a piece of furniture that you sleep on",
+      "examples": [
+        "My {bed} is next to the window.",
+        "The cat sleeps on my {bed} every night.",
+        "She is ill, so she is in {bed} today.",
+        "There are two {beds} in our hotel room."
+      ],
+      "examplesTr": [
+        "Yatağım pencerenin yanında.",
+        "Kedi her gece yatağımda uyuyor.",
+        "Hasta, bu yüzden bugün yatakta.",
+        "Otel odamızda iki yatak var."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "beds (n, plural)",
+        "bedroom (n)"
+      ],
+      "collocations": [
+        "go to bed",
+        "in bed",
+        "make the bed"
+      ],
+      "check": {
+        "q": "Why is she in bed today?",
+        "options": [
+          "She is ill",
+          "She is on holiday",
+          "The hotel is closed"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "bag",
+      "word": "bag",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "travel"
+      ],
+      "ipa": "/bæɡ/",
+      "tr": "çanta",
+      "definition": "something that you use to carry things",
+      "examples": [
+        "There is an apple in my {bag}.",
+        "Your {bag} is very heavy. What is in it?",
+        "He left his {bag} on the bus.",
+        "I need two {bags} for all this food."
+      ],
+      "examplesTr": [
+        "Çantamda bir elma var.",
+        "Çantan çok ağır. İçinde ne var?",
+        "Çantasını otobüste unuttu.",
+        "Bu kadar yiyecek için iki torbaya ihtiyacım var."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "school bag",
+        "shopping bag",
+        "pack a bag"
+      ],
+      "check": {
+        "q": "Where is his bag now?",
+        "options": [
+          "On the bus",
+          "At home, under the table",
+          "In the shop"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "key",
+      "word": "key",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/kiː/",
+      "tr": "anahtar",
+      "definition": "a small metal thing that opens a lock",
+      "examples": [
+        "I can't find the {key} to my room.",
+        "The {key} is under the big plant.",
+        "She gave a {key} to her neighbour.",
+        "Whose car {keys} are these?"
+      ],
+      "examplesTr": [
+        "Odamın anahtarını bulamıyorum.",
+        "Anahtar büyük saksının altında.",
+        "Komşusuna bir anahtar verdi.",
+        "Bu araba anahtarları kimin?"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "keys (n, plural)"
+      ],
+      "collocations": [
+        "car key",
+        "door key",
+        "lose your keys"
+      ],
+      "check": {
+        "q": "What is under the big plant?",
+        "options": [
+          "A key",
+          "A small cat",
+          "Some money"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "phone",
+      "word": "phone",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "technology"
+      ],
+      "ipa": "/fəʊn/",
+      "tr": "telefon",
+      "definition": "something you use to talk to a person in another place",
+      "examples": [
+        "My {phone} is in the kitchen.",
+        "Dad is on the {phone} with Grandma.",
+        "What is your {phone} number?",
+        "Please turn off your {phones} in the cinema."
+      ],
+      "examplesTr": [
+        "Telefonum mutfakta.",
+        "Babam büyükannemle telefonda konuşuyor.",
+        "Telefon numaran kaç?",
+        "Sinemada lütfen telefonlarınızı kapatın."
+      ],
+      "synonyms": [
+        "telephone"
+      ],
+      "antonyms": [],
+      "family": [
+        "phones (n, plural)"
+      ],
+      "collocations": [
+        "answer the phone",
+        "phone number",
+        "on the phone"
+      ],
+      "check": {
+        "q": "Who is Dad on the phone with?",
+        "options": [
+          "Grandma",
+          "His teacher",
+          "A man from the cinema"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "garden",
+      "word": "garden",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈɡɑːdn/",
+      "tr": "bahçe",
+      "definition": "a place next to a house with grass and flowers",
+      "examples": [
+        "There are red flowers in the {garden}.",
+        "We eat in the {garden} when it is warm.",
+        "Their {garden} has three apple trees.",
+        "A small bird comes to our {garden} every day."
+      ],
+      "examplesTr": [
+        "Bahçede kırmızı çiçekler var.",
+        "Hava ılıkken bahçede yemek yeriz.",
+        "Bahçelerinde üç elma ağacı var.",
+        "Bahçemize her gün küçük bir kuş geliyor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "gardens (n, plural)",
+        "gardener (n)"
+      ],
+      "collocations": [
+        "in the garden",
+        "flower garden"
+      ],
+      "check": {
+        "q": "When do they eat in the garden?",
+        "options": [
+          "When it is warm",
+          "Every day in winter",
+          "Only at night"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "rain",
+      "word": "rain",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/reɪn/",
+      "tr": "yağmur",
+      "definition": "water that falls from the clouds",
+      "examples": [
+        "I like the sound of {rain}.",
+        "The children are playing in the {rain}.",
+        "There is a lot of {rain} in spring here.",
+        "After the {rain}, the streets were clean."
+      ],
+      "examplesTr": [
+        "Yağmurun sesini severim.",
+        "Çocuklar yağmurda oynuyor.",
+        "Burada ilkbaharda çok yağmur yağar.",
+        "Yağmurdan sonra sokaklar temizdi."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rainy (adj)"
+      ],
+      "collocations": [
+        "heavy rain",
+        "in the rain",
+        "light rain"
+      ],
+      "check": {
+        "q": "How were the streets after the rain?",
+        "options": [
+          "Clean",
+          "Full of people",
+          "Very noisy and dark"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "night",
+      "word": "night",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/naɪt/",
+      "tr": "gece",
+      "definition": "the time when it is dark and people sleep",
+      "examples": [
+        "The city is beautiful at {night}.",
+        "My sister is a nurse and works at {night}.",
+        "Last {night} I read until two o'clock.",
+        "We stayed there for three {nights}."
+      ],
+      "examplesTr": [
+        "Şehir geceleri çok güzel.",
+        "Ablam hemşire ve geceleri çalışıyor.",
+        "Dün gece saat ikiye kadar okudum.",
+        "Orada üç gece kaldık."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "day"
+      ],
+      "family": [
+        "nights (n, plural)",
+        "tonight (adv)"
+      ],
+      "collocations": [
+        "at night",
+        "last night",
+        "good night"
+      ],
+      "check": {
+        "q": "What does the sister do at night?",
+        "options": [
+          "She works",
+          "She reads until two",
+          "She walks in the city"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "week",
+      "word": "week",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/wiːk/",
+      "tr": "hafta",
+      "definition": "seven days",
+      "examples": [
+        "I swim three times a {week}.",
+        "My exam is next {week}.",
+        "There are fifty-two {weeks} in a year.",
+        "She calls her parents every {week}."
+      ],
+      "examplesTr": [
+        "Haftada üç kez yüzerim.",
+        "Sınavım gelecek hafta.",
+        "Bir yılda elli iki hafta vardır.",
+        "Anne babasını her hafta arar."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "weeks (n, plural)",
+        "weekly (adj)",
+        "weekend (n)"
+      ],
+      "collocations": [
+        "next week",
+        "last week",
+        "once a week"
+      ],
+      "check": {
+        "q": "When is the exam?",
+        "options": [
+          "Next week",
+          "Tomorrow morning",
+          "In a year"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "mother",
+      "word": "mother",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈmʌðə/",
+      "tr": "anne",
+      "definition": "a woman who has a child",
+      "examples": [
+        "My {mother} makes very good soup.",
+        "Her {mother} is a bus driver.",
+        "The little cat is looking for its {mother}.",
+        "Two {mothers} are talking at the school door."
+      ],
+      "examplesTr": [
+        "Annem çok güzel çorba yapar.",
+        "Annesi otobüs şoförü.",
+        "Yavru kedi annesini arıyor.",
+        "Okulun kapısında iki anne konuşuyor."
+      ],
+      "synonyms": [
+        "mum"
+      ],
+      "antonyms": [
+        "father"
+      ],
+      "family": [
+        "mothers (n, plural)"
+      ],
+      "collocations": [
+        "my mother",
+        "young mother"
+      ],
+      "check": {
+        "q": "What is her mother's job?",
+        "options": [
+          "Bus driver",
+          "Teacher",
+          "She makes soup in a restaurant"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "name",
+      "word": "name",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/neɪm/",
+      "tr": "isim, ad",
+      "definition": "the word that you use for a person or thing",
+      "examples": [
+        "What is the {name} of your school?",
+        "Write your {name} at the top of the page.",
+        "Our dog's {name} is Biscuit.",
+        "She knows the {names} of all the birds."
+      ],
+      "examplesTr": [
+        "Okulunun adı ne?",
+        "Adını sayfanın üstüne yaz.",
+        "Köpeğimizin adı Biscuit.",
+        "Bütün kuşların adlarını biliyor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "names (n, plural)"
+      ],
+      "collocations": [
+        "first name",
+        "family name",
+        "full name"
+      ],
+      "check": {
+        "q": "What do you write at the top of the page?",
+        "options": [
+          "Your name",
+          "The name of your school",
+          "The date"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "colour",
+      "word": "colour",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈkʌlə/",
+      "tr": "renk",
+      "definition": "red, blue, green and yellow are examples of this",
+      "examples": [
+        "What {colour} is your new car?",
+        "Green is the {colour} of my room.",
+        "She has socks in every {colour}.",
+        "The {colours} of the sky are beautiful this evening."
+      ],
+      "examplesTr": [
+        "Yeni araban ne renk?",
+        "Odamın rengi yeşil.",
+        "Her renkten çorabı var.",
+        "Bu akşam gökyüzünün renkleri çok güzel."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "colours (n, plural)",
+        "colourful (adj)"
+      ],
+      "collocations": [
+        "favourite colour",
+        "bright colour"
+      ],
+      "check": {
+        "q": "What does she have in every colour?",
+        "options": [
+          "Socks",
+          "New cars",
+          "Flowers for her room"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "animal",
+      "word": "animal",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "science"
+      ],
+      "ipa": "/ˈænɪml/",
+      "tr": "hayvan",
+      "definition": "a living thing like a dog, a fish or a bird",
+      "examples": [
+        "The elephant is a very big {animal}.",
+        "There are a lot of {animals} on my uncle's farm.",
+        "What is your favourite {animal}?",
+        "Some {animals} sleep all winter."
+      ],
+      "examplesTr": [
+        "Fil çok büyük bir hayvandır.",
+        "Amcamın çiftliğinde bir sürü hayvan var.",
+        "En sevdiğin hayvan hangisi?",
+        "Bazı hayvanlar bütün kış uyur."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "animals (n, plural)"
+      ],
+      "collocations": [
+        "wild animal",
+        "farm animal"
+      ],
+      "check": {
+        "q": "What do some animals do all winter?",
+        "options": [
+          "They sleep",
+          "They eat a lot",
+          "They go to a farm"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "give",
+      "word": "give",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ɡɪv/",
+      "tr": "vermek",
+      "definition": "to put something in another person's hands",
+      "examples": [
+        "Can you {give} me the salt?",
+        "He {gives} his old books to the library.",
+        "She {gave} the baby some water.",
+        "My aunt {gave} me a blue bike."
+      ],
+      "examplesTr": [
+        "Bana tuzu verir misin?",
+        "Eski kitaplarını kütüphaneye veriyor.",
+        "Bebeğe biraz su verdi.",
+        "Teyzem bana mavi bir bisiklet verdi."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "take"
+      ],
+      "family": [
+        "gave (v, past)",
+        "gift (n)"
+      ],
+      "collocations": [
+        "give a present",
+        "give me",
+        "give back"
+      ],
+      "check": {
+        "q": "What did the aunt give?",
+        "options": [
+          "A bike",
+          "Some old books",
+          "Salt and water"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "take",
+      "word": "take",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/teɪk/",
+      "tr": "almak, götürmek",
+      "definition": "to get something in your hand or carry it with you",
+      "examples": [
+        "{Take} an umbrella with you today.",
+        "I {take} the bus to work.",
+        "He {took} the last piece of cake.",
+        "She {takes} her son to school at eight."
+      ],
+      "examplesTr": [
+        "Bugün yanına şemsiye al.",
+        "İşe otobüsle giderim.",
+        "Pastanın son dilimini aldı.",
+        "Oğlunu saat sekizde okula götürüyor."
+      ],
+      "synonyms": [
+        "get"
+      ],
+      "antonyms": [
+        "give"
+      ],
+      "family": [
+        "took (v, past)"
+      ],
+      "collocations": [
+        "take a photo",
+        "take the bus",
+        "take with you"
+      ],
+      "check": {
+        "q": "What did he take?",
+        "options": [
+          "Some cake",
+          "An umbrella",
+          "The bus to school"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "ask",
+      "word": "ask",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ɑːsk/",
+      "tr": "sormak, istemek",
+      "definition": "to say a question to somebody",
+      "examples": [
+        "Can I {ask} you a question?",
+        "She {asked} a man the way to the station.",
+        "My son {asks} \"why\" all day.",
+        "{Ask} your teacher for a new book."
+      ],
+      "examplesTr": [
+        "Sana bir soru sorabilir miyim?",
+        "Bir adama istasyonun yolunu sordu.",
+        "Oğlum bütün gün \"neden\" diye sorar.",
+        "Öğretmeninden yeni bir kitap iste."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "answer"
+      ],
+      "family": [
+        "asked (v, past)"
+      ],
+      "collocations": [
+        "ask a question",
+        "ask for help"
+      ],
+      "check": {
+        "q": "What did she ask the man?",
+        "options": [
+          "The way to the station",
+          "His name",
+          "Why he was late"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "start",
+      "word": "start",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/stɑːt/",
+      "tr": "başlamak",
+      "definition": "to do the first part of something",
+      "examples": [
+        "The film {starts} at nine o'clock.",
+        "It {started} to snow in the afternoon.",
+        "Children here {start} school at six.",
+        "Let's {start} with an easy question."
+      ],
+      "examplesTr": [
+        "Film saat dokuzda başlıyor.",
+        "Öğleden sonra kar yağmaya başladı.",
+        "Burada çocuklar okula altı yaşında başlar.",
+        "Kolay bir soruyla başlayalım."
+      ],
+      "synonyms": [
+        "begin"
+      ],
+      "antonyms": [
+        "stop"
+      ],
+      "family": [
+        "started (v, past)"
+      ],
+      "collocations": [
+        "start work",
+        "start again",
+        "start school"
+      ],
+      "check": {
+        "q": "What started in the afternoon?",
+        "options": [
+          "The snow",
+          "The film",
+          "A lesson for small children"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "stop",
+      "word": "stop",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/stɒp/",
+      "tr": "durmak, bırakmak",
+      "definition": "to not move or not do something any more",
+      "examples": [
+        "Please {stop} the car here.",
+        "The bus {stops} in front of our house.",
+        "The baby {stopped} crying when she saw the dog.",
+        "We {stopped} for a coffee on the way."
+      ],
+      "examplesTr": [
+        "Lütfen arabayı burada durdur.",
+        "Otobüs evimizin önünde duruyor.",
+        "Bebek köpeği görünce ağlamayı bıraktı.",
+        "Yolda bir kahve için durduk."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "start"
+      ],
+      "family": [
+        "stopped (v, past)"
+      ],
+      "collocations": [
+        "stop work",
+        "stop here",
+        "bus stop"
+      ],
+      "check": {
+        "q": "Why did the baby stop crying?",
+        "options": [
+          "She saw the dog",
+          "She got some milk",
+          "The bus came"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "swim",
+      "word": "swim",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/swɪm/",
+      "tr": "yüzmek",
+      "definition": "to move through water with your arms and legs",
+      "examples": [
+        "I can {swim}, but not very fast.",
+        "We {swam} in the sea every day.",
+        "Ducks {swim} on the lake near our house.",
+        "My grandfather {swims} in cold water in January."
+      ],
+      "examplesTr": [
+        "Yüzebiliyorum ama çok hızlı değil.",
+        "Her gün denizde yüzdük.",
+        "Evimizin yakınındaki gölde ördekler yüzer.",
+        "Büyükbabam ocakta soğuk suda yüzer."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "swam (v, past)",
+        "swimmer (n)",
+        "swimming (n)"
+      ],
+      "collocations": [
+        "swim in the sea",
+        "go swimming"
+      ],
+      "check": {
+        "q": "What is special about the grandfather?",
+        "options": [
+          "He swims in cold water",
+          "He has a lot of ducks",
+          "He lives in the sea"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "dance",
+      "word": "dance",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/dɑːns/",
+      "tr": "dans etmek",
+      "definition": "to move your body to music",
+      "examples": [
+        "They {danced} together all evening.",
+        "She {dances} in the kitchen when she cooks.",
+        "Can you {dance} the tango?",
+        "My father never {dances} at weddings."
+      ],
+      "examplesTr": [
+        "Bütün akşam birlikte dans ettiler.",
+        "Yemek yaparken mutfakta dans eder.",
+        "Tango yapabilir misin?",
+        "Babam düğünlerde hiç dans etmez."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "danced (v, past)",
+        "dancer (n)"
+      ],
+      "collocations": [
+        "dance to music",
+        "dance together"
+      ],
+      "check": {
+        "q": "When does she dance?",
+        "options": [
+          "When she cooks",
+          "At weddings",
+          "After school with her father"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "sing",
+      "word": "sing",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/sɪŋ/",
+      "tr": "şarkı söylemek",
+      "definition": "to make music with your voice",
+      "examples": [
+        "We {sing} in the car on long trips.",
+        "She {sings} to her baby at night.",
+        "The birds start to {sing} at five in the morning.",
+        "Everybody {sang} \"Happy Birthday\" to me."
+      ],
+      "examplesTr": [
+        "Uzun yolculuklarda arabada şarkı söyleriz.",
+        "Geceleri bebeğine şarkı söyler.",
+        "Kuşlar sabah beşte ötmeye başlar.",
+        "Herkes bana \"Mutlu Yıllar\" şarkısını söyledi."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sang (v, past)",
+        "singer (n)",
+        "song (n)"
+      ],
+      "collocations": [
+        "sing a song",
+        "sing in a group"
+      ],
+      "check": {
+        "q": "Where do they sing on long trips?",
+        "options": [
+          "In the car",
+          "In a hotel",
+          "At the station with friends"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "young",
+      "word": "young",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/jʌŋ/",
+      "tr": "genç, küçük",
+      "definition": "not old",
+      "examples": [
+        "My teacher is very {young}.",
+        "The film is not for {young} children.",
+        "She is {younger} than her brother.",
+        "Many {young} people live in this street."
+      ],
+      "examplesTr": [
+        "Öğretmenim çok genç.",
+        "Film küçük çocuklar için değil.",
+        "Erkek kardeşinden küçük.",
+        "Bu sokakta birçok genç yaşıyor."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "old"
+      ],
+      "family": [
+        "younger (adj, comparative)",
+        "youth (n)"
+      ],
+      "collocations": [
+        "young people",
+        "young child"
+      ],
+      "check": {
+        "q": "Who should not see the film?",
+        "options": [
+          "Young children",
+          "Teachers",
+          "People who live in this street"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "short",
+      "word": "short",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ʃɔːt/",
+      "tr": "kısa",
+      "definition": "not long or not tall",
+      "examples": [
+        "She has {short} brown hair.",
+        "It is a {short} walk to the beach.",
+        "February is the {shortest} month.",
+        "I wrote her a {short} letter."
+      ],
+      "examplesTr": [
+        "Kısa kahverengi saçları var.",
+        "Plaja kısa bir yürüyüş mesafesinde.",
+        "Şubat en kısa aydır.",
+        "Ona kısa bir mektup yazdım."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "long"
+      ],
+      "family": [
+        "shorter (adj, comparative)"
+      ],
+      "collocations": [
+        "short hair",
+        "short story",
+        "short time"
+      ],
+      "check": {
+        "q": "What is a short walk away?",
+        "options": [
+          "The beach",
+          "The post office",
+          "A school for girls"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "sad",
+      "word": "sad",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/sæd/",
+      "tr": "üzgün",
+      "definition": "not happy",
+      "examples": [
+        "He is {sad} because his friend is leaving.",
+        "It was a {sad} film, and we all cried.",
+        "Why do you look so {sad} today?",
+        "The dog looks {sad} when we go out."
+      ],
+      "examplesTr": [
+        "Arkadaşı gittiği için üzgün.",
+        "Üzücü bir filmdi, hepimiz ağladık.",
+        "Bugün neden bu kadar üzgün görünüyorsun?",
+        "Biz dışarı çıkarken köpek üzgün bakıyor."
+      ],
+      "synonyms": [
+        "unhappy"
+      ],
+      "antonyms": [
+        "happy"
+      ],
+      "family": [
+        "sadly (adv)",
+        "sadness (n)"
+      ],
+      "collocations": [
+        "feel sad",
+        "sad story",
+        "sad face"
+      ],
+      "check": {
+        "q": "Why is he sad?",
+        "options": [
+          "His friend is leaving",
+          "He saw a bad film",
+          "His dog is ill"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "dark",
+      "word": "dark",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/dɑːk/",
+      "tr": "karanlık, koyu",
+      "definition": "with little or no light",
+      "examples": [
+        "It is {dark} at five o'clock in winter.",
+        "I don't like {dark} rooms.",
+        "He is wearing a {dark} blue jacket.",
+        "Come home before it gets {dark}."
+      ],
+      "examplesTr": [
+        "Kışın saat beşte hava karanlık olur.",
+        "Karanlık odaları sevmem.",
+        "Koyu mavi bir ceket giyiyor.",
+        "Hava kararmadan eve gel."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "light"
+      ],
+      "family": [
+        "darkness (n)"
+      ],
+      "collocations": [
+        "dark room",
+        "get dark",
+        "dark blue"
+      ],
+      "check": {
+        "q": "When is it dark at five o'clock?",
+        "options": [
+          "In winter",
+          "In summer",
+          "Before school starts"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "fast",
+      "word": "fast",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/fɑːst/",
+      "tr": "hızlı",
+      "definition": "moving very quickly",
+      "examples": [
+        "This is a very {fast} train.",
+        "She is the {fastest} girl in our class.",
+        "My new computer is {fast} and quiet.",
+        "A bike is {faster} than a car in this traffic."
+      ],
+      "examplesTr": [
+        "Bu çok hızlı bir tren.",
+        "Sınıfımızdaki en hızlı kız o.",
+        "Yeni bilgisayarım hızlı ve sessiz.",
+        "Bu trafikte bisiklet arabadan daha hızlı."
+      ],
+      "synonyms": [
+        "quick"
+      ],
+      "antonyms": [
+        "slow"
+      ],
+      "family": [
+        "faster (adj, comparative)"
+      ],
+      "collocations": [
+        "fast car",
+        "fast train",
+        "fast food"
+      ],
+      "check": {
+        "q": "What is faster in this traffic?",
+        "options": [
+          "A bike",
+          "A car",
+          "The new train"
         ],
         "ex": 3
       }

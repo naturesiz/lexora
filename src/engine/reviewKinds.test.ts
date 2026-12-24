@@ -75,7 +75,8 @@ it('falls back when a word form is ambiguous, identical or lacks plausible alter
   }
 })
 
-it('asks for writing until it succeeds unaided, then checks other channels', () => {
+// Builds seven questions for every word, each from the whole bank, so the time grows with the bank.
+it('asks for writing until it succeeds unaided, then checks other channels', { timeout: 30_000 }, () => {
   const rng = mulberry32(7)
   const ctx = { pool: content.words, lang: 'tr' as const, rng }
   let typed = 0, other = 0

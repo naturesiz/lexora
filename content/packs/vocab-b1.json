@@ -2,7 +2,7 @@
   "id": "core-vocab-b1",
   "kind": "vocabulary",
   "title": "Core Vocabulary B1",
-  "version": 3,
+  "version": 4,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -3727,6 +3727,1145 @@
           "The lights are too hot"
         ],
         "ex": 3
+      }
+    },
+    {
+      "id": "celebrate",
+      "word": "celebrate",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈselɪbreɪt/",
+      "tr": "kutlamak",
+      "definition": "to do something enjoyable because of a special event",
+      "examples": [
+        "We {celebrated} her new job with a big dinner.",
+        "The whole town {celebrates} the harvest in October.",
+        "He doesn't like to {celebrate} his birthday.",
+        "They {celebrated} by jumping into the pool in their clothes."
+      ],
+      "examplesTr": [
+        "Yeni işini güzel bir akşam yemeğiyle kutladık.",
+        "Bütün kasaba ekimde hasadı kutlar.",
+        "Doğum gününü kutlamayı sevmez.",
+        "Kıyafetleriyle havuza atlayarak kutlama yaptılar."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "celebration (n)"
+      ],
+      "collocations": [
+        "celebrate a birthday",
+        "celebrate together"
+      ],
+      "check": {
+        "q": "What was the big dinner for?",
+        "options": [
+          "Her new job",
+          "The harvest",
+          "A birthday that he forgot"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "create",
+      "word": "create",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general",
+        "technology"
+      ],
+      "ipa": "/kriˈeɪt/",
+      "tr": "yaratmak, oluşturmak",
+      "definition": "to make something new",
+      "examples": [
+        "She {created} a game for blind children.",
+        "The new factory will {create} two hundred jobs.",
+        "His jokes {created} a relaxed atmosphere in the room.",
+        "Traffic {creates} a lot of noise near the school."
+      ],
+      "examplesTr": [
+        "Görme engelli çocuklar için bir oyun yarattı.",
+        "Yeni fabrika iki yüz kişiye iş sağlayacak.",
+        "Şakaları odada rahat bir hava oluşturdu.",
+        "Trafik okulun yakınında çok gürültü yaratıyor."
+      ],
+      "synonyms": [
+        "make"
+      ],
+      "antonyms": [
+        "destroy"
+      ],
+      "family": [
+        "creation (n)",
+        "creative (adj)",
+        "creator (n)"
+      ],
+      "collocations": [
+        "create jobs",
+        "create a file",
+        "create a problem"
+      ],
+      "check": {
+        "q": "What is good about the new factory?",
+        "options": [
+          "People will find work there",
+          "It makes games",
+          "It is quiet, far from the school"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "escape",
+      "word": "escape",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ɪˈskeɪp/",
+      "tr": "kaçmak, kurtulmak",
+      "definition": "to get away from a place or a danger",
+      "examples": [
+        "A parrot {escaped} from the zoo last night.",
+        "They {escaped} through the kitchen window.",
+        "We go to the mountains to {escape} the summer heat.",
+        "Nobody can {escape} from paying taxes."
+      ],
+      "examplesTr": [
+        "Dün gece hayvanat bahçesinden bir papağan kaçtı.",
+        "Mutfak penceresinden kaçtılar.",
+        "Yaz sıcağından kaçmak için dağlara gideriz.",
+        "Vergi ödemekten kimse kaçamaz."
+      ],
+      "synonyms": [
+        "get away"
+      ],
+      "antonyms": [],
+      "family": [
+        "escaped (adj)"
+      ],
+      "collocations": [
+        "escape from",
+        "escape danger",
+        "narrow escape"
+      ],
+      "check": {
+        "q": "Why do they go to the mountains?",
+        "options": [
+          "It is cooler there",
+          "To find a lost parrot",
+          "They have a house without a kitchen"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "expect",
+      "word": "expect",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ɪkˈspekt/",
+      "tr": "beklemek, ummak",
+      "definition": "to think that something will happen",
+      "examples": [
+        "We didn't {expect} so many guests.",
+        "I {expect} the parcel to arrive on Friday.",
+        "The exam was easier than she {expected}.",
+        "You can't {expect} a two-year-old to sit still for an hour."
+      ],
+      "examplesTr": [
+        "Bu kadar çok misafir beklemiyorduk.",
+        "Paketin cuma günü gelmesini bekliyorum.",
+        "Sınav beklediğinden kolaydı.",
+        "İki yaşındaki bir çocuğun bir saat kıpırdamadan oturmasını bekleyemezsin."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "doubt"
+      ],
+      "family": [
+        "expectation (n)",
+        "expected (adj)",
+        "unexpected (adj)"
+      ],
+      "collocations": [
+        "expect a call",
+        "expect to",
+        "as expected"
+      ],
+      "check": {
+        "q": "What surprised her about the exam?",
+        "options": [
+          "It wasn't very hard",
+          "It took an hour",
+          "It was on a Friday, not on a Monday"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "forgive",
+      "word": "forgive",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/fəˈɡɪv/",
+      "tr": "affetmek",
+      "definition": "to stop being angry with someone for something they did",
+      "examples": [
+        "She {forgave} him for forgetting her birthday.",
+        "I can't {forgive} a lie like that.",
+        "Please {forgive} the mess, we are painting the house.",
+        "It took the brothers ten years to {forgive} each other."
+      ],
+      "examplesTr": [
+        "Doğum gününü unuttuğu için onu affetti.",
+        "Böyle bir yalanı affedemem.",
+        "Dağınıklığın kusuruna bakma, evi boyuyoruz.",
+        "Kardeşlerin birbirini affetmesi on yıl sürdü."
+      ],
+      "synonyms": [
+        "pardon"
+      ],
+      "antonyms": [
+        "blame"
+      ],
+      "family": [
+        "forgave (v, past)",
+        "forgiveness (n)"
+      ],
+      "collocations": [
+        "forgive someone for",
+        "forgive and forget"
+      ],
+      "check": {
+        "q": "Why is there a mess?",
+        "options": [
+          "They are painting",
+          "There was a birthday party",
+          "The brothers had a fight in the house"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "gather",
+      "word": "gather",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈɡæðə/",
+      "tr": "toplanmak, toplamak",
+      "definition": "to come together, or to bring things together",
+      "examples": [
+        "A crowd {gathered} around the street musician.",
+        "We {gathered} wood before it got dark.",
+        "The police are {gathering} information about the accident.",
+        "The family {gathers} at my aunt's house every New Year."
+      ],
+      "examplesTr": [
+        "Sokak müzisyeninin çevresinde bir kalabalık toplandı.",
+        "Hava kararmadan odun topladık.",
+        "Polis kaza hakkında bilgi topluyor.",
+        "Aile her yılbaşı teyzemin evinde toplanır."
+      ],
+      "synonyms": [
+        "collect"
+      ],
+      "antonyms": [],
+      "family": [
+        "gathering (n)"
+      ],
+      "collocations": [
+        "gather around",
+        "gather information",
+        "gather wood"
+      ],
+      "check": {
+        "q": "What were the people looking at?",
+        "options": [
+          "A musician",
+          "A fire",
+          "An accident in the street"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "ignore",
+      "word": "ignore",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ɪɡˈnɔː/",
+      "tr": "görmezden gelmek",
+      "definition": "to know about something but not give it any attention",
+      "examples": [
+        "He {ignored} my advice and bought the old boat.",
+        "Don't {ignore} a pain that lasts for weeks.",
+        "She said hello, but they {ignored} her.",
+        "The driver {ignored} the red light and hit a post."
+      ],
+      "examplesTr": [
+        "Tavsiyemi görmezden geldi ve o eski tekneyi aldı.",
+        "Haftalarca süren bir ağrıyı görmezden gelme.",
+        "Selam verdi ama onu görmezden geldiler.",
+        "Sürücü kırmızı ışığa aldırmadı ve bir direğe çarptı."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "notice"
+      ],
+      "family": [
+        "ignorant (adj)",
+        "ignorance (n)"
+      ],
+      "collocations": [
+        "ignore advice",
+        "ignore someone",
+        "ignore a message"
+      ],
+      "check": {
+        "q": "Why did the driver have an accident?",
+        "options": [
+          "He didn't stop at the light",
+          "He had a pain",
+          "His boat was old and slow"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "organise",
+      "word": "organise",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/ˈɔːɡənaɪz/",
+      "tr": "düzenlemek, organize etmek",
+      "definition": "to plan and arrange something",
+      "examples": [
+        "Our teacher {organised} a trip to the science museum.",
+        "She {organises} her books by colour.",
+        "Who is {organising} the farewell party?",
+        "They {organised} a race to raise money for the hospital."
+      ],
+      "examplesTr": [
+        "Öğretmenimiz bilim müzesine bir gezi düzenledi.",
+        "Kitaplarını renklerine göre düzenler.",
+        "Veda partisini kim organize ediyor?",
+        "Hastaneye para toplamak için bir yarış düzenlediler."
+      ],
+      "synonyms": [
+        "arrange"
+      ],
+      "antonyms": [],
+      "family": [
+        "organisation (n)",
+        "organised (adj)"
+      ],
+      "collocations": [
+        "organise a trip",
+        "organise a meeting",
+        "well organised"
+      ],
+      "check": {
+        "q": "What was the race for?",
+        "options": [
+          "Collecting money",
+          "Choosing a new teacher",
+          "A visit to the museum"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "realise",
+      "word": "realise",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈrɪəlaɪz/",
+      "tr": "farkına varmak, fark etmek",
+      "definition": "to understand something that you did not know before",
+      "examples": [
+        "I {realised} that I was on the wrong bus.",
+        "She didn't {realise} how late it was.",
+        "When did you {realise} that he was lying?",
+        "He {realised} his mistake when everyone started to laugh."
+      ],
+      "examplesTr": [
+        "Yanlış otobüste olduğumu fark ettim.",
+        "Saatin ne kadar geç olduğunun farkında değildi.",
+        "Yalan söylediğini ne zaman fark ettin?",
+        "Herkes gülmeye başlayınca hatasının farkına vardı."
+      ],
+      "synonyms": [
+        "notice"
+      ],
+      "antonyms": [],
+      "family": [
+        "realisation (n)"
+      ],
+      "collocations": [
+        "suddenly realise",
+        "realise a mistake"
+      ],
+      "check": {
+        "q": "What helped him see his mistake?",
+        "options": [
+          "People laughed",
+          "The bus stopped",
+          "Somebody told him a lie about it"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "refuse",
+      "word": "refuse",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/rɪˈfjuːz/",
+      "tr": "reddetmek",
+      "definition": "to say that you will not do or accept something",
+      "examples": [
+        "The horse {refused} to cross the bridge.",
+        "She {refused} the money and only took a coffee.",
+        "My son {refuses} to eat anything green.",
+        "They {refused} our offer because it was too low."
+      ],
+      "examplesTr": [
+        "At köprüden geçmeyi reddetti.",
+        "Parayı reddetti, yalnızca bir kahve aldı.",
+        "Oğlum yeşil olan hiçbir şeyi yemiyor.",
+        "Teklifimizi çok düşük olduğu için reddettiler."
+      ],
+      "synonyms": [
+        "decline"
+      ],
+      "antonyms": [
+        "accept"
+      ],
+      "family": [
+        "refusal (n)"
+      ],
+      "collocations": [
+        "refuse an offer",
+        "refuse to",
+        "refuse permission"
+      ],
+      "check": {
+        "q": "What was wrong with the offer?",
+        "options": [
+          "It was too low",
+          "It came too late",
+          "She wanted a coffee instead"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "survive",
+      "word": "survive",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "science",
+        "general"
+      ],
+      "ipa": "/səˈvaɪv/",
+      "tr": "hayatta kalmak",
+      "definition": "to continue to live after a danger",
+      "examples": [
+        "All the passengers {survived} the crash.",
+        "Camels can {survive} for weeks without water.",
+        "Only one tree {survived} the fire.",
+        "My grandmother {survived} two wars and a flood."
+      ],
+      "examplesTr": [
+        "Bütün yolcular kazadan sağ kurtuldu.",
+        "Develer haftalarca susuz yaşayabilir.",
+        "Yangından yalnızca bir ağaç kurtuldu.",
+        "Büyükannem iki savaştan ve bir selden sağ çıktı."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "die"
+      ],
+      "family": [
+        "survival (n)",
+        "survivor (n)"
+      ],
+      "collocations": [
+        "survive an accident",
+        "survive without"
+      ],
+      "check": {
+        "q": "What is left after the fire?",
+        "options": [
+          "A single tree",
+          "Two houses",
+          "Nothing at all in the forest"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "trust",
+      "word": "trust",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/trʌst/",
+      "tr": "güvenmek",
+      "definition": "to believe that someone is honest and will not hurt you",
+      "examples": [
+        "I {trust} her with my house keys.",
+        "You can't {trust} the weather in April.",
+        "He doesn't {trust} online shops.",
+        "The bird slowly began to {trust} the old man."
+      ],
+      "examplesTr": [
+        "Ona evimin anahtarlarını emanet edecek kadar güvenirim.",
+        "Nisan havasına güven olmaz.",
+        "İnternet mağazalarına güvenmez.",
+        "Kuş yavaş yavaş yaşlı adama güvenmeye başladı."
+      ],
+      "synonyms": [
+        "rely on"
+      ],
+      "antonyms": [
+        "distrust"
+      ],
+      "family": [
+        "trusted (adj)",
+        "trustworthy (adj)"
+      ],
+      "collocations": [
+        "trust someone with",
+        "trust completely"
+      ],
+      "check": {
+        "q": "What does he probably not do?",
+        "options": [
+          "Shop on the internet",
+          "Feed birds",
+          "Carry his house keys with him"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "effort",
+      "word": "effort",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general",
+        "academic"
+      ],
+      "ipa": "/ˈefət/",
+      "tr": "çaba",
+      "definition": "the energy that you use to do something",
+      "examples": [
+        "Learning the piano takes a lot of {effort}.",
+        "She made an {effort} to smile.",
+        "With a great {effort}, they pulled the boat onto the sand.",
+        "Thank you for all your {efforts} this year."
+      ],
+      "examplesTr": [
+        "Piyano öğrenmek çok çaba ister.",
+        "Gülümsemek için çaba gösterdi.",
+        "Büyük bir çabayla tekneyi kuma çektiler.",
+        "Bu yılki bütün çabalarınız için teşekkür ederim."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "effortless (adj)"
+      ],
+      "collocations": [
+        "make an effort",
+        "take effort",
+        "great effort"
+      ],
+      "check": {
+        "q": "Was it easy to move the boat?",
+        "options": [
+          "No, it was hard work",
+          "Yes, very easy",
+          "They never moved it off the sand"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "knowledge",
+      "word": "knowledge",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈnɒlɪdʒ/",
+      "tr": "bilgi",
+      "definition": "what you know about something",
+      "examples": [
+        "Her {knowledge} of plants is amazing.",
+        "You need a basic {knowledge} of French for this job.",
+        "He shares his {knowledge} with younger workers.",
+        "To my {knowledge}, the shop opens at ten."
+      ],
+      "examplesTr": [
+        "Bitkiler hakkındaki bilgisi inanılmaz.",
+        "Bu iş için temel düzeyde Fransızca bilgisi gerekiyor.",
+        "Bilgisini genç çalışanlarla paylaşır.",
+        "Bildiğim kadarıyla dükkân onda açılıyor."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "ignorance"
+      ],
+      "family": [
+        "knowledgeable (adj)"
+      ],
+      "collocations": [
+        "general knowledge",
+        "knowledge of",
+        "share knowledge"
+      ],
+      "check": {
+        "q": "What does the job need?",
+        "options": [
+          "Some French",
+          "Plants",
+          "Many years of work with young people"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "opinion",
+      "word": "opinion",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/əˈpɪnjən/",
+      "tr": "fikir, görüş",
+      "definition": "what a person thinks about something",
+      "examples": [
+        "In my {opinion}, the book is better than the film.",
+        "Nobody asked for his {opinion}, but he gave it anyway.",
+        "We have different {opinions} about money.",
+        "The doctor told me to get a second {opinion}."
+      ],
+      "examplesTr": [
+        "Bence kitap filmden daha iyi.",
+        "Kimse fikrini sormadı ama o yine de söyledi.",
+        "Para konusunda farklı görüşlerimiz var.",
+        "Doktor bana ikinci bir görüş almamı söyledi."
+      ],
+      "synonyms": [
+        "view"
+      ],
+      "antonyms": [],
+      "family": [
+        "opinions (n, plural)"
+      ],
+      "collocations": [
+        "in my opinion",
+        "public opinion",
+        "ask for an opinion"
+      ],
+      "check": {
+        "q": "What did the doctor say?",
+        "options": [
+          "Speak to another doctor",
+          "Read a book",
+          "Spend less money on medicine"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "pressure",
+      "word": "pressure",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general",
+        "science"
+      ],
+      "ipa": "/ˈpreʃə/",
+      "tr": "baskı, basınç",
+      "definition": "the feeling that you must do something, or a force that pushes",
+      "examples": [
+        "She works well under {pressure}.",
+        "The {pressure} in the tyre is too low.",
+        "There is a lot of {pressure} on young players to win.",
+        "The doctor checked my blood {pressure} twice."
+      ],
+      "examplesTr": [
+        "Baskı altında iyi çalışır.",
+        "Lastiğin basıncı çok düşük.",
+        "Genç oyuncuların üzerinde kazanmaları için büyük baskı var.",
+        "Doktor tansiyonumu iki kez ölçtü."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "under pressure",
+        "blood pressure",
+        "air pressure"
+      ],
+      "check": {
+        "q": "What do people want from young players?",
+        "options": [
+          "To win",
+          "To rest more",
+          "To see a doctor twice a year"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "reason",
+      "word": "reason",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈriːzn/",
+      "tr": "neden, sebep",
+      "definition": "why something happens or why someone does something",
+      "examples": [
+        "There is no {reason} to be afraid.",
+        "What was the {reason} for the delay?",
+        "He left early without giving a {reason}.",
+        "The main {reason} I moved here is the sea."
+      ],
+      "examplesTr": [
+        "Korkmak için bir neden yok.",
+        "Gecikmenin nedeni neydi?",
+        "Neden belirtmeden erken ayrıldı.",
+        "Buraya taşınmamın asıl nedeni deniz."
+      ],
+      "synonyms": [
+        "cause"
+      ],
+      "antonyms": [],
+      "family": [
+        "reasonable (adj)"
+      ],
+      "collocations": [
+        "good reason",
+        "reason for",
+        "for this reason"
+      ],
+      "check": {
+        "q": "Why does the speaker live here?",
+        "options": [
+          "Because of the sea",
+          "Because of work",
+          "The trains are never late here"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "risk",
+      "word": "risk",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/rɪsk/",
+      "tr": "risk, tehlike",
+      "definition": "the possibility that something bad will happen",
+      "examples": [
+        "Opening a restaurant is always a {risk}.",
+        "Smoking increases the {risk} of heart disease.",
+        "He took a {risk} and told the boss the truth.",
+        "Old wooden houses are at {risk} of fire."
+      ],
+      "examplesTr": [
+        "Restoran açmak her zaman bir risktir.",
+        "Sigara içmek kalp hastalığı riskini artırır.",
+        "Risk alıp patrona gerçeği söyledi.",
+        "Eski ahşap evler yangın tehlikesi altındadır."
+      ],
+      "synonyms": [
+        "danger"
+      ],
+      "antonyms": [
+        "safety"
+      ],
+      "family": [
+        "risky (adj)"
+      ],
+      "collocations": [
+        "take a risk",
+        "at risk",
+        "high risk"
+      ],
+      "check": {
+        "q": "What did he do that could end badly?",
+        "options": [
+          "He was honest with his boss",
+          "He began to smoke",
+          "He bought a house"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "tradition",
+      "word": "tradition",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general",
+        "travel"
+      ],
+      "ipa": "/trəˈdɪʃn/",
+      "tr": "gelenek",
+      "definition": "something that people have done in the same way for a long time",
+      "examples": [
+        "It is a {tradition} to eat fish on this day.",
+        "Every Friday we play cards. It is a family {tradition}.",
+        "The village keeps its old {traditions} alive.",
+        "They broke with {tradition} and got married on a boat."
+      ],
+      "examplesTr": [
+        "Bu günde balık yemek bir gelenektir.",
+        "Her cuma kart oynarız. Bu bir aile geleneğidir.",
+        "Köy eski geleneklerini yaşatıyor.",
+        "Geleneği bozup bir teknede evlendiler."
+      ],
+      "synonyms": [
+        "custom"
+      ],
+      "antonyms": [],
+      "family": [
+        "traditional (adj)",
+        "traditionally (adv)"
+      ],
+      "collocations": [
+        "family tradition",
+        "old tradition",
+        "keep a tradition"
+      ],
+      "check": {
+        "q": "What was unusual about the wedding?",
+        "options": [
+          "Where it took place",
+          "The food",
+          "They played cards all day"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "waste",
+      "word": "waste",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general",
+        "science"
+      ],
+      "ipa": "/weɪst/",
+      "tr": "israf, atık",
+      "definition": "a bad use of something, or things that are thrown away",
+      "examples": [
+        "That meeting was a {waste} of time.",
+        "The factory burns its {waste} at night.",
+        "We put kitchen {waste} on the garden.",
+        "Buying a second umbrella was a {waste} of money."
+      ],
+      "examplesTr": [
+        "O toplantı zaman kaybıydı.",
+        "Fabrika atıklarını geceleri yakıyor.",
+        "Mutfak atıklarını bahçeye atıyoruz.",
+        "İkinci bir şemsiye almak para israfıydı."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wasteful (adj)"
+      ],
+      "collocations": [
+        "waste of time",
+        "waste of money",
+        "food waste"
+      ],
+      "check": {
+        "q": "What happens to the kitchen waste?",
+        "options": [
+          "It goes on the garden",
+          "It is burned",
+          "A factory buys it every night"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "embarrassed",
+      "word": "embarrassed",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ɪmˈbærəst/",
+      "tr": "utanmış, mahcup",
+      "definition": "feeling shy or stupid because of what people may think",
+      "examples": [
+        "I was so {embarrassed} when I forgot her name.",
+        "He is {embarrassed} about his old car.",
+        "She looked {embarrassed} when her phone rang in the theatre.",
+        "Don't be {embarrassed} to ask for help."
+      ],
+      "examplesTr": [
+        "Adını unutunca çok utandım.",
+        "Eski arabasından utanıyor.",
+        "Tiyatroda telefonu çalınca mahcup oldu.",
+        "Yardım istemeye utanma."
+      ],
+      "synonyms": [
+        "ashamed"
+      ],
+      "antonyms": [
+        "proud"
+      ],
+      "family": [
+        "embarrassing (adj)",
+        "embarrassment (n)"
+      ],
+      "collocations": [
+        "feel embarrassed",
+        "embarrassed about"
+      ],
+      "check": {
+        "q": "What happened in the theatre?",
+        "options": [
+          "A phone rang",
+          "An actor forgot his words",
+          "Somebody asked for help"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "familiar",
+      "word": "familiar",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/fəˈmɪliə/",
+      "tr": "tanıdık, aşina",
+      "definition": "that you know because you have seen or heard it before",
+      "examples": [
+        "Your face is {familiar}. Have we met before?",
+        "It was nice to hear a {familiar} voice in a foreign city.",
+        "Are you {familiar} with this computer program?",
+        "The smell of the soup was strangely {familiar}."
+      ],
+      "examplesTr": [
+        "Yüzün tanıdık geliyor. Daha önce tanışmış mıydık?",
+        "Yabancı bir şehirde tanıdık bir ses duymak güzeldi.",
+        "Bu bilgisayar programına aşina mısın?",
+        "Çorbanın kokusu tuhaf bir şekilde tanıdıktı."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "unfamiliar"
+      ],
+      "family": [
+        "familiarity (n)"
+      ],
+      "collocations": [
+        "look familiar",
+        "familiar with",
+        "familiar face"
+      ],
+      "check": {
+        "q": "What was nice in the foreign city?",
+        "options": [
+          "Hearing a voice she knew",
+          "Eating soup",
+          "Learning a new computer program"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "necessary",
+      "word": "necessary",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈnesəsəri/",
+      "tr": "gerekli",
+      "definition": "that you must have or do",
+      "examples": [
+        "It isn't {necessary} to book a table.",
+        "Take only the {necessary} things with you.",
+        "I can stay longer if {necessary}.",
+        "Good shoes are {necessary} for this walk."
+      ],
+      "examplesTr": [
+        "Masa ayırtmak gerekli değil.",
+        "Yanına yalnızca gerekli şeyleri al.",
+        "Gerekirse daha uzun kalabilirim.",
+        "Bu yürüyüş için iyi ayakkabılar gerekli."
+      ],
+      "synonyms": [
+        "needed"
+      ],
+      "antonyms": [
+        "unnecessary"
+      ],
+      "family": [
+        "necessarily (adv)",
+        "necessity (n)"
+      ],
+      "collocations": [
+        "if necessary",
+        "absolutely necessary"
+      ],
+      "check": {
+        "q": "What do you need for the walk?",
+        "options": [
+          "Good shoes",
+          "A guide",
+          "A table for two at the end"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "actually",
+      "word": "actually",
+      "pos": "adverb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈæktʃuəli/",
+      "tr": "aslında, gerçekten",
+      "definition": "used to say what is really true",
+      "examples": [
+        "He looks angry, but he is {actually} very kind.",
+        "Did you {actually} meet the president?",
+        "I thought it was salt, but it was {actually} sugar.",
+        "She said she was fine, but she was {actually} in a lot of pain."
+      ],
+      "examplesTr": [
+        "Kızgın görünür ama aslında çok naziktir.",
+        "Gerçekten cumhurbaşkanıyla mı tanıştın?",
+        "Tuz sandım ama aslında şekermiş.",
+        "İyi olduğunu söyledi ama aslında çok acı çekiyordu."
+      ],
+      "synonyms": [
+        "in fact"
+      ],
+      "antonyms": [],
+      "family": [
+        "actual (adj)"
+      ],
+      "collocations": [
+        "not actually",
+        "actually happen"
+      ],
+      "check": {
+        "q": "What was in the food by mistake?",
+        "options": [
+          "Sugar",
+          "Salt",
+          "Something that caused a lot of pain"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "hardly",
+      "word": "hardly",
+      "pos": "adverb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈhɑːdli/",
+      "tr": "neredeyse hiç, zar zor",
+      "definition": "almost not",
+      "examples": [
+        "I can {hardly} hear you. Speak louder.",
+        "There is {hardly} any milk left.",
+        "They {hardly} ever go out during the week.",
+        "She was so tired that she could {hardly} stand."
+      ],
+      "examplesTr": [
+        "Seni zar zor duyuyorum. Daha yüksek sesle konuş.",
+        "Neredeyse hiç süt kalmadı.",
+        "Hafta içi neredeyse hiç dışarı çıkmazlar.",
+        "O kadar yorgundu ki ayakta zor duruyordu."
+      ],
+      "synonyms": [
+        "barely"
+      ],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "hardly ever",
+        "hardly any",
+        "can hardly"
+      ],
+      "check": {
+        "q": "How much milk is there?",
+        "options": [
+          "Very little",
+          "None at all",
+          "Enough for the whole week"
+        ],
+        "ex": 1
       }
     }
   ]

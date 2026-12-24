@@ -19,7 +19,7 @@ export function teachingCues(word: Word, lang: UiLang) {
 
 const MAX_TILES = 7
 // Only orders checked by hand. Moving an adverb is not safe in every sentence.
-const OTHER_ORDERS: Record<string, string[]> = {
+export const OTHER_ORDERS: Record<string, string[]> = {
   'He {deliberately} ignored my message.': ['He ignored my message deliberately', 'Deliberately he ignored my message'],
   'My English is {gradually} getting better.': ['My English is getting better gradually', 'Gradually my English is getting better'],
   'I {sometimes} walk to work.': ['Sometimes I walk to work', 'I walk to work sometimes'],
@@ -28,6 +28,25 @@ const OTHER_ORDERS: Record<string, string[]> = {
   'I have {recently} started a new course.': ['I have started a new course recently', 'Recently I have started a new course'],
   'He {surreptitiously} checked his phone during dinner.': ['During dinner he surreptitiously checked his phone', 'He checked his phone surreptitiously during dinner'],
   'We {often} go to the beach in summer.': ['We go to the beach often in summer', 'Often we go to the beach in summer', 'In summer we often go to the beach'],
+  'There is an apple in my {bag}.': ['In my bag there is an apple'],
+  'There are red flowers in the {garden}.': ['In the garden there are red flowers'],
+  'The city is beautiful at {night}.': ['At night the city is beautiful'],
+  'I swim three times a {week}.': ['Three times a week I swim'],
+  'They {danced} together all evening.': ['All evening they danced together', 'They danced all evening together'],
+  'He {wears} the same blue coat every winter.': ['Every winter he wears the same blue coat'],
+  'He felt {lonely} in the new city.': ['In the new city he felt lonely'],
+  'Dinner will be {ready} in ten minutes.': ['In ten minutes dinner will be ready'],
+  'She works well under {pressure}.': ['Under pressure she works well'],
+  'She {adjusted} the mirror before driving off.': ['Before driving off she adjusted the mirror'],
+  'Two sisters {established} the bakery in 1952.': ['In 1952 two sisters established the bakery'],
+  'Smallpox was {eradicated} in 1980.': ['In 1980 smallpox was eradicated'],
+  'In {hindsight}, we should have left earlier.': ['We should have left earlier in hindsight'],
+  'Some drivers {flout} the law every day.': ['Every day some drivers flout the law'],
+  'Spring weather in the mountains is {capricious}.': ['In the mountains spring weather is capricious'],
+  "{Perhaps} she didn't hear the phone.": ["She didn't hear the phone perhaps", "She perhaps didn't hear the phone"],
+  'Read the question {carefully} before you answer.': ['Before you answer read the question carefully', 'Carefully read the question before you answer'],
+  'He looks angry, but he is {actually} very kind.': ['He looks angry but actually he is very kind'],
+  'The fire spread {rapidly} through the dry grass.': ['The fire rapidly spread through the dry grass', 'The fire spread through the dry grass rapidly'],
 }
 const OPENERS = new Set(['a', 'an', 'the', 'he', 'she', 'it', 'we', 'they', 'you', 'my', 'your', 'his', 'her', 'our', 'their',
   'this', 'that', 'these', 'those', 'there', 'in', 'on', 'at', 'after', 'before', 'if', 'when', 'please', 'can', 'could', 'do', 'does', 'did', 'is',
@@ -38,7 +57,8 @@ const OPENERS = new Set(['a', 'an', 'the', 'he', 'she', 'it', 'we', 'they', 'you
   'scientists', 'short', 'smartphones', 'solar', 'someone', 'talks', 'taxis', 'technology', 'thousands', 'translators', 'travel', 'two',
   'vegetables', 'voters', 'wear', 'what', 'young',
   'bad', 'compromise', 'cooking', 'divers', 'email', 'everyone', 'jeans', 'lack', 'last', 'learning', 'low', 'nothing',
-  'oil', 'over', 'send', 'shared', 'smoking', 'stress', 'water', 'who'])
+  'oil', 'over', 'send', 'shared', 'smoking', 'stress', 'water', 'who',
+  'dinner', 'even', 'money', 'nobody', 'opening', 'read', 'relations', 'sleep', 'smallpox', 'speaking', 'spring', 'street', 'strong', 'tea', 'working', 'years'])
 
 function chunks(words: string[], size: number) {
   const out: string[] = []

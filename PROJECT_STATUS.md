@@ -267,3 +267,13 @@ Target words are marked in the text. Tapping one shows its meaning under the par
 Recall answers are ordinary practice attempts: they update the word profile like a quiz and do not change the FSRS schedule. The storage schema is unchanged. Dialogue replies are shown in random order.
 
 There are 3,095 recorded texts, about 33 MB per accent. Not verified: physical iPad behavior, review by a bilingual editor, and the effect on retention.
+
+## 603 words (v0.18.0)
+
+The bank has 150 more words, 25 for each level: 603 in total, about 100 per level. Each new word has four example sentences with Turkish lines, a check question, a four-second scene and recordings in both accents. New B2 words have meaning contrasts. In total there are 2,938 example sentences.
+
+The sentence exercise accepts other correct positions for movable parts of the new sentences, such as a time phrase at the start. A test spells every accepted order from the tiles on screen.
+
+The precache grew from 3426 to 4109 KiB because of the scenes. All 3,845 texts have recordings, about 41 MB per accent, and downloading them stays optional.
+
+The trial words are unchanged. Not verified: physical iPad behavior and review by a bilingual editor.

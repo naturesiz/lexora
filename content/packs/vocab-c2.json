@@ -2,7 +2,7 @@
   "id": "core-vocab-c2",
   "kind": "vocabulary",
   "title": "Core Vocabulary C2",
-  "version": 4,
+  "version": 5,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -3821,6 +3821,1142 @@
           "A spy was following them"
         ],
         "ex": 3
+      }
+    },
+    {
+      "id": "abate",
+      "word": "abate",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/əˈbeɪt/",
+      "tr": "dinmek, hafiflemek",
+      "definition": "to become less strong",
+      "examples": [
+        "We waited in the cave until the storm {abated}.",
+        "Public anger shows no sign of {abating}.",
+        "The pain {abated} after the second injection.",
+        "Interest in the scandal {abated} as soon as the holidays began."
+      ],
+      "examplesTr": [
+        "Fırtına dinene kadar mağarada bekledik.",
+        "Halkın öfkesi dineceğe benzemiyor.",
+        "Ağrı ikinci iğneden sonra hafifledi.",
+        "Tatil başlar başlamaz skandala duyulan ilgi azaldı."
+      ],
+      "synonyms": [
+        "subside"
+      ],
+      "antonyms": [
+        "intensify"
+      ],
+      "family": [
+        "abatement (n)",
+        "unabated (adj)"
+      ],
+      "collocations": [
+        "the storm abated",
+        "show no sign of abating"
+      ],
+      "check": {
+        "q": "When did people stop caring about the scandal?",
+        "options": [
+          "At the start of the holidays",
+          "After a storm",
+          "When the second report was published"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "acquiesce",
+      "word": "acquiesce",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˌækwiˈes/",
+      "tr": "ses çıkarmadan razı olmak",
+      "definition": "to accept something without protest, although you do not like it",
+      "examples": [
+        "She {acquiesced} in the decision, but she never forgot it.",
+        "Tired of arguing, he {acquiesced} and wore the pink tie.",
+        "The board {acquiesced} to every one of the chairman's demands.",
+        "To {acquiesce} in silence is still a choice."
+      ],
+      "examplesTr": [
+        "Karara ses çıkarmadan razı oldu ama hiç unutmadı.",
+        "Tartışmaktan yorulup razı oldu ve pembe kravatı taktı.",
+        "Kurul başkanın bütün isteklerine boyun eğdi.",
+        "Susarak razı olmak da bir seçimdir."
+      ],
+      "synonyms": [
+        "comply"
+      ],
+      "antonyms": [
+        "resist"
+      ],
+      "family": [
+        "acquiescence (n)",
+        "acquiescent (adj)"
+      ],
+      "collocations": [
+        "acquiesce in",
+        "reluctantly acquiesce"
+      ],
+      "check": {
+        "q": "Why did he put on the tie?",
+        "options": [
+          "He was tired of the argument",
+          "He liked pink",
+          "The chairman had chosen it for him"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "beguile",
+      "word": "beguile",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/bɪˈɡaɪl/",
+      "tr": "büyülemek, aklını çelmek",
+      "definition": "to charm someone, sometimes in order to deceive them",
+      "examples": [
+        "The salesman {beguiled} them into buying a clock without hands.",
+        "Visitors are {beguiled} by the quiet of the old harbour.",
+        "She {beguiled} the children with stories until the lights came back.",
+        "Do not be {beguiled} by the low price; read the last page."
+      ],
+      "examplesTr": [
+        "Satıcı onları kandırıp akrepsiz yelkovansız bir saat aldırdı.",
+        "Ziyaretçiler eski limanın sessizliğine kapılır.",
+        "Elektrik gelene kadar çocukları hikâyelerle oyaladı.",
+        "Düşük fiyata aldanma; son sayfayı oku."
+      ],
+      "synonyms": [
+        "charm"
+      ],
+      "antonyms": [],
+      "family": [
+        "beguiling (adj)"
+      ],
+      "collocations": [
+        "beguile someone into",
+        "beguiling smile"
+      ],
+      "check": {
+        "q": "What was wrong with the clock?",
+        "options": [
+          "It couldn't show the time",
+          "It was too loud",
+          "It was much too expensive for a small house"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "berate",
+      "word": "berate",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/bɪˈreɪt/",
+      "tr": "azarlamak, paylamak",
+      "definition": "to speak angrily to someone about something they did",
+      "examples": [
+        "The coach {berated} the players in front of their parents.",
+        "She {berated} herself for missing such an easy clue.",
+        "He was {berated} by a stranger for walking on the grass.",
+        "There is no point in {berating} the waiter; he didn't cook it."
+      ],
+      "examplesTr": [
+        "Antrenör oyuncuları anne babalarının önünde azarladı.",
+        "Bu kadar kolay bir ipucunu kaçırdığı için kendine kızdı.",
+        "Çimlere bastığı için bir yabancı onu azarladı.",
+        "Garsonu paylamanın anlamı yok; yemeği o pişirmedi."
+      ],
+      "synonyms": [
+        "scold"
+      ],
+      "antonyms": [
+        "praise"
+      ],
+      "family": [],
+      "collocations": [
+        "berate someone for",
+        "berate yourself"
+      ],
+      "check": {
+        "q": "What had he done to upset the stranger?",
+        "options": [
+          "Walked on the grass",
+          "Lost a game",
+          "Complained loudly about his dinner"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "cajole",
+      "word": "cajole",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/kəˈdʒəʊl/",
+      "tr": "tatlı dille ikna etmek",
+      "definition": "to persuade someone by being nice or making promises",
+      "examples": [
+        "He {cajoled} his grandfather into dancing.",
+        "She {cajoled} the cat out of the tree with a sardine.",
+        "The mayor {cajoled} local firms into paying for the lights.",
+        "Neither {cajoling} nor shouting could make the donkey move."
+      ],
+      "examplesTr": [
+        "Tatlı dille büyükbabasını dansa kaldırdı.",
+        "Bir sardalyeyle kediyi ağaçtan inmeye razı etti.",
+        "Belediye başkanı yerel şirketleri dil döküp ışıkların parasını ödemeye ikna etti.",
+        "Ne tatlı dil ne bağırmak eşeği yerinden oynatabildi."
+      ],
+      "synonyms": [
+        "coax"
+      ],
+      "antonyms": [
+        "force"
+      ],
+      "family": [
+        "cajolery (n)"
+      ],
+      "collocations": [
+        "cajole someone into",
+        "cajole and threaten"
+      ],
+      "check": {
+        "q": "How did she get the cat down?",
+        "options": [
+          "With a fish",
+          "With a ladder",
+          "By shouting at it from below"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "coalesce",
+      "word": "coalesce",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "science"
+      ],
+      "ipa": "/ˌkəʊəˈles/",
+      "tr": "birleşmek, kaynaşmak",
+      "definition": "to come together and form one larger thing",
+      "examples": [
+        "The drops {coalesced} into a single puddle.",
+        "Several small protests {coalesced} into a national movement.",
+        "Over time, the two dialects {coalesced}.",
+        "Her scattered notes finally {coalesced} into a novel."
+      ],
+      "examplesTr": [
+        "Damlalar birleşip tek bir su birikintisi oldu.",
+        "Birkaç küçük protesto birleşip ulusal bir harekete dönüştü.",
+        "Zamanla iki lehçe kaynaştı.",
+        "Dağınık notları sonunda bir roman hâline geldi."
+      ],
+      "synonyms": [
+        "merge"
+      ],
+      "antonyms": [
+        "separate"
+      ],
+      "family": [
+        "coalescence (n)"
+      ],
+      "collocations": [
+        "coalesce into",
+        "coalesce around"
+      ],
+      "check": {
+        "q": "What was the novel made from?",
+        "options": [
+          "Loose notes",
+          "Two dialects",
+          "Reports about several small protests"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "engender",
+      "word": "engender",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ɪnˈdʒendə/",
+      "tr": "doğurmak, yol açmak",
+      "definition": "to cause a feeling or situation to exist",
+      "examples": [
+        "Working side by side {engendered} a lasting respect between them.",
+        "Secrecy {engenders} suspicion.",
+        "The new tax {engendered} more anger than income.",
+        "A teacher's patience can {engender} confidence in the shyest pupil."
+      ],
+      "examplesTr": [
+        "Yan yana çalışmak aralarında kalıcı bir saygı doğurdu.",
+        "Gizlilik kuşku doğurur.",
+        "Yeni vergi gelirden çok öfke doğurdu.",
+        "Bir öğretmenin sabrı en utangaç öğrencide bile özgüven uyandırabilir."
+      ],
+      "synonyms": [
+        "give rise to"
+      ],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "engender trust",
+        "engender fear",
+        "engender debate"
+      ],
+      "check": {
+        "q": "What was the main result of the tax?",
+        "options": [
+          "People were furious",
+          "The state became rich",
+          "Workers began to respect each other more"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "exonerate",
+      "word": "exonerate",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ɪɡˈzɒnəreɪt/",
+      "tr": "aklamak, suçsuz bulmak",
+      "definition": "to show officially that someone is not guilty",
+      "examples": [
+        "The video {exonerated} the bus driver.",
+        "After nineteen years in prison, he was {exonerated} by a DNA test.",
+        "The report {exonerates} the pilot but blames the airline.",
+        "Being {exonerated} did not give her back her job."
+      ],
+      "examplesTr": [
+        "Video otobüs şoförünü akladı.",
+        "On dokuz yıl hapisten sonra bir DNA testiyle aklandı.",
+        "Rapor pilotu aklıyor ama havayolunu suçluyor.",
+        "Aklanması ona işini geri getirmedi."
+      ],
+      "synonyms": [
+        "clear"
+      ],
+      "antonyms": [
+        "convict"
+      ],
+      "family": [
+        "exoneration (n)"
+      ],
+      "collocations": [
+        "exonerate someone from",
+        "fully exonerate"
+      ],
+      "check": {
+        "q": "Who was at fault, according to the report?",
+        "options": [
+          "The airline",
+          "The pilot",
+          "A bus driver who appeared in the video"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "extol",
+      "word": "extol",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ɪkˈstəʊl/",
+      "tr": "övmek, göklere çıkarmak",
+      "definition": "to praise something very much",
+      "examples": [
+        "My aunt {extols} the virtues of cold showers.",
+        "Critics {extolled} the book, though few had finished it.",
+        "The brochure {extols} the view and forgets to mention the motorway.",
+        "Poets have {extolled} this small lake for centuries."
+      ],
+      "examplesTr": [
+        "Teyzem soğuk duşun faydalarını anlata anlata bitiremez.",
+        "Eleştirmenler kitabı göklere çıkardı ama bitiren pek azdı.",
+        "Broşür manzarayı övüyor ama otoyoldan söz etmeyi unutuyor.",
+        "Şairler yüzyıllardır bu küçük gölü övüyor."
+      ],
+      "synonyms": [
+        "praise"
+      ],
+      "antonyms": [
+        "criticise"
+      ],
+      "family": [],
+      "collocations": [
+        "extol the virtues of"
+      ],
+      "check": {
+        "q": "What does the brochure leave out?",
+        "options": [
+          "A busy road",
+          "The view",
+          "The price of a room beside the lake"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "flout",
+      "word": "flout",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/flaʊt/",
+      "tr": "hiçe saymak, çiğnemek",
+      "definition": "to break a rule openly, without respect for it",
+      "examples": [
+        "Some drivers {flout} the law every day.",
+        "He {flouted} the dress code by arriving in slippers.",
+        "Companies that {flout} safety rules face heavy fines.",
+        "She {flouted} tradition and gave the speech herself."
+      ],
+      "examplesTr": [
+        "Bazı sürücüler yasayı her gün hiçe sayıyor.",
+        "Terlikle gelerek kıyafet kuralını çiğnedi.",
+        "Güvenlik kurallarını hiçe sayan şirketler ağır cezalarla karşılaşır.",
+        "Geleneği hiçe saydı ve konuşmayı kendisi yaptı."
+      ],
+      "synonyms": [
+        "defy"
+      ],
+      "antonyms": [
+        "obey"
+      ],
+      "family": [],
+      "collocations": [
+        "flout the law",
+        "openly flout"
+      ],
+      "check": {
+        "q": "How did he break the dress code?",
+        "options": [
+          "With his shoes",
+          "With his hat",
+          "By giving a speech in the wrong clothes"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "rescind",
+      "word": "rescind",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/rɪˈsɪnd/",
+      "tr": "geri almak, iptal etmek",
+      "definition": "to say officially that a law, offer or decision is no longer valid",
+      "examples": [
+        "The university {rescinded} its offer after the exam scandal.",
+        "The ban was {rescinded} within a week.",
+        "He begged them to {rescind} the order.",
+        "Her medal was {rescinded} when the test came back positive."
+      ],
+      "examplesTr": [
+        "Üniversite sınav skandalından sonra teklifini geri çekti.",
+        "Yasak bir hafta içinde kaldırıldı.",
+        "Emri geri almaları için yalvardı.",
+        "Test pozitif çıkınca madalyası geri alındı."
+      ],
+      "synonyms": [
+        "revoke"
+      ],
+      "antonyms": [
+        "uphold"
+      ],
+      "family": [],
+      "collocations": [
+        "rescind an offer",
+        "rescind a decision"
+      ],
+      "check": {
+        "q": "Why did she lose the medal?",
+        "options": [
+          "A test showed she had cheated",
+          "She arrived late",
+          "The sport was banned within a week"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "vacillate",
+      "word": "vacillate",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈvæsəleɪt/",
+      "tr": "kararsız kalmak, gidip gelmek",
+      "definition": "to keep changing your mind between two choices",
+      "examples": [
+        "He {vacillated} between the fish and the steak until the kitchen closed.",
+        "The government {vacillated}, and the crisis deepened.",
+        "She {vacillates} between pride and embarrassment when he sings.",
+        "A leader who {vacillates} will soon be leading no one."
+      ],
+      "examplesTr": [
+        "Mutfak kapanana kadar balıkla biftek arasında gidip geldi.",
+        "Hükümet kararsız kaldı ve kriz derinleşti.",
+        "O şarkı söyleyince gururla utanç arasında gidip gelir.",
+        "Kararsız kalan bir lider yakında kimseye liderlik edemez."
+      ],
+      "synonyms": [
+        "waver"
+      ],
+      "antonyms": [
+        "decide"
+      ],
+      "family": [
+        "vacillation (n)"
+      ],
+      "collocations": [
+        "vacillate between"
+      ],
+      "check": {
+        "q": "Why did he probably go hungry?",
+        "options": [
+          "He couldn't choose in time",
+          "He disliked fish",
+          "The restaurant had no steak that night"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "aplomb",
+      "word": "aplomb",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/əˈplɒm/",
+      "tr": "soğukkanlılık, kendinden eminlik",
+      "definition": "calm confidence in a difficult situation",
+      "examples": [
+        "She handled the rude question with {aplomb}.",
+        "He dropped the tray and, with great {aplomb}, bowed.",
+        "The young pianist played on with {aplomb} when the lights failed.",
+        "It takes {aplomb} to wear a hat like that."
+      ],
+      "examplesTr": [
+        "Kaba soruyu büyük bir soğukkanlılıkla karşıladı.",
+        "Tepsiyi düşürdü ve büyük bir rahatlıkla selam verdi.",
+        "Işıklar sönünce genç piyanist istifini bozmadan çalmaya devam etti.",
+        "Öyle bir şapkayı takmak özgüven ister."
+      ],
+      "synonyms": [
+        "composure"
+      ],
+      "antonyms": [
+        "awkwardness"
+      ],
+      "family": [],
+      "collocations": [
+        "with aplomb",
+        "great aplomb"
+      ],
+      "check": {
+        "q": "What did the pianist do in the dark?",
+        "options": [
+          "Continued to play",
+          "Left the stage",
+          "Bowed and asked for a candle"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "cacophony",
+      "word": "cacophony",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/kəˈkɒfəni/",
+      "tr": "kakofoni, ses karmaşası",
+      "definition": "a loud, unpleasant mixture of sounds",
+      "examples": [
+        "We woke to a {cacophony} of car horns.",
+        "Thirty children with thirty recorders produced a {cacophony}.",
+        "Out of the {cacophony} of opinions, one clear voice emerged.",
+        "The market is a {cacophony} of bells, engines and bargaining."
+      ],
+      "examplesTr": [
+        "Araba kornalarının gürültü karmaşasına uyandık.",
+        "Otuz flütlü otuz çocuktan kulak tırmalayan bir ses çıktı.",
+        "Görüş karmaşasının içinden tek bir net ses yükseldi.",
+        "Pazar; çan, motor ve pazarlık seslerinin birbirine karıştığı bir yerdir."
+      ],
+      "synonyms": [
+        "din"
+      ],
+      "antonyms": [
+        "harmony"
+      ],
+      "family": [
+        "cacophonous (adj)"
+      ],
+      "collocations": [
+        "cacophony of voices",
+        "cacophony of horns"
+      ],
+      "check": {
+        "q": "What woke them up?",
+        "options": [
+          "Traffic",
+          "A school concert",
+          "Church bells from the other side of town"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "malaise",
+      "word": "malaise",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/məˈleɪz/",
+      "tr": "genel huzursuzluk, keyifsizlik",
+      "definition": "a general feeling that something is wrong, hard to explain",
+      "examples": [
+        "A strange {malaise} settled over the office after the merger.",
+        "Her {malaise} lifted the day she quit.",
+        "Low wages are a symptom of a deeper economic {malaise}.",
+        "The first sign of the illness is a vague {malaise}, then fever."
+      ],
+      "examplesTr": [
+        "Birleşmeden sonra ofise tuhaf bir huzursuzluk çöktü.",
+        "İşten ayrıldığı gün keyifsizliği dağıldı.",
+        "Düşük ücretler daha derin bir ekonomik rahatsızlığın belirtisidir.",
+        "Hastalığın ilk belirtisi belli belirsiz bir kırgınlık, ardından ateştir."
+      ],
+      "synonyms": [
+        "unease"
+      ],
+      "antonyms": [
+        "well-being"
+      ],
+      "family": [],
+      "collocations": [
+        "economic malaise",
+        "general malaise"
+      ],
+      "check": {
+        "q": "What comes after the vague feeling?",
+        "options": [
+          "A high temperature",
+          "A new job",
+          "A deep problem in the whole economy"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "nadir",
+      "word": "nadir",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈneɪdɪə/",
+      "tr": "en dip nokta",
+      "definition": "the lowest or worst point",
+      "examples": [
+        "Relations between the two countries reached their {nadir} in 1962.",
+        "The {nadir} of the trip was sleeping in the bus station.",
+        "From the {nadir} of bankruptcy, he built a new company.",
+        "The team hit its {nadir} when it lost to a school side."
+      ],
+      "examplesTr": [
+        "İki ülkenin ilişkileri 1962'de en dip noktasına ulaştı.",
+        "Gezinin en kötü anı otogarda uyumaktı.",
+        "İflasın dibinden yeni bir şirket kurdu.",
+        "Takım bir okul takımına yenilince dibe vurdu."
+      ],
+      "synonyms": [
+        "low point"
+      ],
+      "antonyms": [
+        "peak"
+      ],
+      "family": [],
+      "collocations": [
+        "reach a nadir",
+        "the nadir of"
+      ],
+      "check": {
+        "q": "What was the worst part of the trip?",
+        "options": [
+          "A night at the bus station",
+          "Losing a match",
+          "Going bankrupt in a foreign country"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "quagmire",
+      "word": "quagmire",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈkwæɡmaɪə/",
+      "tr": "bataklık, içinden çıkılmaz durum",
+      "definition": "a difficult situation that is hard to escape from, or very soft wet ground",
+      "examples": [
+        "After the rain, the path was a {quagmire}.",
+        "The divorce turned into a legal {quagmire}.",
+        "The country was dragged into a military {quagmire}.",
+        "Every form he filled in took him deeper into the {quagmire}."
+      ],
+      "examplesTr": [
+        "Yağmurdan sonra patika bataklığa dönmüştü.",
+        "Boşanma içinden çıkılmaz bir hukuki soruna dönüştü.",
+        "Ülke askerî bir bataklığa sürüklendi.",
+        "Doldurduğu her form onu bataklığın daha da derinine çekti."
+      ],
+      "synonyms": [
+        "morass"
+      ],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "legal quagmire",
+        "political quagmire"
+      ],
+      "check": {
+        "q": "What was the path like?",
+        "options": [
+          "Wet and muddy",
+          "Steep",
+          "Closed by the army because of the war"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "capricious",
+      "word": "capricious",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/kəˈprɪʃəs/",
+      "tr": "kaprisli, ne yapacağı belli olmayan",
+      "definition": "changing suddenly and without any clear reason",
+      "examples": [
+        "Spring weather in the mountains is {capricious}.",
+        "The {capricious} king dismissed his cook over a grape.",
+        "Fame is {capricious}: loved in May, forgotten in June.",
+        "Investors fear {capricious} changes in the law."
+      ],
+      "examplesTr": [
+        "Dağlarda ilkbahar havası bir öyle bir böyledir.",
+        "Kaprisli kral bir üzüm tanesi yüzünden aşçısını kovdu.",
+        "Şöhret vefasızdır: Mayısta sevilir, haziranda unutulursun.",
+        "Yatırımcılar yasadaki keyfi değişikliklerden korkar."
+      ],
+      "synonyms": [
+        "unpredictable"
+      ],
+      "antonyms": [
+        "steady"
+      ],
+      "family": [
+        "capriciously (adv)",
+        "caprice (n)"
+      ],
+      "collocations": [
+        "capricious weather",
+        "capricious ruler"
+      ],
+      "check": {
+        "q": "Why did the cook lose his job?",
+        "options": [
+          "Because of one grape",
+          "He was late",
+          "The king's investors had asked for it"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "diffident",
+      "word": "diffident",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈdɪfɪdənt/",
+      "tr": "çekingen, özgüvensiz",
+      "definition": "shy because you are not confident",
+      "examples": [
+        "He was too {diffident} to ask for a pay rise.",
+        "Her {diffident} manner hid a brilliant mind.",
+        "\"It might be wrong,\" said the {diffident} student, and it was perfect.",
+        "On stage the {diffident} boy became a lion."
+      ],
+      "examplesTr": [
+        "Zam isteyemeyecek kadar çekingendi.",
+        "Çekingen tavrı parlak bir zekâyı gizliyordu.",
+        "\"Yanlış olabilir,\" dedi çekingen öğrenci; kusursuzdu.",
+        "O çekingen çocuk sahnede aslan kesildi."
+      ],
+      "synonyms": [
+        "shy"
+      ],
+      "antonyms": [
+        "confident"
+      ],
+      "family": [
+        "diffidently (adv)",
+        "diffidence (n)"
+      ],
+      "collocations": [
+        "diffident manner",
+        "diffident smile"
+      ],
+      "check": {
+        "q": "How good was the student's answer?",
+        "options": [
+          "There was nothing wrong with it",
+          "It was half right",
+          "It was too long to read aloud"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "erudite",
+      "word": "erudite",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈerʊdaɪt/",
+      "tr": "bilgili, derin bilgi sahibi",
+      "definition": "having or showing great knowledge from study",
+      "examples": [
+        "The {erudite} old librarian could answer in five languages.",
+        "It was an {erudite} lecture, and half the room fell asleep.",
+        "Her {erudite} notes are longer than the poem itself.",
+        "He sounds {erudite} until you check the facts."
+      ],
+      "examplesTr": [
+        "Bilgili yaşlı kütüphaneci beş dilde cevap verebiliyordu.",
+        "Derin bilgi dolu bir konferanstı, salonun yarısı uyuyakaldı.",
+        "Bilgi dolu notları şiirin kendisinden uzun.",
+        "Bilgileri kontrol edene kadar çok bilgili biri gibi duruyor."
+      ],
+      "synonyms": [
+        "learned"
+      ],
+      "antonyms": [
+        "ignorant"
+      ],
+      "family": [
+        "erudition (n)",
+        "eruditely (adv)"
+      ],
+      "collocations": [
+        "erudite scholar",
+        "erudite lecture"
+      ],
+      "check": {
+        "q": "What happens when you check what he says?",
+        "options": [
+          "You find mistakes",
+          "You learn a language",
+          "You understand the poem much better"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "garrulous",
+      "word": "garrulous",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈɡærələs/",
+      "tr": "geveze, çenesi düşük",
+      "definition": "talking too much, especially about unimportant things",
+      "examples": [
+        "Our {garrulous} neighbour turned a hello into an hour.",
+        "The {garrulous} barber never notices that you are asleep.",
+        "Wine made him {garrulous}, and then suddenly quiet.",
+        "She is {garrulous} on the phone and silent at dinner."
+      ],
+      "examplesTr": [
+        "Geveze komşumuz bir selamı bir saate çevirdi.",
+        "Çenesi düşük berber uyuduğunu hiç fark etmez.",
+        "Şarap onu önce geveze yaptı, sonra birden sessizleştirdi.",
+        "Telefonda çenesi düşer, yemekte susar."
+      ],
+      "synonyms": [
+        "talkative"
+      ],
+      "antonyms": [
+        "laconic"
+      ],
+      "family": [
+        "garrulously (adv)",
+        "garrulity (n)"
+      ],
+      "collocations": [
+        "garrulous neighbour",
+        "garrulous taxi driver"
+      ],
+      "check": {
+        "q": "Where does she say very little?",
+        "options": [
+          "At the table",
+          "On the phone",
+          "At the barber's, because she falls asleep"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "impervious",
+      "word": "impervious",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "science"
+      ],
+      "ipa": "/ɪmˈpɜːviəs/",
+      "tr": "geçirmez, etkilenmeyen",
+      "definition": "not affected by something, or not letting anything pass through",
+      "examples": [
+        "He is {impervious} to criticism.",
+        "The coat is {impervious} to rain but not to ketchup.",
+        "Clay soil is almost {impervious} to water.",
+        "She read on, {impervious} to the noise around her."
+      ],
+      "examplesTr": [
+        "Eleştiri ona işlemez.",
+        "Palto yağmur geçirmez ama ketçaba dayanmaz.",
+        "Killi toprak suyu neredeyse hiç geçirmez.",
+        "Çevresindeki gürültüden etkilenmeden okumaya devam etti."
+      ],
+      "synonyms": [
+        "immune"
+      ],
+      "antonyms": [
+        "sensitive"
+      ],
+      "family": [
+        "imperviousness (n)"
+      ],
+      "collocations": [
+        "impervious to criticism",
+        "impervious to water"
+      ],
+      "check": {
+        "q": "What can damage the coat?",
+        "options": [
+          "Sauce",
+          "Rain",
+          "The noise and criticism of other people"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "myopic",
+      "word": "myopic",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/maɪˈɒpɪk/",
+      "tr": "dar görüşlü, miyop",
+      "definition": "unable to see far, or not thinking about the future",
+      "examples": [
+        "Cutting the training budget was a {myopic} decision.",
+        "He is so {myopic} that he once greeted a coat stand.",
+        "A {myopic} focus on this month's sales killed the company.",
+        "Selling the forest for quick cash was {myopic}."
+      ],
+      "examplesTr": [
+        "Eğitim bütçesini kesmek ileriyi görmeyen bir karardı.",
+        "O kadar miyop ki bir keresinde askılığa selam vermişti.",
+        "Yalnızca bu ayın satışlarına bakan dar görüş şirketi bitirdi.",
+        "Çabuk para için ormanı satmak dar görüşlülüktü."
+      ],
+      "synonyms": [
+        "short-sighted"
+      ],
+      "antonyms": [
+        "far-sighted"
+      ],
+      "family": [
+        "myopia (n)"
+      ],
+      "collocations": [
+        "myopic view",
+        "myopic policy"
+      ],
+      "check": {
+        "q": "What did he once say hello to?",
+        "options": [
+          "Some furniture",
+          "His manager",
+          "A tree in the forest that was for sale"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "poignant",
+      "word": "poignant",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˈpɔɪnjənt/",
+      "tr": "dokunaklı, iç burkan",
+      "definition": "making you feel sadness or pity",
+      "examples": [
+        "The empty chair was a {poignant} reminder of his father.",
+        "The film ends with a {poignant} scene at the station.",
+        "She read his last postcard, short and {poignant}.",
+        "It was {poignant} to see the old rivals hold hands."
+      ],
+      "examplesTr": [
+        "Boş sandalye babasını hatırlatan iç burkan bir şeydi.",
+        "Film istasyonda dokunaklı bir sahneyle bitiyor.",
+        "Onun kısa ve dokunaklı son kartpostalını okudu.",
+        "Eski rakiplerin el ele tutuştuğunu görmek dokunaklıydı."
+      ],
+      "synonyms": [
+        "moving"
+      ],
+      "antonyms": [
+        "unaffecting"
+      ],
+      "family": [
+        "poignantly (adv)",
+        "poignancy (n)"
+      ],
+      "collocations": [
+        "poignant reminder",
+        "poignant moment"
+      ],
+      "check": {
+        "q": "Who used to sit in the chair?",
+        "options": [
+          "His father",
+          "An old rival",
+          "A woman who worked at the station"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "parsimonious",
+      "word": "parsimonious",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˌpɑːsɪˈməʊniəs/",
+      "tr": "cimri, eli sıkı",
+      "definition": "very unwilling to spend money or use much of something",
+      "examples": [
+        "The {parsimonious} landlord counted the light bulbs.",
+        "She is {parsimonious} with praise, so one \"good\" means a lot.",
+        "He was so {parsimonious} that he used each tea bag four times.",
+        "A {parsimonious} budget left nothing for paint."
+      ],
+      "examplesTr": [
+        "Cimri ev sahibi ampulleri sayardı.",
+        "Övgüde eli sıkıdır, bu yüzden tek bir \"iyi\" bile çok şey ifade eder.",
+        "O kadar cimriydi ki her poşet çayı dört kez kullanırdı.",
+        "Kısıtlı bütçeden boyaya hiçbir şey kalmadı."
+      ],
+      "synonyms": [
+        "stingy"
+      ],
+      "antonyms": [
+        "generous"
+      ],
+      "family": [
+        "parsimony (n)",
+        "parsimoniously (adv)"
+      ],
+      "collocations": [
+        "parsimonious with"
+      ],
+      "check": {
+        "q": "Why is her \"good\" worth so much?",
+        "options": [
+          "She rarely praises anyone",
+          "She pays for it",
+          "She says it four times a day"
+        ],
+        "ex": 1
       }
     }
   ]

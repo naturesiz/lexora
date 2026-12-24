@@ -1,7 +1,7 @@
 import { content } from '../../content/study'
 import { sceneFor } from './scenes'
 import { splitCloze } from '../../engine/text'
-import { checkOrder, examplePieces, teachingCues, tileOrder } from './teachingCues'
+import { OTHER_ORDERS, checkOrder, examplePieces, teachingCues, tileOrder } from './teachingCues'
 
 it.each(['tr', 'en'] as const)('provides a visual cue for every bundled word in %s', lang => {
   // Words added in v0.12.0 teach with sentences in four contexts. Symbol strips are not extended to them.
@@ -53,5 +53,17 @@ it('can build every accepted alternative from the tiles on screen', () => {
     const { pieces, sentence } = examplePieces(content.wordById.get(id)!)
     expect(order.toSorted()).toEqual(pieces.toSorted())
     expect(checkOrder(order, pieces, sentence).verdict).toBe('other')
+  }
+})
+
+it('lists only alternatives that the tiles of a current example can spell', () => {
+  const builds = (text: string, tiles: string[]): boolean => !tiles.length ? text === '' : tiles.some((tile, i) =>
+    (text === tile || text.startsWith(tile + ' ')) && builds(text.slice(tile.length + 1), tiles.toSpliced(i, 1)))
+  const byExample = new Map(content.words.map(w => [w.examples[0], w]))
+  for (const [example, orders] of Object.entries(OTHER_ORDERS)) {
+    const word = byExample.get(example)
+    expect(word, example).toBeDefined()
+    const tiles = examplePieces(word!).pieces.map(t => t.toLowerCase())
+    for (const order of orders) expect(builds(order.toLowerCase(), tiles), order).toBe(true)
   }
 })

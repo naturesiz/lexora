@@ -2,7 +2,7 @@
   "id": "core-vocab-c1",
   "kind": "vocabulary",
   "title": "Core Vocabulary C1",
-  "version": 3,
+  "version": 4,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -3775,6 +3775,1157 @@
           "The prize was won"
         ],
         "ex": 3
+      }
+    },
+    {
+      "id": "adhere",
+      "word": "adhere",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/ədˈhɪə/",
+      "tr": "bağlı kalmak, yapışmak",
+      "definition": "to keep to a rule or belief, or to stick to a surface",
+      "examples": [
+        "All staff must {adhere} to the safety rules.",
+        "The label won't {adhere} to a wet bottle.",
+        "She {adhered} to her diet even on her wedding day.",
+        "Few climbers {adhered} to the original plan once the storm hit."
+      ],
+      "examplesTr": [
+        "Bütün personel güvenlik kurallarına uymak zorundadır.",
+        "Etiket ıslak şişeye yapışmaz.",
+        "Düğün gününde bile diyetine bağlı kaldı.",
+        "Fırtına vurunca pek az dağcı ilk plana bağlı kaldı."
+      ],
+      "synonyms": [
+        "stick"
+      ],
+      "antonyms": [
+        "depart from"
+      ],
+      "family": [
+        "adherence (n)",
+        "adherent (n)"
+      ],
+      "collocations": [
+        "adhere to a rule",
+        "adhere to a schedule",
+        "strictly adhere"
+      ],
+      "check": {
+        "q": "When did most climbers change the plan?",
+        "options": [
+          "When the weather turned",
+          "Before they set off",
+          "On the day of a wedding"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "allege",
+      "word": "allege",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/əˈledʒ/",
+      "tr": "iddia etmek, ileri sürmek",
+      "definition": "to say that someone has done something wrong, without proving it",
+      "examples": [
+        "The report {alleges} that money was stolen from the charity.",
+        "He is {alleged} to have sold fake tickets.",
+        "They {alleged} that the referee had been paid.",
+        "She {alleges} unfair treatment, but no witness has come forward."
+      ],
+      "examplesTr": [
+        "Rapor yardım derneğinden para çalındığını ileri sürüyor.",
+        "Sahte bilet sattığı iddia ediliyor.",
+        "Hakeme para verildiğini iddia ettiler.",
+        "Haksız muamele gördüğünü öne sürüyor ama hiçbir tanık ortaya çıkmadı."
+      ],
+      "synonyms": [
+        "claim"
+      ],
+      "antonyms": [
+        "prove"
+      ],
+      "family": [
+        "allegation (n)",
+        "alleged (adj)",
+        "allegedly (adv)"
+      ],
+      "collocations": [
+        "allege that",
+        "be alleged to"
+      ],
+      "check": {
+        "q": "What is missing from her case?",
+        "options": [
+          "A witness",
+          "A referee",
+          "A ticket that was paid for"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "bolster",
+      "word": "bolster",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "business",
+        "academic"
+      ],
+      "ipa": "/ˈbəʊlstə/",
+      "tr": "desteklemek, güçlendirmek",
+      "definition": "to make something stronger or more confident",
+      "examples": [
+        "The win {bolstered} the team's confidence.",
+        "She {bolstered} her argument with fresh figures.",
+        "Two new nurses were hired to {bolster} the night shift.",
+        "Free coffee did little to {bolster} morale after the pay cut."
+      ],
+      "examplesTr": [
+        "Galibiyet takımın özgüvenini artırdı.",
+        "Savını yeni rakamlarla güçlendirdi.",
+        "Gece vardiyasını güçlendirmek için iki yeni hemşire alındı.",
+        "Maaş kesintisinden sonra bedava kahve moralleri pek yükseltmedi."
+      ],
+      "synonyms": [
+        "strengthen"
+      ],
+      "antonyms": [
+        "weaken"
+      ],
+      "family": [],
+      "collocations": [
+        "bolster confidence",
+        "bolster an argument",
+        "bolster support"
+      ],
+      "check": {
+        "q": "Why was morale low?",
+        "options": [
+          "Wages had been reduced",
+          "The coffee was bad",
+          "The team had lost a match"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "coerce",
+      "word": "coerce",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/kəʊˈɜːs/",
+      "tr": "zorlamak, baskıyla yaptırmak",
+      "definition": "to make someone do something by using threats or force",
+      "examples": [
+        "He was {coerced} into signing the confession.",
+        "You cannot {coerce} people into liking you.",
+        "Workers said they had been {coerced} into unpaid overtime.",
+        "The agreement is invalid if either side was {coerced}."
+      ],
+      "examplesTr": [
+        "İtirafı imzalamaya zorlandı.",
+        "İnsanları seni sevmeye zorlayamazsın.",
+        "İşçiler ücretsiz fazla mesaiye zorlandıklarını söyledi.",
+        "Taraflardan biri zorlandıysa anlaşma geçersizdir."
+      ],
+      "synonyms": [
+        "force"
+      ],
+      "antonyms": [],
+      "family": [
+        "coercion (n)",
+        "coercive (adj)"
+      ],
+      "collocations": [
+        "coerce someone into",
+        "be coerced"
+      ],
+      "check": {
+        "q": "What makes the agreement invalid?",
+        "options": [
+          "Force against one side",
+          "Unpaid work",
+          "A missing signature on the last page"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "concede",
+      "word": "concede",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/kənˈsiːd/",
+      "tr": "kabul etmek, taviz vermek",
+      "definition": "to admit, often unwillingly, that something is true or lost",
+      "examples": [
+        "She {conceded} that her first plan had been unrealistic.",
+        "He {conceded} defeat before all the votes were counted.",
+        "The team {conceded} two goals in the last five minutes.",
+        "\"You have a point,\" she {conceded}, closing her notebook."
+      ],
+      "examplesTr": [
+        "İlk planının gerçekçi olmadığını kabul etti.",
+        "Bütün oylar sayılmadan yenilgiyi kabul etti.",
+        "Takım son beş dakikada iki gol yedi.",
+        "\"Haklısın,\" diye kabul etti defterini kapatırken."
+      ],
+      "synonyms": [
+        "admit"
+      ],
+      "antonyms": [
+        "deny"
+      ],
+      "family": [
+        "concession (n)"
+      ],
+      "collocations": [
+        "concede defeat",
+        "concede a point",
+        "concede a goal"
+      ],
+      "check": {
+        "q": "When did he accept that he had lost?",
+        "options": [
+          "Before the count was over",
+          "After five minutes",
+          "When she closed the notebook in front of him"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "culminate",
+      "word": "culminate",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈkʌlmɪneɪt/",
+      "tr": "doruğa ulaşmak, sonuçlanmak",
+      "definition": "to end with a final, important result",
+      "examples": [
+        "Years of tension {culminated} in a strike.",
+        "The festival {culminates} in a parade on Sunday night.",
+        "Her research {culminated} in a new treatment for burns.",
+        "The argument {culminated} in him walking home alone in the rain."
+      ],
+      "examplesTr": [
+        "Yıllar süren gerginlik bir grevle sonuçlandı.",
+        "Festival pazar gecesi bir geçit töreniyle doruğa ulaşır.",
+        "Araştırması yanıklar için yeni bir tedaviyle sonuçlandı.",
+        "Tartışma onun yağmurda tek başına eve yürümesiyle bitti."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "culmination (n)"
+      ],
+      "collocations": [
+        "culminate in",
+        "culminate with"
+      ],
+      "check": {
+        "q": "What did her research lead to?",
+        "options": [
+          "A treatment",
+          "A strike",
+          "A parade that takes place every Sunday"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "deter",
+      "word": "deter",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/dɪˈtɜː/",
+      "tr": "caydırmak, vazgeçirmek",
+      "definition": "to make someone decide not to do something",
+      "examples": [
+        "Street lights {deter} thieves.",
+        "The high price didn't {deter} her from applying.",
+        "A plastic owl on the roof {deters} pigeons for about a day.",
+        "Nothing {deterred} him, not even three broken ribs."
+      ],
+      "examplesTr": [
+        "Sokak lambaları hırsızları caydırır.",
+        "Yüksek ücret onu başvurmaktan vazgeçirmedi.",
+        "Çatıdaki plastik baykuş güvercinleri yaklaşık bir gün uzak tutar.",
+        "Onu hiçbir şey, üç kırık kaburga bile, yıldırmadı."
+      ],
+      "synonyms": [
+        "discourage"
+      ],
+      "antonyms": [
+        "encourage"
+      ],
+      "family": [
+        "deterrent (n)"
+      ],
+      "collocations": [
+        "deter someone from",
+        "deter crime"
+      ],
+      "check": {
+        "q": "How useful is the plastic owl?",
+        "options": [
+          "It works very briefly",
+          "It works for ever",
+          "It attracts more pigeons than before"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "discern",
+      "word": "discern",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/dɪˈsɜːn/",
+      "tr": "ayırt etmek, sezmek",
+      "definition": "to see or understand something that is not very clear",
+      "examples": [
+        "In the fog we could just {discern} the shape of a ship.",
+        "It is hard to {discern} any pattern in these numbers.",
+        "She quickly {discerned} that he was not a real doctor.",
+        "A trained ear can {discern} the difference between the two violins."
+      ],
+      "examplesTr": [
+        "Siste bir geminin şeklini ancak seçebiliyorduk.",
+        "Bu sayılarda bir düzen sezmek zor.",
+        "Onun gerçek bir doktor olmadığını çabucak sezdi.",
+        "Eğitimli bir kulak iki keman arasındaki farkı ayırt edebilir."
+      ],
+      "synonyms": [
+        "perceive"
+      ],
+      "antonyms": [
+        "overlook"
+      ],
+      "family": [
+        "discernible (adj)",
+        "discerning (adj)"
+      ],
+      "collocations": [
+        "discern a pattern",
+        "barely discern"
+      ],
+      "check": {
+        "q": "What made it difficult to see the ship?",
+        "options": [
+          "Fog",
+          "Darkness",
+          "It was the same shape as an island"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "embark",
+      "word": "embark",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "travel",
+        "academic"
+      ],
+      "ipa": "/ɪmˈbɑːk/",
+      "tr": "girişmek, (gemiye) binmek",
+      "definition": "to start something new and large, or to get on a ship",
+      "examples": [
+        "At fifty he {embarked} on a second career as a baker.",
+        "Passengers may {embark} from noon.",
+        "The city has {embarked} on a plan to plant a million trees.",
+        "Before you {embark} on a project like this, find a good lawyer."
+      ],
+      "examplesTr": [
+        "Elli yaşında fırıncı olarak ikinci bir kariyere başladı.",
+        "Yolcular öğleden itibaren gemiye binebilir.",
+        "Şehir bir milyon ağaç dikme planına girişti.",
+        "Böyle bir projeye girişmeden önce iyi bir avukat bul."
+      ],
+      "synonyms": [
+        "set out"
+      ],
+      "antonyms": [
+        "disembark"
+      ],
+      "family": [
+        "embarkation (n)"
+      ],
+      "collocations": [
+        "embark on a journey",
+        "embark on a career"
+      ],
+      "check": {
+        "q": "What did he become at fifty?",
+        "options": [
+          "A baker",
+          "A lawyer",
+          "The captain of a passenger ship"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "eradicate",
+      "word": "eradicate",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "science",
+        "academic"
+      ],
+      "ipa": "/ɪˈrædɪkeɪt/",
+      "tr": "kökünü kazımak, yok etmek",
+      "definition": "to destroy something bad completely",
+      "examples": [
+        "Smallpox was {eradicated} in 1980.",
+        "It is almost impossible to {eradicate} this weed.",
+        "The charity's aim is to {eradicate} hunger in the region.",
+        "We painted the walls twice but couldn't {eradicate} the smell of smoke."
+      ],
+      "examplesTr": [
+        "Çiçek hastalığının kökü 1980'de kazındı.",
+        "Bu yabani otu tamamen yok etmek neredeyse imkânsızdır.",
+        "Derneğin amacı bölgedeki açlığı tamamen ortadan kaldırmak.",
+        "Duvarları iki kez boyadık ama duman kokusunu yok edemedik."
+      ],
+      "synonyms": [
+        "wipe out"
+      ],
+      "antonyms": [],
+      "family": [
+        "eradication (n)"
+      ],
+      "collocations": [
+        "eradicate a disease",
+        "eradicate poverty"
+      ],
+      "check": {
+        "q": "Why did they paint the walls again?",
+        "options": [
+          "There was still a smell",
+          "The colour was wrong",
+          "Weeds were growing through them"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "hamper",
+      "word": "hamper",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/ˈhæmpə/",
+      "tr": "engellemek, aksatmak",
+      "definition": "to make it difficult for something to happen",
+      "examples": [
+        "Strong winds {hampered} the rescue.",
+        "A lack of money is {hampering} the investigation.",
+        "The heavy costume {hampered} his movements on stage.",
+        "Don't let one bad result {hamper} your progress."
+      ],
+      "examplesTr": [
+        "Kuvvetli rüzgâr kurtarma çalışmasını aksattı.",
+        "Para eksikliği soruşturmayı aksatıyor.",
+        "Ağır kostüm sahnede hareketlerini zorlaştırdı.",
+        "Tek bir kötü sonucun ilerlemeni engellemesine izin verme."
+      ],
+      "synonyms": [
+        "hinder"
+      ],
+      "antonyms": [
+        "help"
+      ],
+      "family": [],
+      "collocations": [
+        "hamper progress",
+        "hamper efforts"
+      ],
+      "check": {
+        "q": "Why did the actor move badly?",
+        "options": [
+          "His clothes were heavy",
+          "The stage was small",
+          "A strong wind blew through the theatre"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "backlash",
+      "word": "backlash",
+      "pos": "noun",
+      "level": "C1",
+      "categories": [
+        "general",
+        "business"
+      ],
+      "ipa": "/ˈbæklæʃ/",
+      "tr": "sert tepki",
+      "definition": "a strong negative reaction by many people to a change",
+      "examples": [
+        "The price rise caused a {backlash} from customers.",
+        "Fearing a {backlash}, the minister dropped the plan.",
+        "There was a {backlash} against the new logo, so they brought the old one back.",
+        "The {backlash} was so loud that the singer closed her account."
+      ],
+      "examplesTr": [
+        "Fiyat artışı müşterilerin sert tepkisine yol açtı.",
+        "Sert bir tepkiden korkan bakan plandan vazgeçti.",
+        "Yeni logoya sert tepki geldi, onlar da eskisini geri getirdi.",
+        "Tepki o kadar sertti ki şarkıcı hesabını kapattı."
+      ],
+      "synonyms": [
+        "reaction"
+      ],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "public backlash",
+        "face a backlash",
+        "backlash against"
+      ],
+      "check": {
+        "q": "Why did the old logo return?",
+        "options": [
+          "People hated the new one",
+          "It cost less",
+          "The minister had asked for it"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "breakthrough",
+      "word": "breakthrough",
+      "pos": "noun",
+      "level": "C1",
+      "categories": [
+        "science",
+        "technology"
+      ],
+      "ipa": "/ˈbreɪkθruː/",
+      "tr": "çığır açan buluş, atılım",
+      "definition": "an important discovery after a long time of trying",
+      "examples": [
+        "Scientists announced a {breakthrough} in battery technology.",
+        "The {breakthrough} came when she repeated the test by mistake.",
+        "Talks went on for weeks without a {breakthrough}.",
+        "His role in that film was his {breakthrough} as an actor."
+      ],
+      "examplesTr": [
+        "Bilim insanları pil teknolojisinde büyük bir atılım duyurdu.",
+        "Atılım, testi yanlışlıkla tekrarladığında geldi.",
+        "Görüşmeler bir ilerleme sağlanmadan haftalarca sürdü.",
+        "O filmdeki rolü oyunculuktaki çıkışı oldu."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "major breakthrough",
+        "scientific breakthrough",
+        "breakthrough in"
+      ],
+      "check": {
+        "q": "How did the discovery happen?",
+        "options": [
+          "Through an error",
+          "After a film role",
+          "During talks that went on for weeks"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "hindsight",
+      "word": "hindsight",
+      "pos": "noun",
+      "level": "C1",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˈhaɪndsaɪt/",
+      "tr": "sonradan görme, geriye dönük bakış",
+      "definition": "understanding a situation only after it has happened",
+      "examples": [
+        "In {hindsight}, we should have left earlier.",
+        "With {hindsight}, the warning signs were obvious.",
+        "{Hindsight} makes every mistake look stupid.",
+        "She had the benefit of {hindsight}; they had only an hour to decide."
+      ],
+      "examplesTr": [
+        "Şimdi dönüp bakınca, daha erken çıkmalıymışız.",
+        "Geriye dönük bakınca uyarı işaretleri apaçıktı.",
+        "Sonradan bakınca her hata aptalca görünür.",
+        "O, sonucu bilerek konuşuyordu; onlarınsa karar vermek için yalnızca bir saati vardı."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "foresight"
+      ],
+      "family": [],
+      "collocations": [
+        "in hindsight",
+        "with hindsight",
+        "benefit of hindsight"
+      ],
+      "check": {
+        "q": "Why is it unfair to blame the others?",
+        "options": [
+          "They had to decide fast",
+          "They were stupid",
+          "They had ignored every warning sign"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "integrity",
+      "word": "integrity",
+      "pos": "noun",
+      "level": "C1",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/ɪnˈteɡrəti/",
+      "tr": "dürüstlük, bütünlük",
+      "definition": "the quality of being honest and having strong principles",
+      "examples": [
+        "She is a judge of great {integrity}.",
+        "He refused the gift to protect his {integrity}.",
+        "The earthquake damaged the {integrity} of the bridge.",
+        "No one questions her {integrity}, only her methods."
+      ],
+      "examplesTr": [
+        "Son derece dürüst bir hâkimdir.",
+        "Dürüstlüğüne gölge düşmesin diye hediyeyi geri çevirdi.",
+        "Deprem köprünün yapısal bütünlüğüne zarar verdi.",
+        "Kimse dürüstlüğünü sorgulamıyor, yalnızca yöntemlerini sorguluyor."
+      ],
+      "synonyms": [
+        "honesty"
+      ],
+      "antonyms": [
+        "dishonesty"
+      ],
+      "family": [],
+      "collocations": [
+        "personal integrity",
+        "a person of integrity",
+        "structural integrity"
+      ],
+      "check": {
+        "q": "What do people doubt?",
+        "options": [
+          "How she works",
+          "Whether she is honest",
+          "Whether the bridge is safe"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "plight",
+      "word": "plight",
+      "pos": "noun",
+      "level": "C1",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/plaɪt/",
+      "tr": "zor durum, içler acısı hâl",
+      "definition": "a very difficult or sad situation",
+      "examples": [
+        "The film shows the {plight} of the fishing villages.",
+        "Moved by their {plight}, she opened her house to two families.",
+        "Few newspapers wrote about the {plight} of the miners.",
+        "The {plight} of the polar bear has become a symbol of climate change."
+      ],
+      "examplesTr": [
+        "Film balıkçı köylerinin zor durumunu gösteriyor.",
+        "Durumlarından etkilenip evini iki aileye açtı.",
+        "Madencilerin zor durumunu pek az gazete yazdı.",
+        "Kutup ayısının içler acısı hâli iklim değişikliğinin simgesi oldu."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "plight of refugees",
+        "desperate plight"
+      ],
+      "check": {
+        "q": "What did she do for the families?",
+        "options": [
+          "She gave them a home",
+          "She filmed them",
+          "She wrote about them in a newspaper"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "stigma",
+      "word": "stigma",
+      "pos": "noun",
+      "level": "C1",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˈstɪɡmə/",
+      "tr": "damga, leke, utanç",
+      "definition": "a feeling in society that something is shameful",
+      "examples": [
+        "There is still a {stigma} attached to being unemployed.",
+        "The campaign fights the {stigma} around mental illness.",
+        "He hid his prison years because of the {stigma}.",
+        "Once a disease has a name and a cure, the {stigma} often fades."
+      ],
+      "examplesTr": [
+        "İşsiz olmak hâlâ ayıplanan bir şey.",
+        "Kampanya ruhsal hastalıklara yapıştırılan damgayla mücadele ediyor.",
+        "Damgalanmaktan korktuğu için hapis yıllarını gizledi.",
+        "Bir hastalığın adı ve tedavisi olunca üzerindeki damga çoğu zaman silinir."
+      ],
+      "synonyms": [
+        "shame"
+      ],
+      "antonyms": [],
+      "family": [
+        "stigmatise (v)"
+      ],
+      "collocations": [
+        "social stigma",
+        "attached to",
+        "reduce the stigma"
+      ],
+      "check": {
+        "q": "What did he keep secret?",
+        "options": [
+          "His time in prison",
+          "His illness",
+          "That he was still unemployed"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "blatant",
+      "word": "blatant",
+      "pos": "adjective",
+      "level": "C1",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˈbleɪtnt/",
+      "tr": "apaçık, göz göre göre",
+      "definition": "done in an obvious way without any shame",
+      "examples": [
+        "That was a {blatant} lie, and everyone knew it.",
+        "He showed a {blatant} disregard for the rules.",
+        "The advert is a {blatant} copy of ours.",
+        "Parking across two disabled spaces was {blatant} selfishness."
+      ],
+      "examplesTr": [
+        "Bu apaçık bir yalandı ve herkes biliyordu.",
+        "Kuralları göz göre göre hiçe saydı.",
+        "O reklam bizimkinin apaçık kopyası.",
+        "İki engelli yerini birden kaplayarak park etmek düpedüz bencillikti."
+      ],
+      "synonyms": [
+        "flagrant"
+      ],
+      "antonyms": [
+        "subtle"
+      ],
+      "family": [
+        "blatantly (adv)"
+      ],
+      "collocations": [
+        "blatant lie",
+        "blatant disregard",
+        "blatant example"
+      ],
+      "check": {
+        "q": "What did the driver do wrong?",
+        "options": [
+          "Blocked spaces for disabled people",
+          "Told a lie",
+          "Copied an advert without asking"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "candid",
+      "word": "candid",
+      "pos": "adjective",
+      "level": "C1",
+      "categories": [
+        "general",
+        "academic"
+      ],
+      "ipa": "/ˈkændɪd/",
+      "tr": "açık sözlü, samimi",
+      "definition": "honest and direct, even about difficult things",
+      "examples": [
+        "She was {candid} about her mistakes.",
+        "In a {candid} interview, he spoke about his years of debt.",
+        "To be {candid}, the soup tastes of soap.",
+        "I would rather have a {candid} enemy than a polite liar."
+      ],
+      "examplesTr": [
+        "Hataları konusunda açık sözlüydü.",
+        "Samimi bir röportajda borç içinde geçen yıllarını anlattı.",
+        "Açık konuşmak gerekirse çorbanın tadı sabun gibi.",
+        "Kibar bir yalancıdansa açık sözlü bir düşmanım olsun."
+      ],
+      "synonyms": [
+        "frank"
+      ],
+      "antonyms": [
+        "evasive"
+      ],
+      "family": [
+        "candidly (adv)",
+        "candour (n)"
+      ],
+      "collocations": [
+        "candid interview",
+        "candid about",
+        "candid photograph"
+      ],
+      "check": {
+        "q": "What does the speaker think of the soup?",
+        "options": [
+          "It is awful",
+          "It needs salt",
+          "It is cheap for such a good restaurant"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "daunting",
+      "word": "daunting",
+      "pos": "adjective",
+      "level": "C1",
+      "categories": [
+        "general",
+        "academic"
+      ],
+      "ipa": "/ˈdɔːntɪŋ/",
+      "tr": "göz korkutucu",
+      "definition": "making you feel afraid or less confident because it is so difficult",
+      "examples": [
+        "Speaking to five hundred people is a {daunting} task.",
+        "The mountain looks less {daunting} from the top.",
+        "Faced with a {daunting} pile of letters, he made tea.",
+        "Living alone at seventeen was {daunting} at first."
+      ],
+      "examplesTr": [
+        "Beş yüz kişiye konuşmak göz korkutucu bir iştir.",
+        "Dağ zirveden bakınca o kadar göz korkutucu görünmüyor.",
+        "Göz korkutucu bir mektup yığınıyla karşılaşınca çay demledi.",
+        "On yedi yaşında yalnız yaşamak başta gözünü korkutuyordu."
+      ],
+      "synonyms": [
+        "intimidating"
+      ],
+      "antonyms": [
+        "reassuring"
+      ],
+      "family": [
+        "daunt (v)",
+        "daunted (adj)"
+      ],
+      "collocations": [
+        "daunting task",
+        "daunting prospect"
+      ],
+      "check": {
+        "q": "What did he do when he saw the letters?",
+        "options": [
+          "He made a drink",
+          "He answered them all",
+          "He climbed out of the window"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "futile",
+      "word": "futile",
+      "pos": "adjective",
+      "level": "C1",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈfjuːtaɪl/",
+      "tr": "boşuna, nafile",
+      "definition": "with no chance of success",
+      "examples": [
+        "It is {futile} to argue with a machine.",
+        "He made a {futile} attempt to catch his hat in the wind.",
+        "All efforts to save the ship proved {futile}.",
+        "Hiding the cake was {futile}: the dog has a nose."
+      ],
+      "examplesTr": [
+        "Bir makineyle tartışmak boşunadır.",
+        "Rüzgârda şapkasını yakalamak için boşuna çabaladı.",
+        "Gemiyi kurtarmak için yapılan her şey boşa çıktı.",
+        "Pastayı saklamak nafileydi: köpeğin burnu var."
+      ],
+      "synonyms": [
+        "pointless"
+      ],
+      "antonyms": [
+        "effective"
+      ],
+      "family": [
+        "futility (n)"
+      ],
+      "collocations": [
+        "futile attempt",
+        "futile effort",
+        "prove futile"
+      ],
+      "check": {
+        "q": "Why couldn't they hide the cake?",
+        "options": [
+          "The dog could smell it",
+          "It was too big",
+          "The wind had carried it away"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "imminent",
+      "word": "imminent",
+      "pos": "adjective",
+      "level": "C1",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˈɪmɪnənt/",
+      "tr": "çok yakın, eli kulağında",
+      "definition": "going to happen very soon",
+      "examples": [
+        "The black clouds meant that a storm was {imminent}.",
+        "The village was in {imminent} danger from the volcano.",
+        "With the birth {imminent}, he drove through two red lights.",
+        "An announcement is {imminent}, so please stay near your phones."
+      ],
+      "examplesTr": [
+        "Kara bulutlar fırtınanın çok yakın olduğunu gösteriyordu.",
+        "Köy yanardağ yüzünden çok yakın bir tehlike içindeydi.",
+        "Doğumun eli kulağındayken iki kırmızı ışıkta geçti.",
+        "Açıklama her an yapılabilir, lütfen telefonlarınızın yakınında kalın."
+      ],
+      "synonyms": [
+        "impending"
+      ],
+      "antonyms": [
+        "distant"
+      ],
+      "family": [
+        "imminently (adv)"
+      ],
+      "collocations": [
+        "imminent danger",
+        "imminent threat",
+        "seem imminent"
+      ],
+      "check": {
+        "q": "Why did he drive so badly?",
+        "options": [
+          "A baby was coming",
+          "A storm had begun",
+          "He was waiting for a phone call"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "lucrative",
+      "word": "lucrative",
+      "pos": "adjective",
+      "level": "C1",
+      "categories": [
+        "business"
+      ],
+      "ipa": "/ˈluːkrətɪv/",
+      "tr": "kazançlı, kârlı",
+      "definition": "making a lot of money",
+      "examples": [
+        "She turned down a {lucrative} contract to stay with her family.",
+        "Selling water at the festival was surprisingly {lucrative}.",
+        "Teaching is rewarding, but it is rarely {lucrative}.",
+        "The gang ran a {lucrative} trade in stolen bicycles."
+      ],
+      "examplesTr": [
+        "Ailesiyle kalmak için çok kazançlı bir sözleşmeyi geri çevirdi.",
+        "Festivalde su satmak şaşırtıcı derecede kazançlıydı.",
+        "Öğretmenlik insana çok şey katar ama nadiren çok kazandırır.",
+        "Çete çalıntı bisikletlerden iyi para kazandıran bir ticaret yürütüyordu."
+      ],
+      "synonyms": [
+        "profitable"
+      ],
+      "antonyms": [
+        "unprofitable"
+      ],
+      "family": [
+        "lucratively (adv)"
+      ],
+      "collocations": [
+        "lucrative contract",
+        "lucrative business",
+        "highly lucrative"
+      ],
+      "check": {
+        "q": "What did she choose over money?",
+        "options": [
+          "Her family",
+          "Teaching",
+          "A job at a summer festival"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "mundane",
+      "word": "mundane",
+      "pos": "adjective",
+      "level": "C1",
+      "categories": [
+        "general",
+        "academic"
+      ],
+      "ipa": "/mʌnˈdeɪn/",
+      "tr": "sıradan, gündelik",
+      "definition": "ordinary and not interesting",
+      "examples": [
+        "Even astronauts have {mundane} jobs, like cleaning the toilet.",
+        "The truth was {mundane}: he had simply overslept.",
+        "She finds beauty in {mundane} objects such as spoons and buckets.",
+        "After the fame, the {mundane} routine of shopping felt like a gift."
+      ],
+      "examplesTr": [
+        "Astronotların bile tuvalet temizlemek gibi sıradan işleri vardır.",
+        "Gerçek sıradandı: Yalnızca uyuyakalmıştı.",
+        "Kaşık, kova gibi gündelik eşyalarda güzellik bulur.",
+        "Şöhretten sonra alışverişin sıradan düzeni bir armağan gibi geldi."
+      ],
+      "synonyms": [
+        "ordinary"
+      ],
+      "antonyms": [
+        "exciting"
+      ],
+      "family": [
+        "mundanely (adv)"
+      ],
+      "collocations": [
+        "mundane task",
+        "mundane life",
+        "mundane matters"
+      ],
+      "check": {
+        "q": "Why was he late?",
+        "options": [
+          "He slept too long",
+          "He was in space",
+          "He had gone shopping for spoons"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "notoriously",
+      "word": "notoriously",
+      "pos": "adverb",
+      "level": "C1",
+      "categories": [
+        "general",
+        "academic"
+      ],
+      "ipa": "/nəʊˈtɔːriəsli/",
+      "tr": "kötü bir ünle, bilindiği üzere",
+      "definition": "in a way that is well known for something bad",
+      "examples": [
+        "The trains here are {notoriously} late.",
+        "Cats are {notoriously} hard to train.",
+        "This lock is {notoriously} easy to open without a key.",
+        "Early weather forecasts were {notoriously} inaccurate."
+      ],
+      "examplesTr": [
+        "Buradaki trenlerin geç kalması meşhurdur.",
+        "Kedileri eğitmenin zorluğu dillere destandır.",
+        "Bu kilidin anahtarsız kolayca açıldığını herkes bilir.",
+        "İlk hava tahminlerinin yanlışlığı meşhurdu."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "notorious (adj)",
+        "notoriety (n)"
+      ],
+      "collocations": [
+        "notoriously difficult",
+        "notoriously unreliable"
+      ],
+      "check": {
+        "q": "What is the problem with the lock?",
+        "options": [
+          "It isn't secure",
+          "It has no key",
+          "It opens only when the weather is dry"
+        ],
+        "ex": 2
       }
     }
   ]
