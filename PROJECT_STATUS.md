@@ -309,3 +309,11 @@ There are 124 listening texts instead of 52, at least 20 per level. The 72 new o
 After an answer, the text of the recording stands on its own above the explanation, so it can be read while listening again.
 
 The mixed exam and the placement test draw from the same texts. Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to every new recording; their length was checked against the text.
+
+## Real Life Simulator (v0.23.0)
+
+There are 32 dialogues instead of 14, at least five per level. The 18 new ones cover a doctor's visit, a phone call, returning a purchase, a raise, an unfair review, feedback, a negotiation and more. They carry 94 words that no story or dialogue used before, so those words can now be recalled in a text after a day, a week and three weeks.
+
+Every reply has feedback in English and Turkish, and every line has a recording in both voices.
+
+Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to every new recording.
