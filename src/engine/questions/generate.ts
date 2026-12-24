@@ -426,7 +426,8 @@ export function listeningQuestion(item: ListeningItem, lang: Lang, rng?: Rng): Q
     uid: uid(), kind: 'listening-sentence', format: 'choice', skill: 'listening', itemId: item.id, level: item.level,
     instruction: L[lang].listening, prompt: item.q, audio: item.audio, audioOnly: true,
     options: shuffleOptions(item.options, rng), answer: item.options[0] as string,
-    explanation: `“${item.audio}” — ${item.explanation}`,
+    // The text of the recording on its own, then the reason.
+    explanation: `${item.audio}\n\n${item.explanation}`,
   }
 }
 

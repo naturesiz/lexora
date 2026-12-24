@@ -301,3 +301,11 @@ Every topic has a short Turkish explanation in the Turkish interface, and the to
 Grammar practice asks questions whose last answer was wrong first, then new ones, then the longest unseen. Before, a mistake stayed at the front even after it was corrected.
 
 The mixed exam and the placement test draw from the same questions. Not verified: physical iPad behavior and review by a bilingual editor.
+
+## Listening (v0.22.0)
+
+There are 124 listening texts instead of 52, at least 20 per level. The 72 new ones are longer (about 22 words at A1, 40 at C1): voice messages, announcements, directions, stories and opinions. They ask for the main point, a detail or what the speaker means but does not say. All have recordings in both voices.
+
+After an answer, the text of the recording stands on its own above the explanation, so it can be read while listening again.
+
+The mixed exam and the placement test draw from the same texts. Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to every new recording; their length was checked against the text.

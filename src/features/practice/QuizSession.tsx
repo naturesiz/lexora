@@ -85,7 +85,7 @@ export function QuizSession() {
                 <strong>{wq.prompt || wq.audio}</strong>
                 {r.chosen && <span style={{ color: 'var(--c-danger)', fontSize: 'var(--text-sm)' }}>{t('common.yourAnswer')}: {r.chosen}</span>}
                 <span style={{ color: 'var(--c-success)', fontSize: 'var(--text-sm)' }}>{t('common.answer')}: {wq.answer}</span>
-                <span className="muted" style={{ fontSize: 'var(--text-sm)' }}>{(r.chosen && wq.whyWrong?.[r.chosen]) || wq.explanation}</span>
+                <span className="muted" style={{ fontSize: 'var(--text-sm)', whiteSpace: 'pre-line' }}>{(r.chosen && wq.whyWrong?.[r.chosen]) || wq.explanation}</span>
               </div>
             ))}
           </div>
