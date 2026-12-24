@@ -1,5 +1,5 @@
 import type { Word } from '../../content/schema'
-import { Highlighted, SpeakButton, TrReveal } from '../../components/ui'
+import { LevelBadge, Highlighted, SpeakButton, TrReveal } from '../../components/ui'
 import { useT } from '../../state/hooks'
 
 /** Full word details (flashcard back, presentation step, word page). Only the word page shows every example. */
@@ -54,7 +54,7 @@ export function WordHeading({ w, autoPlay, focus }: { w: Word; autoPlay?: boolea
       <div className="flash-meta">
         <span>{t(`pos.${w.pos}`)}</span>
         {w.ipa && <span className="num">{w.ipa}</span>}
-        <span className="badge badge-level">{w.level}</span>
+        <LevelBadge level={w.level} />
       </div>
     </div>
   )

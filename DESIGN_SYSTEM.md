@@ -3,7 +3,7 @@
 Source of truth: `src/design/tokens.css`. Components use CSS variables only — never hard-coded colours, sizes or durations.
 
 ## Principles
-Calm, editorial, premium. Ink-and-paper palette, one brand accent used sparingly, no decorative gradients, no emoji UI.
+Calm, editorial, premium. Ink-and-paper palette, one brand accent, no decorative gradients, no emoji UI. Colour comes from flat pictures in the style of the memory scenes.
 Learning screens are focus mode: no navigation, one task, one primary action.
 
 ## Tokens
@@ -22,8 +22,17 @@ Avatar, LevelBadge, ProgressBar, Ring, Stat, EmptyState, NoData, PageHeader, Seg
 Charts (SVG, token-coloured): LineChart, BarChart, RadarChart, CalendarHeatmap, Distribution, MemoryRadarViz.
 CSS classes: `.card`, `.btn-{primary,secondary,ghost,danger}`, `.btn-{sm,lg,block}`, `.chip`, `.badge-*`, `.list-row`, `.option` (+ `.correct/.wrong/.dim`), `.flash*`, `.kmap*`.
 
+## Pictures (`src/components/art.tsx`, `src/design/art.css`)
+- `Art` (screens), `Cover` (stories and dialogues) and `SceneThumb` (word lists, flashcard back) show 600×240 SVG files. All are decorative (`alt=""`), so the text beside them must say the same.
+- `node scripts/scenes/covers.mjs` draws `public/art` and `public/covers` with the figures of `scripts/scenes/kit.mjs`. Every new story or dialogue needs a cover with its id. `art.test.ts` checks this.
+- Read the text before drawing its cover. Show the setting, not the meaning of a trial word, and use no letters.
+- `sceneThumb` returns nothing for the twenty words of the teaching trial. Keep it that way while the trial runs.
+- `.hero`: picture beside the text from 640 px, above it on a phone. `.poster`: card with a picture on top, a row on a phone.
+- `Tile` is an icon on a tinted square. `LevelSteps` marks the measured level and is shown only when there is one. `DayDots` counts study days.
+- Level badges: A green, B blue, C violet, always with the level written out.
+
 ## Icons
-lucide-react only, stroke 1.6–1.8, 16–22 px.
+lucide-react only, stroke 1.6–1.9, 15–22 px.
 
 ## Accessibility
 Focus-visible rings, ≥44 px touch targets, aria labels on icon buttons, `role=progressbar/switch/dialog`, keyboard shortcuts in sessions (1–4 answer/rate, Space flip, Enter continue), text-size setting, reduced motion.

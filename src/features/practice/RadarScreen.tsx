@@ -1,5 +1,4 @@
 import { useNavigate } from 'react-router-dom'
-import { Radar } from 'lucide-react'
 import { memoryRadar, radarSummary } from '../../engine/memoryRadar'
 import { MemoryRadarViz } from '../../components/charts'
 import { EmptyState, PageHeader } from '../../components/ui'
@@ -17,10 +16,10 @@ export default function RadarScreen() {
   const atRisk = pts.filter((x) => x.zone !== 'safe')
   return (
     <div className="page rise-in">
-      <PageHeader eyebrow={t('nav.practice')} title={t('practice.radar')} subtitle={t('radar.explain')}
+      <PageHeader eyebrow={t('nav.practice')} title={t('practice.radar')} subtitle={t('radar.explain')} art={pts.length ? 'radar' : undefined}
         actions={atRisk.length ? <button className="btn btn-primary" onClick={() => navigate('/session/review?source=radar')}>{t('radar.rescue', { n: Math.min(12, atRisk.length) })}</button> : undefined} />
       {pts.length === 0 ? (
-        <div className="card"><EmptyState icon={<Radar />}>{t('today.radarEmpty')}</EmptyState></div>
+        <div className="card"><EmptyState art="radar">{t('today.radarEmpty')}</EmptyState></div>
       ) : (
         <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', alignItems: 'start' }}>
           <section className="card stack">

@@ -6,6 +6,7 @@ import type { Cefr } from '../content/schema'
 import { speak, stopSpeaking, type Playback } from '../lib/speech'
 import { useActiveProfile, useT } from '../state/hooks'
 import { useApp } from '../state/app'
+import { Art, Tile, type ArtName } from './art'
 
 export function Avatar({ name, color, size = 36 }: { name: string; color: string; size?: number }) {
   const initials = name.trim().split(/\s+/).map((p) => p[0]).slice(0, 2).join('').toUpperCase() || '?'
@@ -17,7 +18,7 @@ export function Avatar({ name, color, size = 36 }: { name: string; color: string
 }
 
 export function LevelBadge({ level }: { level: Cefr | null | undefined }) {
-  return <span className="badge badge-level">{level ?? '—'}</span>
+  return <span className="badge badge-level" data-band={level?.[0]}>{level ?? '—'}</span>
 }
 
 export function ProgressBar({ value, thin, color, label }: { value: number; thin?: boolean; color?: string; label?: string }) {
@@ -45,19 +46,22 @@ export function Ring({ value, size = 64, stroke = 6, color = 'var(--c-ink)', chi
   )
 }
 
-export function Stat({ value, label, help, small }: { value: ReactNode; label: string; help?: string; small?: boolean }) {
+export function Stat({ value, label, help, icon, color }: { value: ReactNode; label: string; help?: string; icon: ReactNode; color: string }) {
   return (
-    <div className={small ? 'stat-sm' : undefined} title={help}>
-      <div className="stat-value">{value}</div>
-      <div className="stat-label">{label}</div>
+    <div className="stat-tiled" title={help}>
+      <Tile color={color}>{icon}</Tile>
+      <div>
+        <div className="stat-value">{value}</div>
+        <div className="stat-label">{label}</div>
+      </div>
     </div>
   )
 }
 
-export function EmptyState({ icon, title, children }: { icon?: ReactNode; title?: string; children?: ReactNode }) {
+export function EmptyState({ art = 'empty', title, children }: { art?: ArtName; title?: string; children?: ReactNode }) {
   return (
     <div className="empty">
-      {icon}
+      <Art name={art} className="art-spot" />
       {title && <strong>{title}</strong>}
       {children}
     </div>
@@ -69,15 +73,16 @@ export function NoData({ children }: { children?: ReactNode }) {
   return <div className="no-data">{children ?? t('common.notEnoughData')}</div>
 }
 
-export function PageHeader({ title, subtitle, actions, eyebrow }: { title: ReactNode; subtitle?: ReactNode; actions?: ReactNode; eyebrow?: ReactNode }) {
+export function PageHeader({ title, subtitle, actions, eyebrow, art }: { art?: ArtName; title: ReactNode; subtitle?: ReactNode; actions?: ReactNode; eyebrow?: ReactNode }) {
   return (
-    <header className="page-header">
+    <header className={art ? 'page-header has-art' : 'page-header'}>
       <div>
         {eyebrow && <div className="eyebrow" style={{ marginBottom: 8 }}>{eyebrow}</div>}
         <h1 className="page-title">{title}</h1>
         {subtitle && <p className="page-subtitle">{subtitle}</p>}
+        {art && actions && <div className="row wrap" style={{ marginTop: 'var(--space-4)' }}>{actions}</div>}
       </div>
-      {actions && <div className="row wrap">{actions}</div>}
+      {art ? <Art name={art} className="header-art" /> : actions && <div className="row wrap">{actions}</div>}
     </header>
   )
 }

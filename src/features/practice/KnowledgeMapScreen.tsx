@@ -5,6 +5,7 @@ import { content } from '../../content/study'
 import { CATEGORIES, CEFR_LEVELS } from '../../content/schema'
 import { db } from '../../db/db'
 import { learningScore } from '../../engine/learningScore'
+import { CategoryIcon } from '../../components/CategoryIcon'
 import { PageHeader } from '../../components/ui'
 import { useProfile, useT, useWordStates, useWords } from '../../state/hooks'
 
@@ -23,14 +24,14 @@ export default function KnowledgeMapScreen() {
 
   return (
     <div className="page rise-in">
-      <PageHeader eyebrow={t('nav.practice')} title={t('practice.map')} subtitle={t('map.legend')} />
+      <PageHeader eyebrow={t('nav.practice')} title={t('practice.map')} subtitle={t('map.legend')} art="map" />
       <section className="card">
         <div className="section-head"><h2 className="section-title">{t('skill.vocabulary')}</h2></div>
-        <div className="kmap" style={{ gridTemplateColumns: `minmax(120px, 1.4fr) repeat(${CEFR_LEVELS.length}, 1fr)` }}>
+        <div className="kmap" style={{ gridTemplateColumns: `minmax(120px, 1.9fr) repeat(${CEFR_LEVELS.length}, 1fr)` }}>
           <span />
           {CEFR_LEVELS.map((l) => <span key={l} className="kmap-head">{l}</span>)}
           {CATEGORIES.filter((c) => c !== 'grammar').map((c) => (
-            <Row key={c} label={t(`cat.${c}`)}>
+            <Row key={c} label={<><CategoryIcon category={c} />{t(`cat.${c}`)}</>}>
               {CEFR_LEVELS.map((l) => {
                 const ws = words.words.filter((w) => w.level === l && w.categories.includes(c))
                 const studied = ws.map((w) => states.get(w.id)).filter((s) => s && (s.card || s.dna.recognition.n > 0))
@@ -65,6 +66,6 @@ export default function KnowledgeMapScreen() {
   )
 }
 
-function Row({ label, children }: { label: string; children: ReactNode }) {
+function Row({ label, children }: { label: ReactNode; children: ReactNode }) {
   return <><span className="kmap-row-label">{label}</span>{children}</>
 }

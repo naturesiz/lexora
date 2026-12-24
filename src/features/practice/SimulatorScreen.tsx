@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { RotateCcw } from 'lucide-react'
 import { content } from '../../content'
 import type { Scenario, ScenarioChoice } from '../../content/schema'
+import { Cover } from '../../components/art'
 import { LevelBadge, SpeakButton, TrReveal } from '../../components/ui'
 import { useLang, useProfile, useT } from '../../state/hooks'
 import { db } from '../../db/db'
@@ -22,7 +23,7 @@ export default function SimulatorScreen() {
   const lang = useLang()
   const sc = content.scenarios.find((s) => s.id === id)
   if (sc) return <Dialogue key={sc.id} sc={sc} />
-  return <TextList items={content.scenarios} marksOf={scenarioMarks} path="/practice/sim" title={t('practice.sim')}
+  return <TextList art="sim" items={content.scenarios} marksOf={scenarioMarks} path="/practice/sim" title={t('practice.sim')}
     subtitle={t('practice.simSub')} preview={s => (lang === 'tr' && s.settingTr) || s.setting} />
 }
 
@@ -73,6 +74,7 @@ function Conversation({ sc, recall, onStart, onRecall }: { sc: Scenario; recall:
   const qColor = { great: 'var(--c-success)', ok: 'var(--c-warning)', awkward: 'var(--c-danger)' }
   return (
     <>
+      <Cover id={sc.id} className="art-banner" />
       <div className="stack">
         {turns.map((turn, i) => (
           <div key={i} className="stack-sm">

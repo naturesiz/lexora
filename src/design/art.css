@@ -1,0 +1,82 @@
+/* ===================== Pictures ===================== */
+.art { display: block; width: 100%; height: auto; aspect-ratio: 5 / 2; object-fit: cover; background: var(--c-surface-2); }
+.art[hidden] { display: none; }
+:root[data-theme='dark'] .art, :root[data-theme='dark'] .memory-scene { filter: brightness(0.86) saturate(0.94); }
+
+/* A card whose picture reaches the edges. The text goes into .card-body. */
+.card-art { padding: 0; overflow: hidden; }
+.card-body { padding: var(--space-5); }
+
+/* Picture above the text on a phone, beside it from tablet width. */
+.hero { display: grid; }
+.hero > .card-body { display: flex; flex-direction: column; justify-content: center; gap: var(--space-4); min-width: 0; }
+.hero > .art { order: -1; }
+@media (min-width: 640px) {
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); }
+  .hero > .card-body { padding: var(--space-6); }
+  .hero > .art { order: 0; height: 100%; min-height: 180px; aspect-ratio: auto; }
+}
+
+/* Module and story cards: a row with a small picture on a phone, a poster from tablet width. */
+.poster { display: grid; grid-template-columns: 116px minmax(0, 1fr); }
+.poster > .art { height: 100%; aspect-ratio: auto; min-height: 92px; }
+.poster > .card-body { padding: var(--space-4); display: flex; flex-direction: column; justify-content: center; gap: var(--space-1); }
+@media (min-width: 640px) {
+  .poster { display: flex; flex-direction: column; }
+  .poster > .art { height: auto; min-height: 0; aspect-ratio: 5 / 2; }
+  .poster > .card-body { flex: 1; justify-content: flex-start; }
+}
+.poster-grid { display: grid; gap: var(--space-3); }
+@media (min-width: 640px) { .poster-grid { gap: var(--space-4); grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); } }
+
+.art-banner { border-radius: var(--radius-lg); }
+.stack-sm > .art-banner, .summary-hero > .art-banner { margin-bottom: var(--space-4); }
+.art-right { object-position: right; }
+.art-thumb { width: 80px; flex: none; border-radius: var(--radius-sm); }
+.art-spot { width: min(320px, 100%); border-radius: var(--radius-lg); }
+.empty .art-spot { margin-bottom: var(--space-3); }
+.flash-back > .art { flex: none; align-self: center; max-width: 420px; border-radius: var(--radius-md); }
+
+/* The picture of a page header leaves room for the title and disappears on a phone. */
+.header-art { display: none; }
+@media (min-width: 640px) {
+  .header-art { display: block; width: 260px; border-radius: var(--radius-lg); }
+  .page-header.has-art { flex-wrap: nowrap; align-items: center; }
+}
+
+/* ===================== Icon tiles ===================== */
+.tile {
+  --tile: var(--c-info);
+  display: inline-grid; place-items: center; width: 38px; height: 38px; flex: none; border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--tile) 15%, var(--c-surface)); color: var(--tile);
+}
+.tile svg { width: 19px; height: 19px; stroke-width: 1.9; }
+.stat-tiled { display: flex; align-items: flex-start; gap: var(--space-3); }
+
+/* ===================== Level steps and day dots ===================== */
+.level-steps { display: block; width: 100%; max-width: 340px; height: auto; overflow: visible; }
+.level-steps text { font-family: var(--font-ui); font-size: 11px; font-weight: var(--weight-medium); fill: var(--c-text-3); }
+.level-steps .now { fill: var(--c-text); font-weight: var(--weight-bold); }
+.day-dots { display: flex; align-items: center; }
+.day-dots span {
+  display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; position: relative;
+  background: var(--c-surface-2); color: var(--c-text-3); font-size: var(--text-2xs); font-weight: var(--weight-semibold);
+}
+.day-dots span + span { margin-left: var(--space-5); }
+.day-dots span + span::before { content: ''; position: absolute; right: 100%; top: 12px; width: var(--space-5); height: 2px; background: var(--c-surface-3); }
+.day-dots [data-done] { background: var(--c-success-soft); color: color-mix(in srgb, var(--c-success) 60%, var(--c-text)); }
+.day-dots [data-done] + [data-done]::before { background: var(--c-success); }
+
+/* ===================== Level colours: A green, B blue, C violet ===================== */
+.badge-level { --lv: var(--c-text-3); background: color-mix(in srgb, var(--lv) 15%, var(--c-surface)); color: color-mix(in srgb, var(--lv) 58%, var(--c-text)); }
+.badge-level[data-band='A'] { --lv: var(--c-reading); }
+.badge-level[data-band='B'] { --lv: var(--c-vocabulary); }
+.badge-level[data-band='C'] { --lv: var(--c-grammar); }
+
+/* ===================== Navigation ===================== */
+.tab svg { box-sizing: content-box; padding: 3px 14px; border-radius: var(--radius-pill); transition: background var(--dur-base) var(--ease-out); }
+.tab[aria-current='page'] svg { background: var(--c-accent-soft); color: var(--c-accent); }
+.nav-item[aria-current='page'] svg { color: var(--c-accent); }
+
+.kmap-row-label svg { display: none; }
+@media (min-width: 640px) { .kmap-row-label svg { display: inline-block; width: 15px; height: 15px; margin-right: var(--space-2); vertical-align: -2px; color: var(--c-text-3); } }

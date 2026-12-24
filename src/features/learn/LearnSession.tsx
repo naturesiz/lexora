@@ -14,7 +14,7 @@ import { useLang, useProfile, useT } from '../../state/hooks'
 import { useSessionSave } from '../session/useSessionSave'
 import { QuestionView } from '../session/QuestionView'
 import { SessionFrame, SessionSummary } from '../session/SessionFrame'
-import { EmptyState } from '../../components/ui'
+import { LevelBadge, EmptyState } from '../../components/ui'
 import { dateKey } from '../../lib/date'
 import { learningErrors } from '../../db/learningErrors'
 import type { StringKey } from '../../i18n'
@@ -128,7 +128,7 @@ export function LearnSession() {
       {save.notice}
       <div className="row-between">
         <span className="stage-tag">{t(stageKey)} · {step.stage}/{lastStage}</span>
-        <span className="badge badge-level">{word.level}</span>
+        <LevelBadge level={word.level} />
       </div>
       {step.stage === 0 ? (
         plan ? <PlanPractice key={word.id} word={word} plan={plan} recap={step.recap} blocked={save.blocked} finish={finishTeaching} />

@@ -1,10 +1,11 @@
-import { sceneFor } from '../learn/scenes'
+import { sceneFor, sceneThumb } from '../learn/scenes'
 import { useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Download, Plus, Search, Star, Upload } from 'lucide-react'
 import { CATEGORIES, CEFR_LEVELS, POS, type Category, type Cefr } from '../../content/schema'
 import { addCustomWord, addCustomWords } from '../../db/repo'
 import { learningScore } from '../../engine/learningScore'
+import { SceneThumb } from '../../components/art'
 import { Dialog, LevelBadge, PageHeader, EmptyState } from '../../components/ui'
 import { useApp } from '../../state/app'
 import { useProfile, useT, useWordStates, useWords } from '../../state/hooks'
@@ -76,7 +77,7 @@ export default function WordsScreen() {
 
   return (
     <div className="page rise-in">
-      <PageHeader title={t('words.title')} subtitle={t('words.subtitle')} actions={<>
+      <PageHeader title={t('words.title')} subtitle={t('words.subtitle')} art="words" actions={<>
         <button className="btn btn-secondary btn-sm" disabled={importing} onClick={() => fileRef.current?.click()} title={t('words.importHelp')}><Upload /> {t('words.import')}</button>
         <button className="btn btn-secondary btn-sm" onClick={() => downloadText('lexora-words.csv', wordsToCsv(list), 'text/csv')}><Download /> CSV</button>
         <button className="btn btn-secondary btn-sm" onClick={async () => {
@@ -131,9 +132,11 @@ export default function WordsScreen() {
           <div className="list">
             {list.slice(0, limit).map((w) => {
               const s = states.get(w.id)
+              const thumb = sceneThumb(w)
               const score = s?.introducedAt ? learningScore(s).score : null
               return (
                 <Link key={w.id} to={`/words/${encodeURIComponent(w.id)}`} className="list-row list-row-link">
+                  {thumb && <SceneThumb id={thumb} />}
                   <div className="grow" style={{ minWidth: 0 }}>
                     <div className="row" style={{ gap: 8 }}>
                       <strong>{w.word}</strong>

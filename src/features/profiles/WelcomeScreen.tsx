@@ -1,8 +1,9 @@
-import { Gauge } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 import { CEFR_LEVELS } from '../../content/constants'
 import type { Cefr } from '../../content/schema'
 import { updateProfile } from '../../db/repo'
+import { Art } from '../../components/art'
+import { LevelBadge } from '../../components/ui'
 import { useProfile, useT } from '../../state/hooks'
 
 export function WelcomeScreen() {
@@ -17,7 +18,7 @@ export function WelcomeScreen() {
     <div className="session" style={{ justifyContent: 'center' }}>
       <div className="page page-narrow rise-in" style={{ width: '100%' }}>
         <div className="stack-sm">
-          <Gauge size={28} strokeWidth={1.6} />
+          <Art name="placement" className="art-banner" />
           <h1 className="page-title">{t('onboard.placementTitle')}</h1>
           <p className="page-subtitle">{t('onboard.placementBody')}</p>
         </div>
@@ -27,7 +28,7 @@ export function WelcomeScreen() {
           <div className="grid grid-3" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: 8 }}>
             {CEFR_LEVELS.map((l) => (
               <button key={l} className="btn btn-secondary" style={{ justifyContent: 'flex-start' }} onClick={() => void choose(l)}>
-                <span className="badge badge-level">{l}</span> {t(`level.${l}`)}
+                <LevelBadge level={l} /> {t(`level.${l}`)}
               </button>
             ))}
           </div>

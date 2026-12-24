@@ -4,6 +4,7 @@ import { useNavigate } from 'react-router-dom'
 import { db } from '../../db/db'
 import { useApp } from '../../state/app'
 import { useT } from '../../state/hooks'
+import { Art } from '../../components/art'
 import { Avatar, LevelBadge } from '../../components/ui'
 import { BrandMark } from '../../app/Shell'
 
@@ -17,6 +18,7 @@ export function ProfilesScreen() {
     <div className="session" style={{ justifyContent: 'center' }}>
       <div className="page page-narrow rise-in" style={{ width: '100%', gap: 'var(--space-8)' }}>
         <div className="stack-sm" style={{ alignItems: 'center', textAlign: 'center' }}>
+          <Art name="welcome" className="art-banner" />
           <BrandMark size={44} />
           <h1 className="page-title" style={{ marginTop: 'var(--space-4)' }}>{t('profiles.title')}</h1>
           <p className="page-subtitle">{profiles.length ? t('profiles.subtitle') : t('profiles.empty')}</p>

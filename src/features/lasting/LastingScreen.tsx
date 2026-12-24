@@ -7,7 +7,8 @@ import { stopRelearn } from '../../db/repo'
 import { delayedRecall, isFinished, isRelearnDue, MAX_BATCH, MIN_DELAYED, nextDay, SESSIONS, START_BATCH } from '../../engine/relearn'
 import { canRelearn, relearnCandidates } from '../../engine/relearnWords'
 import { dateKey } from '../../lib/date'
-import { ConfirmDialog, LevelBadge, PageHeader, ProgressBar } from '../../components/ui'
+import { Art, DayDots } from '../../components/art'
+import { ConfirmDialog, LevelBadge, PageHeader } from '../../components/ui'
 import { useLang, useProfile, useT, useWords, useWordStates } from '../../state/hooks'
 
 const SUGGESTIONS = 8
@@ -48,11 +49,14 @@ function Content({ words, states }: { words: { words: Word[]; byId: Map<string, 
   return (
     <>
       {mine.length > 0 && (
-        <section className="card card-pad-lg stack">
-          <div className="section-head"><h2 className="section-title">{t('lasting.due')}</h2><span className="stat-value">{due.length}</span></div>
-          {due.length > 0
-            ? <button className="btn btn-primary btn-lg btn-block" onClick={() => navigate('/session/lasting')}>{t('lasting.start', { n: due.length })}</button>
-            : <p className="muted">{t('lasting.none')} {upcoming && t('lasting.next', { date: showDay(upcoming) })}</p>}
+        <section className="card card-art hero">
+          <div className="card-body">
+            <div className="section-head"><h2 className="section-title">{t('lasting.due')}</h2><span className="stat-value">{due.length}</span></div>
+            {due.length > 0
+              ? <button className="btn btn-primary btn-lg btn-block" onClick={() => navigate('/session/lasting')}>{t('lasting.start', { n: due.length })}</button>
+              : <p className="muted">{t('lasting.none')} {upcoming && t('lasting.next', { date: showDay(upcoming) })}</p>}
+          </div>
+          <Art name="lasting" />
         </section>
       )}
 
@@ -69,7 +73,7 @@ function Content({ words, states }: { words: { words: Word[]; byId: Map<string, 
                   <div className="grow stack-sm">
                     <div className="row wrap"><strong lang="en">{word.word}</strong><span className="muted">{word.tr}</span></div>
                     {r.cue && <span className="muted">{t('lasting.yourCue')}: {r.cue}</span>}
-                    <ProgressBar thin value={r.sessions.length / SESSIONS} label={word.word} />
+                    <DayDots done={r.sessions.length} total={SESSIONS} label={word.word} />
                     <span className="subtle">
                       {t('lasting.day', { n: r.sessions.length, total: SESSIONS })} · {isFinished(r) ? t('lasting.finished')
                         : s.status === 'suspended' ? t('lasting.paused')
@@ -87,6 +91,7 @@ function Content({ words, states }: { words: { words: Word[]; byId: Map<string, 
       )}
 
       <section className="card stack">
+        {mine.length === 0 && <Art name="lasting" className="art-banner" />}
         <h2 className="section-title">{t('lasting.how')}</h2>
         <ol className="lasting-steps">
           <li>{t('lasting.step1')}</li><li>{t('lasting.step2')}</li><li>{t('lasting.step3')}</li>

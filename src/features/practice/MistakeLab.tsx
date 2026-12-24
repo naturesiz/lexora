@@ -1,6 +1,6 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
-import { ChevronRight, Wrench } from 'lucide-react'
+import { ChevronRight } from 'lucide-react'
 import { content } from '../../content/study'
 import { db } from '../../db/db'
 import { confusions, topicWeaknesses, wordWeaknesses } from '../../engine/mistakes'
@@ -20,9 +20,9 @@ export default function MistakeLab() {
   const nothing = !topics.length && !ws.length && !conf.length
   return (
     <div className="page rise-in">
-      <PageHeader eyebrow={t('nav.practice')} title={t('practice.mistakes')} subtitle={t('practice.mistakesSub')} />
+      <PageHeader eyebrow={t('nav.practice')} title={t('practice.mistakes')} subtitle={t('practice.mistakesSub')} art="mistakes" />
       {nothing ? (
-        <div className="card"><EmptyState icon={<Wrench />}>{t('mistakes.none')}</EmptyState></div>
+        <div className="card"><EmptyState art="done">{t('mistakes.none')}</EmptyState></div>
       ) : (
         <>
           {topics.length > 0 && (

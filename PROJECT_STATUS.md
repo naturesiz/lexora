@@ -341,3 +341,9 @@ The word bank has 663 words instead of 603: ten new ones at each level from A1 t
 A word that the learner had added to their own list before it joined the bank keeps its own card, examples and progress.
 
 Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to every new recording.
+
+## Pictures on every screen (v0.27.0)
+- 22 screen pictures and 108 covers, one for every story and dialogue, drawn by `scripts/scenes/covers.mjs`. They are part of the offline files (about 0.5 MB).
+- Today, Learn, Lasting, Practice, Progress, Dictionary, placement, profiles, session summaries and empty states use them. Word lists and the back of flashcards show the word's memory scene, except for the twenty trial words.
+- Level steps, day dots, coloured level badges and icon tiles.
+- Verified: 246 unit tests, 76 Chromium E2E cases, and screenshots at 820×1180, 1180×820 and 390×844 in light and at 820×1180 in dark. Not tested on a physical iPad.
