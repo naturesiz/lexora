@@ -2,7 +2,7 @@
   "id": "core-vocab-b2",
   "kind": "vocabulary",
   "title": "Core Vocabulary B2",
-  "version": 2,
+  "version": 3,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -115,7 +115,9 @@
         "Some mistakes are {inevitable} when you learn a language.",
         "Change is {inevitable} in any organisation.",
         "With so little rain, a poor harvest was {inevitable}.",
-        "He tried to delay the {inevitable} argument with his son."
+        "He tried to delay the {inevitable} argument with his son.",
+        "With three small boys, a broken window was {inevitable}.",
+        "The two companies were losing money, so a merger seemed {inevitable}."
       ],
       "synonyms": [
         "unavoidable"
@@ -144,7 +146,9 @@
         "Bir dil öğrenirken bazı hatalar kaçınılmazdır.",
         "Her kurumda değişim kaçınılmazdır.",
         "Bu kadar az yağmurla kötü bir hasat kaçınılmazdı.",
-        "Oğluyla yaşayacağı kaçınılmaz tartışmayı ertelemeye çalıştı."
+        "Oğluyla yaşayacağı kaçınılmaz tartışmayı ertelemeye çalıştı.",
+        "Üç küçük oğlanla kırık bir cam kaçınılmazdı.",
+        "İki şirket de para kaybediyordu, bu yüzden birleşme kaçınılmaz görünüyordu."
       ]
     },
     {
@@ -163,7 +167,9 @@
         "The company made a {substantial} profit this year.",
         "There is {substantial} evidence that exercise improves memory.",
         "They paid a {substantial} amount for the painting.",
-        "The storm caused {substantial} damage to the roof."
+        "The storm caused {substantial} damage to the roof.",
+        "We ate a {substantial} breakfast before the climb.",
+        "The report calls for {substantial} changes to the law."
       ],
       "synonyms": [
         "considerable",
@@ -193,7 +199,9 @@
         "Şirket bu yıl önemli miktarda kâr elde etti.",
         "Egzersizin hafızayı geliştirdiğine dair kayda değer kanıtlar var.",
         "Tablo için kayda değer bir miktar ödediler.",
-        "Fırtına çatıda büyük hasara yol açtı."
+        "Fırtına çatıda büyük hasara yol açtı.",
+        "Tırmanıştan önce doyurucu bir kahvaltı yaptık.",
+        "Rapor, yasada kapsamlı değişiklikler istiyor."
       ]
     },
     {
@@ -306,7 +314,9 @@
         "Your essay needs a more {coherent} structure.",
         "She gave a clear and {coherent} explanation.",
         "He was so tired that he couldn't form a {coherent} sentence.",
-        "The government has no {coherent} policy on housing."
+        "The government has no {coherent} policy on housing.",
+        "The film has beautiful scenes but no {coherent} story.",
+        "After the operation it took an hour before he was {coherent}."
       ],
       "synonyms": [
         "logical",
@@ -336,7 +346,9 @@
         "Makalenin daha tutarlı bir yapıya ihtiyacı var.",
         "Açık ve tutarlı bir açıklama yaptı.",
         "O kadar yorgundu ki tutarlı bir cümle kuramıyordu.",
-        "Hükümetin konut konusunda tutarlı bir politikası yok."
+        "Hükümetin konut konusunda tutarlı bir politikası yok.",
+        "Filmin güzel sahneleri var ama tutarlı bir hikâyesi yok.",
+        "Ameliyattan sonra anlaşılır konuşması bir saat sürdü."
       ]
     },
     {
@@ -405,7 +417,9 @@
         "She made a {compelling} argument for change.",
         "The documentary was absolutely {compelling}.",
         "There is no {compelling} reason to change the schedule.",
-        "The evidence was so {compelling} that he confessed."
+        "The evidence was so {compelling} that he confessed.",
+        "The museum tells a {compelling} story about the sea.",
+        "He found her offer too {compelling} to refuse."
       ],
       "synonyms": [
         "convincing",
@@ -435,7 +449,9 @@
         "Değişim için ikna edici bir argüman ortaya koydu.",
         "Belgesel son derece sürükleyiciydi.",
         "Programı değiştirmek için ikna edici bir neden yok.",
-        "Kanıt o kadar ikna ediciydi ki suçunu itiraf etti."
+        "Kanıt o kadar ikna ediciydi ki suçunu itiraf etti.",
+        "Müze denizle ilgili sürükleyici bir hikâye anlatıyor.",
+        "Teklifini reddedemeyecek kadar cazip buldu."
       ]
     },
     {
@@ -454,7 +470,9 @@
         "He {acknowledged} that he had made a mistake.",
         "Please {acknowledge} receipt of this email.",
         "The company refuses to {acknowledge} the problem.",
-        "She {acknowledged} his help in the first line of her book."
+        "She {acknowledged} his help in the first line of her book.",
+        "She {acknowledged} us with a small wave.",
+        "It takes courage to {acknowledge} your own faults."
       ],
       "synonyms": [
         "admit",
@@ -482,7 +500,9 @@
         "Bir hata yaptığını kabul etti.",
         "Lütfen bu e-postayı aldığınızı teyit edin.",
         "Şirket sorunu kabul etmeyi reddediyor.",
-        "Kitabının ilk satırında onun yardımını andı."
+        "Kitabının ilk satırında onun yardımını andı.",
+        "Bizi küçük bir el hareketiyle selamladı.",
+        "Kendi kusurlarını kabul etmek cesaret ister."
       ]
     },
     {
@@ -546,7 +566,9 @@
         "The instructions were {ambiguous}, so we did it wrong.",
         "His reply was deliberately {ambiguous}.",
         "The law is {ambiguous} on this point, so lawyers disagree.",
-        "The film has an {ambiguous} ending that people still discuss."
+        "The film has an {ambiguous} ending that people still discuss.",
+        "'I saw her duck' is an {ambiguous} sentence.",
+        "The road sign was so {ambiguous} that half the cars turned left."
       ],
       "synonyms": [
         "unclear",
@@ -576,7 +598,9 @@
         "Talimatlar muğlaktı, bu yüzden yanlış yaptık.",
         "Cevabı kasıtlı olarak belirsizdi.",
         "Yasa bu noktada belirsiz, bu yüzden avukatlar anlaşamıyor.",
-        "Filmin, insanların hâlâ tartıştığı belirsiz bir sonu var."
+        "Filmin, insanların hâlâ tartıştığı belirsiz bir sonu var.",
+        "'I saw her duck' iki anlama gelebilen bir cümledir.",
+        "Yol tabelası o kadar belirsizdi ki arabaların yarısı sola döndü."
       ]
     },
     {
@@ -595,7 +619,9 @@
         "Is it {feasible} to finish the project by May?",
         "The plan is technically {feasible} but very expensive.",
         "A tunnel is not {feasible} because the ground is too soft.",
-        "We need a {feasible} timetable that people can follow."
+        "We need a {feasible} timetable that people can follow.",
+        "With two more helpers, the move is {feasible} in one day.",
+        "Growing bananas here is only {feasible} in a greenhouse."
       ],
       "synonyms": [
         "practicable",
@@ -626,7 +652,9 @@
         "Projeyi mayısa kadar bitirmek mümkün mü?",
         "Plan teknik olarak uygulanabilir ama çok pahalı.",
         "Zemin çok yumuşak olduğu için tünel yapmak mümkün değil.",
-        "İnsanların uyabileceği, uygulanabilir bir takvime ihtiyacımız var."
+        "İnsanların uyabileceği, uygulanabilir bir takvime ihtiyacımız var.",
+        "İki yardımcı daha olursa taşınma bir günde yapılabilir.",
+        "Burada muz yetiştirmek ancak serada mümkün."
       ]
     },
     {
@@ -685,7 +713,9 @@
         "Short, {consistent} practice is better than one long session.",
         "Her results have been very {consistent} this year.",
         "His story is not {consistent} with what the camera shows.",
-        "Be {consistent}: use the same rule for every child."
+        "Be {consistent}: use the same rule for every child.",
+        "The bakery is popular because its bread is {consistent}.",
+        "There has been {consistent} rain since Monday."
       ],
       "synonyms": [
         "steady",
@@ -715,7 +745,9 @@
         "Kısa ama düzenli pratik, tek bir uzun oturumdan daha iyidir.",
         "Bu yıl sonuçları oldukça istikrarlı oldu.",
         "Anlattıkları kameranın gösterdiğiyle tutarlı değil.",
-        "Tutarlı ol: Her çocuk için aynı kuralı uygula."
+        "Tutarlı ol: Her çocuk için aynı kuralı uygula.",
+        "Fırın, ekmeğinin kalitesi hiç değişmediği için seviliyor.",
+        "Pazartesiden beri aralıksız yağmur yağıyor."
       ]
     },
     {
@@ -735,7 +767,9 @@
         "Teachers {assess} students' progress every term.",
         "It's too early to {assess} the damage.",
         "An engineer will {assess} the bridge after the flood.",
-        "The exam {assesses} how well you understand spoken English."
+        "The exam {assesses} how well you understand spoken English.",
+        "Take a minute to {assess} the situation before you act.",
+        "The nurse {assessed} each patient at the door."
       ],
       "synonyms": [
         "evaluate",
@@ -763,7 +797,9 @@
         "Öğretmenler her dönem öğrencilerin gelişimini değerlendirir.",
         "Hasarı değerlendirmek için henüz çok erken.",
         "Selden sonra bir mühendis köprüyü değerlendirecek.",
-        "Sınav, konuşulan İngilizceyi ne kadar anladığını ölçer."
+        "Sınav, konuşulan İngilizceyi ne kadar anladığını ölçer.",
+        "Harekete geçmeden önce durumu değerlendirmek için bir dakika ayır.",
+        "Hemşire her hastayı kapıda değerlendirdi."
       ]
     },
     {
@@ -782,7 +818,9 @@
         "The school will {implement} the new rules in September.",
         "We {implemented} a faster payment system.",
         "It took a year to {implement} the safety plan.",
-        "The changes were {implemented} without warning the staff."
+        "The changes were {implemented} without warning the staff.",
+        "Good ideas are easy; {implementing} them is hard.",
+        "The council has not {implemented} a single recommendation."
       ],
       "synonyms": [
         "carry out",
@@ -808,7 +846,9 @@
         "Okul yeni kuralları eylülde uygulamaya koyacak.",
         "Daha hızlı bir ödeme sistemini hayata geçirdik.",
         "Güvenlik planını hayata geçirmek bir yıl sürdü.",
-        "Değişiklikler personele haber verilmeden uygulandı."
+        "Değişiklikler personele haber verilmeden uygulandı.",
+        "İyi fikir bulmak kolay, onları hayata geçirmek zordur.",
+        "Belediye tek bir öneriyi bile uygulamadı."
       ]
     },
     {
@@ -925,7 +965,9 @@
         "We're waiting for the {outcome} of the meeting.",
         "Nobody can predict the {outcome} of the election.",
         "Whatever the {outcome}, we did our best.",
-        "The {outcome} of the trial surprised both lawyers."
+        "The {outcome} of the trial surprised both lawyers.",
+        "The {outcome} depends on the last two matches.",
+        "Both sides were happy with the {outcome}."
       ],
       "synonyms": [
         "result",
@@ -954,7 +996,9 @@
         "Toplantının sonucunu bekliyoruz.",
         "Seçimin sonucunu kimse tahmin edemez.",
         "Sonuç ne olursa olsun elimizden geleni yaptık.",
-        "Davanın sonucu iki avukatı da şaşırttı."
+        "Davanın sonucu iki avukatı da şaşırttı.",
+        "Sonuç son iki maça bağlı.",
+        "İki taraf da sonuçtan memnundu."
       ]
     },
     {
@@ -1019,13 +1063,17 @@
         "Experts {estimate} that the bridge will cost two billion lira.",
         "Can you {estimate} how long the repairs will take?",
         "We {estimated} the journey at three hours, but it took five.",
-        "It is hard to {estimate} the age of this tree."
+        "It is hard to {estimate} the age of this tree.",
+        "The police {estimate} the crowd at ten thousand.",
+        "I'd {estimate} that the job needs three days."
       ],
       "examplesTr": [
         "Uzmanlar köprünün iki milyar liraya mal olacağını tahmin ediyor.",
         "Onarımların ne kadar süreceğini tahmin edebilir misin?",
         "Yolculuğun üç saat süreceğini tahmin etmiştik ama beş saat sürdü.",
-        "Bu ağacın yaşını tahmin etmek zor."
+        "Bu ağacın yaşını tahmin etmek zor.",
+        "Polis kalabalığın on bin kişi olduğunu tahmin ediyor.",
+        "İşin üç gün gerektirdiğini tahmin ediyorum."
       ],
       "synonyms": [
         "calculate",
@@ -1068,13 +1116,17 @@
         "The teacher {emphasised} the need to check our answers.",
         "She {emphasised} that the offer was only valid until Friday.",
         "The report {emphasises} the importance of early diagnosis.",
-        "He raised his voice to {emphasise} the last word."
+        "He raised his voice to {emphasise} the last word.",
+        "Her dark dress {emphasised} her pale skin.",
+        "Doctors {emphasise} that sleep matters as much as diet."
       ],
       "examplesTr": [
         "Öğretmen cevaplarımızı kontrol etmemiz gerektiğini vurguladı.",
         "Teklifin yalnızca cumaya kadar geçerli olduğunu vurguladı.",
         "Rapor, erken teşhisin önemini vurguluyor.",
-        "Son kelimeyi vurgulamak için sesini yükseltti."
+        "Son kelimeyi vurgulamak için sesini yükseltti.",
+        "Koyu elbisesi açık tenini ortaya çıkarıyordu.",
+        "Doktorlar uykunun beslenme kadar önemli olduğunu vurguluyor."
       ],
       "synonyms": [
         "stress",
@@ -1117,13 +1169,17 @@
         "The match was {postponed} because of heavy rain.",
         "We had to {postpone} the wedding until the spring.",
         "Never {postpone} a visit to the doctor if you feel ill.",
-        "They keep {postponing} the decision about the new road."
+        "They keep {postponing} the decision about the new road.",
+        "Let's {postpone} the picnic until Sunday.",
+        "The launch was {postponed} twice for safety reasons."
       ],
       "examplesTr": [
         "Maç şiddetli yağmur nedeniyle ertelendi.",
         "Düğünü bahara kadar ertelemek zorunda kaldık.",
         "Kendini hasta hissediyorsan doktora gitmeyi asla erteleme.",
-        "Yeni yolla ilgili kararı sürekli erteliyorlar."
+        "Yeni yolla ilgili kararı sürekli erteliyorlar.",
+        "Pikniği pazara erteleyelim.",
+        "Fırlatma güvenlik nedeniyle iki kez ertelendi."
       ],
       "synonyms": [
         "delay",
@@ -1165,13 +1221,17 @@
         "She {overcame} her fear of flying and visited Japan.",
         "The team {overcame} a bad start and won 3–1.",
         "Many students {overcome} shyness by joining a drama club.",
-        "It took years to {overcome} the effects of the war."
+        "It took years to {overcome} the effects of the war.",
+        "With patience, you can {overcome} almost any problem.",
+        "He {overcame} his shyness and asked her to dance."
       ],
       "examplesTr": [
         "Uçma korkusunu yendi ve Japonya'yı ziyaret etti.",
         "Takım kötü başlangıcın üstesinden geldi ve maçı 3-1 kazandı.",
         "Pek çok öğrenci bir tiyatro kulübüne katılarak utangaçlığını yener.",
-        "Savaşın etkilerinin üstesinden gelmek yıllar aldı."
+        "Savaşın etkilerinin üstesinden gelmek yıllar aldı.",
+        "Sabırla hemen her sorunun üstesinden gelebilirsin.",
+        "Utangaçlığını yendi ve onu dansa kaldırdı."
       ],
       "synonyms": [
         "beat",
@@ -1214,13 +1274,17 @@
         "How do you {cope} with so much stress at work?",
         "The hospital couldn't {cope} with the number of patients.",
         "After her husband died, she {coped} remarkably well.",
-        "I can {cope} with the heat, but not with the noise."
+        "I can {cope} with the heat, but not with the noise.",
+        "Older computers can't {cope} with this program.",
+        "She {copes} with sadness by gardening."
       ],
       "examplesTr": [
         "İşteki bu kadar stresle nasıl başa çıkıyorsun?",
         "Hastane hasta sayısıyla başa çıkamadı.",
         "Kocası öldükten sonra durumla dikkat çekici derecede iyi başa çıktı.",
-        "Sıcakla başa çıkabilirim ama gürültüyle değil."
+        "Sıcakla başa çıkabilirim ama gürültüyle değil.",
+        "Eski bilgisayarlar bu programı kaldıramıyor.",
+        "Üzüntüyle bahçe işleriyle uğraşarak başa çıkar."
       ],
       "synonyms": [
         "manage",
@@ -1261,13 +1325,17 @@
         "The survey {revealed} that most people sleep less than seven hours.",
         "He refused to {reveal} the name of his source.",
         "When the curtain opened, it {revealed} a beautiful garden.",
-        "An X-ray {revealed} a coin in the child's stomach."
+        "An X-ray {revealed} a coin in the child's stomach.",
+        "The melting snow {revealed} a lost glove.",
+        "She {revealed} her plan only to her sister."
       ],
       "examplesTr": [
         "Anket, insanların çoğunun yedi saatten az uyuduğunu ortaya koydu.",
         "Kaynağının adını açıklamayı reddetti.",
         "Perde açıldığında güzel bir bahçe gözler önüne serildi.",
-        "Röntgen, çocuğun midesinde bir madeni para olduğunu ortaya çıkardı."
+        "Röntgen, çocuğun midesinde bir madeni para olduğunu ortaya çıkardı.",
+        "Eriyen kar kayıp bir eldiveni ortaya çıkardı.",
+        "Planını yalnızca kız kardeşine açıkladı."
       ],
       "synonyms": [
         "disclose",
@@ -1312,13 +1380,17 @@
         "Young children can't always {distinguish} fact from fiction.",
         "The twins are so alike that even their parents can't {distinguish} them.",
         "It was too dark to {distinguish} the colours.",
-        "What {distinguishes} this wine is its smell."
+        "What {distinguishes} this wine is its smell.",
+        "Dogs can {distinguish} thousands of smells.",
+        "He couldn't {distinguish} salt from sugar by sight."
       ],
       "examplesTr": [
         "Küçük çocuklar gerçeği kurmacadan her zaman ayırt edemez.",
         "İkizler o kadar benziyor ki anne babaları bile onları ayırt edemiyor.",
         "Renkleri ayırt etmek için hava çok karanlıktı.",
-        "Bu şarabı ayırt eden şey kokusudur."
+        "Bu şarabı ayırt eden şey kokusudur.",
+        "Köpekler binlerce kokuyu ayırt edebilir.",
+        "Tuzu şekerden gözle ayırt edemedi."
       ],
       "synonyms": [
         "tell apart",
@@ -1361,13 +1433,17 @@
         "The union is {negotiating} a pay rise with the management.",
         "We {negotiated} a lower price because the car had a scratch.",
         "The two countries refused to {negotiate}.",
-        "Never {negotiate} when you are tired."
+        "Never {negotiate} when you are tired.",
+        "You can {negotiate} the rent with the owner.",
+        "They {negotiated} all night and signed at dawn."
       ],
       "examplesTr": [
         "Sendika yönetimle maaş artışı için müzakere ediyor.",
         "Arabada çizik olduğu için daha düşük bir fiyat için pazarlık ettik.",
         "İki ülke müzakere etmeyi reddetti.",
-        "Yorgunken asla pazarlık etme."
+        "Yorgunken asla pazarlık etme.",
+        "Kira için ev sahibiyle pazarlık edebilirsin.",
+        "Bütün gece müzakere ettiler ve şafakta imzaladılar."
       ],
       "synonyms": [
         "bargain"
@@ -1408,13 +1484,17 @@
         "We didn't {anticipate} so many people at the event.",
         "Good drivers {anticipate} what other drivers will do.",
         "The company {anticipates} a 10 percent rise in sales.",
-        "Nobody {anticipated} that the bridge would be so popular."
+        "Nobody {anticipated} that the bridge would be so popular.",
+        "We {anticipate} heavy traffic on Friday evening.",
+        "She {anticipated} my question and brought the numbers."
       ],
       "examplesTr": [
         "Etkinlikte bu kadar çok insan olacağını öngörmemiştik.",
         "İyi sürücüler diğer sürücülerin ne yapacağını önceden kestirir.",
         "Şirket satışlarda yüzde 10'luk bir artış bekliyor.",
-        "Köprünün bu kadar ilgi göreceğini kimse öngörmemişti."
+        "Köprünün bu kadar ilgi göreceğini kimse öngörmemişti.",
+        "Cuma akşamı yoğun trafik bekliyoruz.",
+        "Sorumu önceden tahmin edip rakamları getirmişti."
       ],
       "synonyms": [
         "expect",
@@ -1455,13 +1535,17 @@
         "How can you {justify} spending so much on a phone?",
         "The results {justified} the long hours we worked.",
         "Nothing can {justify} cruelty to animals.",
-        "He {justified} the delay by blaming the weather."
+        "He {justified} the delay by blaming the weather.",
+        "Does a small mistake {justify} such a big fine?",
+        "She had to {justify} every lira she spent."
       ],
       "examplesTr": [
         "Bir telefona bu kadar para harcamayı nasıl haklı çıkarabilirsin?",
         "Sonuçlar, çalıştığımız uzun saatlere değdiğini gösterdi.",
         "Hiçbir şey hayvanlara yapılan zulmü haklı çıkaramaz.",
-        "Gecikmeyi havayı suçlayarak gerekçelendirdi."
+        "Gecikmeyi havayı suçlayarak gerekçelendirdi.",
+        "Küçük bir hata bu kadar büyük bir cezayı haklı çıkarır mı?",
+        "Harcadığı her lirayı gerekçelendirmek zorundaydı."
       ],
       "synonyms": [
         "defend",
@@ -1503,13 +1587,17 @@
         "If you break the rules, you must accept the {consequences}.",
         "As a {consequence} of the strike, all flights were cancelled.",
         "Nobody thought about the long-term {consequences} of building so close to the river.",
-        "One {consequence} of the drought was higher food prices."
+        "One {consequence} of the drought was higher food prices.",
+        "He lied, and the {consequence} was that nobody trusted him.",
+        "Think of the {consequences} before you press send."
       ],
       "examplesTr": [
         "Kuralları çiğnersen sonuçlarına katlanmalısın.",
         "Grev sonucunda tüm uçuşlar iptal edildi.",
         "Nehre bu kadar yakın inşaat yapmanın uzun vadeli sonuçlarını kimse düşünmedi.",
-        "Kuraklığın bir sonucu, gıda fiyatlarının artmasıydı."
+        "Kuraklığın bir sonucu, gıda fiyatlarının artmasıydı.",
+        "Yalan söyledi ve sonuçta kimse ona güvenmedi.",
+        "Gönder tuşuna basmadan önce sonuçlarını düşün."
       ],
       "synonyms": [
         "result",
@@ -1552,13 +1640,17 @@
         "Don't make {assumptions} about people because of their accent.",
         "The plan was based on the {assumption} that prices would stay the same.",
         "My {assumption} was wrong. She wasn't angry, just tired.",
-        "Scientists test every {assumption} before they publish."
+        "Scientists test every {assumption} before they publish.",
+        "The whole theory rests on one false {assumption}.",
+        "I made the {assumption} that you had eaten."
       ],
       "examplesTr": [
         "İnsanlar hakkında aksanlarına bakarak varsayımlarda bulunma.",
         "Plan, fiyatların aynı kalacağı varsayımına dayanıyordu.",
         "Varsayımım yanlıştı. Kızgın değildi, sadece yorgundu.",
-        "Bilim insanları yayımlamadan önce her varsayımı sınar."
+        "Bilim insanları yayımlamadan önce her varsayımı sınar.",
+        "Bütün kuram tek bir yanlış varsayıma dayanıyor.",
+        "Yemek yediğini varsaydım."
       ],
       "synonyms": [
         "belief",
@@ -1601,13 +1693,17 @@
         "There is a {shortage} of nurses in many hospitals.",
         "The water {shortage} lasted all summer.",
         "Because of a {shortage} of parts, the factory stopped production.",
-        "There is no {shortage} of ideas, only of money."
+        "There is no {shortage} of ideas, only of money.",
+        "A {shortage} of flour has closed two bakeries.",
+        "During the housing {shortage}, families shared flats."
       ],
       "examplesTr": [
         "Pek çok hastanede hemşire eksikliği var.",
         "Su kıtlığı bütün yaz sürdü.",
         "Parça eksikliği nedeniyle fabrika üretimi durdurdu.",
-        "Fikir sıkıntısı yok, yalnızca para sıkıntısı var."
+        "Fikir sıkıntısı yok, yalnızca para sıkıntısı var.",
+        "Un kıtlığı iki fırını kapattı.",
+        "Konut sıkıntısı sırasında aileler daireleri paylaştı."
       ],
       "synonyms": [
         "lack",
@@ -1650,13 +1746,17 @@
         "Climate change is a serious {threat} to coastal cities.",
         "He received a {threat} by email and called the police.",
         "The new supermarket is a {threat} to small local shops.",
-        "The volcano is no longer a {threat} to the village."
+        "The volcano is no longer a {threat} to the village.",
+        "Plastic is a growing {threat} to sea turtles.",
+        "He opened the door only under {threat} of the police."
       ],
       "examplesTr": [
         "İklim değişikliği kıyı şehirleri için ciddi bir tehdit.",
         "E-postayla bir tehdit aldı ve polisi aradı.",
         "Yeni süpermarket küçük yerel dükkânlar için bir tehdit.",
-        "Yanardağ artık köy için bir tehdit değil."
+        "Yanardağ artık köy için bir tehdit değil.",
+        "Plastik, deniz kaplumbağaları için büyüyen bir tehdit.",
+        "Kapıyı ancak polis tehdidiyle açtı."
       ],
       "synonyms": [
         "danger",
@@ -1698,13 +1798,17 @@
         "My family is my first {priority}.",
         "Safety is the {priority} on every building site.",
         "The government gave {priority} to building new schools.",
-        "Finding clean water became their first {priority}."
+        "Finding clean water became their first {priority}.",
+        "Decide on your {priorities} before the week begins.",
+        "Ambulances have {priority} on every road."
       ],
       "examplesTr": [
         "Ailem benim ilk önceliğimdir.",
         "Her şantiyede öncelik güvenliktir.",
         "Hükümet yeni okullar inşa etmeye öncelik verdi.",
-        "Temiz su bulmak ilk öncelikleri hâline geldi."
+        "Temiz su bulmak ilk öncelikleri hâline geldi.",
+        "Hafta başlamadan önceliklerini belirle.",
+        "Ambulansların her yolda önceliği vardır."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -1742,13 +1846,17 @@
         "We're on a tight {budget}, so we'll stay in a hostel.",
         "The film went over {budget} by two million dollars.",
         "Each department has to plan its {budget} for next year.",
-        "The school has no {budget} for new computers."
+        "The school has no {budget} for new computers.",
+        "Food takes half of our monthly {budget}.",
+        "With a small {budget}, they made a brilliant play."
       ],
       "examplesTr": [
         "Bütçemiz kısıtlı, bu yüzden hostelde kalacağız.",
         "Film, bütçeyi iki milyon dolar aştı.",
         "Her bölüm gelecek yılın bütçesini planlamak zorunda.",
-        "Okulun yeni bilgisayarlar için bütçesi yok."
+        "Okulun yeni bilgisayarlar için bütçesi yok.",
+        "Aylık bütçemizin yarısı yemeğe gidiyor.",
+        "Küçük bir bütçeyle harika bir oyun çıkardılar."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -1787,13 +1895,17 @@
         "The new law has received a lot of {criticism}.",
         "He doesn't handle {criticism} well and gets defensive.",
         "Her {criticism} of my essay was fair and helped me improve it.",
-        "She listened to the {criticism} without saying a word."
+        "She listened to the {criticism} without saying a word.",
+        "The chef took the {criticism} seriously and changed the menu.",
+        "Constant {criticism} can kill creativity."
       ],
       "examplesTr": [
         "Yeni yasa çok fazla eleştiri aldı.",
         "Eleştiriyi iyi karşılayamıyor ve hemen savunmaya geçiyor.",
         "Kompozisyonuma yaptığı eleştiri adildi ve onu geliştirmeme yardımcı oldu.",
-        "Eleştirileri tek kelime etmeden dinledi."
+        "Eleştirileri tek kelime etmeden dinledi.",
+        "Şef eleştiriyi ciddiye aldı ve menüyü değiştirdi.",
+        "Sürekli eleştiri yaratıcılığı öldürebilir."
       ],
       "synonyms": [
         "disapproval"
@@ -1837,13 +1949,17 @@
         "There is no {evidence} that the man was at the scene.",
         "Scientists have found {evidence} of water on the planet.",
         "The police are still collecting {evidence}.",
-        "The broken lock was {evidence} that someone had entered."
+        "The broken lock was {evidence} that someone had entered.",
+        "The crumbs were clear {evidence} of a midnight snack.",
+        "The lawyer presented new {evidence} on the last day."
       ],
       "examplesTr": [
         "Adamın olay yerinde olduğuna dair hiçbir kanıt yok.",
         "Bilim insanları gezegende su olduğuna dair kanıt buldu.",
         "Polis hâlâ delil topluyor.",
-        "Kırık kilit, birinin içeri girdiğinin kanıtıydı."
+        "Kırık kilit, birinin içeri girdiğinin kanıtıydı.",
+        "Kırıntılar, gece yarısı bir şeyler atıştırıldığının açık kanıtıydı.",
+        "Avukat son gün yeni kanıt sundu."
       ],
       "synonyms": [
         "proof"
@@ -1884,13 +2000,17 @@
         "After hours of talks, they finally reached a {compromise}.",
         "As a {compromise}, we'll spend the first day of the holiday with your family and the second with mine.",
         "A good marriage needs {compromise}.",
-        "Neither side was ready to {compromise} on safety."
+        "Neither side was ready to {compromise} on safety.",
+        "They found a {compromise}: a small dog instead of a horse.",
+        "The final design is a {compromise} between beauty and cost."
       ],
       "examplesTr": [
         "Saatler süren görüşmelerin ardından sonunda uzlaştılar.",
         "Orta yol olarak bayramın ilk gününü senin ailenle, ikinci gününü benimkiyle geçireceğiz.",
         "İyi bir evlilik uzlaşma gerektirir.",
-        "İki taraf da güvenlik konusunda taviz vermeye hazır değildi."
+        "İki taraf da güvenlik konusunda taviz vermeye hazır değildi.",
+        "Orta yolu buldular: at yerine küçük bir köpek.",
+        "Son tasarım, güzellik ile maliyet arasında bir uzlaşma."
       ],
       "synonyms": [
         "middle ground",
@@ -1930,13 +2050,17 @@
         "He's trying to pay off his credit card {debt}.",
         "The company went bankrupt because of its huge {debts}.",
         "I'm in {debt} to my brother for helping me move.",
-        "It took her ten years to clear her student {debts}."
+        "It took her ten years to clear her student {debts}.",
+        "He borrowed more money to pay his old {debts}.",
+        "Free of {debt} at last, they went out for dinner."
       ],
       "examplesTr": [
         "Kredi kartı borcunu ödemeye çalışıyor.",
         "Şirket büyük borçları yüzünden iflas etti.",
         "Taşınmama yardım ettiği için ağabeyime borçluyum.",
-        "Öğrenci borçlarını kapatması on yılını aldı."
+        "Öğrenci borçlarını kapatması on yılını aldı.",
+        "Eski borçlarını ödemek için daha fazla borç aldı.",
+        "Sonunda borçtan kurtulunca akşam yemeğine çıktılar."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -1975,13 +2099,17 @@
         "The weather forecast was surprisingly {accurate}.",
         "Make sure your figures are {accurate} before you send the report.",
         "This watch is {accurate} to within one second a month.",
-        "He gave the police an {accurate} description of the car."
+        "He gave the police an {accurate} description of the car.",
+        "An {accurate} scale is important when you bake.",
+        "Her memory of that day is surprisingly {accurate}."
       ],
       "examplesTr": [
         "Hava tahmini şaşırtıcı derecede doğru çıktı.",
         "Raporu göndermeden önce rakamlarının doğru olduğundan emin ol.",
         "Bu saat ayda bir saniyelik sapmayla çalışır.",
-        "Polise arabanın doğru bir tarifini verdi."
+        "Polise arabanın doğru bir tarifini verdi.",
+        "Hamur işi yaparken doğru tartan bir terazi önemlidir.",
+        "O güne dair anıları şaşırtıcı derecede doğru."
       ],
       "synonyms": [
         "exact",
@@ -2026,13 +2154,17 @@
         "She found a {temporary} job for the summer.",
         "The road is closed, but it's only {temporary}.",
         "We're living in a {temporary} flat until our house is ready.",
-        "The pain is {temporary}, but the scar will stay."
+        "The pain is {temporary}, but the scar will stay.",
+        "The bridge is a {temporary} one made of boats.",
+        "The relief was only {temporary}: the noise began again at two."
       ],
       "examplesTr": [
         "Yaz için geçici bir iş buldu.",
         "Yol kapalı ama bu sadece geçici.",
         "Evimiz hazır olana kadar geçici bir dairede yaşıyoruz.",
-        "Acı geçici ama iz kalacak."
+        "Acı geçici ama iz kalacak.",
+        "Köprü, teknelerden yapılmış geçici bir köprü.",
+        "Rahatlama kısa sürdü: Gürültü ikide yeniden başladı."
       ],
       "synonyms": [
         "short-term"
@@ -2073,13 +2205,17 @@
         "Is this a {genuine} leather bag or a copy?",
         "He showed {genuine} interest in our project.",
         "Her smile looked {genuine}, not just polite.",
-        "Only an expert could tell that the painting wasn't {genuine}."
+        "Only an expert could tell that the painting wasn't {genuine}.",
+        "His apology was {genuine}, so she forgave him.",
+        "The shop sells {genuine} parts for old cars."
       ],
       "examplesTr": [
         "Bu gerçek deri bir çanta mı yoksa taklit mi?",
         "Projemize samimi bir ilgi gösterdi.",
         "Gülümsemesi sadece kibarlıktan değil, içten görünüyordu.",
-        "Tablonun gerçek olmadığını ancak bir uzman anlayabilirdi."
+        "Tablonun gerçek olmadığını ancak bir uzman anlayabilirdi.",
+        "Özrü samimiydi, bu yüzden onu affetti.",
+        "Dükkân eski arabalar için orijinal parça satıyor."
       ],
       "synonyms": [
         "real",
@@ -2124,13 +2260,17 @@
         "The decision to close the library was very {controversial}.",
         "The film is {controversial} because of its violent scenes.",
         "He enjoys making {controversial} comments on social media.",
-        "His {controversial} book was banned in two countries."
+        "His {controversial} book was banned in two countries.",
+        "The referee's {controversial} decision changed the match.",
+        "Building a hotel on the beach was {controversial}."
       ],
       "examplesTr": [
         "Kütüphaneyi kapatma kararı çok tartışmalıydı.",
         "Film, şiddet içeren sahneleri nedeniyle tartışmalı.",
         "Sosyal medyada tartışma yaratan yorumlar yapmaktan hoşlanıyor.",
-        "Tartışmalı kitabı iki ülkede yasaklandı."
+        "Tartışmalı kitabı iki ülkede yasaklandı.",
+        "Hakemin tartışmalı kararı maçı değiştirdi.",
+        "Kumsala otel yapılması tartışma yarattı."
       ],
       "synonyms": [
         "disputed"
@@ -2171,13 +2311,17 @@
         "{Severe} storms closed the airport for two days.",
         "He suffered {severe} injuries in the crash.",
         "He is in {severe} pain and cannot walk.",
-        "The region is facing a {severe} shortage of doctors."
+        "The region is facing a {severe} shortage of doctors.",
+        "The {severe} winter killed all the olive trees.",
+        "The punishment was too {severe} for a child."
       ],
       "examplesTr": [
         "Şiddetli fırtınalar havalimanını iki gün boyunca kapattı.",
         "Kazada ağır yaralar aldı.",
         "Şiddetli ağrısı var ve yürüyemiyor.",
-        "Bölge ciddi bir doktor sıkıntısıyla karşı karşıya."
+        "Bölge ciddi bir doktor sıkıntısıyla karşı karşıya.",
+        "Sert kış bütün zeytin ağaçlarını kuruttu.",
+        "Ceza bir çocuk için fazla ağırdı."
       ],
       "synonyms": [
         "serious",
@@ -2221,13 +2365,17 @@
         "My job has {flexible} hours, so I can pick up my kids from school.",
         "We're {flexible} about the date, so any weekend is fine.",
         "Dancers need {flexible} bodies.",
-        "This {flexible} plastic bends without breaking."
+        "This {flexible} plastic bends without breaking.",
+        "A {flexible} ticket lets you change your flight.",
+        "Yoga has made my back more {flexible}."
       ],
       "examplesTr": [
         "İşimin saatleri esnek, bu yüzden çocuklarımı okuldan alabiliyorum.",
         "Tarih konusunda esneğiz, herhangi bir hafta sonu olur.",
         "Dansçıların esnek bedenlere ihtiyacı vardır.",
-        "Bu esnek plastik kırılmadan bükülür."
+        "Bu esnek plastik kırılmadan bükülür.",
+        "Esnek bilet, uçuşunu değiştirmene olanak verir.",
+        "Yoga sırtımı daha esnek hale getirdi."
       ],
       "synonyms": [
         "adaptable"
@@ -2271,13 +2419,17 @@
         "She's very {ambitious} and wants to run her own company.",
         "The plan to finish the stadium in a year is too {ambitious}.",
         "{Ambitious} young players often move abroad.",
-        "They set an {ambitious} target of planting a million trees."
+        "They set an {ambitious} target of planting a million trees.",
+        "Her first recipe was {ambitious}: a cake with seven layers.",
+        "He isn't {ambitious}; he's happy with a quiet life."
       ],
       "examplesTr": [
         "Çok hırslı ve kendi şirketini yönetmek istiyor.",
         "Stadyumu bir yılda bitirme planı fazla iddialı.",
         "Hırslı genç oyuncular genellikle yurt dışına gider.",
-        "Bir milyon ağaç dikmek gibi iddialı bir hedef koydular."
+        "Bir milyon ağaç dikmek gibi iddialı bir hedef koydular.",
+        "İlk tarifi iddialıydı: yedi katlı bir pasta.",
+        "Hırslı değildir, sakin bir hayattan memnundur."
       ],
       "synonyms": [
         "determined"
@@ -2319,13 +2471,17 @@
         "The hotel was expensive. {Nevertheless}, we enjoyed our stay.",
         "It was raining heavily; {nevertheless}, the match went ahead.",
         "He was injured but {nevertheless} finished the race.",
-        "The task was dull. She did it well {nevertheless}."
+        "The task was dull. She did it well {nevertheless}.",
+        "The path was steep. {Nevertheless}, everyone reached the top.",
+        "She knew the risks but {nevertheless} accepted the job."
       ],
       "examplesTr": [
         "Otel pahalıydı. Yine de konaklamamızdan keyif aldık.",
         "Şiddetli yağmur yağıyordu; yine de maç oynandı.",
         "Sakatlanmıştı ama yine de yarışı bitirdi.",
-        "İş sıkıcıydı. Yine de onu iyi yaptı."
+        "İş sıkıcıydı. Yine de onu iyi yaptı.",
+        "Patika dikti. Yine de herkes zirveye ulaştı.",
+        "Riskleri biliyordu ama yine de işi kabul etti."
       ],
       "synonyms": [
         "however",
@@ -2361,13 +2517,17 @@
         "The flight takes {approximately} four hours.",
         "{Approximately} 300 people attended the meeting.",
         "The house was built {approximately} 150 years ago.",
-        "Mix the paint with {approximately} two litres of water."
+        "Mix the paint with {approximately} two litres of water.",
+        "The two cities are {approximately} 90 kilometres apart.",
+        "{Approximately} half of the students cycle to school."
       ],
       "examplesTr": [
         "Uçuş yaklaşık dört saat sürüyor.",
         "Toplantıya yaklaşık 300 kişi katıldı.",
         "Ev yaklaşık 150 yıl önce inşa edildi.",
-        "Boyayı yaklaşık iki litre suyla karıştırın."
+        "Boyayı yaklaşık iki litre suyla karıştırın.",
+        "İki şehir arası yaklaşık 90 kilometre.",
+        "Öğrencilerin yaklaşık yarısı okula bisikletle gidiyor."
       ],
       "synonyms": [
         "about",
@@ -2410,13 +2570,17 @@
         "He was arrested and {subsequently} released.",
         "The book was {subsequently} made into a film.",
         "She moved to Ankara in 2015 and {subsequently} opened her own clinic.",
-        "The error was found and {subsequently} corrected."
+        "The error was found and {subsequently} corrected.",
+        "He failed the exam and {subsequently} changed schools.",
+        "The ship was {subsequently} found near the coast of Spain."
       ],
       "examplesTr": [
         "Tutuklandı ve ardından serbest bırakıldı.",
         "Kitap daha sonra filme uyarlandı.",
         "2015'te Ankara'ya taşındı ve ardından kendi kliniğini açtı.",
-        "Hata bulundu ve ardından düzeltildi."
+        "Hata bulundu ve ardından düzeltildi.",
+        "Sınavda başarısız oldu ve ardından okul değiştirdi.",
+        "Gemi daha sonra İspanya kıyısı yakınlarında bulundu."
       ],
       "synonyms": [
         "later",
@@ -2440,6 +2604,1196 @@
           "Retired"
         ],
         "ex": 2
+      }
+    },
+    {
+      "id": "adapt",
+      "word": "adapt",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general",
+        "science"
+      ],
+      "ipa": "/əˈdæpt/",
+      "tr": "uyum sağlamak, uyarlamak",
+      "definition": "to change your behaviour, or to change something, to suit a new situation",
+      "examples": [
+        "It took me months to {adapt} to the cold.",
+        "Camels are perfectly {adapted} to life in the desert.",
+        "The novel was {adapted} for television.",
+        "We {adapted} the recipe because one guest can't eat nuts."
+      ],
+      "examplesTr": [
+        "Soğuğa uyum sağlamam aylar sürdü.",
+        "Develer çöl yaşamına mükemmel uyum sağlamıştır.",
+        "Roman televizyona uyarlandı.",
+        "Misafirlerden biri fındık fıstık yiyemediği için tarifi uyarladık."
+      ],
+      "synonyms": [
+        "adjust"
+      ],
+      "antonyms": [],
+      "family": [
+        "adaptation (n)",
+        "adaptable (adj)"
+      ],
+      "collocations": [
+        "adapt to",
+        "adapt quickly",
+        "adapt a book"
+      ],
+      "check": {
+        "q": "Why did they change the recipe?",
+        "options": [
+          "A guest can't eat nuts",
+          "It was too cold to cook outside",
+          "They saw a better one on television"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "affect",
+      "word": "affect",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "science",
+        "academic"
+      ],
+      "ipa": "/əˈfekt/",
+      "tr": "etkilemek",
+      "definition": "to cause a change in someone or something",
+      "examples": [
+        "Lack of sleep {affects} your memory.",
+        "The new road will {affect} hundreds of families.",
+        "His mood didn't {affect} the quality of his work.",
+        "Small farms were the worst {affected} by the dry summer."
+      ],
+      "examplesTr": [
+        "Uykusuzluk hafızanı etkiler.",
+        "Yeni yol yüzlerce aileyi etkileyecek.",
+        "Ruh hali işinin kalitesini etkilemedi.",
+        "Kurak yazdan en kötü etkilenenler küçük çiftlikler oldu."
+      ],
+      "synonyms": [
+        "influence"
+      ],
+      "antonyms": [],
+      "family": [
+        "effect (n)",
+        "affected (adj)"
+      ],
+      "collocations": [
+        "affect your health",
+        "badly affected",
+        "affect everyone"
+      ],
+      "check": {
+        "q": "Who suffered most from the dry weather?",
+        "options": [
+          "Small farms",
+          "Families near the new road",
+          "People with bad memories"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "claim",
+      "word": "claim",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/kleɪm/",
+      "tr": "iddia etmek; talep etmek",
+      "definition": "to say that something is true without proving it, or to ask for something you have a right to",
+      "examples": [
+        "He {claims} that he saw a wolf.",
+        "The advert {claims} the cream works in a day.",
+        "You can {claim} your money back within a month.",
+        "She {claimed} to be ill, but her photos showed a beach."
+      ],
+      "examplesTr": [
+        "Bir kurt gördüğünü iddia ediyor.",
+        "Reklam, kremin bir günde etki ettiğini iddia ediyor.",
+        "Bir ay içinde paranı geri talep edebilirsin.",
+        "Hasta olduğunu iddia etti ama fotoğraflarında plaj vardı."
+      ],
+      "synonyms": [
+        "maintain"
+      ],
+      "antonyms": [
+        "deny"
+      ],
+      "family": [
+        "claim (n)"
+      ],
+      "collocations": [
+        "claim that",
+        "claim to be",
+        "claim compensation"
+      ],
+      "check": {
+        "q": "Why might people not believe she was ill?",
+        "options": [
+          "Her photos showed a beach",
+          "She asked for her money back",
+          "She has said it too many times"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "contribute",
+      "word": "contribute",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "business",
+        "academic"
+      ],
+      "ipa": "/kənˈtrɪbjuːt/",
+      "tr": "katkıda bulunmak",
+      "definition": "to give something, such as money or ideas, to help achieve something",
+      "examples": [
+        "Everyone {contributed} something to the dinner.",
+        "Smoking {contributes} to heart disease.",
+        "She rarely {contributes} to our discussions.",
+        "Local shops {contributed} the paint, and parents did the work."
+      ],
+      "examplesTr": [
+        "Akşam yemeğine herkes bir katkıda bulundu.",
+        "Sigara kalp hastalığına yol açan etkenlerden biridir.",
+        "Tartışmalarımıza nadiren katkıda bulunur.",
+        "Yerel dükkânlar boyayı verdi, veliler de işi yaptı."
+      ],
+      "synonyms": [
+        "give"
+      ],
+      "antonyms": [],
+      "family": [
+        "contribution (n)",
+        "contributor (n)"
+      ],
+      "collocations": [
+        "contribute to",
+        "contribute money",
+        "contribute ideas"
+      ],
+      "check": {
+        "q": "What did the parents give?",
+        "options": [
+          "Their work",
+          "The paint",
+          "Money for a dinner"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "demand",
+      "word": "demand",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/dɪˈmɑːnd/",
+      "tr": "talep etmek, ısrarla istemek",
+      "definition": "to ask for something in a very firm way",
+      "examples": [
+        "The workers are {demanding} higher pay.",
+        "She {demanded} to speak to the manager.",
+        "This job {demands} a lot of patience.",
+        "'Who took my chair?' he {demanded}, and nobody dared to answer."
+      ],
+      "examplesTr": [
+        "İşçiler daha yüksek ücret talep ediyor.",
+        "Müdürle konuşmayı ısrarla istedi.",
+        "Bu iş çok sabır ister.",
+        "'Sandalyemi kim aldı?' diye hesap sordu ve kimse cevap vermeye cesaret edemedi."
+      ],
+      "synonyms": [
+        "insist on"
+      ],
+      "antonyms": [],
+      "family": [
+        "demanding (adj)",
+        "demand (n)"
+      ],
+      "collocations": [
+        "demand an answer",
+        "demand that",
+        "demand attention"
+      ],
+      "check": {
+        "q": "How did people react to his question?",
+        "options": [
+          "They were afraid to answer",
+          "They all stood up",
+          "They laughed at him"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "eliminate",
+      "word": "eliminate",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "science",
+        "business"
+      ],
+      "ipa": "/ɪˈlɪmɪneɪt/",
+      "tr": "ortadan kaldırmak, elemek",
+      "definition": "to remove something completely",
+      "examples": [
+        "The new filter {eliminates} bad smells.",
+        "Our team was {eliminated} in the first round.",
+        "The vaccine has almost {eliminated} the disease.",
+        "{Eliminate} the wrong answers first, then choose."
+      ],
+      "examplesTr": [
+        "Yeni filtre kötü kokuları ortadan kaldırıyor.",
+        "Takımımız ilk turda elendi.",
+        "Aşı, hastalığı neredeyse ortadan kaldırdı.",
+        "Önce yanlış cevapları ele, sonra seç."
+      ],
+      "synonyms": [
+        "get rid of"
+      ],
+      "antonyms": [
+        "introduce"
+      ],
+      "family": [
+        "elimination (n)"
+      ],
+      "collocations": [
+        "eliminate waste",
+        "eliminate a risk",
+        "eliminate from"
+      ],
+      "check": {
+        "q": "What should you do before you choose?",
+        "options": [
+          "Remove the wrong answers",
+          "Ask your team for help",
+          "Read them all twice"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "ensure",
+      "word": "ensure",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/ɪnˈʃʊə/",
+      "tr": "sağlamak, garanti etmek",
+      "definition": "to make certain that something happens",
+      "examples": [
+        "Please {ensure} that all windows are closed.",
+        "Regular checks {ensure} the safety of the lift.",
+        "Booking early doesn't always {ensure} a good seat.",
+        "To {ensure} that nobody got lost, the guide wore a red hat."
+      ],
+      "examplesTr": [
+        "Lütfen bütün pencerelerin kapalı olduğundan emin olun.",
+        "Düzenli kontroller asansörün güvenliğini sağlar.",
+        "Erken rezervasyon her zaman iyi bir koltuk garanti etmez.",
+        "Kimse kaybolmasın diye rehber kırmızı şapka taktı."
+      ],
+      "synonyms": [
+        "make sure"
+      ],
+      "antonyms": [],
+      "family": [],
+      "collocations": [
+        "ensure that",
+        "ensure safety",
+        "ensure success"
+      ],
+      "check": {
+        "q": "Why did the guide wear a red hat?",
+        "options": [
+          "So that people could find him",
+          "So that he stayed warm",
+          "Because it was a safety rule"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "expose",
+      "word": "expose",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general",
+        "science"
+      ],
+      "ipa": "/ɪkˈspəʊz/",
+      "tr": "açığa çıkarmak; maruz bırakmak",
+      "definition": "to show something that was hidden, or to leave someone without protection",
+      "examples": [
+        "Low tide {exposed} an old wooden boat.",
+        "Don't {expose} the film to light.",
+        "A young reporter {exposed} the mayor's lies.",
+        "Workers were {exposed} to the dust for years without masks."
+      ],
+      "examplesTr": [
+        "Sular çekilince eski bir ahşap tekne ortaya çıktı.",
+        "Filmi ışığa maruz bırakma.",
+        "Genç bir muhabir belediye başkanının yalanlarını ortaya çıkardı.",
+        "İşçiler yıllarca maskesiz olarak toza maruz kaldı."
+      ],
+      "synonyms": [
+        "reveal"
+      ],
+      "antonyms": [
+        "hide",
+        "protect"
+      ],
+      "family": [
+        "exposure (n)",
+        "exposed (adj)"
+      ],
+      "collocations": [
+        "expose to",
+        "expose the truth",
+        "expose a lie"
+      ],
+      "check": {
+        "q": "What was dangerous for the workers?",
+        "options": [
+          "The dust",
+          "The low tide",
+          "The bright light in the building"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "indicate",
+      "word": "indicate",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "academic",
+        "science"
+      ],
+      "ipa": "/ˈɪndɪkeɪt/",
+      "tr": "göstermek, belirtmek",
+      "definition": "to show that something is true or exists, or to point to something",
+      "examples": [
+        "A red light {indicates} that the battery is low.",
+        "The results {indicate} a clear improvement.",
+        "He {indicated} the exit with a movement of his head.",
+        "Dark clouds usually {indicate} rain, so we took the tent down."
+      ],
+      "examplesTr": [
+        "Kırmızı ışık pilin azaldığını gösterir.",
+        "Sonuçlar belirgin bir ilerleme gösteriyor.",
+        "Başıyla çıkışı işaret etti.",
+        "Kara bulutlar genellikle yağmura işaret eder, bu yüzden çadırı söktük."
+      ],
+      "synonyms": [
+        "show"
+      ],
+      "antonyms": [],
+      "family": [
+        "indication (n)",
+        "indicator (n)"
+      ],
+      "collocations": [
+        "indicate that",
+        "clearly indicate",
+        "indicate the way"
+      ],
+      "check": {
+        "q": "Why did they take the tent down?",
+        "options": [
+          "They expected rain",
+          "The battery was low",
+          "They had found a better place"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "maintain",
+      "word": "maintain",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "technology",
+        "general"
+      ],
+      "ipa": "/meɪnˈteɪn/",
+      "tr": "sürdürmek; bakımını yapmak",
+      "definition": "to make something continue at the same level, or to keep something in good condition",
+      "examples": [
+        "It's hard to {maintain} the same speed uphill.",
+        "The old lift is badly {maintained}.",
+        "They have {maintained} their friendship for forty years.",
+        "Volunteers {maintain} the path, so walkers can use it all year."
+      ],
+      "examplesTr": [
+        "Yokuş yukarı aynı hızı korumak zor.",
+        "Eski asansörün bakımı kötü yapılıyor.",
+        "Dostluklarını kırk yıldır sürdürüyorlar.",
+        "Gönüllüler patikanın bakımını yapıyor, böylece yürüyüşçüler onu yıl boyu kullanabiliyor."
+      ],
+      "synonyms": [
+        "keep up"
+      ],
+      "antonyms": [
+        "neglect"
+      ],
+      "family": [
+        "maintenance (n)"
+      ],
+      "collocations": [
+        "maintain a balance",
+        "maintain speed",
+        "well maintained"
+      ],
+      "check": {
+        "q": "Who takes care of the path?",
+        "options": [
+          "Volunteers",
+          "The walkers' friends",
+          "A company from the city"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "resist",
+      "word": "resist",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/rɪˈzɪst/",
+      "tr": "direnmek, karşı koymak",
+      "definition": "to refuse to accept something and fight against it, or to stop yourself from doing something",
+      "examples": [
+        "I can't {resist} warm bread with butter.",
+        "The staff {resisted} the change at first.",
+        "These walls were built to {resist} earthquakes.",
+        "The town {resisted} the army for forty days before it surrendered."
+      ],
+      "examplesTr": [
+        "Tereyağlı sıcak ekmeğe karşı koyamam.",
+        "Personel başta değişikliğe direndi.",
+        "Bu duvarlar depreme dayanacak şekilde yapıldı.",
+        "Kasaba teslim olmadan önce orduya kırk gün direndi."
+      ],
+      "synonyms": [
+        "oppose"
+      ],
+      "antonyms": [
+        "give in"
+      ],
+      "family": [
+        "resistance (n)",
+        "resistant (adj)"
+      ],
+      "collocations": [
+        "resist change",
+        "resist temptation",
+        "can't resist"
+      ],
+      "check": {
+        "q": "What happened after forty days?",
+        "options": [
+          "The town surrendered",
+          "The army went home",
+          "The king died"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "restrict",
+      "word": "restrict",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/rɪˈstrɪkt/",
+      "tr": "kısıtlamak",
+      "definition": "to limit the size, amount or range of something",
+      "examples": [
+        "The city {restricts} cars in the old centre.",
+        "Visitors are {restricted} to thirty minutes.",
+        "Tight shoes {restrict} the movement of your feet.",
+        "The library {restricts} loans to five books, so I took the thinnest ones back."
+      ],
+      "examplesTr": [
+        "Şehir, eski merkezde araç girişini kısıtlıyor.",
+        "Ziyaretçilere otuz dakika sınırı var.",
+        "Dar ayakkabılar ayaklarının hareketini kısıtlar.",
+        "Kütüphane ödünç almayı beş kitapla sınırlıyor, ben de en inceleri geri verdim."
+      ],
+      "synonyms": [
+        "limit"
+      ],
+      "antonyms": [
+        "extend"
+      ],
+      "family": [
+        "restriction (n)",
+        "restrictive (adj)"
+      ],
+      "collocations": [
+        "restrict access",
+        "restrict the number",
+        "restrict to"
+      ],
+      "check": {
+        "q": "How many books can you borrow?",
+        "options": [
+          "No more than five",
+          "As many as you need",
+          "One every thirty minutes"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "conflict",
+      "word": "conflict",
+      "pos": "noun",
+      "level": "B2",
+      "categories": [
+        "general",
+        "business"
+      ],
+      "ipa": "/ˈkɒnflɪkt/",
+      "tr": "çatışma, anlaşmazlık",
+      "definition": "serious disagreement or fighting",
+      "examples": [
+        "The {conflict} between the two families lasted years.",
+        "He hates {conflict}, so he always says yes.",
+        "Thousands of people left their homes during the {conflict}.",
+        "There's a {conflict} in my diary: two meetings at ten."
+      ],
+      "examplesTr": [
+        "İki aile arasındaki anlaşmazlık yıllarca sürdü.",
+        "Çatışmadan nefret eder, bu yüzden hep evet der.",
+        "Çatışma sırasında binlerce insan evini terk etti.",
+        "Ajandamda bir çakışma var: Saat onda iki toplantı."
+      ],
+      "synonyms": [
+        "dispute"
+      ],
+      "antonyms": [
+        "harmony"
+      ],
+      "family": [
+        "conflicting (adj)",
+        "conflict (v)"
+      ],
+      "collocations": [
+        "conflict between",
+        "avoid conflict",
+        "conflict of interest"
+      ],
+      "check": {
+        "q": "Why does he agree to everything?",
+        "options": [
+          "He doesn't like arguments",
+          "He has two meetings at ten",
+          "He wants to be with his family"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "perspective",
+      "word": "perspective",
+      "pos": "noun",
+      "level": "B2",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/pəˈspektɪv/",
+      "tr": "bakış açısı",
+      "definition": "a particular way of thinking about something",
+      "examples": [
+        "Travel gave me a new {perspective} on life.",
+        "From a child's {perspective}, a week is a long time.",
+        "The book tells the story from the dog's {perspective}.",
+        "We asked a designer for a fresh {perspective}, and she found the fault at once."
+      ],
+      "examplesTr": [
+        "Seyahat bana hayata yeni bir bakış açısı kazandırdı.",
+        "Bir çocuğun bakış açısından bir hafta uzun bir süredir.",
+        "Kitap, hikâyeyi köpeğin gözünden anlatıyor.",
+        "Bir tasarımcıdan yeni bir bakış istedik ve hatayı hemen buldu."
+      ],
+      "synonyms": [
+        "viewpoint"
+      ],
+      "antonyms": [],
+      "family": [
+        "perspectives (n, plural)"
+      ],
+      "collocations": [
+        "different perspective",
+        "from a perspective",
+        "new perspective"
+      ],
+      "check": {
+        "q": "How did the designer help?",
+        "options": [
+          "She saw what was wrong",
+          "She wrote a book about it",
+          "She travelled there with a child"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "trend",
+      "word": "trend",
+      "pos": "noun",
+      "level": "B2",
+      "categories": [
+        "business",
+        "technology"
+      ],
+      "ipa": "/trend/",
+      "tr": "eğilim, akım",
+      "definition": "a general direction in which a situation is changing, or a new fashion",
+      "examples": [
+        "There is a {trend} towards smaller families.",
+        "She never follows fashion {trends}.",
+        "The graph shows an upward {trend} since May.",
+        "If this {trend} continues, the village will be empty in ten years."
+      ],
+      "examplesTr": [
+        "Daha küçük ailelere doğru bir eğilim var.",
+        "Moda akımlarını asla takip etmez.",
+        "Grafik mayıstan beri yükselen bir eğilim gösteriyor.",
+        "Bu eğilim sürerse köy on yıl içinde boşalacak."
+      ],
+      "synonyms": [
+        "tendency"
+      ],
+      "antonyms": [],
+      "family": [
+        "trendy (adj)"
+      ],
+      "collocations": [
+        "current trend",
+        "latest trend",
+        "upward trend"
+      ],
+      "check": {
+        "q": "What is happening to the village?",
+        "options": [
+          "People are leaving it",
+          "Families there are growing",
+          "It is becoming fashionable"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "burden",
+      "word": "burden",
+      "pos": "noun",
+      "level": "B2",
+      "categories": [
+        "general",
+        "business"
+      ],
+      "ipa": "/ˈbɜːdn/",
+      "tr": "yük",
+      "definition": "something difficult or worrying that you have to deal with",
+      "examples": [
+        "She never wanted to be a {burden} to her children.",
+        "The loan became a heavy {burden} for the couple.",
+        "Sharing the housework makes the {burden} lighter.",
+        "Telling the truth lifted a {burden} he had carried for years."
+      ],
+      "examplesTr": [
+        "Çocuklarına asla yük olmak istemedi.",
+        "Kredi, çift için ağır bir yük haline geldi.",
+        "Ev işlerini paylaşmak yükü hafifletir.",
+        "Gerçeği söylemek, yıllardır taşıdığı bir yükü üzerinden aldı."
+      ],
+      "synonyms": [
+        "load"
+      ],
+      "antonyms": [
+        "relief"
+      ],
+      "family": [
+        "burdensome (adj)",
+        "burden (v)"
+      ],
+      "collocations": [
+        "heavy burden",
+        "tax burden",
+        "share the burden"
+      ],
+      "check": {
+        "q": "How did he feel after telling the truth?",
+        "options": [
+          "Relieved",
+          "Guilty about his children",
+          "Worried about the loan"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "impact",
+      "word": "impact",
+      "pos": "noun",
+      "level": "B2",
+      "categories": [
+        "science",
+        "business"
+      ],
+      "ipa": "/ˈɪmpækt/",
+      "tr": "etki; çarpma",
+      "definition": "a powerful effect that something has, or the force of one thing hitting another",
+      "examples": [
+        "One good teacher can have a huge {impact}.",
+        "The {impact} of the crash broke both windows.",
+        "We measured the {impact} of the new park on local shops.",
+        "The advert had no {impact}: sales stayed the same."
+      ],
+      "examplesTr": [
+        "İyi bir öğretmenin etkisi çok büyük olabilir.",
+        "Kazanın şiddeti iki camı da kırdı.",
+        "Yeni parkın yerel dükkânlar üzerindeki etkisini ölçtük.",
+        "Reklamın hiçbir etkisi olmadı: Satışlar aynı kaldı."
+      ],
+      "synonyms": [
+        "effect"
+      ],
+      "antonyms": [],
+      "family": [
+        "impactful (adj)",
+        "impact (v)"
+      ],
+      "collocations": [
+        "have an impact",
+        "major impact",
+        "environmental impact"
+      ],
+      "check": {
+        "q": "How do we know the advert didn't work?",
+        "options": [
+          "Sales didn't change",
+          "The shops near the park closed",
+          "Both windows were broken"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "appropriate",
+      "word": "appropriate",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/əˈprəʊpriət/",
+      "tr": "uygun, yerinde",
+      "definition": "correct or suitable for a particular situation",
+      "examples": [
+        "Jeans aren't {appropriate} for a job interview.",
+        "Is this film {appropriate} for young children?",
+        "She waited for an {appropriate} moment to ask.",
+        "His joke at the funeral was hardly {appropriate}."
+      ],
+      "examplesTr": [
+        "Kot pantolon iş görüşmesi için uygun değil.",
+        "Bu film küçük çocuklar için uygun mu?",
+        "Sormak için uygun bir an bekledi.",
+        "Cenazede yaptığı şaka hiç de yerinde değildi."
+      ],
+      "synonyms": [
+        "suitable"
+      ],
+      "antonyms": [
+        "inappropriate"
+      ],
+      "family": [
+        "appropriately (adv)"
+      ],
+      "collocations": [
+        "appropriate clothes",
+        "appropriate time",
+        "appropriate for"
+      ],
+      "check": {
+        "q": "What was wrong with his joke?",
+        "options": [
+          "He told it at a funeral",
+          "Children were listening to it",
+          "Nobody understood it"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "aware",
+      "word": "aware",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "general",
+        "academic"
+      ],
+      "ipa": "/əˈweə/",
+      "tr": "farkında, haberdar",
+      "definition": "knowing that something exists or is happening",
+      "examples": [
+        "Are you {aware} of the risks?",
+        "I wasn't {aware} that the shop had closed.",
+        "He became {aware} of someone standing behind him.",
+        "Drivers should be {aware} that deer often cross this road."
+      ],
+      "examplesTr": [
+        "Risklerin farkında mısın?",
+        "Dükkânın kapandığından haberim yoktu.",
+        "Arkasında birinin durduğunu fark etti.",
+        "Sürücüler, geyiklerin bu yoldan sık sık geçtiğini bilmeli."
+      ],
+      "synonyms": [
+        "conscious"
+      ],
+      "antonyms": [
+        "unaware"
+      ],
+      "family": [
+        "awareness (n)"
+      ],
+      "collocations": [
+        "aware of",
+        "well aware",
+        "become aware"
+      ],
+      "check": {
+        "q": "What should drivers watch for on this road?",
+        "options": [
+          "Animals",
+          "Closed shops",
+          "People standing behind them"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "complex",
+      "word": "complex",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "academic",
+        "technology"
+      ],
+      "ipa": "/ˈkɒmpleks/",
+      "tr": "karmaşık",
+      "definition": "having many connected parts and therefore difficult to understand",
+      "examples": [
+        "The human brain is extremely {complex}.",
+        "The rules of this game are too {complex} for beginners.",
+        "Behind the simple clock face is a {complex} machine.",
+        "It's a {complex} case, so the court needs more time."
+      ],
+      "examplesTr": [
+        "İnsan beyni son derece karmaşıktır.",
+        "Bu oyunun kuralları yeni başlayanlar için fazla karmaşık.",
+        "Saatin sade yüzünün arkasında karmaşık bir makine var.",
+        "Bu karmaşık bir dava, bu yüzden mahkemenin daha fazla zamana ihtiyacı var."
+      ],
+      "synonyms": [
+        "complicated"
+      ],
+      "antonyms": [
+        "simple"
+      ],
+      "family": [
+        "complexity (n)"
+      ],
+      "collocations": [
+        "complex problem",
+        "complex system",
+        "highly complex"
+      ],
+      "check": {
+        "q": "Why does the court need more time?",
+        "options": [
+          "The case is not simple",
+          "The judges are beginners",
+          "Someone has broken the rules again"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "essential",
+      "word": "essential",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "general",
+        "business"
+      ],
+      "ipa": "/ɪˈsenʃl/",
+      "tr": "gerekli, temel",
+      "definition": "completely necessary",
+      "examples": [
+        "Water is {essential} for life.",
+        "Good boots are {essential} on this mountain.",
+        "It's {essential} that you arrive before nine.",
+        "We packed only {essential} things: a tent, water and a map."
+      ],
+      "examplesTr": [
+        "Su yaşam için gereklidir.",
+        "Bu dağda iyi botlar şarttır.",
+        "Dokuzdan önce gelmen şart.",
+        "Yalnızca gerekli şeyleri aldık: çadır, su ve harita."
+      ],
+      "synonyms": [
+        "vital"
+      ],
+      "antonyms": [
+        "unnecessary"
+      ],
+      "family": [
+        "essentially (adv)",
+        "essence (n)"
+      ],
+      "collocations": [
+        "essential for",
+        "essential part",
+        "absolutely essential"
+      ],
+      "check": {
+        "q": "What did they take with them?",
+        "options": [
+          "Only things they needed",
+          "Extra boots for everyone",
+          "Food for nine days"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "relevant",
+      "word": "relevant",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/ˈreləvənt/",
+      "tr": "ilgili, konuyla bağlantılı",
+      "definition": "directly connected with the subject being discussed",
+      "examples": [
+        "Send us only the {relevant} pages.",
+        "Do you have any {relevant} experience for this job?",
+        "His age isn't {relevant} to the question.",
+        "She talked for an hour but said nothing {relevant} to the exam."
+      ],
+      "examplesTr": [
+        "Bize yalnızca ilgili sayfaları gönder.",
+        "Bu işle ilgili deneyiminiz var mı?",
+        "Yaşının konuyla ilgisi yok.",
+        "Bir saat konuştu ama sınavla ilgili hiçbir şey söylemedi."
+      ],
+      "synonyms": [
+        "related"
+      ],
+      "antonyms": [
+        "irrelevant"
+      ],
+      "family": [
+        "relevance (n)"
+      ],
+      "collocations": [
+        "relevant information",
+        "relevant experience",
+        "relevant to"
+      ],
+      "check": {
+        "q": "What was wrong with her talk?",
+        "options": [
+          "It didn't help with the exam",
+          "It was much too short",
+          "She spoke too quietly"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "widespread",
+      "word": "widespread",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˈwaɪdspred/",
+      "tr": "yaygın",
+      "definition": "existing or happening in many places or among many people",
+      "examples": [
+        "The storm caused {widespread} flooding.",
+        "There is {widespread} support for the strike.",
+        "The use of phones at dinner is now {widespread}.",
+        "The belief that cats hate water is {widespread}, but some love it."
+      ],
+      "examplesTr": [
+        "Fırtına geniş çapta sellere yol açtı.",
+        "Greve yaygın bir destek var.",
+        "Yemekte telefon kullanımı artık yaygın.",
+        "Kedilerin sudan nefret ettiği inancı yaygındır ama bazıları suyu sever."
+      ],
+      "synonyms": [
+        "common"
+      ],
+      "antonyms": [
+        "rare"
+      ],
+      "family": [],
+      "collocations": [
+        "widespread use",
+        "widespread support",
+        "widespread damage"
+      ],
+      "check": {
+        "q": "What do many people believe about cats?",
+        "options": [
+          "They don't like water",
+          "They bring bad storms",
+          "They enjoy eating with people"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "barely",
+      "word": "barely",
+      "pos": "adverb",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈbeəli/",
+      "tr": "zar zor, güçlükle",
+      "definition": "only just, or almost not",
+      "examples": [
+        "I could {barely} hear him over the music.",
+        "We had {barely} enough money for the bus.",
+        "She {barely} touched her food and left the table.",
+        "The old sign is {barely} readable, but it says 'Bakery'."
+      ],
+      "examplesTr": [
+        "Müzikten onu zar zor duyabiliyordum.",
+        "Otobüse ancak yetecek kadar paramız vardı.",
+        "Yemeğine neredeyse hiç dokunmadan masadan kalktı.",
+        "Eski tabela güçlükle okunuyor ama üzerinde 'Fırın' yazıyor."
+      ],
+      "synonyms": [
+        "hardly"
+      ],
+      "antonyms": [
+        "easily"
+      ],
+      "family": [
+        "bare (adj)"
+      ],
+      "collocations": [
+        "barely enough",
+        "barely visible",
+        "can barely"
+      ],
+      "check": {
+        "q": "How much did she eat?",
+        "options": [
+          "Almost nothing",
+          "Everything on the plate",
+          "Enough for two people"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "permanent",
+      "word": "permanent",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "general",
+        "business"
+      ],
+      "ipa": "/ˈpɜːmənənt/",
+      "tr": "kalıcı, sürekli",
+      "definition": "lasting for a very long time or for ever",
+      "examples": [
+        "She finally has a {permanent} job.",
+        "Too much noise can cause {permanent} damage to your ears.",
+        "The museum's {permanent} collection is on the first floor.",
+        "He wrote on the board in {permanent} ink, so we had to buy another one."
+      ],
+      "examplesTr": [
+        "Sonunda kalıcı bir işi var.",
+        "Fazla gürültü kulaklarında kalıcı hasara yol açabilir.",
+        "Müzenin kalıcı koleksiyonu birinci katta.",
+        "Tahtaya çıkmayan mürekkeple yazdı, bu yüzden yenisini almak zorunda kaldık."
+      ],
+      "synonyms": [
+        "lasting"
+      ],
+      "antonyms": [
+        "temporary"
+      ],
+      "family": [
+        "permanently (adv)",
+        "permanence (n)"
+      ],
+      "collocations": [
+        "permanent job",
+        "permanent damage",
+        "permanent address"
+      ],
+      "check": {
+        "q": "Why did they need another board?",
+        "options": [
+          "The writing wouldn't come off",
+          "The old one was too noisy",
+          "It belonged to the museum"
+        ],
+        "ex": 3
       }
     }
   ]

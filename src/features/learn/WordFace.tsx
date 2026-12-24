@@ -2,8 +2,8 @@ import type { Word } from '../../content/schema'
 import { Highlighted, SpeakButton, TrReveal } from '../../components/ui'
 import { useT } from '../../state/hooks'
 
-/** Full word details (flashcard back, presentation step, word page). */
-export function WordDetails({ w, compact }: { w: Word; compact?: boolean }) {
+/** Full word details (flashcard back, presentation step, word page). Only the word page shows every example. */
+export function WordDetails({ w, compact, all }: { w: Word; compact?: boolean; all?: boolean }) {
   const t = useT()
   return (
     <div className="stack">
@@ -14,7 +14,7 @@ export function WordDetails({ w, compact }: { w: Word; compact?: boolean }) {
       {w.examples.length > 0 && (
         <div className="flash-section">
           <div className="eyebrow">{t('flash.examples')}</div>
-          {w.examples.slice(0, compact ? 1 : 3).map((e, i) => (
+          {w.examples.slice(0, all ? undefined : compact ? 1 : 3).map((e, i) => (
             <div key={e} className="row" style={{ alignItems: 'flex-start' }}>
               <div className="grow">
                 <p className="flash-example"><Highlighted text={e} /></p>
