@@ -1,0 +1,3748 @@
+{
+  "id": "bank-grammar",
+  "kind": "grammar",
+  "title": "Grammar Bank A1–C2",
+  "version": 1,
+  "license": "Original LEXORA content, CC BY 4.0",
+  "topics": [
+    {
+      "id": "present-continuous",
+      "level": "A1",
+      "title": "Present Continuous",
+      "titleTr": "Şimdiki Zaman",
+      "summary": "Use am/is/are + -ing for something happening now or around now.",
+      "summaryTr": "Şu anda ya da bu aralar olan işler için am/is/are + -ing kullanılır. Alışkanlıklar için kullanılmaz.",
+      "rules": [
+        "I am working · you/we/they are working · he/she/it is working",
+        "Negative: isn't / aren't + -ing",
+        "Question: Am/Is/Are + subject + -ing?"
+      ],
+      "examples": [
+        "She is talking on the phone.",
+        "They aren't sleeping.",
+        "What are you doing?"
+      ]
+    },
+    {
+      "id": "there-is",
+      "level": "A1",
+      "title": "There is / There are",
+      "titleTr": "Var / Yok",
+      "summary": "Use there is with one thing and there are with more than one thing to say that something exists.",
+      "summaryTr": "Bir şeyin var olduğunu söylerken tekil isimle there is, çoğul isimle there are kullanılır. Türkçedeki \"var\" gibidir. \"Yok\" için there isn't / there aren't denir.",
+      "rules": [
+        "There is + singular: There is a park here.",
+        "There are + plural: There are two parks here.",
+        "Question: Is there…? / Are there…?"
+      ],
+      "examples": [
+        "There is a cat on the roof.",
+        "There aren't any shops here.",
+        "Is there a bank near here?"
+      ]
+    },
+    {
+      "id": "can",
+      "level": "A1",
+      "title": "Can and Can't",
+      "titleTr": "-ebilmek",
+      "summary": "Use can for ability and permission. After can, the verb never changes.",
+      "summaryTr": "Yapabildiğimiz ya da yapmamıza izin verilen şeyler için can kullanılır. Can'den sonra fiil yalın gelir, \"to\" ya da \"-s\" almaz.",
+      "rules": [
+        "can + base verb: She can swim.",
+        "Negative: can't (cannot) + base verb",
+        "Question: Can + subject + base verb?"
+      ],
+      "examples": [
+        "I can speak two languages.",
+        "He can't drive.",
+        "Can I sit here?"
+      ]
+    },
+    {
+      "id": "time-prepositions",
+      "level": "A1",
+      "title": "In, On, At with Time",
+      "titleTr": "Zaman edatları",
+      "summary": "Use at for clock times, on for days and dates, and in for months, years and parts of the day.",
+      "summaryTr": "Saatlerde at, günlerde ve tarihlerde on; aylarda, yıllarda ve günün bölümlerinde in kullanılır. \"Gece\" için at night denir.",
+      "rules": [
+        "at + clock time: at six o'clock, at night",
+        "on + day or date: on Monday, on 5 May",
+        "in + month, year, season, part of the day: in July, in 2010, in the morning"
+      ],
+      "examples": [
+        "The film starts at eight.",
+        "I was born in March.",
+        "We don't work on Sundays."
+      ]
+    },
+    {
+      "id": "future-forms",
+      "level": "A2",
+      "title": "Will and Going to",
+      "titleTr": "Gelecek zaman: will ve going to",
+      "summary": "Use going to for plans and for things you can see coming. Use will for decisions made now, promises and opinions about the future.",
+      "summaryTr": "Önceden yapılmış planlar ve işaretleri görünen olaylar için going to kullanılır. O anda verilen kararlar, sözler ve tahminler için will kullanılır.",
+      "rules": [
+        "Plan: I'm going to visit my aunt on Friday.",
+        "Decision now: It's hot. I'll open the window.",
+        "Promise or opinion: I'll help you. / I think it will snow."
+      ],
+      "examples": [
+        "We're going to move in June.",
+        "Don't worry, I won't tell anyone."
+      ]
+    },
+    {
+      "id": "obligation",
+      "level": "A2",
+      "title": "Must, Have to, Should",
+      "titleTr": "Zorunluluk ve tavsiye",
+      "summary": "Use must and have to for rules, should for advice. Mustn't means 'it is not allowed'; don't have to means 'it is not necessary'.",
+      "summaryTr": "Kurallar için must ve have to, tavsiye için should kullanılır. Dikkat: mustn't \"yasak\", don't have to ise \"gerek yok\" demektir.",
+      "rules": [
+        "must / should + base verb",
+        "have to / has to + base verb",
+        "mustn't = not allowed · don't have to = not necessary"
+      ],
+      "examples": [
+        "You must wear a helmet.",
+        "She has to work on Sundays.",
+        "You should see a doctor."
+      ]
+    },
+    {
+      "id": "adverbs-manner",
+      "level": "A2",
+      "title": "Adjectives and Adverbs",
+      "titleTr": "Sıfat mı zarf mı?",
+      "summary": "Adjectives describe things and people. Adverbs say how somebody does something, and many end in -ly.",
+      "summaryTr": "Sıfatlar isimleri, zarflar fiilleri anlatır. Çoğu zarf -ly alır: slow → slowly. Ama good → well, fast → fast, hard → hard olur.",
+      "rules": [
+        "adjective + noun: a quiet voice",
+        "verb + adverb: She speaks quietly.",
+        "good → well · fast → fast · hard → hard",
+        "be, look, feel, taste + adjective: It tastes good."
+      ],
+      "examples": [
+        "He is a careful driver. He drives carefully.",
+        "You sing well."
+      ]
+    },
+    {
+      "id": "past-continuous",
+      "level": "B1",
+      "title": "Past Continuous",
+      "titleTr": "Geçmişte devam eden olaylar",
+      "summary": "Use was/were + -ing for an action in progress at a past moment. Use the past simple for the shorter event that interrupts it.",
+      "summaryTr": "Geçmişte bir anda sürmekte olan iş için was/were + -ing kullanılır. Araya giren kısa olay past simple ile anlatılır.",
+      "rules": [
+        "was/were + -ing: At nine I was having dinner.",
+        "long action + short event: I was cooking when he called.",
+        "while + continuous · when + past simple"
+      ],
+      "examples": [
+        "They were waiting outside when it started to rain."
+      ]
+    },
+    {
+      "id": "used-to",
+      "level": "B1",
+      "title": "Used to",
+      "titleTr": "Eskiden yapılan şeyler",
+      "summary": "Use used to + verb for past habits and states that are no longer true. Be used to + -ing is different: it means 'be familiar with'.",
+      "summaryTr": "Eskiden olan ama artık olmayan alışkanlık ve durumlar için used to + fiil kullanılır. Be used to + -ing ise \"alışkın olmak\" demektir.",
+      "rules": [
+        "used to + base verb: I used to smoke.",
+        "Negative/question: didn't use to · Did you use to…?",
+        "be used to + -ing or noun: I'm used to getting up early."
+      ],
+      "examples": [
+        "There used to be a cinema here.",
+        "She is used to the noise."
+      ]
+    },
+    {
+      "id": "so-such-too",
+      "level": "B1",
+      "title": "So, Such, Too, Enough",
+      "titleTr": "O kadar, çok fazla, yeterince",
+      "summary": "Use so + adjective and such (a) + adjective + noun to make something stronger. Too means 'more than is good'; enough means 'as much as we need'.",
+      "summaryTr": "So sıfatla, such isimle kullanılır: so cold, such a cold day. Too \"gereğinden fazla\", enough \"yeterince\" demektir. Enough sıfattan sonra, isimden önce gelir.",
+      "rules": [
+        "so + adjective (that): so tired that I fell asleep",
+        "such (a/an) + adjective + noun: such a long day",
+        "too + adjective + to: too heavy to lift",
+        "adjective + enough · enough + noun"
+      ],
+      "examples": [
+        "It was such a good book that I read it twice.",
+        "She isn't old enough to drive."
+      ]
+    },
+    {
+      "id": "wishes",
+      "level": "B2",
+      "title": "Wish and If only",
+      "titleTr": "Keşke",
+      "summary": "Use wish or if only + past simple for the present, + past perfect for the past, and + would for behaviour you want to change.",
+      "summaryTr": "\"Keşke\" anlamı için wish ya da if only kullanılır. Şimdiyle ilgiliyse past simple, geçmişle ilgiliyse past perfect, birinin davranışından yakınıyorsak would gelir.",
+      "rules": [
+        "Present: I wish I knew the answer.",
+        "Past: I wish I had listened to you.",
+        "Annoying behaviour: I wish you would stop shouting."
+      ],
+      "examples": [
+        "If only we had more time!",
+        "She wishes she hadn't sold the house."
+      ]
+    },
+    {
+      "id": "causative",
+      "level": "B2",
+      "title": "Have Something Done",
+      "titleTr": "Bir işi başkasına yaptırmak",
+      "summary": "Use have/get + object + past participle when somebody else does a job for you.",
+      "summaryTr": "Bir işi kendimiz yapmayıp başkasına yaptırdığımızda have ya da get + nesne + fiilin üçüncü hâli kullanılır: I had my hair cut = Saçımı kestirdim.",
+      "rules": [
+        "have/get + object + participle: I had my car repaired.",
+        "have + person + base verb: I had him repair it.",
+        "get + person + to + verb: I got him to repair it."
+      ],
+      "examples": [
+        "She has her eyes tested every year.",
+        "We're getting the kitchen painted."
+      ]
+    },
+    {
+      "id": "contrast-linkers",
+      "level": "C1",
+      "title": "Contrast: although, despite, whereas",
+      "titleTr": "Zıtlık bağlaçları",
+      "summary": "Although and whereas introduce a clause. Despite and in spite of take a noun or -ing. However starts a new sentence.",
+      "summaryTr": "Although ve whereas'tan sonra tam cümle, despite ve in spite of'tan sonra isim ya da -ing gelir. However yeni bir cümle başlatır, iki cümleyi virgülle birbirine bağlayamaz.",
+      "rules": [
+        "although / even though / whereas + subject + verb",
+        "despite / in spite of + noun or -ing",
+        "despite the fact that + clause",
+        "However, … (a new sentence)"
+      ],
+      "examples": [
+        "Despite the rain, we enjoyed ourselves.",
+        "He is outgoing, whereas his sister is shy."
+      ]
+    },
+    {
+      "id": "passive-reporting",
+      "level": "C1",
+      "title": "Passive Reporting",
+      "titleTr": "\"Söyleniyor ki…\"",
+      "summary": "To report what people say or believe, use It is said that… or Subject + is said to….",
+      "summaryTr": "İnsanların söylediğini ya da inandığını aktarırken It is said that… ya da özne + is said to… kullanılır. Olay geçmişteyse to have + üçüncü hâl gelir.",
+      "rules": [
+        "It is believed that he lives abroad.",
+        "He is believed to live abroad.",
+        "Earlier action: He is believed to have left."
+      ],
+      "examples": [
+        "The castle is said to be haunted.",
+        "The thieves are thought to have escaped by boat."
+      ]
+    },
+    {
+      "id": "hedging",
+      "level": "C2",
+      "title": "Hedging and Distance",
+      "titleTr": "Temkinli ve mesafeli anlatım",
+      "summary": "Careful writers limit their claims with verbs such as appear and tend, with modals, and with phrases such as to some extent.",
+      "summaryTr": "Dikkatli yazarlar iddialarını appear, tend gibi fiillerle, may/might gibi kiplerle ve to some extent gibi sözlerle yumuşatır. Aynı cümlede gereğinden fazla yumuşatma ise anlamı siler.",
+      "rules": [
+        "appear / seem / tend + to-infinitive",
+        "It would seem that + clause",
+        "may well = is quite likely to",
+        "not necessarily · to some extent · arguably"
+      ],
+      "examples": [
+        "The figures appear to support her view.",
+        "This may well be the oldest copy."
+      ]
+    },
+    {
+      "id": "past-modals",
+      "level": "C2",
+      "title": "Past Modals: needn't have, would rather, might as well",
+      "titleTr": "Geçmişe dönük kipler",
+      "summary": "Needn't have + participle means that something was done but was not necessary. Would rather + past simple expresses a preference about somebody else.",
+      "summaryTr": "Needn't have + üçüncü hâl \"boşuna yapmışsın\", didn't need to ise \"gerek yoktu\" demektir. Would rather + özne + past simple, başkasının yapmasını istediğimiz şeyi anlatır.",
+      "rules": [
+        "needn't have done = did it, but it wasn't necessary",
+        "didn't need to do = it wasn't necessary (perhaps not done)",
+        "would rather + base verb · would rather + somebody + past simple",
+        "might as well + base verb = there is no better option"
+      ],
+      "examples": [
+        "You needn't have cooked. We've already eaten.",
+        "I'd rather you didn't smoke in here."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "g-present-continuous-1",
+      "level": "A1",
+      "topic": "present-continuous",
+      "type": "choice",
+      "prompt": "Be quiet! The baby ___.",
+      "options": [
+        "is sleeping",
+        "sleeps",
+        "sleep"
+      ],
+      "explanation": "'Be quiet!' shows that it is happening now: is + -ing.",
+      "why": [
+        null,
+        "This form is for habits.",
+        "With 'the baby' this form is not correct."
+      ]
+    },
+    {
+      "id": "g-present-continuous-2",
+      "level": "A1",
+      "topic": "present-continuous",
+      "type": "choice",
+      "prompt": "What ___ you doing?",
+      "options": [
+        "are",
+        "do",
+        "is"
+      ],
+      "explanation": "Use are + you + -ing in a question about now.",
+      "why": [
+        null,
+        "'Do' takes the base verb, not -ing.",
+        "'Is' goes with he, she and it."
+      ]
+    },
+    {
+      "id": "g-present-continuous-3",
+      "level": "A1",
+      "topic": "present-continuous",
+      "type": "choice",
+      "prompt": "We ___ watching TV. We're cooking.",
+      "options": [
+        "aren't",
+        "don't",
+        "isn't"
+      ],
+      "explanation": "The negative is aren't + -ing with we.",
+      "why": [
+        null,
+        "'Don't' takes the base verb.",
+        "'Isn't' goes with he, she and it."
+      ]
+    },
+    {
+      "id": "g-present-continuous-4",
+      "level": "A1",
+      "topic": "present-continuous",
+      "type": "choice",
+      "prompt": "Look! It ___ snowing.",
+      "options": [
+        "is",
+        "are",
+        "does"
+      ],
+      "explanation": "'It' takes is before -ing.",
+      "why": [
+        null,
+        "'Are' goes with you, we and they.",
+        "'Does' takes the base verb."
+      ]
+    },
+    {
+      "id": "g-present-continuous-5",
+      "level": "A1",
+      "topic": "present-continuous",
+      "type": "choice",
+      "prompt": "My parents usually drive, but today they ___ the train.",
+      "options": [
+        "are taking",
+        "take",
+        "takes"
+      ],
+      "explanation": "'Today' shows a change from the habit, so use are + -ing.",
+      "why": [
+        null,
+        "This form is for the usual habit.",
+        "This form is only for he, she and it."
+      ]
+    },
+    {
+      "id": "g-present-continuous-6",
+      "level": "A1",
+      "topic": "present-continuous",
+      "type": "choice",
+      "prompt": "He is ___ a letter to his aunt.",
+      "options": [
+        "writing",
+        "writeing",
+        "write"
+      ],
+      "explanation": "Verbs that end in -e lose it before -ing: write → writing.",
+      "why": [
+        null,
+        "The -e must go before -ing.",
+        "After 'is' the verb needs -ing here."
+      ]
+    },
+    {
+      "id": "g-present-continuous-7",
+      "level": "A1",
+      "topic": "present-continuous",
+      "type": "choice",
+      "prompt": "I ___ this song. It's my favourite.",
+      "options": [
+        "love",
+        "am loving",
+        "loves"
+      ],
+      "explanation": "Verbs like love, know and want are not normally used with -ing.",
+      "why": [
+        null,
+        "'Love' is a feeling, not an action in progress.",
+        "With 'I' there is no -s."
+      ]
+    },
+    {
+      "id": "g-present-continuous-8",
+      "level": "A1",
+      "topic": "present-continuous",
+      "type": "error",
+      "prompt": "She are reading in the garden.",
+      "options": [
+        "are → is",
+        "reading → reads",
+        "in → on"
+      ],
+      "explanation": "With she, use is: She is reading.",
+      "why": [
+        null,
+        "'Are reads' is not possible.",
+        "We say in the garden."
+      ]
+    },
+    {
+      "id": "g-there-is-1",
+      "level": "A1",
+      "topic": "there-is",
+      "type": "choice",
+      "prompt": "___ a café next to the school.",
+      "options": [
+        "There is",
+        "There are",
+        "It has"
+      ],
+      "explanation": "One café: there is.",
+      "why": [
+        null,
+        "'There are' needs a plural noun.",
+        "'It has' needs something that 'it' stands for."
+      ]
+    },
+    {
+      "id": "g-there-is-2",
+      "level": "A1",
+      "topic": "there-is",
+      "type": "choice",
+      "prompt": "___ three beds in this room.",
+      "options": [
+        "There are",
+        "There is",
+        "They are"
+      ],
+      "explanation": "Three beds is plural: there are.",
+      "why": [
+        null,
+        "'There is' goes with one thing.",
+        "'They are' does not say that something exists."
+      ]
+    },
+    {
+      "id": "g-there-is-3",
+      "level": "A1",
+      "topic": "there-is",
+      "type": "choice",
+      "prompt": "___ there a doctor on the island?",
+      "options": [
+        "Is",
+        "Are",
+        "Does"
+      ],
+      "explanation": "Ask about one thing with Is there…?",
+      "why": [
+        null,
+        "'Are' needs a plural noun.",
+        "'There' does not go with does."
+      ]
+    },
+    {
+      "id": "g-there-is-4",
+      "level": "A1",
+      "topic": "there-is",
+      "type": "choice",
+      "prompt": "There aren't ___ eggs in the fridge.",
+      "options": [
+        "any",
+        "some",
+        "a"
+      ],
+      "explanation": "Use any with a negative and a plural noun.",
+      "why": [
+        null,
+        "'Some' is normally for positive sentences.",
+        "'A' goes with one thing."
+      ]
+    },
+    {
+      "id": "g-there-is-5",
+      "level": "A1",
+      "topic": "there-is",
+      "type": "choice",
+      "prompt": "There isn't ___ milk.",
+      "options": [
+        "any",
+        "many",
+        "a"
+      ],
+      "explanation": "Milk is uncountable, so use any after isn't.",
+      "why": [
+        null,
+        "'Many' needs a plural noun.",
+        "You can't count milk with 'a'."
+      ]
+    },
+    {
+      "id": "g-there-is-6",
+      "level": "A1",
+      "topic": "there-is",
+      "type": "choice",
+      "prompt": "How many people ___ in your class?",
+      "options": [
+        "are there",
+        "there are",
+        "is there"
+      ],
+      "explanation": "In a question, are comes before there.",
+      "why": [
+        null,
+        "This order is for a statement.",
+        "'People' is plural."
+      ]
+    },
+    {
+      "id": "g-there-is-7",
+      "level": "A1",
+      "topic": "there-is",
+      "type": "choice",
+      "prompt": "\"Is there a lift?\" \"Yes, ___.\"",
+      "options": [
+        "there is",
+        "it is",
+        "is there"
+      ],
+      "explanation": "The short answer repeats there is.",
+      "why": [
+        null,
+        "'It is' does not answer Is there…?",
+        "An answer does not use question order."
+      ]
+    },
+    {
+      "id": "g-there-is-8",
+      "level": "A1",
+      "topic": "there-is",
+      "type": "error",
+      "prompt": "There is many trees in our street.",
+      "options": [
+        "is → are",
+        "many → much",
+        "in → at"
+      ],
+      "explanation": "Many trees is plural: There are many trees.",
+      "why": [
+        null,
+        "'Much' is for uncountable nouns.",
+        "We say in a street."
+      ]
+    },
+    {
+      "id": "g-can-1",
+      "level": "A1",
+      "topic": "can",
+      "type": "choice",
+      "prompt": "My sister can ___ very well.",
+      "options": [
+        "sing",
+        "sings",
+        "to sing"
+      ],
+      "explanation": "After can, use the base verb.",
+      "why": [
+        null,
+        "There is no -s after can.",
+        "There is no 'to' after can."
+      ]
+    },
+    {
+      "id": "g-can-2",
+      "level": "A1",
+      "topic": "can",
+      "type": "choice",
+      "prompt": "I ___ find my glasses. Where are they?",
+      "options": [
+        "can't",
+        "don't can",
+        "not can"
+      ],
+      "explanation": "The negative of can is can't.",
+      "why": [
+        null,
+        "'Can' does not use don't.",
+        "'Not' comes after can, not before it."
+      ]
+    },
+    {
+      "id": "g-can-3",
+      "level": "A1",
+      "topic": "can",
+      "type": "choice",
+      "prompt": "___ open the window, please?",
+      "options": [
+        "Can you",
+        "Do you can",
+        "You can"
+      ],
+      "explanation": "A question starts with Can + subject.",
+      "why": [
+        null,
+        "'Can' does not use do.",
+        "This is the order of a statement."
+      ]
+    },
+    {
+      "id": "g-can-4",
+      "level": "A1",
+      "topic": "can",
+      "type": "choice",
+      "prompt": "He's only two. He ___ read.",
+      "options": [
+        "can't",
+        "isn't",
+        "doesn't can"
+      ],
+      "explanation": "Use can't for something a person is not able to do.",
+      "why": [
+        null,
+        "'Isn't' does not go with a base verb.",
+        "'Can' does not use doesn't."
+      ]
+    },
+    {
+      "id": "g-can-5",
+      "level": "A1",
+      "topic": "can",
+      "type": "choice",
+      "prompt": "\"Can she cook?\" \"No, she ___.\"",
+      "options": [
+        "can't",
+        "doesn't",
+        "isn't"
+      ],
+      "explanation": "The short answer repeats can or can't.",
+      "why": [
+        null,
+        "The question has can, not does.",
+        "The question has can, not is."
+      ]
+    },
+    {
+      "id": "g-can-6",
+      "level": "A1",
+      "topic": "can",
+      "type": "choice",
+      "prompt": "You can ___ my pen if you like.",
+      "options": [
+        "use",
+        "using",
+        "used"
+      ],
+      "explanation": "After can, use the base verb.",
+      "why": [
+        null,
+        "The -ing form does not follow can.",
+        "The past form does not follow can."
+      ]
+    },
+    {
+      "id": "g-can-7",
+      "level": "A1",
+      "topic": "can",
+      "type": "choice",
+      "prompt": "\"Can I sit here?\" \"Yes, of course you ___.\"",
+      "options": [
+        "can",
+        "do",
+        "are"
+      ],
+      "explanation": "Answer a question with can by using can.",
+      "why": [
+        null,
+        "The question has can, not do.",
+        "The question has can, not are."
+      ]
+    },
+    {
+      "id": "g-can-8",
+      "level": "A1",
+      "topic": "can",
+      "type": "error",
+      "prompt": "My brother can plays the guitar.",
+      "options": [
+        "plays → play",
+        "can → cans",
+        "the → a lot"
+      ],
+      "explanation": "After can, the verb has no -s: He can play the guitar.",
+      "why": [
+        null,
+        "'Can' never takes -s.",
+        "We say play the guitar."
+      ]
+    },
+    {
+      "id": "g-time-prepositions-1",
+      "level": "A1",
+      "topic": "time-prepositions",
+      "type": "choice",
+      "prompt": "The lesson starts ___ nine o'clock.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "explanation": "Use at with clock times.",
+      "why": [
+        null,
+        "'In' is for months, years and parts of the day.",
+        "'On' is for days and dates."
+      ]
+    },
+    {
+      "id": "g-time-prepositions-2",
+      "level": "A1",
+      "topic": "time-prepositions",
+      "type": "choice",
+      "prompt": "My birthday is ___ August.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "explanation": "Use in with months.",
+      "why": [
+        null,
+        "'On' needs a day: on 3 August.",
+        "'At' is for clock times."
+      ]
+    },
+    {
+      "id": "g-time-prepositions-3",
+      "level": "A1",
+      "topic": "time-prepositions",
+      "type": "choice",
+      "prompt": "We play football ___ Saturdays.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "explanation": "Use on with days.",
+      "why": [
+        null,
+        "'In' is for months and years.",
+        "'At' is for clock times."
+      ]
+    },
+    {
+      "id": "g-time-prepositions-4",
+      "level": "A1",
+      "topic": "time-prepositions",
+      "type": "choice",
+      "prompt": "She was born ___ 1998.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "explanation": "Use in with years.",
+      "why": [
+        null,
+        "'On' is for days and dates.",
+        "'At' is for clock times."
+      ]
+    },
+    {
+      "id": "g-time-prepositions-5",
+      "level": "A1",
+      "topic": "time-prepositions",
+      "type": "choice",
+      "prompt": "I drink tea ___ the morning.",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "explanation": "We say in the morning, in the afternoon, in the evening.",
+      "why": [
+        null,
+        "'At' goes with night, not morning.",
+        "'On' needs a day: on Monday morning."
+      ]
+    },
+    {
+      "id": "g-time-prepositions-6",
+      "level": "A1",
+      "topic": "time-prepositions",
+      "type": "choice",
+      "prompt": "Owls hunt ___ night.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "explanation": "The fixed phrase is at night.",
+      "why": [
+        null,
+        "We say in the morning, but at night.",
+        "'On' is for days and dates."
+      ]
+    },
+    {
+      "id": "g-time-prepositions-7",
+      "level": "A1",
+      "topic": "time-prepositions",
+      "type": "choice",
+      "prompt": "The shop is closed ___ 1 January.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "explanation": "Use on with a date.",
+      "why": [
+        null,
+        "'In' is for the month alone: in January.",
+        "'At' is for clock times."
+      ]
+    },
+    {
+      "id": "g-time-prepositions-8",
+      "level": "A1",
+      "topic": "time-prepositions",
+      "type": "error",
+      "prompt": "See you in Friday!",
+      "options": [
+        "in → on",
+        "See → Seeing",
+        "you → your"
+      ],
+      "explanation": "Use on with days: See you on Friday!",
+      "why": [
+        null,
+        "The phrase See you is correct.",
+        "'You' is correct here."
+      ]
+    },
+    {
+      "id": "g-present-simple-8",
+      "level": "A1",
+      "topic": "present-simple",
+      "type": "choice",
+      "prompt": "___ your sister speak French?",
+      "options": [
+        "Does",
+        "Do",
+        "Is"
+      ],
+      "explanation": "Your sister = she, so the question starts with Does.",
+      "why": [
+        null,
+        "'Do' goes with I, you, we and they.",
+        "'Is' does not go with the base verb speak."
+      ]
+    },
+    {
+      "id": "g-articles-6",
+      "level": "A1",
+      "topic": "articles",
+      "type": "choice",
+      "prompt": "Can you close ___ door, please? It's cold.",
+      "options": [
+        "the",
+        "a",
+        "an"
+      ],
+      "explanation": "Both people know which door it is.",
+      "why": [
+        null,
+        "'A door' means any door.",
+        "'An' goes before a vowel sound."
+      ]
+    },
+    {
+      "id": "g-articles-7",
+      "level": "A1",
+      "topic": "articles",
+      "type": "choice",
+      "prompt": "My father is ___ teacher.",
+      "options": [
+        "a",
+        "an",
+        "—"
+      ],
+      "explanation": "Use a/an with jobs.",
+      "why": [
+        null,
+        "'An' goes before a vowel sound.",
+        "A job needs a/an before it in English."
+      ]
+    },
+    {
+      "id": "g-articles-8",
+      "level": "A1",
+      "topic": "articles",
+      "type": "choice",
+      "prompt": "The film is about ___ hour long.",
+      "options": [
+        "an",
+        "a",
+        "—"
+      ],
+      "explanation": "The h in hour is silent, so use an.",
+      "why": [
+        null,
+        "'A' goes before a consonant sound.",
+        "A singular countable noun needs an article."
+      ]
+    },
+    {
+      "id": "g-future-forms-1",
+      "level": "A2",
+      "topic": "future-forms",
+      "type": "choice",
+      "prompt": "The phone is ringing. I ___ it!",
+      "options": [
+        "'ll answer",
+        "'m going to answer",
+        "answer"
+      ],
+      "explanation": "This is a decision made at this moment, so use will.",
+      "why": [
+        null,
+        "'Going to' is for a plan made before.",
+        "The present simple is not used for a decision now."
+      ]
+    },
+    {
+      "id": "g-future-forms-2",
+      "level": "A2",
+      "topic": "future-forms",
+      "type": "choice",
+      "prompt": "We've bought the tickets. We ___ to Rome in May.",
+      "options": [
+        "'re going to fly",
+        "'ll to fly",
+        "fly going"
+      ],
+      "explanation": "They already have a plan, so use going to.",
+      "why": [
+        null,
+        "After will there is no 'to'.",
+        "The order is be + going to + verb."
+      ]
+    },
+    {
+      "id": "g-future-forms-3",
+      "level": "A2",
+      "topic": "future-forms",
+      "type": "choice",
+      "prompt": "Look at those black clouds! It ___.",
+      "options": [
+        "'s going to rain",
+        "rains",
+        "going to rain"
+      ],
+      "explanation": "You can see it coming now, so use going to.",
+      "why": [
+        null,
+        "The present simple does not talk about this future.",
+        "'Going to' needs is before it."
+      ]
+    },
+    {
+      "id": "g-future-forms-4",
+      "level": "A2",
+      "topic": "future-forms",
+      "type": "choice",
+      "prompt": "I promise I ___ late again.",
+      "options": [
+        "won't be",
+        "'m not be",
+        "don't be"
+      ],
+      "explanation": "Use will or won't for a promise.",
+      "why": [
+        null,
+        "'Am not' does not go with the base verb be.",
+        "'Don't be' is an order, not a promise."
+      ]
+    },
+    {
+      "id": "g-future-forms-5",
+      "level": "A2",
+      "topic": "future-forms",
+      "type": "choice",
+      "prompt": "I think she ___ the exam easily.",
+      "options": [
+        "will pass",
+        "will to pass",
+        "passing"
+      ],
+      "explanation": "Use will for an opinion about the future.",
+      "why": [
+        null,
+        "After will there is no 'to'.",
+        "The -ing form needs another verb before it."
+      ]
+    },
+    {
+      "id": "g-future-forms-6",
+      "level": "A2",
+      "topic": "future-forms",
+      "type": "choice",
+      "prompt": "What ___ do this weekend?",
+      "options": [
+        "are you going to",
+        "you are going to",
+        "do you going to"
+      ],
+      "explanation": "In a question, are comes before you.",
+      "why": [
+        null,
+        "This is the order of a statement.",
+        "'Going to' uses be, not do."
+      ]
+    },
+    {
+      "id": "g-future-forms-7",
+      "level": "A2",
+      "topic": "future-forms",
+      "type": "choice",
+      "prompt": "\"These bags are heavy.\" \"I ___ you.\"",
+      "options": [
+        "'ll help",
+        "help",
+        "am help"
+      ],
+      "explanation": "An offer made now takes will.",
+      "why": [
+        null,
+        "The present simple is for habits.",
+        "'Am' does not go with the base verb."
+      ]
+    },
+    {
+      "id": "g-future-forms-8",
+      "level": "A2",
+      "topic": "future-forms",
+      "type": "error",
+      "prompt": "He will to call you tomorrow.",
+      "options": [
+        "will to → will",
+        "call → calls",
+        "tomorrow → yesterday"
+      ],
+      "explanation": "After will, use the verb without to: He will call you.",
+      "why": [
+        null,
+        "After will the verb has no -s.",
+        "'Yesterday' does not go with will."
+      ]
+    },
+    {
+      "id": "g-obligation-1",
+      "level": "A2",
+      "topic": "obligation",
+      "type": "choice",
+      "prompt": "You look tired. You ___ go to bed early.",
+      "options": [
+        "should",
+        "has to",
+        "should to"
+      ],
+      "explanation": "Use should for advice.",
+      "why": [
+        null,
+        "'Has to' goes with he, she and it.",
+        "There is no 'to' after should."
+      ]
+    },
+    {
+      "id": "g-obligation-2",
+      "level": "A2",
+      "topic": "obligation",
+      "type": "choice",
+      "prompt": "You ___ smoke in a hospital.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "should"
+      ],
+      "explanation": "It is not allowed, so use mustn't.",
+      "why": [
+        null,
+        "This means 'it is not necessary'.",
+        "This would be advice to smoke."
+      ]
+    },
+    {
+      "id": "g-obligation-3",
+      "level": "A2",
+      "topic": "obligation",
+      "type": "choice",
+      "prompt": "Tomorrow is a holiday. We ___ get up early.",
+      "options": [
+        "don't have to",
+        "mustn't",
+        "haven't to"
+      ],
+      "explanation": "It is not necessary, so use don't have to.",
+      "why": [
+        null,
+        "This means that it is not allowed.",
+        "The negative of have to uses don't."
+      ]
+    },
+    {
+      "id": "g-obligation-4",
+      "level": "A2",
+      "topic": "obligation",
+      "type": "choice",
+      "prompt": "My father ___ wear a uniform at work.",
+      "options": [
+        "has to",
+        "have to",
+        "must to"
+      ],
+      "explanation": "With he, use has to.",
+      "why": [
+        null,
+        "'Have to' goes with I, you, we and they.",
+        "There is no 'to' after must."
+      ]
+    },
+    {
+      "id": "g-obligation-5",
+      "level": "A2",
+      "topic": "obligation",
+      "type": "choice",
+      "prompt": "___ I wear a tie to the interview? What do you think?",
+      "options": [
+        "Should",
+        "Have",
+        "Ought"
+      ],
+      "explanation": "Ask for advice with Should I…?",
+      "why": [
+        null,
+        "'Have' needs do: Do I have to…?",
+        "'Ought' needs to after it."
+      ]
+    },
+    {
+      "id": "g-obligation-6",
+      "level": "A2",
+      "topic": "obligation",
+      "type": "choice",
+      "prompt": "Passengers must ___ their seat belts now.",
+      "options": [
+        "fasten",
+        "to fasten",
+        "fastening"
+      ],
+      "explanation": "After must, use the base verb.",
+      "why": [
+        null,
+        "There is no 'to' after must.",
+        "The -ing form does not follow must."
+      ]
+    },
+    {
+      "id": "g-obligation-7",
+      "level": "A2",
+      "topic": "obligation",
+      "type": "choice",
+      "prompt": "___ you have to pay for the bus in your city?",
+      "options": [
+        "Do",
+        "Are",
+        "Must"
+      ],
+      "explanation": "Questions with have to use do.",
+      "why": [
+        null,
+        "'Are' does not go with have to.",
+        "Do not use must and have to together."
+      ]
+    },
+    {
+      "id": "g-obligation-8",
+      "level": "A2",
+      "topic": "obligation",
+      "type": "error",
+      "prompt": "She shoulds drink more water.",
+      "options": [
+        "shoulds → should",
+        "drink → drinks",
+        "more → most"
+      ],
+      "explanation": "Should never takes -s: She should drink more water.",
+      "why": [
+        null,
+        "After should, the verb has no -s.",
+        "'Most' does not fit here."
+      ]
+    },
+    {
+      "id": "g-adverbs-manner-1",
+      "level": "A2",
+      "topic": "adverbs-manner",
+      "type": "choice",
+      "prompt": "She plays the piano very ___.",
+      "options": [
+        "well",
+        "good",
+        "goodly"
+      ],
+      "explanation": "The adverb of good is well.",
+      "why": [
+        null,
+        "'Good' is an adjective.",
+        "There is no word 'goodly' in modern everyday English."
+      ]
+    },
+    {
+      "id": "g-adverbs-manner-2",
+      "level": "A2",
+      "topic": "adverbs-manner",
+      "type": "choice",
+      "prompt": "Please speak ___. The baby is asleep.",
+      "options": [
+        "quietly",
+        "quiet",
+        "quieting"
+      ],
+      "explanation": "An adverb tells us how to speak.",
+      "why": [
+        null,
+        "'Quiet' is an adjective.",
+        "This is not the adverb."
+      ]
+    },
+    {
+      "id": "g-adverbs-manner-3",
+      "level": "A2",
+      "topic": "adverbs-manner",
+      "type": "choice",
+      "prompt": "He is a very ___ driver.",
+      "options": [
+        "careful",
+        "carefully",
+        "care"
+      ],
+      "explanation": "An adjective goes before the noun driver.",
+      "why": [
+        null,
+        "An adverb does not describe a noun.",
+        "'Care' is a noun or a verb."
+      ]
+    },
+    {
+      "id": "g-adverbs-manner-4",
+      "level": "A2",
+      "topic": "adverbs-manner",
+      "type": "choice",
+      "prompt": "You look ___. What's wrong?",
+      "options": [
+        "sad",
+        "sadly",
+        "sadness"
+      ],
+      "explanation": "After look (= seem), use an adjective.",
+      "why": [
+        null,
+        "'Look sadly' tells how somebody uses their eyes.",
+        "'Sadness' is a noun."
+      ]
+    },
+    {
+      "id": "g-adverbs-manner-5",
+      "level": "A2",
+      "topic": "adverbs-manner",
+      "type": "choice",
+      "prompt": "We worked ___ all day and finished the wall.",
+      "options": [
+        "hard",
+        "hardly",
+        "harder than"
+      ],
+      "explanation": "The adverb of hard is hard.",
+      "why": [
+        null,
+        "'Hardly' means almost not.",
+        "This needs something to compare with."
+      ]
+    },
+    {
+      "id": "g-adverbs-manner-6",
+      "level": "A2",
+      "topic": "adverbs-manner",
+      "type": "choice",
+      "prompt": "The soup smells ___.",
+      "options": [
+        "wonderful",
+        "wonderfully",
+        "wonder"
+      ],
+      "explanation": "After smell, use an adjective for the soup.",
+      "why": [
+        null,
+        "The soup is not doing the smelling.",
+        "'Wonder' is a noun or a verb."
+      ]
+    },
+    {
+      "id": "g-adverbs-manner-7",
+      "level": "A2",
+      "topic": "adverbs-manner",
+      "type": "choice",
+      "prompt": "The bus was slow, but the taxi went ___.",
+      "options": [
+        "fast",
+        "fastly",
+        "more fast"
+      ],
+      "explanation": "Fast is both adjective and adverb.",
+      "why": [
+        null,
+        "There is no word 'fastly'.",
+        "The comparative is faster."
+      ]
+    },
+    {
+      "id": "g-adverbs-manner-8",
+      "level": "A2",
+      "topic": "adverbs-manner",
+      "type": "error",
+      "prompt": "He answered the question easy.",
+      "options": [
+        "easy → easily",
+        "answered → answer",
+        "question → questions"
+      ],
+      "explanation": "How did he answer? Use the adverb: easily.",
+      "why": [
+        null,
+        "This does not repair the adverb.",
+        "One or many questions, the adverb is still wrong."
+      ]
+    },
+    {
+      "id": "g-past-simple-6",
+      "level": "A2",
+      "topic": "past-simple",
+      "type": "choice",
+      "prompt": "Where ___ you go on your last holiday?",
+      "options": [
+        "did",
+        "were",
+        "do"
+      ],
+      "explanation": "Past questions use did + base verb.",
+      "why": [
+        null,
+        "'Were' does not go with the base verb go.",
+        "'Do' is present, but the holiday is over."
+      ]
+    },
+    {
+      "id": "g-past-simple-7",
+      "level": "A2",
+      "topic": "past-simple",
+      "type": "choice",
+      "prompt": "He ___ his arm in 2020.",
+      "options": [
+        "broke",
+        "breaked",
+        "has broken"
+      ],
+      "explanation": "Break is irregular: break → broke.",
+      "why": [
+        null,
+        "'Break' does not take -ed.",
+        "2020 is a finished time, so use the past simple."
+      ]
+    },
+    {
+      "id": "g-past-simple-8",
+      "level": "A2",
+      "topic": "past-simple",
+      "type": "choice",
+      "prompt": "I ___ hungry, so I didn't eat.",
+      "options": [
+        "wasn't",
+        "didn't be",
+        "weren't"
+      ],
+      "explanation": "The past negative of be with I is wasn't.",
+      "why": [
+        null,
+        "'Be' does not use didn't.",
+        "'Weren't' goes with you, we and they."
+      ]
+    },
+    {
+      "id": "g-comparatives-5",
+      "level": "A2",
+      "topic": "comparatives",
+      "type": "choice",
+      "prompt": "This is ___ restaurant in town.",
+      "options": [
+        "the best",
+        "the most good",
+        "better"
+      ],
+      "explanation": "The superlative of good is the best.",
+      "why": [
+        null,
+        "'Good' does not take most.",
+        "'Better' compares two things and needs an article here."
+      ]
+    },
+    {
+      "id": "g-comparatives-6",
+      "level": "A2",
+      "topic": "comparatives",
+      "type": "choice",
+      "prompt": "August is ___ month of the year here.",
+      "options": [
+        "the hottest",
+        "hotter",
+        "the most hot"
+      ],
+      "explanation": "One month against all the others: the + -est.",
+      "why": [
+        null,
+        "'Hotter' compares two things.",
+        "Short adjectives take -est."
+      ]
+    },
+    {
+      "id": "g-comparatives-7",
+      "level": "A2",
+      "topic": "comparatives",
+      "type": "choice",
+      "prompt": "My old phone was as ___ as this one.",
+      "options": [
+        "good",
+        "better",
+        "best"
+      ],
+      "explanation": "Between as … as, use the normal form.",
+      "why": [
+        null,
+        "'Better' goes with than.",
+        "'Best' goes with the."
+      ]
+    },
+    {
+      "id": "g-comparatives-8",
+      "level": "A2",
+      "topic": "comparatives",
+      "type": "choice",
+      "prompt": "The roads are ___ today than yesterday.",
+      "options": [
+        "worse",
+        "badder",
+        "worst"
+      ],
+      "explanation": "Bad → worse.",
+      "why": [
+        null,
+        "'Bad' is irregular.",
+        "'Worst' is for one against all the others."
+      ]
+    },
+    {
+      "id": "g-countable-uncountable-4",
+      "level": "A2",
+      "topic": "countable-uncountable",
+      "type": "choice",
+      "prompt": "There isn't ___ sugar left.",
+      "options": [
+        "much",
+        "many",
+        "a few"
+      ],
+      "explanation": "Sugar is uncountable, so use much.",
+      "why": [
+        null,
+        "'Many' needs a plural noun.",
+        "'A few' needs a plural noun."
+      ]
+    },
+    {
+      "id": "g-countable-uncountable-5",
+      "level": "A2",
+      "topic": "countable-uncountable",
+      "type": "choice",
+      "prompt": "She gave me some good ___.",
+      "options": [
+        "advice",
+        "advices",
+        "advises"
+      ],
+      "explanation": "Advice is uncountable and has no plural.",
+      "why": [
+        null,
+        "There is no plural form.",
+        "'Advises' is a verb."
+      ]
+    },
+    {
+      "id": "g-countable-uncountable-6",
+      "level": "A2",
+      "topic": "countable-uncountable",
+      "type": "choice",
+      "prompt": "We need a ___ more chairs.",
+      "options": [
+        "few",
+        "little",
+        "much"
+      ],
+      "explanation": "Chairs are countable: a few.",
+      "why": [
+        null,
+        "'A little' is for uncountable nouns.",
+        "'A much more' is not possible here."
+      ]
+    },
+    {
+      "id": "g-countable-uncountable-7",
+      "level": "A2",
+      "topic": "countable-uncountable",
+      "type": "choice",
+      "prompt": "There are too ___ cars in the centre.",
+      "options": [
+        "many",
+        "much",
+        "lots"
+      ],
+      "explanation": "Cars are countable: too many.",
+      "why": [
+        null,
+        "'Too much' is for uncountable nouns.",
+        "'Lots' does not follow too."
+      ]
+    },
+    {
+      "id": "g-countable-uncountable-8",
+      "level": "A2",
+      "topic": "countable-uncountable",
+      "type": "error",
+      "prompt": "I have a lot of homeworks tonight.",
+      "options": [
+        "homeworks → homework",
+        "a lot of → many",
+        "tonight → at tonight"
+      ],
+      "explanation": "Homework is uncountable: a lot of homework.",
+      "why": [
+        null,
+        "'Many' would need a plural, but homework has none.",
+        "There is no preposition before tonight."
+      ]
+    },
+    {
+      "id": "g-past-continuous-1",
+      "level": "B1",
+      "topic": "past-continuous",
+      "type": "choice",
+      "prompt": "I ___ a bath when the lights went out.",
+      "options": [
+        "was having",
+        "had had",
+        "have"
+      ],
+      "explanation": "The bath was in progress when the lights went out.",
+      "why": [
+        null,
+        "This says the bath was already finished.",
+        "The story is in the past."
+      ]
+    },
+    {
+      "id": "g-past-continuous-2",
+      "level": "B1",
+      "topic": "past-continuous",
+      "type": "choice",
+      "prompt": "While we were walking home, we ___ a fox.",
+      "options": [
+        "saw",
+        "were seeing",
+        "see"
+      ],
+      "explanation": "The short event takes the past simple.",
+      "why": [
+        null,
+        "Seeing the fox is a short event, not a background action.",
+        "The story is in the past."
+      ]
+    },
+    {
+      "id": "g-past-continuous-3",
+      "level": "B1",
+      "topic": "past-continuous",
+      "type": "choice",
+      "prompt": "What ___ at ten o'clock last night?",
+      "options": [
+        "were you doing",
+        "did you doing",
+        "are you doing"
+      ],
+      "explanation": "Ask about an action in progress with were + -ing.",
+      "why": [
+        null,
+        "After did, use the base verb.",
+        "Last night is in the past."
+      ]
+    },
+    {
+      "id": "g-past-continuous-4",
+      "level": "B1",
+      "topic": "past-continuous",
+      "type": "choice",
+      "prompt": "She fell asleep while she ___.",
+      "options": [
+        "was reading",
+        "read out",
+        "has read"
+      ],
+      "explanation": "While introduces the longer action.",
+      "why": [
+        null,
+        "This means to read aloud and does not show an action in progress.",
+        "The present perfect does not fit this past story."
+      ]
+    },
+    {
+      "id": "g-past-continuous-5",
+      "level": "B1",
+      "topic": "past-continuous",
+      "type": "choice",
+      "prompt": "It was a lovely morning. The birds ___ and the sea was calm.",
+      "options": [
+        "were singing",
+        "sang once",
+        "are singing"
+      ],
+      "explanation": "Use the past continuous to describe the background of a story.",
+      "why": [
+        null,
+        "One short song is not a background.",
+        "The story is in the past."
+      ]
+    },
+    {
+      "id": "g-past-continuous-6",
+      "level": "B1",
+      "topic": "past-continuous",
+      "type": "choice",
+      "prompt": "He cut his finger while he ___ onions.",
+      "options": [
+        "was chopping",
+        "chops",
+        "is chopping"
+      ],
+      "explanation": "The cut happened during the longer action.",
+      "why": [
+        null,
+        "The present does not fit this past story.",
+        "The present does not fit this past story."
+      ]
+    },
+    {
+      "id": "g-past-continuous-7",
+      "level": "B1",
+      "topic": "past-continuous",
+      "type": "choice",
+      "prompt": "When the teacher came in, everybody ___ up and said hello.",
+      "options": [
+        "stood",
+        "was standing",
+        "stands"
+      ],
+      "explanation": "They stood up after the teacher came in: one event after another.",
+      "why": [
+        null,
+        "This would mean they were already standing before.",
+        "The story is in the past."
+      ]
+    },
+    {
+      "id": "g-past-continuous-8",
+      "level": "B1",
+      "topic": "past-continuous",
+      "type": "error",
+      "prompt": "I was knowing the answer, but I said nothing.",
+      "options": [
+        "was knowing → knew",
+        "said → was saying",
+        "nothing → anything"
+      ],
+      "explanation": "Know is a state verb and is not used with -ing.",
+      "why": [
+        null,
+        "Saying nothing is one completed event here.",
+        "'Said anything' needs a negative."
+      ]
+    },
+    {
+      "id": "g-used-to-1",
+      "level": "B1",
+      "topic": "used-to",
+      "type": "choice",
+      "prompt": "We ___ in a village, but now we live in the city.",
+      "options": [
+        "used to live",
+        "use to live",
+        "are used to live"
+      ],
+      "explanation": "A past state that is over: used to + verb.",
+      "why": [
+        null,
+        "In a positive sentence it ends in -d.",
+        "'Are used to' needs -ing or a noun."
+      ]
+    },
+    {
+      "id": "g-used-to-2",
+      "level": "B1",
+      "topic": "used-to",
+      "type": "choice",
+      "prompt": "___ you use to play any sport at school?",
+      "options": [
+        "Did",
+        "Were",
+        "Have"
+      ],
+      "explanation": "Questions take did + use to.",
+      "why": [
+        null,
+        "'Were' does not go with use to.",
+        "The present perfect does not go with use to."
+      ]
+    },
+    {
+      "id": "g-used-to-3",
+      "level": "B1",
+      "topic": "used-to",
+      "type": "choice",
+      "prompt": "I ___ like olives, but now I love them.",
+      "options": [
+        "didn't use to",
+        "didn't used to be",
+        "wasn't used to"
+      ],
+      "explanation": "The negative is didn't use to + verb.",
+      "why": [
+        null,
+        "This adds a second verb before like.",
+        "This needs -ing or a noun."
+      ]
+    },
+    {
+      "id": "g-used-to-4",
+      "level": "B1",
+      "topic": "used-to",
+      "type": "choice",
+      "prompt": "After ten years as a nurse, she is used to ___ at night.",
+      "options": [
+        "working",
+        "work",
+        "worked"
+      ],
+      "explanation": "Be used to takes -ing.",
+      "why": [
+        null,
+        "The base verb follows used to without be.",
+        "The past form does not follow a preposition."
+      ]
+    },
+    {
+      "id": "g-used-to-5",
+      "level": "B1",
+      "topic": "used-to",
+      "type": "choice",
+      "prompt": "There ___ a bakery on this corner.",
+      "options": [
+        "used to be",
+        "was used to be",
+        "used be"
+      ],
+      "explanation": "Use there used to be for something that is gone.",
+      "why": [
+        null,
+        "Leave out was.",
+        "'To' is missing."
+      ]
+    },
+    {
+      "id": "g-used-to-6",
+      "level": "B1",
+      "topic": "used-to",
+      "type": "choice",
+      "prompt": "It took me a month to get used to ___ on the left.",
+      "options": [
+        "driving",
+        "drive",
+        "be driving"
+      ],
+      "explanation": "Get used to takes -ing.",
+      "why": [
+        null,
+        "'To' is a preposition here, so the base verb is not possible.",
+        "A preposition is not followed by be here."
+      ]
+    },
+    {
+      "id": "g-used-to-7",
+      "level": "B1",
+      "topic": "used-to",
+      "type": "choice",
+      "prompt": "He's new here. He isn't used to ___.",
+      "options": [
+        "the cold",
+        "be cold",
+        "he is cold"
+      ],
+      "explanation": "Be used to can take a noun.",
+      "why": [
+        null,
+        "After 'to' use -ing or a noun.",
+        "A full sentence cannot follow this 'to'."
+      ]
+    },
+    {
+      "id": "g-used-to-8",
+      "level": "B1",
+      "topic": "used-to",
+      "type": "error",
+      "prompt": "My grandmother used to telling us stories.",
+      "options": [
+        "telling → tell",
+        "used → use",
+        "stories → a stories"
+      ],
+      "explanation": "A past habit takes the base verb: used to tell.",
+      "why": [
+        null,
+        "The positive form ends in -d.",
+        "'A' does not go with a plural."
+      ]
+    },
+    {
+      "id": "g-so-such-too-1",
+      "level": "B1",
+      "topic": "so-such-too",
+      "type": "choice",
+      "prompt": "It was ___ a boring talk that three people left.",
+      "options": [
+        "such",
+        "so",
+        "too"
+      ],
+      "explanation": "Before a + adjective + noun, use such.",
+      "why": [
+        null,
+        "'So' goes directly before an adjective.",
+        "'Too' does not go before a + adjective + noun here."
+      ]
+    },
+    {
+      "id": "g-so-such-too-2",
+      "level": "B1",
+      "topic": "so-such-too",
+      "type": "choice",
+      "prompt": "The box was ___ heavy that I couldn't move it.",
+      "options": [
+        "so",
+        "such",
+        "enough"
+      ],
+      "explanation": "So + adjective + that.",
+      "why": [
+        null,
+        "'Such' needs a noun after the adjective.",
+        "'Enough' comes after an adjective."
+      ]
+    },
+    {
+      "id": "g-so-such-too-3",
+      "level": "B1",
+      "topic": "so-such-too",
+      "type": "choice",
+      "prompt": "This coffee is ___ hot to drink.",
+      "options": [
+        "too",
+        "so",
+        "very much"
+      ],
+      "explanation": "Too + adjective + to: it can't be drunk now.",
+      "why": [
+        null,
+        "'So' is followed by that, not by to.",
+        "'Very much' does not go before an adjective."
+      ]
+    },
+    {
+      "id": "g-so-such-too-4",
+      "level": "B1",
+      "topic": "so-such-too",
+      "type": "choice",
+      "prompt": "He isn't tall ___ to reach the shelf.",
+      "options": [
+        "enough",
+        "too",
+        "so"
+      ],
+      "explanation": "Enough comes after the adjective.",
+      "why": [
+        null,
+        "'Too' comes before the adjective.",
+        "'So' comes before the adjective."
+      ]
+    },
+    {
+      "id": "g-so-such-too-5",
+      "level": "B1",
+      "topic": "so-such-too",
+      "type": "choice",
+      "prompt": "We don't have ___ for everyone.",
+      "options": [
+        "enough chairs",
+        "chairs enough of",
+        "too chairs"
+      ],
+      "explanation": "Enough comes before a noun.",
+      "why": [
+        null,
+        "There is no 'of' here.",
+        "'Too' needs many before a plural noun."
+      ]
+    },
+    {
+      "id": "g-so-such-too-6",
+      "level": "B1",
+      "topic": "so-such-too",
+      "type": "choice",
+      "prompt": "They are ___ kind people.",
+      "options": [
+        "such",
+        "so",
+        "such a"
+      ],
+      "explanation": "People is plural, so there is no a after such.",
+      "why": [
+        null,
+        "'So' is not used before adjective + noun.",
+        "'A' does not go with a plural noun."
+      ]
+    },
+    {
+      "id": "g-so-such-too-7",
+      "level": "B1",
+      "topic": "so-such-too",
+      "type": "choice",
+      "prompt": "It was so late ___ there were no buses.",
+      "options": [
+        "that",
+        "than",
+        "to"
+      ],
+      "explanation": "So + adjective + that + result.",
+      "why": [
+        null,
+        "'Than' is for comparing.",
+        "'To' is followed by a verb, not by a clause."
+      ]
+    },
+    {
+      "id": "g-so-such-too-8",
+      "level": "B1",
+      "topic": "so-such-too",
+      "type": "error",
+      "prompt": "The water is enough warm to swim.",
+      "options": [
+        "enough warm → warm enough",
+        "to swim → swimming",
+        "is → has"
+      ],
+      "explanation": "Enough comes after an adjective: warm enough.",
+      "why": [
+        null,
+        "After enough we use to + verb.",
+        "We say the water is warm."
+      ]
+    },
+    {
+      "id": "g-present-perfect-vs-past-simple-7",
+      "level": "B1",
+      "topic": "present-perfect-vs-past-simple",
+      "type": "choice",
+      "prompt": "She has worked here ___ ten years.",
+      "options": [
+        "for",
+        "since",
+        "during"
+      ],
+      "explanation": "For + a period of time.",
+      "why": [
+        null,
+        "'Since' needs a starting point: since 2015.",
+        "'During' is not used for how long."
+      ]
+    },
+    {
+      "id": "g-present-perfect-vs-past-simple-8",
+      "level": "B1",
+      "topic": "present-perfect-vs-past-simple",
+      "type": "choice",
+      "prompt": "___ your homework yet?",
+      "options": [
+        "Have you finished",
+        "Did you finished",
+        "Are you finished with do"
+      ],
+      "explanation": "Yet goes with the present perfect.",
+      "why": [
+        null,
+        "After did, use the base verb.",
+        "This is not a correct form."
+      ]
+    },
+    {
+      "id": "g-first-conditional-4",
+      "level": "B1",
+      "topic": "first-conditional",
+      "type": "choice",
+      "prompt": "If you ___ hurry, you'll miss the bus.",
+      "options": [
+        "don't",
+        "won't",
+        "didn't"
+      ],
+      "explanation": "Use the present simple after if.",
+      "why": [
+        null,
+        "'Will' and 'won't' do not follow if here.",
+        "The past would make the situation unreal."
+      ]
+    },
+    {
+      "id": "g-first-conditional-5",
+      "level": "B1",
+      "topic": "first-conditional",
+      "type": "choice",
+      "prompt": "We ___ outside if the weather is good.",
+      "options": [
+        "'ll eat",
+        "ate",
+        "would have eaten"
+      ],
+      "explanation": "A real future result takes will.",
+      "why": [
+        null,
+        "The past simple does not show a future result.",
+        "This is about an unreal past."
+      ]
+    },
+    {
+      "id": "g-first-conditional-6",
+      "level": "B1",
+      "topic": "first-conditional",
+      "type": "choice",
+      "prompt": "I'll text you when I ___ home.",
+      "options": [
+        "get",
+        "will get",
+        "got"
+      ],
+      "explanation": "After when, use the present for the future.",
+      "why": [
+        null,
+        "'Will' does not follow when here.",
+        "The arrival is in the future."
+      ]
+    },
+    {
+      "id": "g-first-conditional-7",
+      "level": "B1",
+      "topic": "first-conditional",
+      "type": "choice",
+      "prompt": "You won't pass ___ you study.",
+      "options": [
+        "unless",
+        "if",
+        "when not"
+      ],
+      "explanation": "Unless means 'if … not'.",
+      "why": [
+        null,
+        "'If' would say that studying makes you fail.",
+        "'When not' cannot join these clauses."
+      ]
+    },
+    {
+      "id": "g-first-conditional-8",
+      "level": "B1",
+      "topic": "first-conditional",
+      "type": "error",
+      "prompt": "If she will ask me, I'll say yes.",
+      "options": [
+        "will ask → asks",
+        "'ll say → said",
+        "me → my"
+      ],
+      "explanation": "After if, use the present simple: If she asks me.",
+      "why": [
+        null,
+        "The result is in the future, so will is correct.",
+        "'My' needs a noun after it."
+      ]
+    },
+    {
+      "id": "g-passive-voice-4",
+      "level": "B1",
+      "topic": "passive-voice",
+      "type": "choice",
+      "prompt": "English ___ in many countries.",
+      "options": [
+        "is spoken",
+        "speaks",
+        "is speaking"
+      ],
+      "explanation": "Nobody speaks all of it; the action matters: is + participle.",
+      "why": [
+        null,
+        "English does not speak.",
+        "English is not doing the action."
+      ]
+    },
+    {
+      "id": "g-passive-voice-5",
+      "level": "B1",
+      "topic": "passive-voice",
+      "type": "choice",
+      "prompt": "Our car ___ last night.",
+      "options": [
+        "was stolen",
+        "stole",
+        "has stolen"
+      ],
+      "explanation": "The car received the action: was + participle.",
+      "why": [
+        null,
+        "The car did not steal anything.",
+        "This is active and does not fit last night."
+      ]
+    },
+    {
+      "id": "g-passive-voice-6",
+      "level": "B1",
+      "topic": "passive-voice",
+      "type": "choice",
+      "prompt": "The results will ___ tomorrow.",
+      "options": [
+        "be announced",
+        "announce",
+        "been announced"
+      ],
+      "explanation": "After will: be + participle.",
+      "why": [
+        null,
+        "The results do not announce something.",
+        "After will, use be, not been."
+      ]
+    },
+    {
+      "id": "g-passive-voice-7",
+      "level": "B1",
+      "topic": "passive-voice",
+      "type": "choice",
+      "prompt": "The Mona Lisa was painted ___ Leonardo da Vinci.",
+      "options": [
+        "by",
+        "from",
+        "with"
+      ],
+      "explanation": "Use by for the person who did it.",
+      "why": [
+        null,
+        "'From' does not name the person who did it.",
+        "'With' names a tool."
+      ]
+    },
+    {
+      "id": "g-passive-voice-8",
+      "level": "B1",
+      "topic": "passive-voice",
+      "type": "error",
+      "prompt": "The new bridge has been open by the mayor.",
+      "options": [
+        "open → opened",
+        "been → being",
+        "by → from"
+      ],
+      "explanation": "The passive needs the participle: opened.",
+      "why": [
+        null,
+        "After has, use been.",
+        "Use by for the person who did it."
+      ]
+    },
+    {
+      "id": "g-gerund-infinitive-5",
+      "level": "B1",
+      "topic": "gerund-infinitive",
+      "type": "choice",
+      "prompt": "She's good at ___ problems.",
+      "options": [
+        "solving",
+        "solve",
+        "to solve"
+      ],
+      "explanation": "After a preposition, use -ing.",
+      "why": [
+        null,
+        "A base verb cannot follow at.",
+        "'To solve' cannot follow at."
+      ]
+    },
+    {
+      "id": "g-gerund-infinitive-6",
+      "level": "B1",
+      "topic": "gerund-infinitive",
+      "type": "choice",
+      "prompt": "I can't afford ___ a new car.",
+      "options": [
+        "to buy",
+        "buying",
+        "buy"
+      ],
+      "explanation": "Afford takes to + verb.",
+      "why": [
+        null,
+        "Afford is not followed by -ing.",
+        "'To' is missing."
+      ]
+    },
+    {
+      "id": "g-gerund-infinitive-7",
+      "level": "B1",
+      "topic": "gerund-infinitive",
+      "type": "choice",
+      "prompt": "Do you mind ___ the door?",
+      "options": [
+        "closing",
+        "to close",
+        "close"
+      ],
+      "explanation": "Mind takes -ing.",
+      "why": [
+        null,
+        "Mind does not take to + verb.",
+        "A base verb cannot follow mind."
+      ]
+    },
+    {
+      "id": "g-gerund-infinitive-8",
+      "level": "B1",
+      "topic": "gerund-infinitive",
+      "type": "choice",
+      "prompt": "He promised ___ his room.",
+      "options": [
+        "to clean",
+        "cleaning",
+        "clean"
+      ],
+      "explanation": "Promise takes to + verb.",
+      "why": [
+        null,
+        "Promise is not followed by -ing.",
+        "'To' is missing."
+      ]
+    },
+    {
+      "id": "g-wishes-1",
+      "level": "B2",
+      "topic": "wishes",
+      "type": "choice",
+      "prompt": "I wish I ___ more free time these days.",
+      "options": [
+        "had",
+        "have",
+        "would have had"
+      ],
+      "explanation": "A wish about the present takes the past simple.",
+      "why": [
+        null,
+        "The present tense does not follow wish here.",
+        "This would refer to an unreal past result."
+      ]
+    },
+    {
+      "id": "g-wishes-2",
+      "level": "B2",
+      "topic": "wishes",
+      "type": "choice",
+      "prompt": "I wish I ___ so much last night. My head hurts.",
+      "options": [
+        "hadn't drunk",
+        "didn't drink",
+        "wouldn't drink"
+      ],
+      "explanation": "A regret about the past takes the past perfect.",
+      "why": [
+        null,
+        "This is a wish about a present habit.",
+        "'Would' is not used for regrets about the past."
+      ]
+    },
+    {
+      "id": "g-wishes-3",
+      "level": "B2",
+      "topic": "wishes",
+      "type": "choice",
+      "prompt": "If only she ___ here now!",
+      "options": [
+        "were",
+        "is",
+        "had been"
+      ],
+      "explanation": "Now is the present, so use the past form were.",
+      "why": [
+        null,
+        "The present tense does not show an unreal wish.",
+        "This refers to the past, not to now."
+      ]
+    },
+    {
+      "id": "g-wishes-4",
+      "level": "B2",
+      "topic": "wishes",
+      "type": "choice",
+      "prompt": "I wish the neighbours ___ their music down.",
+      "options": [
+        "would turn",
+        "will turn",
+        "have turned"
+      ],
+      "explanation": "Use would for behaviour that annoys you.",
+      "why": [
+        null,
+        "'Will' does not follow wish.",
+        "The present perfect does not follow wish."
+      ]
+    },
+    {
+      "id": "g-wishes-5",
+      "level": "B2",
+      "topic": "wishes",
+      "type": "choice",
+      "prompt": "He wishes he ___ harder at school. It's too late now.",
+      "options": [
+        "had worked",
+        "works",
+        "would work"
+      ],
+      "explanation": "School is in the past: past perfect.",
+      "why": [
+        null,
+        "The present tense does not follow wish.",
+        "This is about future behaviour, but school is over."
+      ]
+    },
+    {
+      "id": "g-wishes-6",
+      "level": "B2",
+      "topic": "wishes",
+      "type": "choice",
+      "prompt": "I wish I ___ swim. I'd love to come with you.",
+      "options": [
+        "could",
+        "can",
+        "would"
+      ],
+      "explanation": "A missing ability now: could.",
+      "why": [
+        null,
+        "'Can' is a present form and does not follow wish.",
+        "We don't normally use would about ourselves after wish."
+      ]
+    },
+    {
+      "id": "g-wishes-7",
+      "level": "B2",
+      "topic": "wishes",
+      "type": "choice",
+      "prompt": "\"We missed the start.\" \"If only we ___ a taxi!\"",
+      "options": [
+        "had taken",
+        "took",
+        "would take"
+      ],
+      "explanation": "The chance is in the past: past perfect.",
+      "why": [
+        null,
+        "This would be a wish about the present.",
+        "This would be a wish about the future."
+      ]
+    },
+    {
+      "id": "g-wishes-8",
+      "level": "B2",
+      "topic": "wishes",
+      "type": "error",
+      "prompt": "I wish I am taller.",
+      "options": [
+        "am → were",
+        "taller → tallest",
+        "wish → wished"
+      ],
+      "explanation": "An unreal present takes a past form: I wish I were taller.",
+      "why": [
+        null,
+        "A comparative is correct here.",
+        "Changing wish does not repair am."
+      ]
+    },
+    {
+      "id": "g-causative-1",
+      "level": "B2",
+      "topic": "causative",
+      "type": "choice",
+      "prompt": "I can't fix it myself. I'll have it ___.",
+      "options": [
+        "repaired",
+        "repair",
+        "repairing"
+      ],
+      "explanation": "Have + object + past participle: somebody else does it.",
+      "why": [
+        null,
+        "The car does not repair anything.",
+        "This is not the causative form."
+      ]
+    },
+    {
+      "id": "g-causative-2",
+      "level": "B2",
+      "topic": "causative",
+      "type": "choice",
+      "prompt": "We had our photo ___ by a stranger.",
+      "options": [
+        "taken",
+        "took",
+        "take"
+      ],
+      "explanation": "After have + object, use the participle taken.",
+      "why": [
+        null,
+        "'Took' is the past simple.",
+        "The photo does not take anything."
+      ]
+    },
+    {
+      "id": "g-causative-3",
+      "level": "B2",
+      "topic": "causative",
+      "type": "choice",
+      "prompt": "She got her brother ___ the shelves.",
+      "options": [
+        "to put up",
+        "put up",
+        "putting up to"
+      ],
+      "explanation": "Get + person + to + verb.",
+      "why": [
+        null,
+        "After get + person, 'to' is needed.",
+        "This is not a possible form."
+      ]
+    },
+    {
+      "id": "g-causative-4",
+      "level": "B2",
+      "topic": "causative",
+      "type": "choice",
+      "prompt": "The teacher had us ___ the poem aloud.",
+      "options": [
+        "read",
+        "to read",
+        "to reading"
+      ],
+      "explanation": "Have + person + base verb.",
+      "why": [
+        null,
+        "'To' follows get, not have.",
+        "This is not a possible form."
+      ]
+    },
+    {
+      "id": "g-causative-5",
+      "level": "B2",
+      "topic": "causative",
+      "type": "choice",
+      "prompt": "How often do you ___?",
+      "options": [
+        "have your hair cut",
+        "have cut your hair",
+        "cut to have your hair"
+      ],
+      "explanation": "The object comes between have and the participle.",
+      "why": [
+        null,
+        "This would mean you cut it yourself, and does not go with do.",
+        "This is not a possible order."
+      ]
+    },
+    {
+      "id": "g-causative-6",
+      "level": "B2",
+      "topic": "causative",
+      "type": "choice",
+      "prompt": "They ___ the house painted last summer.",
+      "options": [
+        "had",
+        "did",
+        "were"
+      ],
+      "explanation": "The causative uses have or get.",
+      "why": [
+        null,
+        "'Did' does not take object + participle.",
+        "'Were' does not take object + participle."
+      ]
+    },
+    {
+      "id": "g-causative-7",
+      "level": "B2",
+      "topic": "causative",
+      "type": "choice",
+      "prompt": "I need to get this suit ___ before the wedding.",
+      "options": [
+        "cleaned",
+        "clean",
+        "to clean"
+      ],
+      "explanation": "Get + object + participle.",
+      "why": [
+        null,
+        "The suit does not clean anything.",
+        "The suit does not clean anything."
+      ]
+    },
+    {
+      "id": "g-causative-8",
+      "level": "B2",
+      "topic": "causative",
+      "type": "error",
+      "prompt": "We had installed a new boiler by a local firm.",
+      "options": [
+        "had installed a new boiler → had a new boiler installed",
+        "by → from",
+        "new → newly"
+      ],
+      "explanation": "The firm did the job for us: had a new boiler installed.",
+      "why": [
+        null,
+        "Use by for the person who did the job.",
+        "An adjective is needed before boiler."
+      ]
+    },
+    {
+      "id": "g-second-third-conditional-5",
+      "level": "B2",
+      "topic": "second-third-conditional",
+      "type": "choice",
+      "prompt": "If I ___ the lottery, I'd buy a boat.",
+      "options": [
+        "won",
+        "win",
+        "will win"
+      ],
+      "explanation": "An unlikely future takes if + past simple.",
+      "why": [
+        null,
+        "This goes with will, not would.",
+        "'Will' does not follow if here."
+      ]
+    },
+    {
+      "id": "g-second-third-conditional-6",
+      "level": "B2",
+      "topic": "second-third-conditional",
+      "type": "choice",
+      "prompt": "She would have called if she ___ your number.",
+      "options": [
+        "had had",
+        "has had",
+        "would have"
+      ],
+      "explanation": "Unreal past: if + had + participle.",
+      "why": [
+        null,
+        "The present perfect is not used here.",
+        "'Would' does not belong in this if-clause."
+      ]
+    },
+    {
+      "id": "g-second-third-conditional-7",
+      "level": "B2",
+      "topic": "second-third-conditional",
+      "type": "choice",
+      "prompt": "What ___ you do if you saw a bear?",
+      "options": [
+        "would",
+        "will",
+        "did"
+      ],
+      "explanation": "Unreal situation: would + verb in the result.",
+      "why": [
+        null,
+        "'Will' goes with a present if-clause.",
+        "'Did' does not show an unreal result."
+      ]
+    },
+    {
+      "id": "g-second-third-conditional-8",
+      "level": "B2",
+      "topic": "second-third-conditional",
+      "type": "error",
+      "prompt": "If I would know his address, I would tell you.",
+      "options": [
+        "would know → knew",
+        "would tell → tell",
+        "his → him"
+      ],
+      "explanation": "In the if-clause use the past simple: If I knew.",
+      "why": [
+        null,
+        "The result needs would.",
+        "'Him' is not used before a noun."
+      ]
+    },
+    {
+      "id": "g-relative-clauses-4",
+      "level": "B2",
+      "topic": "relative-clauses",
+      "type": "choice",
+      "prompt": "That's the hotel ___ we spent our honeymoon.",
+      "options": [
+        "where",
+        "which",
+        "what"
+      ],
+      "explanation": "Where = in which, for a place.",
+      "why": [
+        null,
+        "'Which' would need in: the hotel which we stayed in.",
+        "'What' does not follow a noun."
+      ]
+    },
+    {
+      "id": "g-relative-clauses-5",
+      "level": "B2",
+      "topic": "relative-clauses",
+      "type": "choice",
+      "prompt": "The people ___ live upstairs are very noisy.",
+      "options": [
+        "who",
+        "which",
+        "whose"
+      ],
+      "explanation": "Use who for people.",
+      "why": [
+        null,
+        "'Which' is for things.",
+        "'Whose' needs a noun after it."
+      ]
+    },
+    {
+      "id": "g-relative-clauses-6",
+      "level": "B2",
+      "topic": "relative-clauses",
+      "type": "choice",
+      "prompt": "She passed the exam, ___ surprised everybody.",
+      "options": [
+        "which",
+        "that",
+        "what"
+      ],
+      "explanation": "Which can refer to the whole sentence before it.",
+      "why": [
+        null,
+        "'That' is not used after a comma here.",
+        "'What' cannot refer back like this."
+      ]
+    },
+    {
+      "id": "g-relative-clauses-7",
+      "level": "B2",
+      "topic": "relative-clauses",
+      "type": "choice",
+      "prompt": "The film ___ last night was awful.",
+      "options": [
+        "we saw",
+        "we saw it",
+        "saw we"
+      ],
+      "explanation": "The object pronoun can be left out: the film (that) we saw.",
+      "why": [
+        null,
+        "'It' repeats the film.",
+        "A relative clause has normal word order."
+      ]
+    },
+    {
+      "id": "g-relative-clauses-8",
+      "level": "B2",
+      "topic": "relative-clauses",
+      "type": "error",
+      "prompt": "The man which sold me the car has disappeared.",
+      "options": [
+        "which → who",
+        "has → have",
+        "sold → selling"
+      ],
+      "explanation": "Use who for people.",
+      "why": [
+        null,
+        "The man is singular.",
+        "The clause needs a finite verb."
+      ]
+    },
+    {
+      "id": "g-reported-speech-5",
+      "level": "B2",
+      "topic": "reported-speech",
+      "type": "choice",
+      "prompt": "\"I'll call you,\" he said. → He said he ___ call me.",
+      "options": [
+        "would",
+        "will be",
+        "can"
+      ],
+      "explanation": "Will moves back to would.",
+      "why": [
+        null,
+        "This changes the form and the meaning.",
+        "This changes the meaning."
+      ]
+    },
+    {
+      "id": "g-reported-speech-6",
+      "level": "B2",
+      "topic": "reported-speech",
+      "type": "choice",
+      "prompt": "She asked me ___ I was hungry.",
+      "options": [
+        "if",
+        "that",
+        "did"
+      ],
+      "explanation": "A yes/no question is reported with if or whether.",
+      "why": [
+        null,
+        "'That' introduces statements, not questions.",
+        "Reported questions have no did."
+      ]
+    },
+    {
+      "id": "g-reported-speech-7",
+      "level": "B2",
+      "topic": "reported-speech",
+      "type": "choice",
+      "prompt": "\"We saw him yesterday.\" → They said they had seen him ___.",
+      "options": [
+        "the day before",
+        "the next day",
+        "tomorrow"
+      ],
+      "explanation": "Yesterday becomes the day before.",
+      "why": [
+        null,
+        "This is the day after.",
+        "This is in the future."
+      ]
+    },
+    {
+      "id": "g-reported-speech-8",
+      "level": "B2",
+      "topic": "reported-speech",
+      "type": "choice",
+      "prompt": "He asked me where ___.",
+      "options": [
+        "I lived",
+        "did I live",
+        "do I lived"
+      ],
+      "explanation": "Reported questions use statement order.",
+      "why": [
+        null,
+        "Reported questions have no did.",
+        "Reported questions have no do."
+      ]
+    },
+    {
+      "id": "g-modals-deduction-4",
+      "level": "B2",
+      "topic": "modals-deduction",
+      "type": "choice",
+      "prompt": "The lights are off. They ___ out.",
+      "options": [
+        "must be",
+        "can't be",
+        "must to be"
+      ],
+      "explanation": "The evidence makes us almost certain: must be.",
+      "why": [
+        null,
+        "This says the opposite of the evidence.",
+        "There is no 'to' after must."
+      ]
+    },
+    {
+      "id": "g-modals-deduction-5",
+      "level": "B2",
+      "topic": "modals-deduction",
+      "type": "choice",
+      "prompt": "That ___ Paul. He's in Canada this week.",
+      "options": [
+        "can't be",
+        "must be",
+        "mustn't be"
+      ],
+      "explanation": "It is impossible, so use can't.",
+      "why": [
+        null,
+        "This says that we are sure it is him.",
+        "The negative of must for deduction is can't."
+      ]
+    },
+    {
+      "id": "g-modals-deduction-6",
+      "level": "B2",
+      "topic": "modals-deduction",
+      "type": "choice",
+      "prompt": "I'm not sure where Ela is. She ___ at the library.",
+      "options": [
+        "might be",
+        "must be",
+        "can't be"
+      ],
+      "explanation": "We aren't sure: might.",
+      "why": [
+        null,
+        "This shows that we are almost certain.",
+        "This shows that it is impossible."
+      ]
+    },
+    {
+      "id": "g-modals-deduction-7",
+      "level": "B2",
+      "topic": "modals-deduction",
+      "type": "choice",
+      "prompt": "You drove all night? You ___ exhausted.",
+      "options": [
+        "must be",
+        "should be to",
+        "can be"
+      ],
+      "explanation": "We are almost certain: must.",
+      "why": [
+        null,
+        "This is not a possible form.",
+        "'Can' is not used for a deduction about now."
+      ]
+    },
+    {
+      "id": "g-modals-deduction-8",
+      "level": "B2",
+      "topic": "modals-deduction",
+      "type": "error",
+      "prompt": "He must has forgotten the meeting.",
+      "options": [
+        "has → have",
+        "forgotten → forgot",
+        "must → musts"
+      ],
+      "explanation": "After a modal, use the base form have.",
+      "why": [
+        null,
+        "The perfect needs the participle.",
+        "Must never takes -s."
+      ]
+    },
+    {
+      "id": "g-contrast-linkers-1",
+      "level": "C1",
+      "topic": "contrast-linkers",
+      "type": "choice",
+      "prompt": "___ the heavy traffic, we arrived on time.",
+      "options": [
+        "Despite",
+        "Although",
+        "However"
+      ],
+      "explanation": "Despite + noun phrase.",
+      "why": [
+        null,
+        "Although needs a subject and a verb.",
+        "However cannot join a noun phrase to a clause."
+      ]
+    },
+    {
+      "id": "g-contrast-linkers-2",
+      "level": "C1",
+      "topic": "contrast-linkers",
+      "type": "choice",
+      "prompt": "___ he had no experience, he got the job.",
+      "options": [
+        "Although",
+        "Despite",
+        "In spite"
+      ],
+      "explanation": "Although + clause.",
+      "why": [
+        null,
+        "Despite needs a noun or -ing.",
+        "'Of' is missing, and a clause could not follow it."
+      ]
+    },
+    {
+      "id": "g-contrast-linkers-3",
+      "level": "C1",
+      "topic": "contrast-linkers",
+      "type": "choice",
+      "prompt": "In spite of ___ ill, she gave the lecture.",
+      "options": [
+        "being",
+        "she was",
+        "be"
+      ],
+      "explanation": "In spite of + -ing.",
+      "why": [
+        null,
+        "A clause cannot follow of directly.",
+        "The base verb cannot follow a preposition."
+      ]
+    },
+    {
+      "id": "g-contrast-linkers-4",
+      "level": "C1",
+      "topic": "contrast-linkers",
+      "type": "choice",
+      "prompt": "The north is mountainous, ___ the south is flat.",
+      "options": [
+        "whereas",
+        "despite",
+        "in spite"
+      ],
+      "explanation": "Whereas contrasts two facts in two clauses.",
+      "why": [
+        null,
+        "Despite cannot introduce a clause.",
+        "This is not a complete linker."
+      ]
+    },
+    {
+      "id": "g-contrast-linkers-5",
+      "level": "C1",
+      "topic": "contrast-linkers",
+      "type": "choice",
+      "prompt": "The plan is expensive. ___, it may save money later.",
+      "options": [
+        "However",
+        "Although",
+        "Whereas"
+      ],
+      "explanation": "However begins a new sentence.",
+      "why": [
+        null,
+        "Although would leave the sentence incomplete.",
+        "Whereas would leave the sentence incomplete."
+      ]
+    },
+    {
+      "id": "g-contrast-linkers-6",
+      "level": "C1",
+      "topic": "contrast-linkers",
+      "type": "choice",
+      "prompt": "Despite the fact ___ it was raining, they played on.",
+      "options": [
+        "that",
+        "of",
+        "when"
+      ],
+      "explanation": "The fixed phrase is despite the fact that.",
+      "why": [
+        null,
+        "A clause follows here, not a noun.",
+        "'When' does not complete the phrase."
+      ]
+    },
+    {
+      "id": "g-contrast-linkers-7",
+      "level": "C1",
+      "topic": "contrast-linkers",
+      "type": "choice",
+      "prompt": "Much ___ I admire her, I can't agree with her.",
+      "options": [
+        "as",
+        "although",
+        "that"
+      ],
+      "explanation": "Much as = although … very much.",
+      "why": [
+        null,
+        "Although cannot follow much in this pattern.",
+        "'That' does not complete the pattern."
+      ]
+    },
+    {
+      "id": "g-contrast-linkers-8",
+      "level": "C1",
+      "topic": "contrast-linkers",
+      "type": "error",
+      "prompt": "Despite of the cold, they swam in the lake.",
+      "options": [
+        "Despite of → Despite",
+        "swam → swum",
+        "cold → coldly"
+      ],
+      "explanation": "Despite takes no of. In spite of does.",
+      "why": [
+        null,
+        "The past simple of swim is swam.",
+        "A noun is needed after the."
+      ]
+    },
+    {
+      "id": "g-passive-reporting-1",
+      "level": "C1",
+      "topic": "passive-reporting",
+      "type": "choice",
+      "prompt": "The painting is thought ___ worth millions.",
+      "options": [
+        "to be",
+        "being",
+        "that is"
+      ],
+      "explanation": "Subject + is thought + to-infinitive.",
+      "why": [
+        null,
+        "-ing does not follow is thought.",
+        "A that-clause needs It as the subject."
+      ]
+    },
+    {
+      "id": "g-passive-reporting-2",
+      "level": "C1",
+      "topic": "passive-reporting",
+      "type": "choice",
+      "prompt": "___ is said that the lake has no bottom.",
+      "options": [
+        "It",
+        "There",
+        "He"
+      ],
+      "explanation": "It is said that + clause.",
+      "why": [
+        null,
+        "'There' does not fit said that.",
+        "'He' would need is said to."
+      ]
+    },
+    {
+      "id": "g-passive-reporting-3",
+      "level": "C1",
+      "topic": "passive-reporting",
+      "type": "choice",
+      "prompt": "The ship is believed ___ in 1720.",
+      "options": [
+        "to have sunk",
+        "to sink",
+        "sinking"
+      ],
+      "explanation": "An earlier event: to have + participle.",
+      "why": [
+        null,
+        "This would be about the present or future.",
+        "-ing does not follow is believed."
+      ]
+    },
+    {
+      "id": "g-passive-reporting-4",
+      "level": "C1",
+      "topic": "passive-reporting",
+      "type": "choice",
+      "prompt": "He is known ___ several languages.",
+      "options": [
+        "to speak",
+        "speaking",
+        "that he speaks"
+      ],
+      "explanation": "Subject + is known + to-infinitive.",
+      "why": [
+        null,
+        "-ing does not follow is known.",
+        "A that-clause needs It as the subject."
+      ]
+    },
+    {
+      "id": "g-passive-reporting-5",
+      "level": "C1",
+      "topic": "passive-reporting",
+      "type": "choice",
+      "prompt": "It ___ that prices will fall next year.",
+      "options": [
+        "is expected",
+        "expects",
+        "is expecting"
+      ],
+      "explanation": "People expect it, so the verb is passive.",
+      "why": [
+        null,
+        "'It' does not expect anything.",
+        "'It' does not expect anything."
+      ]
+    },
+    {
+      "id": "g-passive-reporting-6",
+      "level": "C1",
+      "topic": "passive-reporting",
+      "type": "choice",
+      "prompt": "The minister is reported ___ yesterday.",
+      "options": [
+        "to have resigned",
+        "to resign",
+        "that he resigned"
+      ],
+      "explanation": "Yesterday is earlier than the report: to have + participle.",
+      "why": [
+        null,
+        "This does not show an earlier time.",
+        "A that-clause needs It as the subject."
+      ]
+    },
+    {
+      "id": "g-passive-reporting-7",
+      "level": "C1",
+      "topic": "passive-reporting",
+      "type": "choice",
+      "prompt": "The two men ___ to have met in prison.",
+      "options": [
+        "are said",
+        "say",
+        "are saying"
+      ],
+      "explanation": "Other people say it, so the verb is passive.",
+      "why": [
+        null,
+        "This would mean that the men say it.",
+        "This would mean that the men say it."
+      ]
+    },
+    {
+      "id": "g-passive-reporting-8",
+      "level": "C1",
+      "topic": "passive-reporting",
+      "type": "error",
+      "prompt": "She is said that she owns ten houses.",
+      "options": [
+        "that she owns → to own",
+        "is → was",
+        "houses → house"
+      ],
+      "explanation": "With a personal subject, use to + verb: She is said to own ten houses.",
+      "why": [
+        null,
+        "The tense is not the problem.",
+        "Ten needs a plural noun."
+      ]
+    },
+    {
+      "id": "g-inversion-6",
+      "level": "C1",
+      "topic": "inversion",
+      "type": "choice",
+      "prompt": "Under no circumstances ___ this door.",
+      "options": [
+        "should you open",
+        "you should open",
+        "you open"
+      ],
+      "explanation": "A fronted negative phrase takes auxiliary + subject.",
+      "why": [
+        null,
+        "The auxiliary must come before the subject.",
+        "There is no auxiliary before the subject."
+      ]
+    },
+    {
+      "id": "g-inversion-7",
+      "level": "C1",
+      "topic": "inversion",
+      "type": "choice",
+      "prompt": "Little ___ that the letter was a forgery.",
+      "options": [
+        "did he know",
+        "he knew",
+        "knew he"
+      ],
+      "explanation": "Fronted little takes did + subject + base verb.",
+      "why": [
+        null,
+        "Inversion is missing.",
+        "A main verb needs did for inversion."
+      ]
+    },
+    {
+      "id": "g-inversion-8",
+      "level": "C1",
+      "topic": "inversion",
+      "type": "error",
+      "prompt": "No sooner we had sat down than the bell rang.",
+      "options": [
+        "we had sat → had we sat",
+        "than → when",
+        "rang → had rung"
+      ],
+      "explanation": "After No sooner, invert: had we sat down.",
+      "why": [
+        null,
+        "No sooner goes with than.",
+        "The later event stays in the past simple."
+      ]
+    },
+    {
+      "id": "g-mixed-conditionals-4",
+      "level": "C1",
+      "topic": "mixed-conditionals",
+      "type": "choice",
+      "prompt": "If you hadn't eaten so much, you ___ sick now.",
+      "options": [
+        "wouldn't feel",
+        "wouldn't have felt",
+        "won't feel"
+      ],
+      "explanation": "Past condition, present result: would + verb.",
+      "why": [
+        null,
+        "Now points to a present result.",
+        "'Will' does not go with an unreal condition."
+      ]
+    },
+    {
+      "id": "g-mixed-conditionals-5",
+      "level": "C1",
+      "topic": "mixed-conditionals",
+      "type": "choice",
+      "prompt": "If I weren't afraid of flying, I ___ with you last year.",
+      "options": [
+        "would have gone",
+        "would go",
+        "had gone"
+      ],
+      "explanation": "Present condition, past result: would have + participle.",
+      "why": [
+        null,
+        "Last year is in the past.",
+        "The result clause needs would."
+      ]
+    },
+    {
+      "id": "g-mixed-conditionals-6",
+      "level": "C1",
+      "topic": "mixed-conditionals",
+      "type": "choice",
+      "prompt": "If he ___ the instructions, the machine would still work.",
+      "options": [
+        "had read",
+        "has read",
+        "would read"
+      ],
+      "explanation": "An unreal past condition takes had + participle.",
+      "why": [
+        null,
+        "The present perfect is not used here.",
+        "'Would' does not belong in the if-clause."
+      ]
+    },
+    {
+      "id": "g-mixed-conditionals-7",
+      "level": "C1",
+      "topic": "mixed-conditionals",
+      "type": "choice",
+      "prompt": "We ___ lost now if you had brought the map.",
+      "options": [
+        "wouldn't be",
+        "wouldn't have been",
+        "weren't"
+      ],
+      "explanation": "Now shows a present result: wouldn't be.",
+      "why": [
+        null,
+        "This puts the result in the past.",
+        "The result clause needs would."
+      ]
+    },
+    {
+      "id": "g-mixed-conditionals-8",
+      "level": "C1",
+      "topic": "mixed-conditionals",
+      "type": "error",
+      "prompt": "If she had learned to drive, she wouldn't have needed a lift now.",
+      "options": [
+        "have needed → need",
+        "had learned → learned",
+        "lift → lifts"
+      ],
+      "explanation": "The result is now: wouldn't need.",
+      "why": [
+        null,
+        "The learning would be in the past, so had learned is right.",
+        "One lift is correct after a."
+      ]
+    },
+    {
+      "id": "g-participle-clauses-6",
+      "level": "C1",
+      "topic": "participle-clauses",
+      "type": "choice",
+      "prompt": "___ by the noise, the birds flew off.",
+      "options": [
+        "Frightened",
+        "Frightening",
+        "To frighten"
+      ],
+      "explanation": "The birds received the fear: past participle.",
+      "why": [
+        null,
+        "This would mean that the birds caused the fear.",
+        "This shows purpose."
+      ]
+    },
+    {
+      "id": "g-participle-clauses-7",
+      "level": "C1",
+      "topic": "participle-clauses",
+      "type": "choice",
+      "prompt": "Not ___ the way, we asked a farmer.",
+      "options": [
+        "knowing",
+        "known",
+        "knew"
+      ],
+      "explanation": "We didn't know: not + -ing.",
+      "why": [
+        null,
+        "This is passive in meaning.",
+        "A finite verb needs a subject."
+      ]
+    },
+    {
+      "id": "g-participle-clauses-8",
+      "level": "C1",
+      "topic": "participle-clauses",
+      "type": "error",
+      "prompt": "Opening the fridge, the milk was gone.",
+      "options": [
+        "Opening → When I opened",
+        "was → were",
+        "gone → going"
+      ],
+      "explanation": "The milk did not open the fridge. Name the person who did.",
+      "why": [
+        null,
+        "Milk is singular.",
+        "The milk was missing: gone."
+      ]
+    },
+    {
+      "id": "g-subjunctive-7",
+      "level": "C2",
+      "topic": "subjunctive",
+      "type": "choice",
+      "prompt": "It is vital that the truth ___ told.",
+      "options": [
+        "be",
+        "is being",
+        "was"
+      ],
+      "explanation": "Formal that-clauses after vital take the base form be.",
+      "why": [
+        null,
+        "This is an ordinary present form.",
+        "The past does not follow vital in this pattern."
+      ]
+    },
+    {
+      "id": "g-subjunctive-8",
+      "level": "C2",
+      "topic": "subjunctive",
+      "type": "error",
+      "prompt": "The doctor recommended that he stops smoking.",
+      "options": [
+        "stops → stop",
+        "smoking → to smoke",
+        "recommended → recommends"
+      ],
+      "explanation": "In the formal subjunctive the verb has no -s: that he stop.",
+      "why": [
+        null,
+        "This changes the meaning.",
+        "The verb after that is still wrong."
+      ]
+    },
+    {
+      "id": "g-advanced-structures-8",
+      "level": "C2",
+      "topic": "advanced-structures",
+      "type": "choice",
+      "prompt": "What I need ___ a long holiday.",
+      "options": [
+        "is",
+        "are",
+        "it is"
+      ],
+      "explanation": "A what-clause as subject takes is.",
+      "why": [
+        null,
+        "The holiday is one thing.",
+        "'It' would repeat the subject."
+      ]
+    },
+    {
+      "id": "g-hedging-1",
+      "level": "C2",
+      "topic": "hedging",
+      "type": "choice",
+      "prompt": "The results would ___ to confirm the theory.",
+      "options": [
+        "appear",
+        "be appeared",
+        "appearing"
+      ],
+      "explanation": "Would + base verb: would appear to.",
+      "why": [
+        null,
+        "Appear has no passive.",
+        "A modal needs the base verb."
+      ]
+    },
+    {
+      "id": "g-hedging-2",
+      "level": "C2",
+      "topic": "hedging",
+      "type": "choice",
+      "prompt": "Older drivers ___ to be more cautious.",
+      "options": [
+        "tend",
+        "tend on",
+        "are tending of"
+      ],
+      "explanation": "Tend + to-infinitive for a general pattern.",
+      "why": [
+        null,
+        "Tend takes no on.",
+        "This is not a possible form."
+      ]
+    },
+    {
+      "id": "g-hedging-3",
+      "level": "C2",
+      "topic": "hedging",
+      "type": "choice",
+      "prompt": "A higher price does not ___ mean better quality.",
+      "options": [
+        "necessarily",
+        "necessary",
+        "necessity"
+      ],
+      "explanation": "An adverb modifies the verb mean.",
+      "why": [
+        null,
+        "An adjective cannot modify a verb.",
+        "A noun cannot modify a verb."
+      ]
+    },
+    {
+      "id": "g-hedging-4",
+      "level": "C2",
+      "topic": "hedging",
+      "type": "choice",
+      "prompt": "This may ___ be the last chance to see it.",
+      "options": [
+        "well",
+        "good",
+        "much"
+      ],
+      "explanation": "May well = is quite likely to.",
+      "why": [
+        null,
+        "'Good' does not form this phrase.",
+        "'Much' does not form this phrase."
+      ]
+    },
+    {
+      "id": "g-hedging-5",
+      "level": "C2",
+      "topic": "hedging",
+      "type": "choice",
+      "prompt": "It would seem ___ the author never visited Rome.",
+      "options": [
+        "that",
+        "to",
+        "what"
+      ],
+      "explanation": "It would seem that + clause.",
+      "why": [
+        null,
+        "'To' needs a verb, not a clause.",
+        "'What' does not introduce this clause."
+      ]
+    },
+    {
+      "id": "g-hedging-6",
+      "level": "C2",
+      "topic": "hedging",
+      "type": "choice",
+      "prompt": "The policy worked, but only ___ a certain extent.",
+      "options": [
+        "to",
+        "in",
+        "at"
+      ],
+      "explanation": "The fixed phrase is to a certain extent.",
+      "why": [
+        null,
+        "'In' does not form this phrase.",
+        "'At' does not form this phrase."
+      ]
+    },
+    {
+      "id": "g-hedging-7",
+      "level": "C2",
+      "topic": "hedging",
+      "type": "choice",
+      "prompt": "The manuscript is, as ___ as we know, unique.",
+      "options": [
+        "far",
+        "long",
+        "well"
+      ],
+      "explanation": "As far as we know limits the claim to our knowledge.",
+      "why": [
+        null,
+        "'As long as' sets a condition or a time.",
+        "'As well as' adds something."
+      ]
+    },
+    {
+      "id": "g-hedging-8",
+      "level": "C2",
+      "topic": "hedging",
+      "type": "error",
+      "prompt": "The data seems suggesting a link.",
+      "options": [
+        "suggesting → to suggest",
+        "a link → link",
+        "data → datas"
+      ],
+      "explanation": "Seem takes a to-infinitive: seems to suggest.",
+      "why": [
+        null,
+        "A singular countable noun needs an article.",
+        "Data has no -s plural."
+      ]
+    },
+    {
+      "id": "g-past-modals-1",
+      "level": "C2",
+      "topic": "past-modals",
+      "type": "choice",
+      "prompt": "You ___ flowers, but thank you, they're lovely.",
+      "options": [
+        "needn't have brought",
+        "needn't bring",
+        "mustn't have brought"
+      ],
+      "explanation": "The flowers were brought, but it wasn't necessary.",
+      "why": [
+        null,
+        "This is about the present or future.",
+        "Must not have is not used for lack of necessity."
+      ]
+    },
+    {
+      "id": "g-past-modals-2",
+      "level": "C2",
+      "topic": "past-modals",
+      "type": "choice",
+      "prompt": "I'd rather you ___ anyone about this.",
+      "options": [
+        "didn't tell",
+        "don't tell",
+        "not tell"
+      ],
+      "explanation": "Would rather + another person + past simple.",
+      "why": [
+        null,
+        "The present tense does not follow this pattern.",
+        "This works only without a new subject."
+      ]
+    },
+    {
+      "id": "g-past-modals-3",
+      "level": "C2",
+      "topic": "past-modals",
+      "type": "choice",
+      "prompt": "I'd rather ___ at home tonight.",
+      "options": [
+        "stay",
+        "to stay",
+        "staying"
+      ],
+      "explanation": "Would rather + base verb for the same person.",
+      "why": [
+        null,
+        "There is no 'to' after would rather.",
+        "-ing does not follow would rather."
+      ]
+    },
+    {
+      "id": "g-past-modals-4",
+      "level": "C2",
+      "topic": "past-modals",
+      "type": "choice",
+      "prompt": "The last bus has gone. We might as well ___.",
+      "options": [
+        "walk",
+        "to walk",
+        "walking"
+      ],
+      "explanation": "Might as well + base verb.",
+      "why": [
+        null,
+        "There is no 'to' after might as well.",
+        "-ing does not follow a modal phrase."
+      ]
+    },
+    {
+      "id": "g-past-modals-5",
+      "level": "C2",
+      "topic": "past-modals",
+      "type": "choice",
+      "prompt": "You ___ me! I was waiting for an hour.",
+      "options": [
+        "could have told",
+        "can have told",
+        "could told"
+      ],
+      "explanation": "Could have + participle can express a reproach about the past.",
+      "why": [
+        null,
+        "'Can have' is not used in this way.",
+        "'Have' is missing."
+      ]
+    },
+    {
+      "id": "g-past-modals-6",
+      "level": "C2",
+      "topic": "past-modals",
+      "type": "choice",
+      "prompt": "It was free, so we ___ pay.",
+      "options": [
+        "didn't need to",
+        "needn't have",
+        "mustn't"
+      ],
+      "explanation": "It wasn't necessary, and we did not do it.",
+      "why": [
+        null,
+        "This needs a participle and means that we paid.",
+        "This would be a prohibition."
+      ]
+    },
+    {
+      "id": "g-past-modals-7",
+      "level": "C2",
+      "topic": "past-modals",
+      "type": "choice",
+      "prompt": "She'd sooner resign ___ apologise.",
+      "options": [
+        "than",
+        "that",
+        "as"
+      ],
+      "explanation": "Would sooner … than expresses a preference.",
+      "why": [
+        null,
+        "'That' does not compare.",
+        "'As' needs another as before it."
+      ]
+    },
+    {
+      "id": "g-past-modals-8",
+      "level": "C2",
+      "topic": "past-modals",
+      "type": "error",
+      "prompt": "I would rather you came yesterday.",
+      "options": [
+        "came → had come",
+        "would → will",
+        "you → your"
+      ],
+      "explanation": "A preference about the past takes the past perfect.",
+      "why": [
+        null,
+        "The phrase is always would rather.",
+        "A subject pronoun is needed."
+      ]
+    }
+  ]
+}

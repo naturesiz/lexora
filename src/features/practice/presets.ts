@@ -25,12 +25,13 @@ const near = (level: Cefr | null, spread = 1): Cefr[] => {
   return CEFR_LEVELS.filter((_, k) => Math.abs(k - i) <= spread)
 }
 
+/** Items whose last answer was wrong come first, then new ones, then the longest unseen. */
 function grammarSet(levels: Cefr[], attempts: Attempt[], n: number, lang: Lang, topic?: string): Question[] {
-  const wrongIds = new Set(attempts.filter((a) => !a.correct && a.skill === 'grammar').map((a) => a.itemId))
+  const last = new Map<string, Attempt>()
+  for (const a of attempts) if (a.skill === 'grammar' && a.at >= (last.get(a.itemId)?.at ?? 0)) last.set(a.itemId, a)
+  const rank = (id: string) => { const a = last.get(id); return !a ? 1 : a.correct ? 2 : 0 }
   const items = content.grammarItems.filter((g) => (topic ? g.topic === topic : levels.includes(g.level)))
-  // wrong-before first, then unseen, then the rest
-  const seen = new Set(attempts.map((a) => a.itemId))
-  const ranked = shuffle(items).sort((a, b) => Number(wrongIds.has(b.id)) - Number(wrongIds.has(a.id)) || Number(seen.has(a.id)) - Number(seen.has(b.id)))
+  const ranked = shuffle(items).sort((a, b) => rank(a.id) - rank(b.id) || (last.get(a.id)?.at ?? 0) - (last.get(b.id)?.at ?? 0))
   return ranked.slice(0, n).map((g) => grammarQuestion(g, lang))
 }
 

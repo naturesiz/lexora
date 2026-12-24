@@ -202,3 +202,9 @@ Give every word outside the trial six sentences, so reviews do not repeat the ne
 A text read twice tests memory of the text, not reading. Order passages and listening items by the attempts that already exist instead of adding a "read" flag, so backups and the schema stay the same.
 
 Keep two questions per passage, because the daily plan counts two passages of two questions.
+
+## v0.21.0 · Eight questions for every grammar topic
+
+A topic lesson asks up to eight questions, so fewer than eight meant the same set every time. Fill every topic before adding more topics than needed.
+
+Explain the rule in Turkish next to the English one. A learner at A1 cannot learn a rule from a sentence that is harder than the rule. Questions and answer notes stay in English.

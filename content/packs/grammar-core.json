@@ -2,7 +2,7 @@
   "id": "core-grammar",
   "kind": "grammar",
   "title": "Core Grammar A1–C2",
-  "version": 2,
+  "version": 3,
   "license": "Original LEXORA content, CC BY 4.0",
   "topics": [
     {
@@ -10,7 +10,7 @@
       "level": "A1",
       "title": "Present Simple",
       "titleTr": "Geniş Zaman",
-      "summary": "Use the present simple for habits, routines and facts. Add -s/-es for he/she/it.",
+      "summary": "Use the present simple for habits, routines and facts. Add -s/-es for he/she/it.", "summaryTr": "Alışkanlıklar, rutinler ve genel gerçekler için kullanılır. He/she/it ile fiile -s ya da -es eklenir.",
       "rules": [
         "I/you/we/they work · he/she/it works",
         "Negative: don't / doesn't + base verb",
@@ -27,7 +27,7 @@
       "level": "A1",
       "title": "Articles: a / an / the",
       "titleTr": "Tanımlıklar",
-      "summary": "Use a/an for one thing mentioned for the first time; the when both speakers know which one.",
+      "summary": "Use a/an for one thing mentioned for the first time; the when both speakers know which one.", "summaryTr": "Bir şeyden ilk kez söz ederken a/an, iki tarafın da bildiği belirli bir şey için the kullanılır.",
       "rules": [
         "a + consonant sound: a book, a university",
         "an + vowel sound: an apple, an hour",
@@ -43,7 +43,7 @@
       "level": "A2",
       "title": "Past Simple",
       "titleTr": "Geçmiş Zaman",
-      "summary": "Use the past simple for finished actions at a specific time in the past (yesterday, in 2019, last week).",
+      "summary": "Use the past simple for finished actions at a specific time in the past (yesterday, in 2019, last week).", "summaryTr": "Geçmişte belli bir zamanda bitmiş işler için kullanılır: yesterday, in 2019, last week.",
       "rules": [
         "Regular: work → worked",
         "Irregular: go → went, see → saw",
@@ -60,7 +60,7 @@
       "level": "A2",
       "title": "Comparatives and Superlatives",
       "titleTr": "Karşılaştırma",
-      "summary": "Short adjectives take -er/-est; long adjectives take more/most.",
+      "summary": "Short adjectives take -er/-est; long adjectives take more/most.", "summaryTr": "Kısa sıfatlar -er/-est alır, uzun sıfatların önüne more/most gelir. Karşılaştırmada \"-den\" için than kullanılır.",
       "rules": [
         "cheap → cheaper → the cheapest",
         "expensive → more expensive → the most expensive",
@@ -76,7 +76,7 @@
       "level": "A2",
       "title": "Much / Many / A lot of",
       "titleTr": "Sayılabilen ve sayılamayan isimler",
-      "summary": "Many for countable nouns, much for uncountable nouns (mostly in questions and negatives).",
+      "summary": "Many for countable nouns, much for uncountable nouns (mostly in questions and negatives).", "summaryTr": "Sayılabilen isimlerle many, sayılamayanlarla much kullanılır. Much ve many en çok soru ve olumsuz cümlelerde geçer.",
       "rules": [
         "many books, many people",
         "much water, much advice, much information",
@@ -92,7 +92,7 @@
       "level": "B1",
       "title": "Present Perfect vs Past Simple",
       "titleTr": "Present Perfect ve Past Simple",
-      "summary": "Past simple = finished time (yesterday, in 2010). Present perfect = connection to now (ever, never, already, yet, since, for) with no finished time.",
+      "summary": "Past simple = finished time (yesterday, in 2010). Present perfect = connection to now (ever, never, already, yet, since, for) with no finished time.", "summaryTr": "Bitmiş bir zaman söyleniyorsa past simple, şimdiyle bağlantı varsa ve bitmiş zaman söylenmiyorsa present perfect kullanılır.",
       "rules": [
         "Finished time word → past simple: I saw him yesterday.",
         "Life experience / unfinished time → present perfect: I've seen that film.",
@@ -109,7 +109,7 @@
       "level": "B1",
       "title": "First Conditional",
       "titleTr": "Birinci tip koşul",
-      "summary": "Real future possibility: if + present simple, will + base verb.",
+      "summary": "Real future possibility: if + present simple, will + base verb.", "summaryTr": "Gerçekleşebilecek gelecek durumlar içindir: if + geniş zaman, will + fiil. If'ten hemen sonra will gelmez.",
       "rules": [
         "If it rains, we will stay inside.",
         "Don't use will after if."
@@ -124,7 +124,7 @@
       "level": "B1",
       "title": "Passive Voice",
       "titleTr": "Edilgen çatı",
-      "summary": "Use be + past participle when the action is more important than who does it.",
+      "summary": "Use be + past participle when the action is more important than who does it.", "summaryTr": "İşi kimin yaptığı değil, işin kendisi önemliyse kullanılır: be + fiilin üçüncü hâli.",
       "rules": [
         "Present: is made · Past: was made · Perfect: has been made",
         "by + agent only if important"
@@ -139,7 +139,7 @@
       "level": "B1",
       "title": "Gerund or Infinitive",
       "titleTr": "-ing mi to mu?",
-      "summary": "Some verbs take -ing (enjoy, avoid, suggest), others take to + verb (want, decide, hope).",
+      "summary": "Some verbs take -ing (enjoy, avoid, suggest), others take to + verb (want, decide, hope).", "summaryTr": "Bazı fiillerden sonra -ing (enjoy, avoid), bazılarından sonra to + fiil (want, decide) gelir. Edatlardan sonra her zaman -ing kullanılır.",
       "rules": [
         "enjoy/avoid/suggest/finish + -ing",
         "want/decide/plan/hope/refuse + to + verb",
@@ -156,7 +156,7 @@
       "level": "B2",
       "title": "Second and Third Conditionals",
       "titleTr": "İkinci ve üçüncü tip koşul",
-      "summary": "Second: unreal present (if + past, would + verb). Third: unreal past (if + had + V3, would have + V3).",
+      "summary": "Second: unreal present (if + past, would + verb). Third: unreal past (if + had + V3, would have + V3).", "summaryTr": "İkinci tip şu anki gerçek dışı durumları (if + past, would + fiil), üçüncü tip geçmişte olmamış durumları anlatır (if + had + V3, would have + V3).",
       "rules": [
         "If I had more time, I would travel.",
         "If I had known, I would have helped."
@@ -171,7 +171,7 @@
       "level": "B2",
       "title": "Relative Clauses",
       "titleTr": "İlgi cümlecikleri",
-      "summary": "who for people, which for things, whose for possession, where for places. Non-defining clauses use commas and never 'that'.",
+      "summary": "who for people, which for things, whose for possession, where for places. Non-defining clauses use commas and never 'that'.", "summaryTr": "İnsanlar için who, nesneler için which, sahiplik için whose, yerler için where kullanılır. Virgülle ayrılan ek bilgide that kullanılmaz.",
       "rules": [
         "The man who called…",
         "The book, which I loved, …",
@@ -187,7 +187,7 @@
       "level": "B2",
       "title": "Reported Speech",
       "titleTr": "Dolaylı anlatım",
-      "summary": "When the reporting verb is in the past, tenses usually move one step back.",
+      "summary": "When the reporting verb is in the past, tenses usually move one step back.", "summaryTr": "Aktarma fiili geçmişteyse zamanlar genellikle bir adım geriye gider: am → was, will → would.",
       "rules": [
         "'I am tired' → She said she was tired.",
         "'I will help' → He said he would help.",
@@ -203,7 +203,7 @@
       "level": "B2",
       "title": "Modals of Deduction",
       "titleTr": "Çıkarım kipleri",
-      "summary": "must = almost certain, might/could = possible, can't = almost certainly not. Past: must have + V3.",
+      "summary": "must = almost certain, might/could = possible, can't = almost certainly not. Past: must have + V3.", "summaryTr": "Must neredeyse kesin, might/could olası, can't neredeyse imkânsız demektir. Geçmiş için must have + V3 kullanılır.",
       "rules": [
         "She must be at home — the lights are on.",
         "He can't be hungry — he just ate.",
@@ -219,7 +219,7 @@
       "level": "C1",
       "title": "Negative Inversion",
       "titleTr": "Devrik yapı",
-      "summary": "After negative or limiting adverbials at the start (Never, Rarely, Not only, Hardly), use question word order.",
+      "summary": "After negative or limiting adverbials at the start (Never, Rarely, Not only, Hardly), use question word order.", "summaryTr": "Never, rarely, not only, hardly gibi olumsuz ya da sınırlayan bir sözle başlayan cümlede soru dizilişi kullanılır.",
       "rules": [
         "Never have I seen…",
         "Not only did she win, but…",
@@ -235,7 +235,7 @@
       "level": "C1",
       "title": "Mixed Conditionals",
       "titleTr": "Karışık koşul cümleleri",
-      "summary": "Mix past condition with present result (If I had taken the job, I would be rich now) or present condition with past result.",
+      "summary": "Mix past condition with present result (If I had taken the job, I would be rich now) or present condition with past result.", "summaryTr": "Geçmişteki bir koşulun şimdiki sonucunu ya da şimdiki bir koşulun geçmişteki sonucunu tek cümlede anlatır.",
       "rules": [
         "Past → present: If + had + V3, would + verb",
         "Present → past: If + past simple, would have + V3"
@@ -250,7 +250,7 @@
       "level": "C1",
       "title": "Participle Clauses",
       "titleTr": "Ortaç yapıları",
-      "summary": "Use -ing (active) or -ed (passive) clauses to make writing more concise; the subject must be the same.",
+      "summary": "Use -ing (active) or -ed (passive) clauses to make writing more concise; the subject must be the same.", "summaryTr": "Cümleyi kısaltmak için etken anlamda -ing, edilgen anlamda üçüncü hâl kullanılır. İki bölümün öznesi aynı olmalıdır.",
       "rules": [
         "Feeling tired, she went to bed.",
         "Built in 1900, the house needs repairs.",
@@ -265,7 +265,7 @@
       "level": "C2",
       "title": "The Subjunctive",
       "titleTr": "Dilek kipi",
-      "summary": "After verbs like insist, recommend, demand + that, use the base form for all subjects (formal English).",
+      "summary": "After verbs like insist, recommend, demand + that, use the base form for all subjects (formal English).", "summaryTr": "Resmî İngilizcede insist, recommend, demand + that'ten sonra bütün öznelerle fiilin yalın hâli kullanılır.",
       "rules": [
         "I insist that he be present.",
         "It is essential that she arrive on time.",
@@ -280,7 +280,7 @@
       "level": "C2",
       "title": "Advanced Emphasis and Ellipsis",
       "titleTr": "İleri vurgu yapıları",
-      "summary": "Cleft sentences, fronting and ellipsis add emphasis and avoid repetition.",
+      "summary": "Cleft sentences, fronting and ellipsis add emphasis and avoid repetition.", "summaryTr": "Vurgu yapmak ve tekrardan kaçınmak için cümle bölünür, öğe başa alınır ya da tekrar eden bölüm atılır.",
       "rules": [
         "What I need is time. (cleft)",
         "Try as he might, he couldn't open it. (fronting)",
