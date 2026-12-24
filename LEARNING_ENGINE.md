@@ -26,6 +26,9 @@ Graduation enters FSRS with rating by errors: 0 → Good, 1 → Hard, ≥2 → A
 ## Teaching trial (`teachingTrial.ts`)
 For ten words the loop is: 0 plan · 1 typed with a letter skeleton (always assisted) · 2 understand · 3 hear · 4 unaided recall · 5 the pack's unseen `transfer` sentence without a Turkish gloss · 6 a described situation. The number of questions matches the standard loop.
 
+## Successive relearning (`relearn.ts`, `relearnWords.ts`)
+The Lasting tab: recall each word once without a hint on day 0, then again after 1, 3 and 7 days. Sessions 1–2 ask Turkish → English, 3–4 a typed cloze. A new word enters FSRS at its first success (Good, or Hard after a mistake). On later days the first answer is a normal review; retries count as practice.
+
 ## Reviews
 - Flashcards: learner self-rates; FSRS schedules. Self-ratings do **not** change Word DNA (not objective evidence).
 - Active recall (`reviewKinds`): asks for typed recall until the latest review of that word was correct, typed and unassisted. The next review then checks the weakest DNA channel. Rating = wrong → Again, typo → Hard, else Good, or Easy after two fast unaided answers at least a day apart (`recallPace.ts`).

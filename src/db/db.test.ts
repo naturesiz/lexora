@@ -171,7 +171,7 @@ it('preserves v3 history and round trips only explicitly tagged Nature quick rev
     await repo.recordAnswer('p', q, answer, 'review', undefined, '2026-01-01')
     await repo.recordAnswer('p', { ...q, uid: 'regular' }, answer, 'review')
     const saved = await exportBackup('p')
-    expect(saved.schemaVersion).toBe(6)
+    expect(saved.schemaVersion).toBe(7)
     const parsed = parseBackup(JSON.stringify(saved))
     if (!parsed.ok) throw new Error(parsed.error)
     const tagged = parsed.data.attempts.filter(a => a.natureReview)

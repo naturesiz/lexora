@@ -325,3 +325,11 @@ There are 92 stories instead of 68. The 24 new ones have five paragraphs, a Turk
 The short stories of the Nature pack still have no marked words, so their words are met but not asked again from the story.
 
 Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to every new recording.
+
+## Lasting tab (v0.25.0)
+
+A new main tab teaches up to five chosen words by successive relearning. Day one shows the word, its scene and an optional field for the learner's own link. Then the word is typed from its Turkish meaning and returns until it succeeds without a hint. The same happens 1, 3 and 7 days later, on the last two days inside a sentence. The tab counts first answers on later days and shows the result from ten answers on. Today shows a reminder when words wait.
+
+Words of the teaching trial cannot be added. Nature keeps its three words and daily review. Words started in the tab are not taught again in Learn and do not join the daily Nature review.
+
+Checked with unit tests and Chromium E2E on desktop and iPhone 13 sizes. Not verified: physical iPad behavior and whether the method works better for this learner.

@@ -26,7 +26,7 @@ it('keeps v4 word states, records the first technique only and round trips it', 
 
   await db.profiles.add(newProfile('p', 'Mira', '#123'))
   const backup = await exportBackup('p')
-  expect(backup.schemaVersion).toBe(6)
+  expect(backup.schemaVersion).toBe(7)
   const parsed = parseBackup(JSON.stringify(backup))
   expect(parsed.ok && parsed.data.wordStates.find(s => s.wordId === 'bias')?.technique).toBe('plan-1')
   expect(parseBackup(JSON.stringify({ ...backup, schemaVersion: 4 })).ok).toBe(true)

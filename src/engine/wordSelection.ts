@@ -27,7 +27,8 @@ export function selectNewWords(
 export function freshWords(words: Word[], states: Map<string, WordState>) {
   return words.filter((w) => {
     const s = states.get(w.id)
-    return !s || (s.status === 'new' && s.introducedAt == null)
+    // A word waiting in the Lasting tab is taught there.
+    return !s || (!s.relearn && s.status === 'new' && s.introducedAt == null)
   })
 }
 

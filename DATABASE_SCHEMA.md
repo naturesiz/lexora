@@ -55,3 +55,7 @@ Learning reset clears word states (including favourites), review logs, daily tot
 Keep stores and indexes unchanged. Word states may carry optional `natureStreak`, the days in a row a word was written without help in the Nature review. It starts with the next review. Profile settings may carry optional `natureReview` (`daily` or `spaced`). Export schema 6 and accept schemas 1–6. Earlier clients cannot import version 6 backups.
 
 `meta` also holds `backup:<profileId>` (last backup and reminder dates of this device) and `progress:<profileId>` (cached totals). Neither is exported. Both are removed with the profile.
+
+## Version 7
+
+Keep stores and indexes unchanged. Word states may carry optional `relearn`: `sessions` (local day and whether the first try succeeded), `missed` (last day with a mistake or hint) and `cue` (the learner's own link). It is set only in the Lasting tab. Export schema 7 and accept schemas 1–7. Earlier clients cannot import version 7 backups.

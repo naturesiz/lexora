@@ -970,7 +970,7 @@ test('settings open over a lesson and return to the same step', async ({ page })
 })
 
 test('settings are one tap away on every main screen and keep it open', async ({ page }) => {
-  for (const path of ['', 'learn', 'practice', 'practice/stories', 'progress', 'words', 'words/family']) {
+  for (const path of ['', 'learn', 'lasting', 'practice', 'practice/stories', 'progress', 'words', 'words/family']) {
     await page.goto('/#/' + path)
     await button(page, 'Settings').click()
     const settings = page.getByRole('dialog', { name: 'Settings' })
@@ -1068,4 +1068,50 @@ test('reading offers new passages in the next session and keeps English titles i
     await page.goto('/#/')
   }
   expect(read).toHaveLength(4)
+})
+
+test('the Lasting tab teaches chosen words, asks until recalled and returns on a later day', async ({ page }) => {
+  await page.goto('/#/lasting')
+  await expect(page.getByRole('checkbox', { checked: true })).toHaveCount(3)
+  for (let i = 0; i < 3; i++) await page.getByRole('checkbox', { checked: true }).first().click()
+  // Words of the teaching trial cannot be moved to another method.
+  await page.getByRole('searchbox').fill('reluctant')
+  await expect(page.getByRole('checkbox')).toHaveCount(0)
+  for (const word of ['family', 'kitchen']) {
+    await page.getByRole('searchbox').fill(word)
+    await page.getByRole('checkbox', { name: new RegExp('^' + word) }).check()
+  }
+  await button(page, 'Start with 2 words').click()
+  for (let i = 0; i < 2; i++) {
+    const word = (await page.locator('.present-word').textContent())!
+    await page.getByLabel('What does this word remind you of?').fill('link for ' + word)
+    await button(page, "I'm ready").click()
+    await expect(page.locator('.present-word', { hasText: word })).toHaveCount(0)
+  }
+  const write = async (wrong: boolean) => {
+    const word = await page.locator('.q-prompt').textContent() === 'aile' ? 'family' : 'kitchen'
+    await page.locator('.typed input').fill(wrong ? 'zzz' : word)
+    await button(page, 'Check').click()
+    await expect(page.locator('.feedback')).toContainText('Your link: link for ' + word)
+    await button(page, 'Continue').click()
+  }
+  await write(true)
+  await write(false)
+  await write(false)
+  await expect(page.getByText('At the first try · 1/2')).toBeVisible()
+  await page.locator('.btn-primary').click()
+  await expect(page.getByText('No words are waiting today.')).toBeVisible()
+  await expect(page.getByText(/1\/4 days/)).toHaveCount(2)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+
+  await page.clock.setFixedTime(new Date(Date.now() + 86400000))
+  await page.goto('/#/')
+  await page.reload()
+  await page.getByRole('link', { name: 'Lasting learning · 2 words' }).click()
+  await button(page, 'Start with 2 words').first().click()
+  await write(false)
+  await write(false)
+  await page.locator('.btn-primary').click()
+  await expect(page.getByText(/2\/4 days/)).toHaveCount(2)
+  await expect(page.getByText('Not enough data yet · 2/10 answers')).toBeVisible()
 })

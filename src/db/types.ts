@@ -74,6 +74,16 @@ export interface DnaChannel {
 export type DnaKey = 'recognition' | 'recall' | 'listening' | 'usage'
 export type WordDna = Record<DnaKey, DnaChannel>
 
+/** Progress in the Lasting tab (engine/relearn.ts). Days are local calendar keys. */
+export interface Relearn {
+  /** One entry per day the word was written from memory. `first`: on the first try, without a hint. */
+  sessions: { day: string; first: boolean }[]
+  /** Last day with a mistake or a hint. */
+  missed?: string
+  /** The learner's own link to the word. */
+  cue?: string
+}
+
 export type WordStatus = 'new' | 'learning' | 'review' | 'suspended'
 
 export interface WordState {
@@ -85,6 +95,8 @@ export interface WordState {
   natureStreak?: number
   /** How the word was first taught. Absent for words started before v0.10. */
   technique?: 'standard' | 'plan-1'
+  /** Set while the word is in the Lasting tab and kept after it is finished. Absent before v0.25. */
+  relearn?: Relearn
   status: WordStatus
   /** Index of the next step in the in-session learning loop (see engine/learningLoop.ts). */
   stage: number
