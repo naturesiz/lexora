@@ -2,7 +2,7 @@
   "id": "core-vocab-b2",
   "kind": "vocabulary",
   "title": "Core Vocabulary B2",
-  "version": 3,
+  "version": 4,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -3794,6 +3794,1181 @@
           "It belonged to the museum"
         ],
         "ex": 3
+      }
+    },
+    {
+      "id": "abandon",
+      "word": "abandon",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/əˈbændən/",
+      "tr": "terk etmek, vazgeçmek",
+      "definition": "to leave someone or something for ever, or to stop doing something",
+      "examples": [
+        "They had to {abandon} the car in the snow.",
+        "The village was {abandoned} after the river dried up.",
+        "We {abandoned} the search when night fell.",
+        "She never {abandoned} hope of finding her brother."
+      ],
+      "examplesTr": [
+        "Arabayı karda terk etmek zorunda kaldılar.",
+        "Nehir kuruyunca köy terk edildi.",
+        "Gece olunca aramayı bıraktık.",
+        "Kardeşini bulma umudundan hiç vazgeçmedi."
+      ],
+      "synonyms": [
+        "leave"
+      ],
+      "antonyms": [
+        "keep"
+      ],
+      "family": [
+        "abandoned (adj)"
+      ],
+      "collocations": [
+        "abandon a plan",
+        "abandon ship",
+        "abandon hope"
+      ],
+      "check": {
+        "q": "Why did people leave the village?",
+        "options": [
+          "There was no water",
+          "There was too much snow",
+          "A search party told them to go"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "accomplish",
+      "word": "accomplish",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "business",
+        "academic"
+      ],
+      "ipa": "/əˈkʌmplɪʃ/",
+      "tr": "başarmak, yerine getirmek",
+      "definition": "to succeed in doing something",
+      "examples": [
+        "We {accomplished} more in one day than in the whole week.",
+        "Shouting will not {accomplish} anything.",
+        "She {accomplished} her goal of running a marathon at sixty.",
+        "The crew {accomplished} the repair without stopping the train."
+      ],
+      "examplesTr": [
+        "Bir günde bütün haftadan daha çok iş başardık.",
+        "Bağırmak hiçbir işe yaramaz.",
+        "Altmış yaşında maraton koşma hedefini gerçekleştirdi.",
+        "Ekip onarımı treni durdurmadan tamamladı."
+      ],
+      "synonyms": [
+        "achieve"
+      ],
+      "antonyms": [
+        "fail"
+      ],
+      "family": [
+        "accomplishment (n)",
+        "accomplished (adj)"
+      ],
+      "collocations": [
+        "accomplish a task",
+        "accomplish a goal"
+      ],
+      "check": {
+        "q": "What was special about the runner?",
+        "options": [
+          "Her age",
+          "Her speed",
+          "She stopped a train on the way"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "accuse",
+      "word": "accuse",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/əˈkjuːz/",
+      "tr": "suçlamak",
+      "definition": "to say that someone has done something wrong",
+      "examples": [
+        "He {accused} me of taking his pen.",
+        "The mayor was {accused} of lying to the public.",
+        "Don't {accuse} anyone before you check the camera.",
+        "She was falsely {accused}, and it took years to clear her name."
+      ],
+      "examplesTr": [
+        "Kalemini almakla beni suçladı.",
+        "Belediye başkanı halka yalan söylemekle suçlandı.",
+        "Kameraya bakmadan kimseyi suçlama.",
+        "Haksız yere suçlandı ve adını temize çıkarmak yıllar aldı."
+      ],
+      "synonyms": [
+        "blame"
+      ],
+      "antonyms": [
+        "defend"
+      ],
+      "family": [
+        "accusation (n)",
+        "accused (adj)"
+      ],
+      "collocations": [
+        "accuse someone of",
+        "falsely accuse"
+      ],
+      "check": {
+        "q": "What should you do first?",
+        "options": [
+          "Look at the camera film",
+          "Ask the mayor",
+          "Clear your own name in public"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "adjust",
+      "word": "adjust",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "technology",
+        "general"
+      ],
+      "ipa": "/əˈdʒʌst/",
+      "tr": "ayarlamak, alışmak",
+      "definition": "to change something slightly so that it fits or works better",
+      "examples": [
+        "She {adjusted} the mirror before driving off.",
+        "It takes your eyes a minute to {adjust} to the dark.",
+        "You can {adjust} the height of this chair.",
+        "We {adjusted} the recipe because the oven was too hot."
+      ],
+      "examplesTr": [
+        "Hareket etmeden önce aynayı ayarladı.",
+        "Gözlerinin karanlığa alışması bir dakika sürer.",
+        "Bu sandalyenin yüksekliğini ayarlayabilirsin.",
+        "Fırın fazla sıcak olduğu için tarifi biraz değiştirdik."
+      ],
+      "synonyms": [
+        "adapt"
+      ],
+      "antonyms": [],
+      "family": [
+        "adjustment (n)",
+        "adjustable (adj)"
+      ],
+      "collocations": [
+        "adjust the volume",
+        "adjust to",
+        "adjust your seat"
+      ],
+      "check": {
+        "q": "Why was the recipe changed?",
+        "options": [
+          "The oven was very hot",
+          "The chair was too high",
+          "It was too dark to read it"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "attract",
+      "word": "attract",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general",
+        "science"
+      ],
+      "ipa": "/əˈtrækt/",
+      "tr": "çekmek, ilgisini çekmek",
+      "definition": "to make someone or something come nearer or feel interested",
+      "examples": [
+        "The light {attracts} insects.",
+        "The festival {attracted} visitors from forty countries.",
+        "He waved his arms to {attract} the pilot's attention.",
+        "Low prices {attract} customers, but good service keeps them."
+      ],
+      "examplesTr": [
+        "Işık böcekleri çeker.",
+        "Festival kırk ülkeden ziyaretçi çekti.",
+        "Pilotun dikkatini çekmek için kollarını salladı.",
+        "Düşük fiyat müşteri çeker ama onları elde tutan iyi hizmettir."
+      ],
+      "synonyms": [
+        "draw"
+      ],
+      "antonyms": [
+        "repel"
+      ],
+      "family": [
+        "attraction (n)",
+        "attractive (adj)"
+      ],
+      "collocations": [
+        "attract attention",
+        "attract tourists",
+        "attract customers"
+      ],
+      "check": {
+        "q": "What makes customers come back?",
+        "options": [
+          "Good service",
+          "Low prices",
+          "Waving at them in the street"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "convince",
+      "word": "convince",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general",
+        "academic"
+      ],
+      "ipa": "/kənˈvɪns/",
+      "tr": "ikna etmek, inandırmak",
+      "definition": "to make someone believe that something is true",
+      "examples": [
+        "He {convinced} the judge that he was innocent.",
+        "Nothing could {convince} her that spiders are harmless.",
+        "The photos {convinced} me to visit the island.",
+        "Your numbers don't {convince} the bank."
+      ],
+      "examplesTr": [
+        "Hâkimi masum olduğuna inandırdı.",
+        "Örümceklerin zararsız olduğuna onu hiçbir şey inandıramadı.",
+        "Fotoğraflar beni adayı ziyaret etmeye ikna etti.",
+        "Rakamlarınız bankayı ikna etmiyor."
+      ],
+      "synonyms": [
+        "persuade"
+      ],
+      "antonyms": [],
+      "family": [
+        "convincing (adj)",
+        "convinced (adj)"
+      ],
+      "collocations": [
+        "convince someone that",
+        "try to convince"
+      ],
+      "check": {
+        "q": "What does she still believe?",
+        "options": [
+          "Spiders are dangerous",
+          "The judge was wrong",
+          "Photos of islands are always false"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "deny",
+      "word": "deny",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/dɪˈnaɪ/",
+      "tr": "inkâr etmek, reddetmek",
+      "definition": "to say that something is not true",
+      "examples": [
+        "She {denied} eating the chocolate, with chocolate on her face.",
+        "The company {denies} that its product is dangerous.",
+        "Nobody can {deny} that the winters are getting warmer.",
+        "He was {denied} entry because his passport had expired."
+      ],
+      "examplesTr": [
+        "Yüzünde çikolatayla, çikolatayı yediğini inkâr etti.",
+        "Şirket ürününün tehlikeli olduğunu reddediyor.",
+        "Kışların ısındığını kimse inkâr edemez.",
+        "Pasaportunun süresi dolduğu için girişine izin verilmedi."
+      ],
+      "synonyms": [
+        "reject"
+      ],
+      "antonyms": [
+        "admit"
+      ],
+      "family": [
+        "denial (n)",
+        "denied (v, past)"
+      ],
+      "collocations": [
+        "deny a claim",
+        "deny responsibility",
+        "deny access"
+      ],
+      "check": {
+        "q": "Why couldn't he enter the country?",
+        "options": [
+          "His passport was out of date",
+          "He carried a dangerous product",
+          "The winter weather closed the airport"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "emerge",
+      "word": "emerge",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "science",
+        "general"
+      ],
+      "ipa": "/ɪˈmɜːdʒ/",
+      "tr": "ortaya çıkmak",
+      "definition": "to come out from somewhere or become known",
+      "examples": [
+        "The sun {emerged} from behind the clouds.",
+        "A bear {emerged} from the cave, thin and hungry.",
+        "It later {emerged} that the painting was a copy.",
+        "New problems {emerged} during the second test."
+      ],
+      "examplesTr": [
+        "Güneş bulutların arkasından çıktı.",
+        "Mağaradan zayıf ve aç bir ayı çıktı.",
+        "Tablonun kopya olduğu sonradan ortaya çıktı.",
+        "İkinci testte yeni sorunlar ortaya çıktı."
+      ],
+      "synonyms": [
+        "appear"
+      ],
+      "antonyms": [
+        "disappear"
+      ],
+      "family": [
+        "emergence (n)",
+        "emerging (adj)"
+      ],
+      "collocations": [
+        "emerge from",
+        "new facts emerge",
+        "emerging market"
+      ],
+      "check": {
+        "q": "What did people learn about the painting?",
+        "options": [
+          "It wasn't the original",
+          "A bear had damaged it",
+          "It showed the sun and some clouds"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "enforce",
+      "word": "enforce",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/ɪnˈfɔːs/",
+      "tr": "uygulatmak, uymaya zorlamak",
+      "definition": "to make people obey a rule or law",
+      "examples": [
+        "The police {enforce} the speed limit with cameras.",
+        "A rule is useless if nobody {enforces} it.",
+        "The library strictly {enforces} silence.",
+        "Mum {enforced} the \"no phones at dinner\" rule for everyone, even Dad."
+      ],
+      "examplesTr": [
+        "Polis hız sınırına kameralarla uyulmasını sağlıyor.",
+        "Uygulatan yoksa kural işe yaramaz.",
+        "Kütüphane sessizlik kuralını sıkı biçimde uygulatır.",
+        "Annem \"yemekte telefon yok\" kuralını herkese, babama bile uygulattı."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "enforcement (n)"
+      ],
+      "collocations": [
+        "enforce a law",
+        "enforce a rule",
+        "strictly enforce"
+      ],
+      "check": {
+        "q": "Who had to follow the dinner rule?",
+        "options": [
+          "The whole family",
+          "Only the children",
+          "Guests who talked too loudly in the library"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "exceed",
+      "word": "exceed",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "business",
+        "science"
+      ],
+      "ipa": "/ɪkˈsiːd/",
+      "tr": "aşmak",
+      "definition": "to be more than a number or limit",
+      "examples": [
+        "Your bag must not {exceed} ten kilos.",
+        "Sales {exceeded} our expectations.",
+        "He was fined for {exceeding} the speed limit.",
+        "The cost will probably {exceed} two million pounds."
+      ],
+      "examplesTr": [
+        "Çantanız on kiloyu aşmamalı.",
+        "Satışlar beklentilerimizi aştı.",
+        "Hız sınırını aştığı için ceza aldı.",
+        "Maliyet büyük ihtimalle iki milyon sterlini aşacak."
+      ],
+      "synonyms": [
+        "go beyond"
+      ],
+      "antonyms": [],
+      "family": [
+        "excess (n)",
+        "excessive (adj)"
+      ],
+      "collocations": [
+        "exceed the limit",
+        "exceed expectations",
+        "exceed the budget"
+      ],
+      "check": {
+        "q": "What do we learn about sales?",
+        "options": [
+          "They were better than expected",
+          "They stopped",
+          "They cost the company two million pounds"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "interpret",
+      "word": "interpret",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "academic",
+        "travel"
+      ],
+      "ipa": "/ɪnˈtɜːprɪt/",
+      "tr": "yorumlamak, sözlü çeviri yapmak",
+      "definition": "to explain the meaning of something, or to translate speech",
+      "examples": [
+        "Everyone {interprets} this painting differently.",
+        "I {interpreted} his silence as a \"no\".",
+        "Her daughter {interprets} for her at the hospital.",
+        "It is easy to {interpret} the data in the wrong way."
+      ],
+      "examplesTr": [
+        "Bu tabloyu herkes farklı yorumlar.",
+        "Sessizliğini \"hayır\" olarak yorumladım.",
+        "Hastanede kızı onun için çeviri yapıyor.",
+        "Verileri yanlış yorumlamak kolaydır."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "interpretation (n)",
+        "interpreter (n)"
+      ],
+      "collocations": [
+        "interpret data",
+        "interpret a dream",
+        "interpret for someone"
+      ],
+      "check": {
+        "q": "How does the daughter help at the hospital?",
+        "options": [
+          "She translates",
+          "She paints",
+          "She collects data for the doctors"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "pursue",
+      "word": "pursue",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general",
+        "academic"
+      ],
+      "ipa": "/pəˈsjuː/",
+      "tr": "peşinden gitmek, sürdürmek",
+      "definition": "to follow something or try to get it over a long time",
+      "examples": [
+        "She left the bank to {pursue} a career in music.",
+        "Two officers {pursued} the thief over the roofs.",
+        "He is {pursuing} a degree in law.",
+        "We decided not to {pursue} the matter any further."
+      ],
+      "examplesTr": [
+        "Müzik kariyerinin peşinden gitmek için bankadan ayrıldı.",
+        "İki polis hırsızı çatıların üzerinden kovaladı.",
+        "Hukuk okuyor.",
+        "Konunun daha fazla üstüne gitmemeye karar verdik."
+      ],
+      "synonyms": [
+        "chase"
+      ],
+      "antonyms": [
+        "give up"
+      ],
+      "family": [
+        "pursuit (n)"
+      ],
+      "collocations": [
+        "pursue a career",
+        "pursue a dream",
+        "pursue a suspect"
+      ],
+      "check": {
+        "q": "Why did she leave the bank?",
+        "options": [
+          "To become a musician",
+          "To study law",
+          "Because a thief had run over the roof"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "crisis",
+      "word": "crisis",
+      "pos": "noun",
+      "level": "B2",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/ˈkraɪsɪs/",
+      "tr": "kriz",
+      "definition": "a time of great danger or difficulty",
+      "examples": [
+        "The {crisis} closed half of the shops in our street.",
+        "She stays calm in a {crisis}.",
+        "The water {crisis} began after three dry winters.",
+        "A government in {crisis} needs honest advisers."
+      ],
+      "examplesTr": [
+        "Kriz sokağımızdaki dükkânların yarısını kapattı.",
+        "Kriz anında sakin kalır.",
+        "Su krizi üç kurak kıştan sonra başladı.",
+        "Kriz içindeki bir hükümetin dürüst danışmanlara ihtiyacı vardır."
+      ],
+      "synonyms": [
+        "emergency"
+      ],
+      "antonyms": [],
+      "family": [
+        "crises (n, plural)",
+        "critical (adj)"
+      ],
+      "collocations": [
+        "economic crisis",
+        "in a crisis",
+        "crisis meeting"
+      ],
+      "check": {
+        "q": "What caused the water problem?",
+        "options": [
+          "A lack of rain",
+          "The closing of the shops",
+          "The government's advisers were not honest"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "influence",
+      "word": "influence",
+      "pos": "noun",
+      "level": "B2",
+      "categories": [
+        "general",
+        "academic"
+      ],
+      "ipa": "/ˈɪnfluəns/",
+      "tr": "etki, nüfuz",
+      "definition": "the power to change how people think or act",
+      "examples": [
+        "His grandmother had a great {influence} on him.",
+        "You can hear the {influence} of jazz in her songs.",
+        "She used her {influence} to save the old theatre.",
+        "His new friends are a bad {influence}."
+      ],
+      "examplesTr": [
+        "Büyükannesinin onun üzerinde büyük etkisi vardı.",
+        "Şarkılarında cazın etkisini duyabilirsin.",
+        "Nüfuzunu eski tiyatroyu kurtarmak için kullandı.",
+        "Yeni arkadaşlarının ona kötü etkisi var."
+      ],
+      "synonyms": [
+        "effect"
+      ],
+      "antonyms": [],
+      "family": [
+        "influential (adj)"
+      ],
+      "collocations": [
+        "have an influence on",
+        "good influence",
+        "under the influence of"
+      ],
+      "check": {
+        "q": "What happened to the old theatre?",
+        "options": [
+          "It was saved",
+          "It was sold",
+          "It became a place for jazz concerts"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "obstacle",
+      "word": "obstacle",
+      "pos": "noun",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈɒbstəkl/",
+      "tr": "engel",
+      "definition": "something that makes it difficult to go on",
+      "examples": [
+        "Money was the biggest {obstacle} to her plan.",
+        "The horse jumped over every {obstacle}.",
+        "Language is no {obstacle} when two people want to talk.",
+        "The robot can see {obstacles} and go around them."
+      ],
+      "examplesTr": [
+        "Planının önündeki en büyük engel paraydı.",
+        "At her engelin üzerinden atladı.",
+        "İki insan konuşmak isteyince dil engel değildir.",
+        "Robot engelleri görüp etraflarından dolaşabiliyor."
+      ],
+      "synonyms": [
+        "barrier"
+      ],
+      "antonyms": [],
+      "family": [
+        "obstacles (n, plural)"
+      ],
+      "collocations": [
+        "overcome an obstacle",
+        "main obstacle",
+        "obstacle course"
+      ],
+      "check": {
+        "q": "What does the robot do when something is in its way?",
+        "options": [
+          "It goes around it",
+          "It jumps over it",
+          "It stops and waits for money"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "reputation",
+      "word": "reputation",
+      "pos": "noun",
+      "level": "B2",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/ˌrepjuˈteɪʃn/",
+      "tr": "itibar, ün",
+      "definition": "what people think of someone or something",
+      "examples": [
+        "The restaurant has a {reputation} for slow service.",
+        "One lie ruined his {reputation}.",
+        "She built her {reputation} over thirty years.",
+        "The hotel's good {reputation} brings guests from abroad."
+      ],
+      "examplesTr": [
+        "Restoran yavaş servisiyle ünlüdür.",
+        "Tek bir yalan itibarını mahvetti.",
+        "İtibarını otuz yılda kazandı.",
+        "Otelin iyi ünü yurt dışından misafir getiriyor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reputable (adj)"
+      ],
+      "collocations": [
+        "good reputation",
+        "ruin a reputation",
+        "reputation for"
+      ],
+      "check": {
+        "q": "What destroyed his good name?",
+        "options": [
+          "A lie",
+          "Slow service",
+          "Thirty years of work without a holiday"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "strategy",
+      "word": "strategy",
+      "pos": "noun",
+      "level": "B2",
+      "categories": [
+        "business"
+      ],
+      "ipa": "/ˈstrætədʒi/",
+      "tr": "strateji",
+      "definition": "a plan for reaching a goal over time",
+      "examples": [
+        "Their {strategy} was to tire the other team.",
+        "We need a new {strategy} to win back young readers.",
+        "Her {strategy} for exams is to answer the easy questions first.",
+        "Selling cheaply is not a long-term {strategy}."
+      ],
+      "examplesTr": [
+        "Stratejileri öteki takımı yormaktı.",
+        "Genç okurları geri kazanmak için yeni bir stratejiye ihtiyacımız var.",
+        "Sınav stratejisi önce kolay soruları cevaplamak.",
+        "Ucuza satmak uzun vadeli bir strateji değildir."
+      ],
+      "synonyms": [
+        "plan"
+      ],
+      "antonyms": [],
+      "family": [
+        "strategic (adj)",
+        "strategies (n, plural)"
+      ],
+      "collocations": [
+        "business strategy",
+        "long-term strategy",
+        "winning strategy"
+      ],
+      "check": {
+        "q": "What does she do in an exam?",
+        "options": [
+          "She begins with the easy questions",
+          "She reads slowly",
+          "She waits until the others are tired"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "crucial",
+      "word": "crucial",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/ˈkruːʃl/",
+      "tr": "çok önemli, belirleyici",
+      "definition": "extremely important because everything depends on it",
+      "examples": [
+        "The first ten minutes are {crucial} after a heart attack.",
+        "He missed the penalty at the {crucial} moment.",
+        "Bees play a {crucial} role in growing food.",
+        "Her signature was {crucial}; without it the contract meant nothing."
+      ],
+      "examplesTr": [
+        "Kalp krizinden sonra ilk on dakika çok önemlidir.",
+        "Belirleyici anda penaltıyı kaçırdı.",
+        "Arılar gıda üretiminde çok önemli bir rol oynar.",
+        "İmzası belirleyiciydi; o olmadan sözleşmenin hiçbir anlamı yoktu."
+      ],
+      "synonyms": [
+        "vital"
+      ],
+      "antonyms": [
+        "unimportant"
+      ],
+      "family": [
+        "crucially (adv)"
+      ],
+      "collocations": [
+        "crucial moment",
+        "crucial role",
+        "crucial to"
+      ],
+      "check": {
+        "q": "What was missing without her?",
+        "options": [
+          "A signature",
+          "A witness",
+          "Ten minutes of the match"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "diverse",
+      "word": "diverse",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "academic",
+        "general"
+      ],
+      "ipa": "/daɪˈvɜːs/",
+      "tr": "çeşitli, farklı",
+      "definition": "made up of many different kinds",
+      "examples": [
+        "Our neighbourhood is very {diverse}: nine languages in one street.",
+        "The rainforest is home to {diverse} plants and animals.",
+        "She has {diverse} interests, from chess to boxing.",
+        "A {diverse} team notices more mistakes."
+      ],
+      "examplesTr": [
+        "Mahallemizde çok çeşitli insanlar yaşıyor: bir sokakta dokuz dil.",
+        "Yağmur ormanı çok çeşitli bitki ve hayvana ev sahipliği yapar.",
+        "Satrançtan boksa kadar çok farklı ilgi alanları var.",
+        "Farklı insanlardan oluşan bir ekip daha çok hata fark eder."
+      ],
+      "synonyms": [
+        "varied"
+      ],
+      "antonyms": [
+        "uniform"
+      ],
+      "family": [
+        "diversity (n)",
+        "diversify (v)"
+      ],
+      "collocations": [
+        "diverse group",
+        "culturally diverse",
+        "diverse range"
+      ],
+      "check": {
+        "q": "How do we know the street is mixed?",
+        "options": [
+          "People speak many languages",
+          "Everyone boxes",
+          "There are plants outside every house"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "significant",
+      "word": "significant",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/sɪɡˈnɪfɪkənt/",
+      "tr": "önemli, kayda değer",
+      "definition": "large or important enough to be noticed",
+      "examples": [
+        "There has been a {significant} rise in food prices.",
+        "The study found no {significant} difference between the two drugs.",
+        "She made a {significant} contribution to science.",
+        "A {significant} number of patients never return."
+      ],
+      "examplesTr": [
+        "Gıda fiyatlarında kayda değer bir artış oldu.",
+        "Araştırma iki ilaç arasında kayda değer bir fark bulmadı.",
+        "Bilime önemli bir katkıda bulundu.",
+        "Hastaların önemli bir kısmı bir daha gelmiyor."
+      ],
+      "synonyms": [
+        "considerable"
+      ],
+      "antonyms": [
+        "insignificant"
+      ],
+      "family": [
+        "significance (n)",
+        "significantly (adv)"
+      ],
+      "collocations": [
+        "significant change",
+        "significant difference",
+        "significant number"
+      ],
+      "check": {
+        "q": "What did the study show about the drugs?",
+        "options": [
+          "They work about equally well",
+          "One is dangerous",
+          "Food makes both of them stronger"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "sufficient",
+      "word": "sufficient",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/səˈfɪʃnt/",
+      "tr": "yeterli",
+      "definition": "as much as you need",
+      "examples": [
+        "We have {sufficient} food for three days.",
+        "There wasn't {sufficient} evidence to arrest him.",
+        "Six hours of sleep is not {sufficient} for a child.",
+        "Give yourself {sufficient} time to reach the airport."
+      ],
+      "examplesTr": [
+        "Üç gün yetecek yiyeceğimiz var.",
+        "Onu tutuklamak için yeterli kanıt yoktu.",
+        "Altı saat uyku bir çocuk için yeterli değildir.",
+        "Havaalanına varmak için kendine yeterli zaman bırak."
+      ],
+      "synonyms": [
+        "enough"
+      ],
+      "antonyms": [
+        "insufficient"
+      ],
+      "family": [
+        "sufficiently (adv)"
+      ],
+      "collocations": [
+        "sufficient time",
+        "sufficient evidence",
+        "self-sufficient"
+      ],
+      "check": {
+        "q": "Why was he not arrested?",
+        "options": [
+          "Too little evidence",
+          "He was at the airport",
+          "He was only a child"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "suspicious",
+      "word": "suspicious",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/səˈspɪʃəs/",
+      "tr": "şüpheli, kuşkulu",
+      "definition": "feeling or causing the feeling that something is wrong",
+      "examples": [
+        "A {suspicious} package was found at the station.",
+        "My cat is {suspicious} of every new chair.",
+        "It is {suspicious} that he knew the answer before the question.",
+        "She became {suspicious} when the price was too good."
+      ],
+      "examplesTr": [
+        "İstasyonda şüpheli bir paket bulundu.",
+        "Kedim her yeni sandalyeye kuşkuyla yaklaşır.",
+        "Soru sorulmadan cevabı bilmesi şüpheli.",
+        "Fiyat fazla iyi olunca kuşkulandı."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "trusting"
+      ],
+      "family": [
+        "suspicion (n)",
+        "suspect (v)",
+        "suspiciously (adv)"
+      ],
+      "collocations": [
+        "suspicious of",
+        "suspicious package",
+        "look suspicious"
+      ],
+      "check": {
+        "q": "What made her doubt the offer?",
+        "options": [
+          "The low price",
+          "The package",
+          "A new chair for her cat"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "merely",
+      "word": "merely",
+      "pos": "adverb",
+      "level": "B2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈmɪəli/",
+      "tr": "yalnızca, sadece",
+      "definition": "only, and nothing more",
+      "examples": [
+        "It was {merely} a joke.",
+        "He is not {merely} a singer; he writes the music too.",
+        "She {merely} smiled and closed the door.",
+        "The pill {merely} hides the pain; it does not cure it."
+      ],
+      "examplesTr": [
+        "Yalnızca bir şakaydı.",
+        "O yalnızca bir şarkıcı değil, müziği de yazıyor.",
+        "Yalnızca gülümsedi ve kapıyı kapattı.",
+        "Hap ağrıyı yalnızca gizler, iyileştirmez."
+      ],
+      "synonyms": [
+        "only"
+      ],
+      "antonyms": [],
+      "family": [
+        "mere (adj)"
+      ],
+      "collocations": [
+        "merely a",
+        "not merely"
+      ],
+      "check": {
+        "q": "What can the pill not do?",
+        "options": [
+          "Cure the pain",
+          "Hide it",
+          "Make the singer smile"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "rapidly",
+      "word": "rapidly",
+      "pos": "adverb",
+      "level": "B2",
+      "categories": [
+        "science",
+        "business"
+      ],
+      "ipa": "/ˈræpɪdli/",
+      "tr": "hızla",
+      "definition": "very quickly",
+      "examples": [
+        "The fire spread {rapidly} through the dry grass.",
+        "Technology is changing {rapidly}.",
+        "Her English improved {rapidly} after she moved to Dublin.",
+        "The ice is melting more {rapidly} than scientists expected."
+      ],
+      "examplesTr": [
+        "Yangın kuru otların arasında hızla yayıldı.",
+        "Teknoloji hızla değişiyor.",
+        "Dublin'e taşındıktan sonra İngilizcesi hızla gelişti.",
+        "Buzlar bilim insanlarının beklediğinden daha hızlı eriyor."
+      ],
+      "synonyms": [
+        "quickly"
+      ],
+      "antonyms": [
+        "slowly"
+      ],
+      "family": [
+        "rapid (adj)"
+      ],
+      "collocations": [
+        "grow rapidly",
+        "change rapidly",
+        "spread rapidly"
+      ],
+      "check": {
+        "q": "What helped her learn English?",
+        "options": [
+          "Living in Dublin",
+          "New technology",
+          "A scientist gave her private lessons"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "establish",
+      "word": "establish",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "business",
+        "academic"
+      ],
+      "ipa": "/ɪˈstæblɪʃ/",
+      "tr": "kurmak, saptamak",
+      "definition": "to start an organisation that will last, or to find out facts for certain",
+      "examples": [
+        "Two sisters {established} the bakery in 1952.",
+        "Police are trying to {establish} the cause of the fire.",
+        "We finally {established} contact with the ship.",
+        "It took him a year to {establish} himself in the new city."
+      ],
+      "examplesTr": [
+        "Fırını 1952'de iki kız kardeş kurdu.",
+        "Polis yangının nedenini saptamaya çalışıyor.",
+        "Sonunda gemiyle bağlantı kurduk.",
+        "Yeni şehirde kendine bir yer edinmesi bir yılını aldı."
+      ],
+      "synonyms": [
+        "found"
+      ],
+      "antonyms": [
+        "abolish"
+      ],
+      "family": [
+        "establishment (n)",
+        "established (adj)"
+      ],
+      "collocations": [
+        "establish a company",
+        "establish contact",
+        "establish the cause"
+      ],
+      "check": {
+        "q": "What do the police want to know?",
+        "options": [
+          "How the fire started",
+          "Where the ship is",
+          "Who opened the bakery in the city centre"
+        ],
+        "ex": 1
       }
     }
   ]
