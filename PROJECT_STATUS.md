@@ -317,3 +317,11 @@ There are 32 dialogues instead of 14, at least five per level. The 18 new ones c
 Every reply has feedback in English and Turkish, and every line has a recording in both voices.
 
 Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to every new recording.
+
+## Stories (v0.24.0)
+
+There are 92 stories instead of 68. The 24 new ones have five paragraphs, a Turkish translation of each paragraph, three questions and recordings in both voices. They use the 177 words that no story or dialogue contained, so every word outside the teaching trial now occurs in at least one. A test keeps it that way.
+
+The short stories of the Nature pack still have no marked words, so their words are met but not asked again from the story.
+
+Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to every new recording.
