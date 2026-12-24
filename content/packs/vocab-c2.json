@@ -2,7 +2,7 @@
   "id": "core-vocab-c2",
   "kind": "vocabulary",
   "title": "Core Vocabulary C2",
-  "version": 5,
+  "version": 6,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -2691,13 +2691,17 @@
         "The judge {admonished} him for being late.",
         "She gently {admonished} the children for feeding the ducks bread.",
         "The report {admonishes} banks that ignored the warnings.",
-        "He {admonished} his son in private, never in front of guests."
+        "He {admonished} his son in private, never in front of guests.",
+        "The guard {admonished} us for touching the statue.",
+        "\"Slowly,\" she {admonished}, \"or you will burn it.\""
       ],
       "examplesTr": [
         "Hâkim, geç kaldığı için onu uyardı.",
         "Ördeklere ekmek verdikleri için çocukları nazikçe uyardı.",
         "Rapor, uyarıları görmezden gelen bankaları eleştiriyor.",
-        "Oğlunu baş başayken azarlardı, misafirlerin önünde asla."
+        "Oğlunu baş başayken azarlardı, misafirlerin önünde asla.",
+        "Görevli heykele dokunduğumuz için bizi uyardı.",
+        "\"Yavaş,\" diye uyardı, \"yoksa yakacaksın.\""
       ],
       "synonyms": [
         "scold"
@@ -2738,13 +2742,17 @@
         "Nothing could {assuage} his guilt.",
         "The statement did little to {assuage} public fears.",
         "She ate a biscuit to {assuage} her hunger until lunch.",
-        "To {assuage} neighbours' concerns, the café stopped its music at nine."
+        "To {assuage} neighbours' concerns, the café stopped its music at nine.",
+        "A quick call {assuaged} her worries about the flight.",
+        "No apology would {assuage} the anger of the families."
       ],
       "examplesTr": [
         "Hiçbir şey suçluluk duygusunu dindiremedi.",
         "Açıklama halkın korkularını yatıştırmaya pek yetmedi.",
         "Öğle yemeğine kadar açlığını bastırmak için bir bisküvi yedi.",
-        "Komşuların kaygılarını gidermek için kafe müziği dokuzda kesti."
+        "Komşuların kaygılarını gidermek için kafe müziği dokuzda kesti.",
+        "Kısa bir telefon uçuşla ilgili kaygılarını yatıştırdı.",
+        "Hiçbir özür ailelerin öfkesini dindiremezdi."
       ],
       "synonyms": [
         "ease"
@@ -2783,13 +2791,17 @@
         "Her calm voice {belied} her fear.",
         "His energy {belies} his eighty years.",
         "The empty shelves {belie} the claim that business is good.",
-        "The shabby door {belies} a palace of light and marble inside."
+        "The shabby door {belies} a palace of light and marble inside.",
+        "His torn coat {belied} the size of his fortune.",
+        "The quiet streets {belie} the violence of last week."
       ],
       "examplesTr": [
         "Sakin sesi korkusunu ele vermiyordu.",
         "Enerjisi seksen yaşında olduğunu hiç belli etmiyor.",
         "Boş raflar işlerin iyi olduğu iddiasını yalanlıyor.",
-        "Köhne kapıya bakınca içerideki ışık ve mermer dolu sarayı tahmin edemezsin."
+        "Köhne kapıya bakınca içerideki ışık ve mermer dolu sarayı tahmin edemezsin.",
+        "Yırtık paltosu servetinin büyüklüğünü gizliyordu.",
+        "Sakin sokaklar geçen haftaki şiddeti hiç belli etmiyor."
       ],
       "synonyms": [
         "contradict"
@@ -2831,13 +2843,17 @@
         "The company {capitulated} to the union's demands.",
         "The city {capitulated} after a long siege.",
         "He refused to {capitulate}, even when his lawyer advised it.",
-        "After an hour of pleading, Dad {capitulated} and bought the puppy."
+        "After an hour of pleading, Dad {capitulated} and bought the puppy.",
+        "The minister {capitulated} within days of the protest.",
+        "Rather than {capitulate}, the villagers hid the grain."
       ],
       "examplesTr": [
         "Şirket sendikanın taleplerine boyun eğdi.",
         "Şehir uzun bir kuşatmanın ardından teslim oldu.",
         "Avukatı tavsiye ettiğinde bile boyun eğmeyi reddetti.",
-        "Bir saat yalvarmanın ardından babam pes etti ve köpek yavrusunu aldı."
+        "Bir saat yalvarmanın ardından babam pes etti ve köpek yavrusunu aldı.",
+        "Bakan protestodan birkaç gün sonra boyun eğdi.",
+        "Köylüler teslim olmaktansa tahılı sakladı."
       ],
       "synonyms": [
         "give in"
@@ -2878,13 +2894,17 @@
         "He {denigrates} everyone who disagrees with him.",
         "I don't mean to {denigrate} her achievement.",
         "The advert {denigrated} home cooking to sell frozen meals.",
-        "Politicians who {denigrate} teachers rarely visit a classroom."
+        "Politicians who {denigrate} teachers rarely visit a classroom.",
+        "It's easy to {denigrate} a film you haven't seen.",
+        "She never {denigrated} her rivals in public."
       ],
       "examplesTr": [
         "Kendisiyle aynı fikirde olmayan herkesi kötüler.",
         "Başarısını küçümsemek istemem.",
         "Reklam, donmuş yemek satmak için ev yemeklerini kötüledi.",
-        "Öğretmenleri küçümseyen siyasetçiler bir sınıfa nadiren uğrar."
+        "Öğretmenleri küçümseyen siyasetçiler bir sınıfa nadiren uğrar.",
+        "İzlemediğin bir filmi kötülemek kolaydır.",
+        "Rakiplerini hiçbir zaman herkesin önünde kötülemedi."
       ],
       "synonyms": [
         "belittle"
@@ -2924,13 +2944,17 @@
         "She {eschews} social media entirely.",
         "The group {eschewed} violence from the start.",
         "His cooking {eschews} salt in favour of herbs.",
-        "Although rich, he {eschewed} luxury and slept on a narrow bed."
+        "Although rich, he {eschewed} luxury and slept on a narrow bed.",
+        "The architect {eschews} decoration of any kind.",
+        "They {eschewed} the motorway and took the coast road."
       ],
       "examplesTr": [
         "Sosyal medyadan tamamen uzak durur.",
         "Grup en başından beri şiddetten uzak durdu.",
         "Yemeklerinde tuzdan kaçınır, onun yerine ot kullanır.",
-        "Zengin olmasına rağmen lüksten uzak durdu ve dar bir yatakta uyudu."
+        "Zengin olmasına rağmen lüksten uzak durdu ve dar bir yatakta uyudu.",
+        "Mimar her türlü süslemeden kaçınır.",
+        "Otoyoldan uzak durup sahil yolunu seçtiler."
       ],
       "synonyms": [
         "shun"
@@ -2969,13 +2993,17 @@
         "The author {elucidates} a difficult theory with jokes.",
         "Could you {elucidate} your reasons?",
         "New scans have {elucidated} how the disease spreads.",
-        "The footnotes were meant to {elucidate} the text but doubled the confusion."
+        "The footnotes were meant to {elucidate} the text but doubled the confusion.",
+        "The guide {elucidated} the meaning of each carving.",
+        "Her letters {elucidate} the final years of the poet."
       ],
       "examplesTr": [
         "Yazar zor bir kuramı esprilerle açıklıyor.",
         "Nedenlerinizi açıklar mısınız?",
         "Yeni taramalar hastalığın nasıl yayıldığını aydınlattı.",
-        "Dipnotlar metni açıklığa kavuşturmalıydı ama karışıklığı ikiye katladı."
+        "Dipnotlar metni açıklığa kavuşturmalıydı ama karışıklığı ikiye katladı.",
+        "Rehber her oymanın anlamını açıkladı.",
+        "Mektupları şairin son yıllarına ışık tutuyor."
       ],
       "synonyms": [
         "clarify"
@@ -3015,13 +3043,17 @@
         "The party {espouses} free education.",
         "She {espoused} the cause of prisoners all her life.",
         "Few leaders live by the values they {espouse}.",
-        "He {espouses} simple living from the balcony of his third house."
+        "He {espouses} simple living from the balcony of his third house.",
+        "The magazine {espoused} modern art when few others did.",
+        "Not everyone who {espouses} equality practises it."
       ],
       "examplesTr": [
         "Parti ücretsiz eğitimi savunuyor.",
         "Hayatı boyunca mahkûmların davasını savundu.",
         "Pek az lider savunduğu değerlere göre yaşar.",
-        "Üçüncü evinin balkonundan sade yaşamı savunuyor."
+        "Üçüncü evinin balkonundan sade yaşamı savunuyor.",
+        "Dergi modern sanatı, pek az kişi savunurken savundu.",
+        "Eşitliği savunan herkes onu uygulamıyor."
       ],
       "synonyms": [
         "embrace"
@@ -3063,13 +3095,17 @@
         "He {languished} in prison for eleven years.",
         "The team is {languishing} at the bottom of the league.",
         "Her manuscript {languished} in a drawer until her death.",
-        "The plants {languished} in the dark hall, then bloomed on the balcony."
+        "The plants {languished} in the dark hall, then bloomed on the balcony.",
+        "The bill has {languished} in parliament since March.",
+        "Without rain, the crops {languished}."
       ],
       "examplesTr": [
         "On bir yıl hapishanede çürüdü.",
         "Takım ligin dibinde debeleniyor.",
         "Müsveddesi, o ölene kadar bir çekmecede unutulup kaldı.",
-        "Bitkiler karanlık koridorda cansız kaldı, sonra balkonda çiçek açtı."
+        "Bitkiler karanlık koridorda cansız kaldı, sonra balkonda çiçek açtı.",
+        "Yasa tasarısı marttan beri mecliste bekliyor.",
+        "Yağmur olmayınca ekinler cansız kaldı."
       ],
       "synonyms": [
         "stagnate"
@@ -3109,13 +3145,17 @@
         "A good map would {obviate} the need for a guide.",
         "The new bridge {obviates} the long drive round the bay.",
         "Clear instructions {obviated} most of the phone calls.",
-        "Early treatment often {obviates} the need for surgery."
+        "Early treatment often {obviates} the need for surgery.",
+        "Online forms {obviate} a trip to the office.",
+        "One honest talk would have {obviated} years of silence."
       ],
       "examplesTr": [
         "İyi bir harita rehbere ihtiyaç bırakmaz.",
         "Yeni köprü, körfezin etrafındaki uzun yolu gereksiz kılıyor.",
         "Açık talimatlar telefon aramalarının çoğunu gereksiz kıldı.",
-        "Erken tedavi çoğu zaman ameliyata gerek bırakmaz."
+        "Erken tedavi çoğu zaman ameliyata gerek bırakmaz.",
+        "İnternetteki formlar daireye gitme zorunluluğunu ortadan kaldırıyor.",
+        "Tek bir dürüst konuşma yıllar süren suskunluğu gereksiz kılardı."
       ],
       "synonyms": [
         "preclude"
@@ -3153,13 +3193,17 @@
         "He publicly {repudiated} his earlier views.",
         "The new regime {repudiated} the country's debts.",
         "She {repudiated} the interview, saying her words had been changed.",
-        "The scientist {repudiated} his own paper after finding an error in it."
+        "The scientist {repudiated} his own paper after finding an error in it.",
+        "The union {repudiated} the agreement the next morning.",
+        "He {repudiated} any link with the group."
       ],
       "examplesTr": [
         "Eski görüşlerini herkesin önünde reddetti.",
         "Yeni rejim ülkenin borçlarını tanımadı.",
         "Sözlerinin değiştirildiğini söyleyerek röportajı reddetti.",
-        "Bilim insanı, içinde bir hata bulunca kendi makalesini reddetti."
+        "Bilim insanı, içinde bir hata bulunca kendi makalesini reddetti.",
+        "Sendika ertesi sabah anlaşmayı reddetti.",
+        "Grupla her türlü bağı reddetti."
       ],
       "synonyms": [
         "disown"
@@ -3200,13 +3244,17 @@
         "Bad weather {stymied} the search.",
         "The project was {stymied} by a lack of funds.",
         "One missing signature {stymied} the sale for months.",
-        "The puzzle {stymied} experts, but a retired postman cracked it."
+        "The puzzle {stymied} experts, but a retired postman cracked it.",
+        "Fog {stymied} our attempt to reach the summit.",
+        "Endless paperwork can {stymie} the best idea."
       ],
       "examplesTr": [
         "Kötü hava aramayı engelledi.",
         "Proje, para eksikliği yüzünden tıkandı.",
         "Eksik tek bir imza satışı aylarca tıkadı.",
-        "Bulmaca uzmanları çaresiz bıraktı ama emekli bir postacı onu çözdü."
+        "Bulmaca uzmanları çaresiz bıraktı ama emekli bir postacı onu çözdü.",
+        "Sis zirveye ulaşma girişimimizi engelledi.",
+        "Bitmek bilmeyen evrak işleri en iyi fikri bile tıkayabilir."
       ],
       "synonyms": [
         "thwart"
@@ -3247,13 +3295,17 @@
         "Compromise is {anathema} to him.",
         "Waste was {anathema} to my grandmother.",
         "Loud music is {anathema} to serious birdwatchers.",
-        "Plastic flowers are {anathema} to any true gardener."
+        "Plastic flowers are {anathema} to any true gardener.",
+        "The idea of retirement was {anathema} to her.",
+        "Ketchup on fish is {anathema} to our cook."
       ],
       "examplesTr": [
         "Uzlaşma onun için asla kabul edilemez bir şey.",
         "İsraf, büyükannemin en nefret ettiği şeydi.",
         "Yüksek sesli müzik ciddi kuş gözlemcilerinin tahammül edemediği bir şeydir.",
-        "Plastik çiçekler gerçek bir bahçıvan için kabul edilemezdir."
+        "Plastik çiçekler gerçek bir bahçıvan için kabul edilemezdir.",
+        "Emeklilik düşüncesi bile ona tersti.",
+        "Balığa ketçap, aşçımızın nefret ettiği şeydir."
       ],
       "synonyms": [
         "abomination"
@@ -3289,13 +3341,17 @@
         "Last month's loss was just an {aberration}.",
         "Snow in June is an {aberration}, even here.",
         "The scientists treated the odd result as a statistical {aberration}.",
-        "His rude reply was an {aberration}; he is normally the kindest man in the office."
+        "His rude reply was an {aberration}; he is normally the kindest man in the office.",
+        "A single warm day in January is an {aberration}, not spring.",
+        "Historians see the brief peace as an {aberration}."
       ],
       "examplesTr": [
         "Geçen ayki zarar yalnızca istisnai bir durumdu.",
         "Haziranda kar, burada bile olağan dışıdır.",
         "Bilim insanları tuhaf sonucu istatistiksel bir sapma saydı.",
-        "Kaba cevabı bir istisnaydı; normalde ofisin en nazik insanıdır."
+        "Kaba cevabı bir istisnaydı; normalde ofisin en nazik insanıdır.",
+        "Ocakta tek bir sıcak gün bahar değil, bir istisnadır.",
+        "Tarihçiler o kısa barışı bir sapma olarak görüyor."
       ],
       "synonyms": [
         "anomaly"
@@ -3335,13 +3391,17 @@
         "'Passed away' is a {euphemism} for 'died'.",
         "The letter used a {euphemism}: 'your role has ended'.",
         "Every family has its own {euphemism} for the toilet.",
-        "Estate agents love {euphemisms}: 'cosy' means you can touch both walls."
+        "Estate agents love {euphemisms}: 'cosy' means you can touch both walls.",
+        "\"Restructuring\" is often a {euphemism} for job cuts.",
+        "He has no time for {euphemisms} and calls a lie a lie."
       ],
       "examplesTr": [
         "'Vefat etti', 'öldü' için kullanılan bir örtmecedir.",
         "Mektupta kibar bir söyleyiş vardı: 'göreviniz sona erdi'.",
         "Her ailenin tuvalet için kendine özgü bir örtmecesi vardır.",
-        "Emlakçılar örtmeceye bayılır: 'sıcacık' demek, iki duvara birden dokunabilirsin demektir."
+        "Emlakçılar örtmeceye bayılır: 'sıcacık' demek, iki duvara birden dokunabilirsin demektir.",
+        "\"Yeniden yapılanma\" çoğu zaman işten çıkarmanın kibar adıdır.",
+        "Dolaylı sözlerle işi olmaz, yalana yalan der."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -3377,13 +3437,17 @@
         "She has a {penchant} for bright hats.",
         "His {penchant} for gossip lost him two friends.",
         "The chef's {penchant} for garlic is famous.",
-        "Given her {penchant} for detail, she counted the spoons again."
+        "Given her {penchant} for detail, she counted the spoons again.",
+        "My grandfather had a {penchant} for falling asleep at weddings.",
+        "The king's {penchant} for war emptied the treasury."
       ],
       "examplesTr": [
         "Parlak renkli şapkalara düşkündür.",
         "Dedikodu merakı ona iki arkadaşını kaybettirdi.",
         "Şefin sarımsağa düşkünlüğü meşhurdur.",
-        "Ayrıntıya olan düşkünlüğü yüzünden kaşıkları yeniden saydı."
+        "Ayrıntıya olan düşkünlüğü yüzünden kaşıkları yeniden saydı.",
+        "Büyükbabamın düğünlerde uyuyakalma huyu vardı.",
+        "Kralın savaş düşkünlüğü hazineyi boşalttı."
       ],
       "synonyms": [
         "fondness"
@@ -3421,13 +3485,17 @@
         "His speech was full of {platitudes}.",
         "Spare me the {platitudes} and tell me the truth.",
         "'Time heals everything' is a comforting {platitude}.",
-        "She wanted a doctor, but the hotline offered only {platitudes}."
+        "She wanted a doctor, but the hotline offered only {platitudes}.",
+        "He answered every hard question with a {platitude}.",
+        "Greeting cards are full of rhyming {platitudes}."
       ],
       "examplesTr": [
         "Konuşması basmakalıp sözlerle doluydu.",
         "Bana klişe sözler etme, gerçeği söyle.",
         "'Zaman her şeyin ilacıdır' teselli edici, basmakalıp bir sözdür.",
-        "Bir doktor istiyordu ama danışma hattı yalnızca klişe sözler sundu."
+        "Bir doktor istiyordu ama danışma hattı yalnızca klişe sözler sundu.",
+        "Her zor soruya basmakalıp bir sözle karşılık verdi.",
+        "Tebrik kartları kafiyeli klişelerle doludur."
       ],
       "synonyms": [
         "cliché"
@@ -3465,13 +3533,17 @@
         "The dispute caused a {schism} in the party.",
         "The {schism} divided the church for centuries.",
         "A row over money led to a {schism} between the two halves of the family.",
-        "The chess club had a {schism}, and now there are two on the same street."
+        "The chess club had a {schism}, and now there are two on the same street.",
+        "A {schism} over strategy split the movement in two.",
+        "The {schism} between the two brothers never healed."
       ],
       "examplesTr": [
         "Anlaşmazlık partide bölünmeye yol açtı.",
         "Bölünme kiliseyi yüzyıllarca ikiye ayırdı.",
         "Para kavgası ailenin iki kolu arasında kopuşa yol açtı.",
-        "Satranç kulübü bölündü, şimdi aynı sokakta iki kulüp var."
+        "Satranç kulübü bölündü, şimdi aynı sokakta iki kulüp var.",
+        "Strateji üzerine bir ayrılık hareketi ikiye böldü.",
+        "İki kardeş arasındaki kopukluk hiç onarılmadı."
       ],
       "synonyms": [
         "rift"
@@ -3513,13 +3585,17 @@
         "The monks lead an {austere} life.",
         "His {austere} face hid a warm heart.",
         "She likes {austere} rooms: a bed, a lamp and white walls.",
-        "The {austere} grey building turned out to be a chocolate factory."
+        "The {austere} grey building turned out to be a chocolate factory.",
+        "After the war came {austere} years of cold rooms and thin soup.",
+        "Her {austere} style leaves no room for a single extra word."
       ],
       "examplesTr": [
         "Keşişler çok sade bir hayat sürer.",
         "Sert yüzü sıcak bir kalbi gizliyordu.",
         "Süssüz odaları sever: bir yatak, bir lamba ve beyaz duvarlar.",
-        "Süssüz gri binanın bir çikolata fabrikası olduğu ortaya çıktı."
+        "Süssüz gri binanın bir çikolata fabrikası olduğu ortaya çıktı.",
+        "Savaştan sonra soğuk odalar ve sulu çorbalarla geçen kıt yıllar geldi.",
+        "Yalın üslubunda tek bir fazla sözcüğe yer yok."
       ],
       "synonyms": [
         "plain"
@@ -3561,13 +3637,17 @@
         "The general gave a {bellicose} speech.",
         "His {bellicose} tone alarmed the neighbouring countries.",
         "Geese are more {bellicose} than most dogs.",
-        "Despite their {bellicose} words, both leaders secretly wanted peace."
+        "Despite their {bellicose} words, both leaders secretly wanted peace.",
+        "The {bellicose} crowd was calling for revenge.",
+        "Wine makes my gentle uncle oddly {bellicose}."
       ],
       "examplesTr": [
         "General savaş yanlısı bir konuşma yaptı.",
         "Kavgacı tonu komşu ülkeleri telaşlandırdı.",
         "Kazlar çoğu köpekten daha kavgacıdır.",
-        "Kavgacı sözlerine rağmen iki lider de gizlice barış istiyordu."
+        "Kavgacı sözlerine rağmen iki lider de gizlice barış istiyordu.",
+        "Kavgacı kalabalık intikam istiyordu.",
+        "Şarap yumuşak huylu amcamı tuhaf bir biçimde kavgacı yapar."
       ],
       "synonyms": [
         "belligerent"
@@ -3607,13 +3687,17 @@
         "That was a {brazen} lie.",
         "In a {brazen} theft, two men carried out the piano at noon.",
         "The {brazen} seagull took a chip from my hand.",
-        "His {brazen} request for a discount after eating everything amazed the waiter."
+        "His {brazen} request for a discount after eating everything amazed the waiter.",
+        "She walked past the queue with {brazen} confidence.",
+        "Such a {brazen} attempt to cheat fooled no one."
       ],
       "examplesTr": [
         "Bu düpedüz arsızca bir yalandı.",
         "Pervasız bir hırsızlıkta iki adam öğle vakti piyanoyu taşıyıp götürdü.",
         "Arsız martı elimden patates kızartmasını aldı.",
-        "Her şeyi yedikten sonra arsızca indirim istemesi garsonu hayrete düşürdü."
+        "Her şeyi yedikten sonra arsızca indirim istemesi garsonu hayrete düşürdü.",
+        "Yüzsüz bir özgüvenle kuyruğun önünden geçti.",
+        "Bu kadar pervasız bir kopya girişimi kimseyi kandırmadı."
       ],
       "synonyms": [
         "shameless"
@@ -3654,13 +3738,17 @@
         "He is {fastidious} about his kitchen.",
         "Cats are {fastidious} animals that wash for hours.",
         "The editor's {fastidious} eye caught every comma.",
-        "Too {fastidious} to share a towel, she had packed six."
+        "Too {fastidious} to share a towel, she had packed six.",
+        "He was a {fastidious} dresser with a comb in every pocket.",
+        "She keeps {fastidious} records of every bird she sees."
       ],
       "examplesTr": [
         "Mutfağı konusunda çok titizdir.",
         "Kediler saatlerce temizlenen titiz hayvanlardır.",
         "Editörün titiz gözü her virgülü yakaladı.",
-        "Havlu paylaşamayacak kadar titizdi, bavuluna altı tane koymuştu."
+        "Havlu paylaşamayacak kadar titizdi, bavuluna altı tane koymuştu.",
+        "Her cebinde tarak taşıyan, giyimine çok titiz biriydi.",
+        "Gördüğü her kuşun titizlikle kaydını tutar."
       ],
       "synonyms": [
         "fussy"
@@ -3700,13 +3788,17 @@
         "My plans for next year are still {nebulous}.",
         "'Success' is a {nebulous} concept.",
         "The contract was so {nebulous} that both sides claimed victory.",
-        "Her {nebulous} memory of the man was of a coat, not a face."
+        "Her {nebulous} memory of the man was of a coat, not a face.",
+        "He gave a {nebulous} answer about \"future opportunities\".",
+        "The line between a hobby and a job can be {nebulous}."
       ],
       "examplesTr": [
         "Gelecek yıl için planlarım hâlâ belirsiz.",
         "'Başarı' belirsiz bir kavramdır.",
         "Sözleşme o kadar muğlaktı ki iki taraf da kazandığını iddia etti.",
-        "Adamla ilgili bulanık anısında bir yüz değil, bir palto vardı."
+        "Adamla ilgili bulanık anısında bir yüz değil, bir palto vardı.",
+        "\"Gelecekteki fırsatlar\" hakkında belirsiz bir cevap verdi.",
+        "Hobiyle iş arasındaki çizgi belirsiz olabilir."
       ],
       "synonyms": [
         "vague"
@@ -3746,13 +3838,17 @@
         "Her warning about the bridge was {prescient}.",
         "The 1909 story seems remarkably {prescient} today.",
         "A {prescient} investor sold everything in the spring.",
-        "In a {prescient} letter, he described a world of screens before television existed."
+        "In a {prescient} letter, he described a world of screens before television existed.",
+        "It took thirty years for his {prescient} book to be read.",
+        "Buying boots in August seemed silly, then {prescient}."
       ],
       "examplesTr": [
         "Köprüyle ilgili uyarısı ileri görüşlüydü.",
         "1909 tarihli öykü bugün şaşırtıcı derecede öngörülü görünüyor.",
         "Öngörülü bir yatırımcı ilkbaharda her şeyini sattı.",
-        "Öngörülü bir mektupta, televizyon yokken ekranlarla dolu bir dünyayı anlattı."
+        "Öngörülü bir mektupta, televizyon yokken ekranlarla dolu bir dünyayı anlattı.",
+        "İleri görüşlü kitabının okunması otuz yıl aldı.",
+        "Ağustosta bot almak önce saçma, sonra ileri görüşlülük gibi göründü."
       ],
       "synonyms": [
         "far-sighted"
@@ -3792,13 +3888,17 @@
         "He {surreptitiously} checked his phone during dinner.",
         "She {surreptitiously} fed her vegetables to the dog.",
         "The spy {surreptitiously} photographed every page.",
-        "Someone had {surreptitiously} moved the clock forward, so we left early."
+        "Someone had {surreptitiously} moved the clock forward, so we left early.",
+        "They {surreptitiously} recorded the meeting.",
+        "He {surreptitiously} wiped a tear with his sleeve."
       ],
       "examplesTr": [
         "Yemek sırasında çaktırmadan telefonuna baktı.",
         "Sebzelerini gizlice köpeğe yedirdi.",
         "Casus her sayfanın gizlice fotoğrafını çekti.",
-        "Birisi saati gizlice ileri almıştı, bu yüzden erken çıktık."
+        "Birisi saati gizlice ileri almıştı, bu yüzden erken çıktık.",
+        "Toplantıyı gizlice kaydettiler.",
+        "Gözyaşını kimseye belli etmeden koluyla sildi."
       ],
       "synonyms": [
         "secretly"
@@ -3838,13 +3938,17 @@
         "We waited in the cave until the storm {abated}.",
         "Public anger shows no sign of {abating}.",
         "The pain {abated} after the second injection.",
-        "Interest in the scandal {abated} as soon as the holidays began."
+        "Interest in the scandal {abated} as soon as the holidays began.",
+        "The wind {abated} just enough for us to launch the boat.",
+        "His fever {abated} during the night."
       ],
       "examplesTr": [
         "Fırtına dinene kadar mağarada bekledik.",
         "Halkın öfkesi dineceğe benzemiyor.",
         "Ağrı ikinci iğneden sonra hafifledi.",
-        "Tatil başlar başlamaz skandala duyulan ilgi azaldı."
+        "Tatil başlar başlamaz skandala duyulan ilgi azaldı.",
+        "Rüzgâr, tekneyi suya indirmemize yetecek kadar dindi.",
+        "Ateşi gece boyunca düştü."
       ],
       "synonyms": [
         "subside"
@@ -3885,13 +3989,17 @@
         "She {acquiesced} in the decision, but she never forgot it.",
         "Tired of arguing, he {acquiesced} and wore the pink tie.",
         "The board {acquiesced} to every one of the chairman's demands.",
-        "To {acquiesce} in silence is still a choice."
+        "To {acquiesce} in silence is still a choice.",
+        "Parents {acquiesced} because they feared for their jobs.",
+        "He would never {acquiesce} in such an unfair plan."
       ],
       "examplesTr": [
         "Karara ses çıkarmadan razı oldu ama hiç unutmadı.",
         "Tartışmaktan yorulup razı oldu ve pembe kravatı taktı.",
         "Kurul başkanın bütün isteklerine boyun eğdi.",
-        "Susarak razı olmak da bir seçimdir."
+        "Susarak razı olmak da bir seçimdir.",
+        "Anne babalar işlerini kaybetmekten korktukları için ses çıkarmadı.",
+        "Bu kadar haksız bir plana asla razı olmazdı."
       ],
       "synonyms": [
         "comply"
@@ -3932,13 +4040,17 @@
         "The salesman {beguiled} them into buying a clock without hands.",
         "Visitors are {beguiled} by the quiet of the old harbour.",
         "She {beguiled} the children with stories until the lights came back.",
-        "Do not be {beguiled} by the low price; read the last page."
+        "Do not be {beguiled} by the low price; read the last page.",
+        "Her voice {beguiled} even the critics.",
+        "He was {beguiled} into signing by talk of easy money."
       ],
       "examplesTr": [
         "Satıcı onları kandırıp akrepsiz yelkovansız bir saat aldırdı.",
         "Ziyaretçiler eski limanın sessizliğine kapılır.",
         "Elektrik gelene kadar çocukları hikâyelerle oyaladı.",
-        "Düşük fiyata aldanma; son sayfayı oku."
+        "Düşük fiyata aldanma; son sayfayı oku.",
+        "Sesi eleştirmenleri bile büyüledi.",
+        "Kolay para laflarına kanıp imzaladı."
       ],
       "synonyms": [
         "charm"
@@ -3976,13 +4088,17 @@
         "The coach {berated} the players in front of their parents.",
         "She {berated} herself for missing such an easy clue.",
         "He was {berated} by a stranger for walking on the grass.",
-        "There is no point in {berating} the waiter; he didn't cook it."
+        "There is no point in {berating} the waiter; he didn't cook it.",
+        "She called the airline to {berate} them about her lost luggage.",
+        "Stop {berating} yourself; anyone could have missed it."
       ],
       "examplesTr": [
         "Antrenör oyuncuları anne babalarının önünde azarladı.",
         "Bu kadar kolay bir ipucunu kaçırdığı için kendine kızdı.",
         "Çimlere bastığı için bir yabancı onu azarladı.",
-        "Garsonu paylamanın anlamı yok; yemeği o pişirmedi."
+        "Garsonu paylamanın anlamı yok; yemeği o pişirmedi.",
+        "Kaybolan bavulu yüzünden havayolunu arayıp çıkıştı.",
+        "Kendini yiyip bitirme; kim olsa gözden kaçırabilirdi."
       ],
       "synonyms": [
         "scold"
@@ -4020,13 +4136,17 @@
         "He {cajoled} his grandfather into dancing.",
         "She {cajoled} the cat out of the tree with a sardine.",
         "The mayor {cajoled} local firms into paying for the lights.",
-        "Neither {cajoling} nor shouting could make the donkey move."
+        "Neither {cajoling} nor shouting could make the donkey move.",
+        "The nurse {cajoled} him into taking one more spoonful.",
+        "I was {cajoled} into singing at the wedding."
       ],
       "examplesTr": [
         "Tatlı dille büyükbabasını dansa kaldırdı.",
         "Bir sardalyeyle kediyi ağaçtan inmeye razı etti.",
         "Belediye başkanı yerel şirketleri dil döküp ışıkların parasını ödemeye ikna etti.",
-        "Ne tatlı dil ne bağırmak eşeği yerinden oynatabildi."
+        "Ne tatlı dil ne bağırmak eşeği yerinden oynatabildi.",
+        "Hemşire tatlı dille ona bir kaşık daha içirdi.",
+        "Düğünde şarkı söylemeye tatlı sözlerle razı edildim."
       ],
       "synonyms": [
         "coax"
@@ -4067,13 +4187,17 @@
         "The drops {coalesced} into a single puddle.",
         "Several small protests {coalesced} into a national movement.",
         "Over time, the two dialects {coalesced}.",
-        "Her scattered notes finally {coalesced} into a novel."
+        "Her scattered notes finally {coalesced} into a novel.",
+        "The opposition finally {coalesced} around one candidate.",
+        "Dust and gas {coalesce} to form new stars."
       ],
       "examplesTr": [
         "Damlalar birleşip tek bir su birikintisi oldu.",
         "Birkaç küçük protesto birleşip ulusal bir harekete dönüştü.",
         "Zamanla iki lehçe kaynaştı.",
-        "Dağınık notları sonunda bir roman hâline geldi."
+        "Dağınık notları sonunda bir roman hâline geldi.",
+        "Muhalefet sonunda tek bir adayın çevresinde birleşti.",
+        "Toz ve gaz birleşerek yeni yıldızlar oluşturur."
       ],
       "synonyms": [
         "merge"
@@ -4113,13 +4237,17 @@
         "Working side by side {engendered} a lasting respect between them.",
         "Secrecy {engenders} suspicion.",
         "The new tax {engendered} more anger than income.",
-        "A teacher's patience can {engender} confidence in the shyest pupil."
+        "A teacher's patience can {engender} confidence in the shyest pupil.",
+        "Fair rules {engender} respect.",
+        "The merger {engendered} fears about job losses."
       ],
       "examplesTr": [
         "Yan yana çalışmak aralarında kalıcı bir saygı doğurdu.",
         "Gizlilik kuşku doğurur.",
         "Yeni vergi gelirden çok öfke doğurdu.",
-        "Bir öğretmenin sabrı en utangaç öğrencide bile özgüven uyandırabilir."
+        "Bir öğretmenin sabrı en utangaç öğrencide bile özgüven uyandırabilir.",
+        "Adil kurallar saygı doğurur.",
+        "Birleşme iş kaybı korkusu doğurdu."
       ],
       "synonyms": [
         "give rise to"
@@ -4156,13 +4284,17 @@
         "The video {exonerated} the bus driver.",
         "After nineteen years in prison, he was {exonerated} by a DNA test.",
         "The report {exonerates} the pilot but blames the airline.",
-        "Being {exonerated} did not give her back her job."
+        "Being {exonerated} did not give her back her job.",
+        "A second autopsy {exonerated} the nurse.",
+        "He hoped the diary would {exonerate} his grandfather."
       ],
       "examplesTr": [
         "Video otobüs şoförünü akladı.",
         "On dokuz yıl hapisten sonra bir DNA testiyle aklandı.",
         "Rapor pilotu aklıyor ama havayolunu suçluyor.",
-        "Aklanması ona işini geri getirmedi."
+        "Aklanması ona işini geri getirmedi.",
+        "İkinci otopsi hemşireyi akladı.",
+        "Günlüğün büyükbabasını temize çıkaracağını umuyordu."
       ],
       "synonyms": [
         "clear"
@@ -4202,13 +4334,17 @@
         "My aunt {extols} the virtues of cold showers.",
         "Critics {extolled} the book, though few had finished it.",
         "The brochure {extols} the view and forgets to mention the motorway.",
-        "Poets have {extolled} this small lake for centuries."
+        "Poets have {extolled} this small lake for centuries.",
+        "Travellers {extolled} the kindness of the villagers.",
+        "He {extols} hard work from the comfort of a hammock."
       ],
       "examplesTr": [
         "Teyzem soğuk duşun faydalarını anlata anlata bitiremez.",
         "Eleştirmenler kitabı göklere çıkardı ama bitiren pek azdı.",
         "Broşür manzarayı övüyor ama otoyoldan söz etmeyi unutuyor.",
-        "Şairler yüzyıllardır bu küçük gölü övüyor."
+        "Şairler yüzyıllardır bu küçük gölü övüyor.",
+        "Gezginler köylülerin iyiliğini öve öve bitiremedi.",
+        "Hamağın rahatlığında çok çalışmayı över."
       ],
       "synonyms": [
         "praise"
@@ -4245,13 +4381,17 @@
         "Some drivers {flout} the law every day.",
         "He {flouted} the dress code by arriving in slippers.",
         "Companies that {flout} safety rules face heavy fines.",
-        "She {flouted} tradition and gave the speech herself."
+        "She {flouted} tradition and gave the speech herself.",
+        "Cyclists who {flout} the red light risk their lives.",
+        "The firm openly {flouted} the court's order."
       ],
       "examplesTr": [
         "Bazı sürücüler yasayı her gün hiçe sayıyor.",
         "Terlikle gelerek kıyafet kuralını çiğnedi.",
         "Güvenlik kurallarını hiçe sayan şirketler ağır cezalarla karşılaşır.",
-        "Geleneği hiçe saydı ve konuşmayı kendisi yaptı."
+        "Geleneği hiçe saydı ve konuşmayı kendisi yaptı.",
+        "Kırmızı ışığı hiçe sayan bisikletliler hayatlarını tehlikeye atar.",
+        "Firma mahkeme kararını açıkça hiçe saydı."
       ],
       "synonyms": [
         "defy"
@@ -4290,13 +4430,17 @@
         "The university {rescinded} its offer after the exam scandal.",
         "The ban was {rescinded} within a week.",
         "He begged them to {rescind} the order.",
-        "Her medal was {rescinded} when the test came back positive."
+        "Her medal was {rescinded} when the test came back positive.",
+        "Parliament voted to {rescind} the unpopular tax.",
+        "He {rescinded} the invitation after their quarrel."
       ],
       "examplesTr": [
         "Üniversite sınav skandalından sonra teklifini geri çekti.",
         "Yasak bir hafta içinde kaldırıldı.",
         "Emri geri almaları için yalvardı.",
-        "Test pozitif çıkınca madalyası geri alındı."
+        "Test pozitif çıkınca madalyası geri alındı.",
+        "Meclis, halkın istemediği vergiyi kaldırma kararı aldı.",
+        "Kavgalarından sonra daveti geri aldı."
       ],
       "synonyms": [
         "revoke"
@@ -4334,13 +4478,17 @@
         "He {vacillated} between the fish and the steak until the kitchen closed.",
         "The government {vacillated}, and the crisis deepened.",
         "She {vacillates} between pride and embarrassment when he sings.",
-        "A leader who {vacillates} will soon be leading no one."
+        "A leader who {vacillates} will soon be leading no one.",
+        "Prices rose while buyers {vacillated}.",
+        "After weeks of {vacillating}, she finally cut her hair."
       ],
       "examplesTr": [
         "Mutfak kapanana kadar balıkla biftek arasında gidip geldi.",
         "Hükümet kararsız kaldı ve kriz derinleşti.",
         "O şarkı söyleyince gururla utanç arasında gidip gelir.",
-        "Kararsız kalan bir lider yakında kimseye liderlik edemez."
+        "Kararsız kalan bir lider yakında kimseye liderlik edemez.",
+        "Alıcılar kararsız kalırken fiyatlar yükseldi.",
+        "Haftalarca gidip geldikten sonra sonunda saçını kestirdi."
       ],
       "synonyms": [
         "waver"
@@ -4379,13 +4527,17 @@
         "She handled the rude question with {aplomb}.",
         "He dropped the tray and, with great {aplomb}, bowed.",
         "The young pianist played on with {aplomb} when the lights failed.",
-        "It takes {aplomb} to wear a hat like that."
+        "It takes {aplomb} to wear a hat like that.",
+        "The young minister answered hostile reporters with {aplomb}.",
+        "She lost the final but accepted defeat with {aplomb}."
       ],
       "examplesTr": [
         "Kaba soruyu büyük bir soğukkanlılıkla karşıladı.",
         "Tepsiyi düşürdü ve büyük bir rahatlıkla selam verdi.",
         "Işıklar sönünce genç piyanist istifini bozmadan çalmaya devam etti.",
-        "Öyle bir şapkayı takmak özgüven ister."
+        "Öyle bir şapkayı takmak özgüven ister.",
+        "Genç bakan düşmanca davranan muhabirlere soğukkanlılıkla cevap verdi.",
+        "Finali kaybetti ama yenilgiyi olgunlukla karşıladı."
       ],
       "synonyms": [
         "composure"
@@ -4423,13 +4575,17 @@
         "We woke to a {cacophony} of car horns.",
         "Thirty children with thirty recorders produced a {cacophony}.",
         "Out of the {cacophony} of opinions, one clear voice emerged.",
-        "The market is a {cacophony} of bells, engines and bargaining."
+        "The market is a {cacophony} of bells, engines and bargaining.",
+        "A {cacophony} of frogs rises from the pond at dusk.",
+        "To him, modern jazz is nothing but {cacophony}."
       ],
       "examplesTr": [
         "Araba kornalarının gürültü karmaşasına uyandık.",
         "Otuz flütlü otuz çocuktan kulak tırmalayan bir ses çıktı.",
         "Görüş karmaşasının içinden tek bir net ses yükseldi.",
-        "Pazar; çan, motor ve pazarlık seslerinin birbirine karıştığı bir yerdir."
+        "Pazar; çan, motor ve pazarlık seslerinin birbirine karıştığı bir yerdir.",
+        "Alacakaranlıkta göletten kurbağa gürültüsü yükselir.",
+        "Ona göre modern caz gürültüden başka bir şey değil."
       ],
       "synonyms": [
         "din"
@@ -4469,13 +4625,17 @@
         "A strange {malaise} settled over the office after the merger.",
         "Her {malaise} lifted the day she quit.",
         "Low wages are a symptom of a deeper economic {malaise}.",
-        "The first sign of the illness is a vague {malaise}, then fever."
+        "The first sign of the illness is a vague {malaise}, then fever.",
+        "The novel captures the {malaise} of a bored generation.",
+        "Falling birth rates may reflect a wider social {malaise}."
       ],
       "examplesTr": [
         "Birleşmeden sonra ofise tuhaf bir huzursuzluk çöktü.",
         "İşten ayrıldığı gün keyifsizliği dağıldı.",
         "Düşük ücretler daha derin bir ekonomik rahatsızlığın belirtisidir.",
-        "Hastalığın ilk belirtisi belli belirsiz bir kırgınlık, ardından ateştir."
+        "Hastalığın ilk belirtisi belli belirsiz bir kırgınlık, ardından ateştir.",
+        "Roman canı sıkkın bir kuşağın huzursuzluğunu yakalıyor.",
+        "Düşen doğum oranları daha yaygın bir toplumsal huzursuzluğu yansıtıyor olabilir."
       ],
       "synonyms": [
         "unease"
@@ -4513,13 +4673,17 @@
         "Relations between the two countries reached their {nadir} in 1962.",
         "The {nadir} of the trip was sleeping in the bus station.",
         "From the {nadir} of bankruptcy, he built a new company.",
-        "The team hit its {nadir} when it lost to a school side."
+        "The team hit its {nadir} when it lost to a school side.",
+        "At the {nadir} of his career, he was singing in car parks.",
+        "Public trust sank to a new {nadir}."
       ],
       "examplesTr": [
         "İki ülkenin ilişkileri 1962'de en dip noktasına ulaştı.",
         "Gezinin en kötü anı otogarda uyumaktı.",
         "İflasın dibinden yeni bir şirket kurdu.",
-        "Takım bir okul takımına yenilince dibe vurdu."
+        "Takım bir okul takımına yenilince dibe vurdu.",
+        "Kariyerinin en dip noktasında otoparklarda şarkı söylüyordu.",
+        "Halkın güveni yeni bir dibe indi."
       ],
       "synonyms": [
         "low point"
@@ -4557,13 +4721,17 @@
         "After the rain, the path was a {quagmire}.",
         "The divorce turned into a legal {quagmire}.",
         "The country was dragged into a military {quagmire}.",
-        "Every form he filled in took him deeper into the {quagmire}."
+        "Every form he filled in took him deeper into the {quagmire}.",
+        "He is sinking in a {quagmire} of debt.",
+        "The lorry got stuck in the {quagmire} behind the barn."
       ],
       "examplesTr": [
         "Yağmurdan sonra patika bataklığa dönmüştü.",
         "Boşanma içinden çıkılmaz bir hukuki soruna dönüştü.",
         "Ülke askerî bir bataklığa sürüklendi.",
-        "Doldurduğu her form onu bataklığın daha da derinine çekti."
+        "Doldurduğu her form onu bataklığın daha da derinine çekti.",
+        "Borç bataklığına saplanıyor.",
+        "Kamyon ahırın arkasındaki bataklıkta kaldı."
       ],
       "synonyms": [
         "morass"
@@ -4599,13 +4767,17 @@
         "Spring weather in the mountains is {capricious}.",
         "The {capricious} king dismissed his cook over a grape.",
         "Fame is {capricious}: loved in May, forgotten in June.",
-        "Investors fear {capricious} changes in the law."
+        "Investors fear {capricious} changes in the law.",
+        "The sea is a {capricious} neighbour.",
+        "Staff grew tired of the owner's {capricious} orders."
       ],
       "examplesTr": [
         "Dağlarda ilkbahar havası bir öyle bir böyledir.",
         "Kaprisli kral bir üzüm tanesi yüzünden aşçısını kovdu.",
         "Şöhret vefasızdır: Mayısta sevilir, haziranda unutulursun.",
-        "Yatırımcılar yasadaki keyfi değişikliklerden korkar."
+        "Yatırımcılar yasadaki keyfi değişikliklerden korkar.",
+        "Deniz, ne yapacağı belli olmayan bir komşudur.",
+        "Çalışanlar işyeri sahibinin kaprisli emirlerinden bıktı."
       ],
       "synonyms": [
         "unpredictable"
@@ -4646,13 +4818,17 @@
         "He was too {diffident} to ask for a pay rise.",
         "Her {diffident} manner hid a brilliant mind.",
         "\"It might be wrong,\" said the {diffident} student, and it was perfect.",
-        "On stage the {diffident} boy became a lion."
+        "On stage the {diffident} boy became a lion.",
+        "She gave a {diffident} knock and waited.",
+        "He is {diffident} in company but fierce at chess."
       ],
       "examplesTr": [
         "Zam isteyemeyecek kadar çekingendi.",
         "Çekingen tavrı parlak bir zekâyı gizliyordu.",
         "\"Yanlış olabilir,\" dedi çekingen öğrenci; kusursuzdu.",
-        "O çekingen çocuk sahnede aslan kesildi."
+        "O çekingen çocuk sahnede aslan kesildi.",
+        "Kapıyı çekinerek çalıp bekledi.",
+        "Topluluk içinde çekingendir ama satrançta acımasızdır."
       ],
       "synonyms": [
         "shy"
@@ -4693,13 +4869,17 @@
         "The {erudite} old librarian could answer in five languages.",
         "It was an {erudite} lecture, and half the room fell asleep.",
         "Her {erudite} notes are longer than the poem itself.",
-        "He sounds {erudite} until you check the facts."
+        "He sounds {erudite} until you check the facts.",
+        "The podcast is {erudite} without being dull.",
+        "An {erudite} friend explained the Latin on the coin."
       ],
       "examplesTr": [
         "Bilgili yaşlı kütüphaneci beş dilde cevap verebiliyordu.",
         "Derin bilgi dolu bir konferanstı, salonun yarısı uyuyakaldı.",
         "Bilgi dolu notları şiirin kendisinden uzun.",
-        "Bilgileri kontrol edene kadar çok bilgili biri gibi duruyor."
+        "Bilgileri kontrol edene kadar çok bilgili biri gibi duruyor.",
+        "Podcast bilgi dolu ama sıkıcı değil.",
+        "Bilgili bir arkadaşım paranın üstündeki Latinceyi açıkladı."
       ],
       "synonyms": [
         "learned"
@@ -4740,13 +4920,17 @@
         "Our {garrulous} neighbour turned a hello into an hour.",
         "The {garrulous} barber never notices that you are asleep.",
         "Wine made him {garrulous}, and then suddenly quiet.",
-        "She is {garrulous} on the phone and silent at dinner."
+        "She is {garrulous} on the phone and silent at dinner.",
+        "The {garrulous} guide forgot to show us the castle.",
+        "He grew {garrulous} with age and told each story twice."
       ],
       "examplesTr": [
         "Geveze komşumuz bir selamı bir saate çevirdi.",
         "Çenesi düşük berber uyuduğunu hiç fark etmez.",
         "Şarap onu önce geveze yaptı, sonra birden sessizleştirdi.",
-        "Telefonda çenesi düşer, yemekte susar."
+        "Telefonda çenesi düşer, yemekte susar.",
+        "Geveze rehber bize kaleyi göstermeyi unuttu.",
+        "Yaşlandıkça çenesi düştü, her hikâyeyi iki kez anlatır oldu."
       ],
       "synonyms": [
         "talkative"
@@ -4788,13 +4972,17 @@
         "He is {impervious} to criticism.",
         "The coat is {impervious} to rain but not to ketchup.",
         "Clay soil is almost {impervious} to water.",
-        "She read on, {impervious} to the noise around her."
+        "She read on, {impervious} to the noise around her.",
+        "The dog seems {impervious} to cold.",
+        "She was {impervious} to flattery."
       ],
       "examplesTr": [
         "Eleştiri ona işlemez.",
         "Palto yağmur geçirmez ama ketçaba dayanmaz.",
         "Killi toprak suyu neredeyse hiç geçirmez.",
-        "Çevresindeki gürültüden etkilenmeden okumaya devam etti."
+        "Çevresindeki gürültüden etkilenmeden okumaya devam etti.",
+        "Köpek soğuktan etkilenmiyor gibi.",
+        "İltifatlar ona işlemezdi."
       ],
       "synonyms": [
         "immune"
@@ -4834,13 +5022,17 @@
         "Cutting the training budget was a {myopic} decision.",
         "He is so {myopic} that he once greeted a coat stand.",
         "A {myopic} focus on this month's sales killed the company.",
-        "Selling the forest for quick cash was {myopic}."
+        "Selling the forest for quick cash was {myopic}.",
+        "Critics called the policy {myopic}, and time proved them right.",
+        "A {myopic} manager sees costs but never value."
       ],
       "examplesTr": [
         "Eğitim bütçesini kesmek ileriyi görmeyen bir karardı.",
         "O kadar miyop ki bir keresinde askılığa selam vermişti.",
         "Yalnızca bu ayın satışlarına bakan dar görüş şirketi bitirdi.",
-        "Çabuk para için ormanı satmak dar görüşlülüktü."
+        "Çabuk para için ormanı satmak dar görüşlülüktü.",
+        "Eleştirmenler politikaya dar görüşlü dedi, zaman onları haklı çıkardı.",
+        "Dar görüşlü bir yönetici maliyeti görür ama değeri hiç görmez."
       ],
       "synonyms": [
         "short-sighted"
@@ -4881,13 +5073,17 @@
         "The empty chair was a {poignant} reminder of his father.",
         "The film ends with a {poignant} scene at the station.",
         "She read his last postcard, short and {poignant}.",
-        "It was {poignant} to see the old rivals hold hands."
+        "It was {poignant} to see the old rivals hold hands.",
+        "Her last song was brief and deeply {poignant}.",
+        "There is something {poignant} about a single small shoe."
       ],
       "examplesTr": [
         "Boş sandalye babasını hatırlatan iç burkan bir şeydi.",
         "Film istasyonda dokunaklı bir sahneyle bitiyor.",
         "Onun kısa ve dokunaklı son kartpostalını okudu.",
-        "Eski rakiplerin el ele tutuştuğunu görmek dokunaklıydı."
+        "Eski rakiplerin el ele tutuştuğunu görmek dokunaklıydı.",
+        "Son şarkısı kısa ve çok dokunaklıydı.",
+        "Tek bir küçük ayakkabının iç burkan bir yanı vardır."
       ],
       "synonyms": [
         "moving"
@@ -4928,13 +5124,17 @@
         "The {parsimonious} landlord counted the light bulbs.",
         "She is {parsimonious} with praise, so one \"good\" means a lot.",
         "He was so {parsimonious} that he used each tea bag four times.",
-        "A {parsimonious} budget left nothing for paint."
+        "A {parsimonious} budget left nothing for paint.",
+        "Scientists prefer the most {parsimonious} explanation.",
+        "Too {parsimonious} to buy a coat, he shivered all winter."
       ],
       "examplesTr": [
         "Cimri ev sahibi ampulleri sayardı.",
         "Övgüde eli sıkıdır, bu yüzden tek bir \"iyi\" bile çok şey ifade eder.",
         "O kadar cimriydi ki her poşet çayı dört kez kullanırdı.",
-        "Kısıtlı bütçeden boyaya hiçbir şey kalmadı."
+        "Kısıtlı bütçeden boyaya hiçbir şey kalmadı.",
+        "Bilim insanları en yalın açıklamayı tercih eder.",
+        "Palto almayacak kadar cimri olduğu için bütün kış titredi."
       ],
       "synonyms": [
         "stingy"

@@ -584,7 +584,7 @@ test('memory scenes load offline, speak only English and disappear before testin
 })
 
 test('the word page shows every example sentence', async ({ page }) => {
-  for (const [id, count] of [['family', 6], ['lend', 4]] as const) {
+  for (const [id, count] of [['family', 6], ['lend', 6], ['dungeon', 2]] as const) {
     await page.goto('/#/words/' + id)
     await expect(page.locator('.present-word')).toHaveText(id)
     await expect(page.locator('.flash-example')).toHaveCount(count)

@@ -277,3 +277,9 @@ The sentence exercise accepts other correct positions for movable parts of the n
 The precache grew from 3426 to 4109 KiB because of the scenes. All 3,845 texts have recordings, about 41 MB per accent, and downloading them stays optional.
 
 The trial words are unchanged. Not verified: physical iPad behavior and review by a bilingual editor.
+
+## Six sentences for every word (v0.19.0)
+
+The 300 words added in v0.16.0 and v0.18.0 now have six example sentences, like the earlier ones. The two new sentences show another form, collocation or meaning. The first four are unchanged. Every word outside the teaching trial has at least six sentences, 3,538 in total, each with a Turkish line and recordings in both accents. A test keeps this minimum. There are 4,445 recorded texts, about 46 MB per accent; downloading them stays optional.
+
+The trial words are unchanged. Not verified: physical iPad behavior and review by a bilingual editor.
