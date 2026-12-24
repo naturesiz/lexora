@@ -216,3 +216,7 @@ Most listening items were one sentence, which tests a detail and not understandi
 ## v0.23.0 · New dialogues use words no text had used
 
 Planned recall in a text only works for words that some text carries. New dialogues therefore take their marked words from those no story or dialogue carried yet, at the level of the dialogue. Words of the running teaching trial stay out.
+
+## v0.24.0 · Every word occurs in a story or dialogue
+
+A learner should meet each word outside its own lesson. New words added to the vocabulary therefore need a story or dialogue in the same release; the test fails otherwise. The words of the running teaching trial are the only exception.

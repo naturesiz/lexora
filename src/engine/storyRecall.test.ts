@@ -13,7 +13,7 @@ const known = (...ids: string[]) => new Map(ids.map(id => [id, { introducedAt: 1
 
 describe('marked words of stories and dialogues', () => {
   it('names one bundled word per mark, in order, and never a word of the running trial', () => {
-    expect(marked).toHaveLength(54)
+    expect(marked).toHaveLength(78)
     const trial = new Set(PAIRS.flat() as string[])
     for (const { id, words, marks } of marked) {
       expect(marks.map(m => m.wordId), id).toEqual(words)
@@ -29,6 +29,12 @@ describe('marked words of stories and dialogues', () => {
         expect(forms.includes(form) || form.startsWith(word.word.slice(0, 3)), `${id} ${form}`).toBe(true)
       }
     }
+  })
+
+  it('meets every word outside the trial in a story or dialogue', () => {
+    const met = new Set([...content.stories, ...content.scenarios].flatMap(x => x.words ?? []))
+    const trial = new Set(PAIRS.flat() as string[])
+    expect(content.words.filter(w => !met.has(w.id) && !trial.has(w.id)).map(w => w.id)).toEqual([])
   })
 
   it('shows every paragraph unchanged and links every mark', () => {
