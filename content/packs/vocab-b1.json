@@ -2,7 +2,7 @@
   "id": "core-vocab-b1",
   "kind": "vocabulary",
   "title": "Core Vocabulary B1",
-  "version": 4,
+  "version": 5,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -2556,13 +2556,17 @@
         "My parents didn't {allow} me to stay out late.",
         "Dogs aren't {allowed} in the restaurant.",
         "This card {allows} you to use all buses for free.",
-        "The guard {allowed} us in, although we had no tickets."
+        "The guard {allowed} us in, although we had no tickets.",
+        "Smoking is not {allowed} in the building.",
+        "The window {allows} fresh air into the room."
       ],
       "examplesTr": [
         "Annemle babam geç saate kadar dışarıda kalmama izin vermezdi.",
         "Restorana köpek alınmıyor.",
         "Bu kart bütün otobüsleri ücretsiz kullanmanı sağlar.",
-        "Biletimiz olmadığı halde görevli içeri girmemize izin verdi."
+        "Biletimiz olmadığı halde görevli içeri girmemize izin verdi.",
+        "Binada sigara içilmesine izin verilmiyor.",
+        "Pencere odaya temiz hava girmesini sağlıyor."
       ],
       "synonyms": [
         "permit"
@@ -2605,13 +2609,17 @@
         "The neighbours {argue} about money every night.",
         "She {argued} that the plan was too expensive.",
         "Don't {argue} with the referee. He won't change his mind.",
-        "We {argued} for an hour about which film to watch, and then it was too late."
+        "We {argued} for an hour about which film to watch, and then it was too late.",
+        "He {argues} his point without ever raising his voice.",
+        "Stop {arguing} and help me carry this table."
       ],
       "examplesTr": [
         "Komşular her gece para yüzünden tartışıyor.",
         "Planın fazla pahalı olduğunu savundu.",
         "Hakemle tartışma. Fikrini değiştirmez.",
-        "Hangi filmi izleyeceğimizi bir saat tartıştık, sonra da vakit geç oldu."
+        "Hangi filmi izleyeceğimizi bir saat tartıştık, sonra da vakit geç oldu.",
+        "Düşüncesini sesini hiç yükseltmeden savunur.",
+        "Tartışmayı bırakın da şu masayı taşımama yardım edin."
       ],
       "synonyms": [
         "quarrel"
@@ -2654,13 +2662,17 @@
         "Over a hundred people {attended} the wedding.",
         "All staff must {attend} the safety course.",
         "He {attends} a school for young musicians.",
-        "I can't {attend} the meeting, but I'll read the notes."
+        "I can't {attend} the meeting, but I'll read the notes.",
+        "Her classes are always well {attended}.",
+        "He was too ill to {attend} his own birthday party."
       ],
       "examplesTr": [
         "Düğüne yüzden fazla kişi katıldı.",
         "Bütün personel güvenlik kursuna katılmak zorunda.",
         "Genç müzisyenlere yönelik bir okula gidiyor.",
-        "Toplantıya katılamıyorum ama notları okuyacağım."
+        "Toplantıya katılamıyorum ama notları okuyacağım.",
+        "Dersleri her zaman kalabalık olur.",
+        "Kendi doğum günü partisine katılamayacak kadar hastaydı."
       ],
       "synonyms": [
         "go to"
@@ -2701,13 +2713,17 @@
         "He finally {admitted} that he was lost.",
         "I hate to {admit} it, but you were right.",
         "She {admitted} eating the last piece of cake.",
-        "Nobody {admitted} breaking the window, so the whole class stayed behind."
+        "Nobody {admitted} breaking the window, so the whole class stayed behind.",
+        "She {admitted} her mistake and apologised.",
+        "Children under six are {admitted} free."
       ],
       "examplesTr": [
         "Sonunda kaybolduğunu itiraf etti.",
         "Kabul etmekten nefret ediyorum ama haklıydın.",
         "Son dilim pastayı yediğini itiraf etti.",
-        "Camı kırdığını kimse itiraf etmedi, bu yüzden bütün sınıf okulda kaldı."
+        "Camı kırdığını kimse itiraf etmedi, bu yüzden bütün sınıf okulda kaldı.",
+        "Hatasını kabul edip özür diledi.",
+        "Altı yaşından küçükler ücretsiz alınır."
       ],
       "synonyms": [
         "confess"
@@ -2749,13 +2765,17 @@
         "They {cancelled} our flight because of the fog.",
         "You can {cancel} the booking for free until Friday.",
         "I had to {cancel} dinner because I felt ill.",
-        "She {cancelled} her gym membership after one visit."
+        "She {cancelled} her gym membership after one visit.",
+        "If it rains, the match will be {cancelled}.",
+        "The train has been {cancelled}; we have to take the bus."
       ],
       "examplesTr": [
         "Sis yüzünden uçuşumuzu iptal ettiler.",
         "Rezervasyonu cumaya kadar ücretsiz iptal edebilirsin.",
         "Kendimi kötü hissettiğim için yemeği iptal etmek zorunda kaldım.",
-        "Spor salonu üyeliğini tek bir gidişten sonra iptal etti."
+        "Spor salonu üyeliğini tek bir gidişten sonra iptal etti.",
+        "Yağmur yağarsa maç iptal edilecek.",
+        "Tren iptal oldu; otobüse binmemiz gerekiyor."
       ],
       "synonyms": [
         "call off"
@@ -2795,13 +2815,17 @@
         "The company is {developing} a new kind of battery.",
         "Children {develop} at different speeds.",
         "The village {developed} into a busy port in twenty years.",
-        "Reading aloud helps you {develop} better pronunciation."
+        "Reading aloud helps you {develop} better pronunciation.",
+        "She {developed} a love of birds as a teenager.",
+        "A small cough can {develop} into something serious."
       ],
       "examplesTr": [
         "Şirket yeni bir tür pil geliştiriyor.",
         "Çocuklar farklı hızlarda gelişir.",
         "Köy yirmi yılda işlek bir limana dönüştü.",
-        "Yüksek sesle okumak telaffuzunu geliştirmene yardımcı olur."
+        "Yüksek sesle okumak telaffuzunu geliştirmene yardımcı olur.",
+        "Gençken kuşlara karşı bir sevgi geliştirdi.",
+        "Küçük bir öksürük ciddi bir şeye dönüşebilir."
       ],
       "synonyms": [
         "grow"
@@ -2842,13 +2866,17 @@
         "Divers {discovered} an old ship near the island.",
         "I {discovered} a tiny bookshop behind the station.",
         "She {discovered} that her neighbour was a famous writer.",
-        "He {discovered} the mistake only after sending the report."
+        "He {discovered} the mistake only after sending the report.",
+        "They {discovered} water on the far side of the hill.",
+        "We were surprised to {discover} that the shop had moved."
       ],
       "examplesTr": [
         "Dalgıçlar adanın yakınında eski bir gemi keşfetti.",
         "İstasyonun arkasında minicik bir kitapçı keşfettim.",
         "Komşusunun ünlü bir yazar olduğunu öğrendi.",
-        "Hatayı ancak raporu gönderdikten sonra fark etti."
+        "Hatayı ancak raporu gönderdikten sonra fark etti.",
+        "Tepenin öbür yanında su buldular.",
+        "Dükkânın taşındığını öğrenince şaşırdık."
       ],
       "synonyms": [
         "find out"
@@ -2889,13 +2917,17 @@
         "My teacher {encouraged} me to write stories.",
         "Low prices {encourage} people to buy more.",
         "The crowd {encouraged} the last runner all the way to the end.",
-        "Cycle paths {encourage} families to leave the car at home."
+        "Cycle paths {encourage} families to leave the car at home.",
+        "Nobody {encouraged} her, but she kept painting.",
+        "We {encourage} our guests to use the garden."
       ],
       "examplesTr": [
         "Öğretmenim beni öykü yazmaya teşvik etti.",
         "Düşük fiyatlar insanları daha çok almaya teşvik eder.",
         "Kalabalık, son koşucuyu bitişe kadar cesaretlendirdi.",
-        "Bisiklet yolları aileleri arabayı evde bırakmaya teşvik ediyor."
+        "Bisiklet yolları aileleri arabayı evde bırakmaya teşvik ediyor.",
+        "Kimse onu cesaretlendirmedi ama resim yapmaya devam etti.",
+        "Konuklarımızı bahçeyi kullanmaya teşvik ederiz."
       ],
       "synonyms": [
         "support"
@@ -2937,13 +2969,17 @@
         "The rent {increased} by ten percent this year.",
         "Regular exercise {increases} your energy.",
         "They {increased} the number of trains during the festival.",
-        "Sales {increased} after the shop changed its window."
+        "Sales {increased} after the shop changed its window.",
+        "The number of visitors {increases} every spring.",
+        "Eating late can {increase} the risk of bad sleep."
       ],
       "examplesTr": [
         "Kira bu yıl yüzde on arttı.",
         "Düzenli egzersiz enerjini artırır.",
         "Festival boyunca tren sayısını artırdılar.",
-        "Mağaza vitrinini değiştirince satışlar arttı."
+        "Mağaza vitrinini değiştirince satışlar arttı.",
+        "Ziyaretçi sayısı her ilkbahar artar.",
+        "Geç yemek, kötü uyuma riskini artırabilir."
       ],
       "synonyms": [
         "rise"
@@ -2987,13 +3023,17 @@
         "Good brakes {prevent} accidents.",
         "The rain {prevented} us from finishing the roof.",
         "Washing your hands helps to {prevent} illness.",
-        "A thin wall {prevents} the sand from reaching the road."
+        "A thin wall {prevents} the sand from reaching the road.",
+        "The fence {prevents} the sheep from leaving the field.",
+        "Nothing could {prevent} the two sides from fighting."
       ],
       "examplesTr": [
         "İyi frenler kazaları önler.",
         "Yağmur çatıyı bitirmemize engel oldu.",
         "Ellerini yıkamak hastalığı önlemeye yardımcı olur.",
-        "İnce bir duvar kumun yola ulaşmasını engelliyor."
+        "İnce bir duvar kumun yola ulaşmasını engelliyor.",
+        "Çit, koyunların tarladan çıkmasını engeller.",
+        "İki tarafın kavga etmesini hiçbir şey engelleyemedi."
       ],
       "synonyms": [
         "stop"
@@ -3037,13 +3077,17 @@
         "I need to {replace} the battery in my watch.",
         "Machines have {replaced} many workers here.",
         "She {replaced} the broken cup before anyone noticed.",
-        "It isn't easy to {replace} a player like him."
+        "It isn't easy to {replace} a player like him.",
+        "Who will {replace} Mrs Aydın when she retires?",
+        "You can {replace} the butter with olive oil."
       ],
       "examplesTr": [
         "Saatimin pilini değiştirmem lazım.",
         "Burada makineler pek çok işçinin yerini aldı.",
         "Kimse fark etmeden kırık fincanın yerine yenisini koydu.",
-        "Onun gibi bir oyuncunun yerini doldurmak kolay değil."
+        "Onun gibi bir oyuncunun yerini doldurmak kolay değil.",
+        "Aydın Hanım emekli olunca yerine kim geçecek?",
+        "Tereyağının yerine zeytinyağı kullanabilirsin."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -3081,13 +3125,17 @@
         "My friends {supported} me when I was ill.",
         "Which team do you {support}?",
         "He {supports} his parents with half of his salary.",
-        "Four thick posts {support} the roof of the terrace."
+        "Four thick posts {support} the roof of the terrace.",
+        "The evidence doesn't {support} his story.",
+        "Local people {supported} the plan for a new library."
       ],
       "examplesTr": [
         "Hastayken arkadaşlarım bana destek oldu.",
         "Hangi takımı tutuyorsun?",
         "Maaşının yarısıyla annesiyle babasına bakıyor.",
-        "Terasın çatısını dört kalın direk taşıyor."
+        "Terasın çatısını dört kalın direk taşıyor.",
+        "Kanıtlar anlattıklarını desteklemiyor.",
+        "Bölge halkı yeni kütüphane planını destekledi."
       ],
       "synonyms": [
         "back"
@@ -3131,13 +3179,17 @@
         "The {audience} laughed at every joke.",
         "There were only ten people in the {audience}.",
         "She wrote the book for a young {audience}.",
-        "When the lights came on, half the {audience} was asleep."
+        "When the lights came on, half the {audience} was asleep.",
+        "He was nervous in front of such a big {audience}.",
+        "A member of the {audience} asked the best question."
       ],
       "examplesTr": [
         "İzleyiciler her şakaya güldü.",
         "İzleyiciler arasında yalnızca on kişi vardı.",
         "Kitabı genç bir kitle için yazdı.",
-        "Işıklar yandığında izleyicilerin yarısı uyuyordu."
+        "Işıklar yandığında izleyicilerin yarısı uyuyordu.",
+        "Bu kadar kalabalık bir seyircinin önünde gergindi.",
+        "En iyi soruyu dinleyicilerden biri sordu."
       ],
       "synonyms": [
         "spectators"
@@ -3177,13 +3229,17 @@
         "The school rewards good {behaviour}.",
         "Scientists are studying the {behaviour} of whales.",
         "I'm sorry for my {behaviour} at dinner last night.",
-        "The dog's strange {behaviour} warned us before the earthquake."
+        "The dog's strange {behaviour} warned us before the earthquake.",
+        "His {behaviour} changed after he lost his job.",
+        "Such {behaviour} is not acceptable in this library."
       ],
       "examplesTr": [
         "Okul iyi davranışı ödüllendirir.",
         "Bilim insanları balinaların davranışlarını inceliyor.",
         "Dün akşam yemekteki davranışım için özür dilerim.",
-        "Köpeğin tuhaf davranışı depremden önce bizi uyardı."
+        "Köpeğin tuhaf davranışı depremden önce bizi uyardı.",
+        "İşini kaybettikten sonra davranışları değişti.",
+        "Bu kütüphanede böyle davranışlar kabul edilemez."
       ],
       "synonyms": [
         "conduct"
@@ -3223,13 +3279,17 @@
         "Learning to drive was a big {challenge} for me.",
         "She loves a {challenge}, so she chose the harder course.",
         "Feeding forty guests in one small kitchen is a {challenge}.",
-        "The biggest {challenge} was the wind, not the distance."
+        "The biggest {challenge} was the wind, not the distance.",
+        "Living without a car was a {challenge} at first.",
+        "The company faces serious {challenges} next year."
       ],
       "examplesTr": [
         "Araba kullanmayı öğrenmek benim için büyük bir zorluktu.",
         "Zorluklara bayılır, bu yüzden daha zor olan kursu seçti.",
         "Küçük bir mutfakta kırk misafiri doyurmak zor iş.",
-        "En büyük zorluk mesafe değil, rüzgârdı."
+        "En büyük zorluk mesafe değil, rüzgârdı.",
+        "Arabasız yaşamak başta zordu.",
+        "Şirket gelecek yıl ciddi zorluklarla karşı karşıya."
       ],
       "synonyms": [
         "test"
@@ -3270,13 +3330,17 @@
         "You made the right {choice}.",
         "We have a {choice} between fish and chicken.",
         "The road was closed, so we had no {choice} but to turn back.",
-        "His {choice} of music surprised everyone at the party."
+        "His {choice} of music surprised everyone at the party.",
+        "Moving here was the best {choice} of my life.",
+        "The shop has a wide {choice} of cheeses."
       ],
       "examplesTr": [
         "Doğru seçimi yaptın.",
         "Balıkla tavuk arasında seçim yapabiliyoruz.",
         "Yol kapalıydı, bu yüzden geri dönmekten başka seçeneğimiz yoktu.",
-        "Müzik seçimi partideki herkesi şaşırttı."
+        "Müzik seçimi partideki herkesi şaşırttı.",
+        "Buraya taşınmak hayatımın en iyi seçimiydi.",
+        "Dükkânda çok çeşitli peynirler var."
       ],
       "synonyms": [
         "option"
@@ -3317,13 +3381,17 @@
         "The shop gives every new {customer} a small gift.",
         "A {customer} complained that her soup was cold.",
         "We lost some {customers} when we raised our prices.",
-        "He is our oldest {customer}; he has come here since 1985."
+        "He is our oldest {customer}; he has come here since 1985.",
+        "The last {customer} left at midnight.",
+        "She treats every {customer} like an old friend."
       ],
       "examplesTr": [
         "Mağaza her yeni müşteriye küçük bir hediye veriyor.",
         "Bir müşteri çorbasının soğuk olduğundan şikâyet etti.",
         "Fiyatları artırınca bazı müşterilerimizi kaybettik.",
-        "O en eski müşterimiz; 1985'ten beri buraya geliyor."
+        "O en eski müşterimiz; 1985'ten beri buraya geliyor.",
+        "Son müşteri gece yarısı ayrıldı.",
+        "Her müşteriye eski bir dost gibi davranır."
       ],
       "synonyms": [
         "client"
@@ -3365,13 +3433,17 @@
         "My {goal} is to read twenty books this year.",
         "Set a small {goal} for each week.",
         "She scored the winning {goal} in the last minute.",
-        "They reached their {goal} of a thousand signatures in two days."
+        "They reached their {goal} of a thousand signatures in two days.",
+        "He finally achieved his {goal} of running a marathon.",
+        "The goalkeeper stopped the ball just before it crossed the {goal} line."
       ],
       "examplesTr": [
         "Hedefim bu yıl yirmi kitap okumak.",
         "Her hafta için küçük bir hedef koy.",
         "Son dakikada galibiyet golünü attı.",
-        "Bin imza hedefine iki günde ulaştılar."
+        "Bin imza hedefine iki günde ulaştılar.",
+        "Sonunda maraton koşma hedefine ulaştı.",
+        "Kaleci topu tam kale çizgisini geçmeden durdurdu."
       ],
       "synonyms": [
         "aim"
@@ -3411,13 +3483,17 @@
         "The {quality} of these shoes is excellent.",
         "I prefer {quality} to quantity.",
         "The sound {quality} was so poor that we couldn't follow the call.",
-        "Air {quality} improves when the factory is closed."
+        "Air {quality} improves when the factory is closed.",
+        "Good {quality} tools last for years.",
+        "Patience is a rare {quality} in a driver."
       ],
       "examplesTr": [
         "Bu ayakkabıların kalitesi mükemmel.",
         "Niceliğe değil niteliğe önem veririm.",
         "Ses kalitesi o kadar kötüydü ki görüşmeyi takip edemedik.",
-        "Fabrika kapalıyken hava kalitesi iyileşiyor."
+        "Fabrika kapalıyken hava kalitesi iyileşiyor.",
+        "Kaliteli aletler yıllarca dayanır.",
+        "Sabır bir sürücüde az bulunan bir özelliktir."
       ],
       "synonyms": [
         "standard"
@@ -3459,13 +3535,17 @@
         "I have a good {relationship} with my sister.",
         "Their {relationship} ended after ten years.",
         "The study looks at the {relationship} between sleep and memory.",
-        "Trust is the most important part of any {relationship}."
+        "Trust is the most important part of any {relationship}.",
+        "She built a close {relationship} with her students.",
+        "What is your {relationship} to the patient?"
       ],
       "examplesTr": [
         "Kız kardeşimle ilişkim iyi.",
         "İlişkileri on yıl sonra bitti.",
         "Çalışma, uyku ile hafıza arasındaki ilişkiyi inceliyor.",
-        "Güven, her ilişkinin en önemli parçasıdır."
+        "Güven, her ilişkinin en önemli parçasıdır.",
+        "Öğrencileriyle yakın bir ilişki kurdu.",
+        "Hastayla yakınlığınız nedir?"
       ],
       "synonyms": [
         "connection"
@@ -3506,13 +3586,17 @@
         "Cooking is a useful {skill} for everyone.",
         "The job needs good computer {skills}.",
         "It takes years to learn the {skill} of making glass.",
-        "He won with {skill}, not with luck."
+        "He won with {skill}, not with luck.",
+        "Listening is a {skill} you can practise.",
+        "The course teaches basic {skills} such as sewing and cooking."
       ],
       "examplesTr": [
         "Yemek yapmak herkes için faydalı bir beceridir.",
         "İş iyi bilgisayar becerileri gerektiriyor.",
         "Cam yapma becerisini öğrenmek yıllar alır.",
-        "Şansla değil, beceriyle kazandı."
+        "Şansla değil, beceriyle kazandı.",
+        "Dinlemek, çalışarak geliştirilebilen bir beceridir.",
+        "Kursta dikiş ve yemek gibi temel beceriler öğretiliyor."
       ],
       "synonyms": [
         "ability"
@@ -3553,13 +3637,17 @@
         "The book is {available} in ten languages.",
         "Are you {available} on Thursday afternoon?",
         "There were no rooms {available}, so we slept in the car.",
-        "The doctor is only {available} in the mornings."
+        "The doctor is only {available} in the mornings.",
+        "Tickets are {available} at the front desk.",
+        "This shoe is no longer {available} in green."
       ],
       "examplesTr": [
         "Kitap on dilde mevcut.",
         "Perşembe öğleden sonra müsait misin?",
         "Boş oda yoktu, bu yüzden arabada uyuduk.",
-        "Doktor yalnızca sabahları müsait."
+        "Doktor yalnızca sabahları müsait.",
+        "Biletler danışmadan alınabilir.",
+        "Bu ayakkabının yeşili artık yok."
       ],
       "synonyms": [
         "free"
@@ -3601,13 +3689,17 @@
         "Who is {responsible} for the keys?",
         "She is very {responsible} for a ten-year-old.",
         "The driver was {responsible} for the crash.",
-        "I feel {responsible}, because I gave them the wrong address."
+        "I feel {responsible}, because I gave them the wrong address.",
+        "Who was {responsible} for locking the door last night?",
+        "Heavy rain was {responsible} for the delay."
       ],
       "examplesTr": [
         "Anahtarlardan kim sorumlu?",
         "On yaşında biri için çok sorumluluk sahibi.",
         "Kazadan sürücü sorumluydu.",
-        "Kendimi sorumlu hissediyorum, çünkü onlara yanlış adresi ben verdim."
+        "Kendimi sorumlu hissediyorum, çünkü onlara yanlış adresi ben verdim.",
+        "Dün gece kapıyı kilitlemekten kim sorumluydu?",
+        "Gecikmenin nedeni şiddetli yağmurdu."
       ],
       "synonyms": [
         "in charge"
@@ -3650,13 +3742,17 @@
         "Your phone is {similar} to mine.",
         "The two brothers have {similar} voices.",
         "We had a {similar} problem last year and solved it with tape.",
-        "Spanish and Italian are {similar}, but they aren't the same."
+        "Spanish and Italian are {similar}, but they aren't the same.",
+        "Her opinion is {similar} to yours in many ways.",
+        "The twins look {similar}, but their characters are very different."
       ],
       "examplesTr": [
         "Telefonun benimkine benziyor.",
         "İki kardeşin sesleri birbirine benziyor.",
         "Geçen yıl benzer bir sorunumuz vardı ve bantla çözdük.",
-        "İspanyolca ile İtalyanca benzer ama aynı değil."
+        "İspanyolca ile İtalyanca benzer ama aynı değil.",
+        "Görüşü birçok yönden seninkine benziyor.",
+        "İkizler birbirine benziyor ama karakterleri çok farklı."
       ],
       "synonyms": [
         "alike"
@@ -3698,13 +3794,17 @@
         "I have {recently} started a new course.",
         "Have you seen Emre {recently}?",
         "Until {recently}, this street had no lights at all.",
-        "The kitchen was {recently} painted, so it still smells."
+        "The kitchen was {recently} painted, so it still smells.",
+        "I {recently} moved to a flat near the river.",
+        "She has been very quiet {recently}."
       ],
       "examplesTr": [
         "Yakın zamanda yeni bir kursa başladım.",
         "Son zamanlarda Emre'yi gördün mü?",
         "Yakın zamana kadar bu sokakta hiç ışık yoktu.",
-        "Mutfak yeni boyandı, bu yüzden hâlâ kokuyor."
+        "Mutfak yeni boyandı, bu yüzden hâlâ kokuyor.",
+        "Yakın zamanda nehre yakın bir daireye taşındım.",
+        "Son zamanlarda çok sessiz."
       ],
       "synonyms": [
         "lately"
@@ -3744,13 +3844,17 @@
         "We {celebrated} her new job with a big dinner.",
         "The whole town {celebrates} the harvest in October.",
         "He doesn't like to {celebrate} his birthday.",
-        "They {celebrated} by jumping into the pool in their clothes."
+        "They {celebrated} by jumping into the pool in their clothes.",
+        "How do you {celebrate} New Year in your country?",
+        "Let's {celebrate}! I've passed my driving test."
       ],
       "examplesTr": [
         "Yeni işini güzel bir akşam yemeğiyle kutladık.",
         "Bütün kasaba ekimde hasadı kutlar.",
         "Doğum gününü kutlamayı sevmez.",
-        "Kıyafetleriyle havuza atlayarak kutlama yaptılar."
+        "Kıyafetleriyle havuza atlayarak kutlama yaptılar.",
+        "Ülkenizde yılbaşını nasıl kutlarsınız?",
+        "Hadi kutlayalım! Ehliyet sınavını geçtim."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -3787,13 +3891,17 @@
         "She {created} a game for blind children.",
         "The new factory will {create} two hundred jobs.",
         "His jokes {created} a relaxed atmosphere in the room.",
-        "Traffic {creates} a lot of noise near the school."
+        "Traffic {creates} a lot of noise near the school.",
+        "Bad planning {creates} problems for everybody.",
+        "She {creates} beautiful bowls from broken glass."
       ],
       "examplesTr": [
         "Görme engelli çocuklar için bir oyun yarattı.",
         "Yeni fabrika iki yüz kişiye iş sağlayacak.",
         "Şakaları odada rahat bir hava oluşturdu.",
-        "Trafik okulun yakınında çok gürültü yaratıyor."
+        "Trafik okulun yakınında çok gürültü yaratıyor.",
+        "Kötü planlama herkese sorun yaratır.",
+        "Kırık camlardan güzel kâseler yapıyor."
       ],
       "synonyms": [
         "make"
@@ -3836,13 +3944,17 @@
         "A parrot {escaped} from the zoo last night.",
         "They {escaped} through the kitchen window.",
         "We go to the mountains to {escape} the summer heat.",
-        "Nobody can {escape} from paying taxes."
+        "Nobody can {escape} from paying taxes.",
+        "He {escaped} with only a broken finger.",
+        "The dog {escapes} every time we open the gate."
       ],
       "examplesTr": [
         "Dün gece hayvanat bahçesinden bir papağan kaçtı.",
         "Mutfak penceresinden kaçtılar.",
         "Yaz sıcağından kaçmak için dağlara gideriz.",
-        "Vergi ödemekten kimse kaçamaz."
+        "Vergi ödemekten kimse kaçamaz.",
+        "Yalnızca bir kırık parmakla kurtuldu.",
+        "Kapıyı her açtığımızda köpek kaçıyor."
       ],
       "synonyms": [
         "get away"
@@ -3881,13 +3993,17 @@
         "We didn't {expect} so many guests.",
         "I {expect} the parcel to arrive on Friday.",
         "The exam was easier than she {expected}.",
-        "You can't {expect} a two-year-old to sit still for an hour."
+        "You can't {expect} a two-year-old to sit still for an hour.",
+        "She is {expecting} a call from the hospital.",
+        "Nobody {expected} the smallest team to win."
       ],
       "examplesTr": [
         "Bu kadar çok misafir beklemiyorduk.",
         "Paketin cuma günü gelmesini bekliyorum.",
         "Sınav beklediğinden kolaydı.",
-        "İki yaşındaki bir çocuğun bir saat kıpırdamadan oturmasını bekleyemezsin."
+        "İki yaşındaki bir çocuğun bir saat kıpırdamadan oturmasını bekleyemezsin.",
+        "Hastaneden telefon bekliyor.",
+        "En küçük takımın kazanmasını kimse beklemiyordu."
       ],
       "synonyms": [],
       "antonyms": [
@@ -3928,13 +4044,17 @@
         "She {forgave} him for forgetting her birthday.",
         "I can't {forgive} a lie like that.",
         "Please {forgive} the mess, we are painting the house.",
-        "It took the brothers ten years to {forgive} each other."
+        "It took the brothers ten years to {forgive} each other.",
+        "He never {forgave} himself for the accident.",
+        "{Forgive} me, I didn't see you there."
       ],
       "examplesTr": [
         "Doğum gününü unuttuğu için onu affetti.",
         "Böyle bir yalanı affedemem.",
         "Dağınıklığın kusuruna bakma, evi boyuyoruz.",
-        "Kardeşlerin birbirini affetmesi on yıl sürdü."
+        "Kardeşlerin birbirini affetmesi on yıl sürdü.",
+        "Kaza yüzünden kendini hiç affetmedi.",
+        "Affedersiniz, sizi orada görmedim."
       ],
       "synonyms": [
         "pardon"
@@ -3975,13 +4095,17 @@
         "A crowd {gathered} around the street musician.",
         "We {gathered} wood before it got dark.",
         "The police are {gathering} information about the accident.",
-        "The family {gathers} at my aunt's house every New Year."
+        "The family {gathers} at my aunt's house every New Year.",
+        "Dark clouds are {gathering} over the hills.",
+        "She {gathered} her things and left without a word."
       ],
       "examplesTr": [
         "Sokak müzisyeninin çevresinde bir kalabalık toplandı.",
         "Hava kararmadan odun topladık.",
         "Polis kaza hakkında bilgi topluyor.",
-        "Aile her yılbaşı teyzemin evinde toplanır."
+        "Aile her yılbaşı teyzemin evinde toplanır.",
+        "Tepelerin üzerinde kara bulutlar toplanıyor.",
+        "Eşyalarını toplayıp tek kelime etmeden gitti."
       ],
       "synonyms": [
         "collect"
@@ -4020,13 +4144,17 @@
         "He {ignored} my advice and bought the old boat.",
         "Don't {ignore} a pain that lasts for weeks.",
         "She said hello, but they {ignored} her.",
-        "The driver {ignored} the red light and hit a post."
+        "The driver {ignored} the red light and hit a post.",
+        "He read the warning but {ignored} it.",
+        "Just {ignore} the noise; it stops at nine."
       ],
       "examplesTr": [
         "Tavsiyemi görmezden geldi ve o eski tekneyi aldı.",
         "Haftalarca süren bir ağrıyı görmezden gelme.",
         "Selam verdi ama onu görmezden geldiler.",
-        "Sürücü kırmızı ışığa aldırmadı ve bir direğe çarptı."
+        "Sürücü kırmızı ışığa aldırmadı ve bir direğe çarptı.",
+        "Uyarıyı okudu ama aldırmadı.",
+        "Gürültüye aldırma; dokuzda kesilir."
       ],
       "synonyms": [],
       "antonyms": [
@@ -4067,13 +4195,17 @@
         "Our teacher {organised} a trip to the science museum.",
         "She {organises} her books by colour.",
         "Who is {organising} the farewell party?",
-        "They {organised} a race to raise money for the hospital."
+        "They {organised} a race to raise money for the hospital.",
+        "Can you help me {organise} these photos?",
+        "The workers {organised} themselves into three groups."
       ],
       "examplesTr": [
         "Öğretmenimiz bilim müzesine bir gezi düzenledi.",
         "Kitaplarını renklerine göre düzenler.",
         "Veda partisini kim organize ediyor?",
-        "Hastaneye para toplamak için bir yarış düzenlediler."
+        "Hastaneye para toplamak için bir yarış düzenlediler.",
+        "Bu fotoğrafları düzenlememe yardım eder misin?",
+        "İşçiler kendi aralarında üç gruba ayrıldı."
       ],
       "synonyms": [
         "arrange"
@@ -4113,13 +4245,17 @@
         "I {realised} that I was on the wrong bus.",
         "She didn't {realise} how late it was.",
         "When did you {realise} that he was lying?",
-        "He {realised} his mistake when everyone started to laugh."
+        "He {realised} his mistake when everyone started to laugh.",
+        "I only {realised} the value of the ring when I lost it.",
+        "People don't {realise} how much water they use."
       ],
       "examplesTr": [
         "Yanlış otobüste olduğumu fark ettim.",
         "Saatin ne kadar geç olduğunun farkında değildi.",
         "Yalan söylediğini ne zaman fark ettin?",
-        "Herkes gülmeye başlayınca hatasının farkına vardı."
+        "Herkes gülmeye başlayınca hatasının farkına vardı.",
+        "Yüzüğün değerini ancak kaybedince anladım.",
+        "İnsanlar ne kadar su kullandığının farkında değil."
       ],
       "synonyms": [
         "notice"
@@ -4157,13 +4293,17 @@
         "The horse {refused} to cross the bridge.",
         "She {refused} the money and only took a coffee.",
         "My son {refuses} to eat anything green.",
-        "They {refused} our offer because it was too low."
+        "They {refused} our offer because it was too low.",
+        "The bank {refused} to lend him any more money.",
+        "It was such a kind invitation that I couldn't {refuse}."
       ],
       "examplesTr": [
         "At köprüden geçmeyi reddetti.",
         "Parayı reddetti, yalnızca bir kahve aldı.",
         "Oğlum yeşil olan hiçbir şeyi yemiyor.",
-        "Teklifimizi çok düşük olduğu için reddettiler."
+        "Teklifimizi çok düşük olduğu için reddettiler.",
+        "Banka ona daha fazla borç vermeyi reddetti.",
+        "O kadar nazik bir davetti ki geri çeviremedim."
       ],
       "synonyms": [
         "decline"
@@ -4205,13 +4345,17 @@
         "All the passengers {survived} the crash.",
         "Camels can {survive} for weeks without water.",
         "Only one tree {survived} the fire.",
-        "My grandmother {survived} two wars and a flood."
+        "My grandmother {survived} two wars and a flood.",
+        "How did you {survive} ten days without a phone?",
+        "Few small shops {survived} the arrival of the supermarket."
       ],
       "examplesTr": [
         "Bütün yolcular kazadan sağ kurtuldu.",
         "Develer haftalarca susuz yaşayabilir.",
         "Yangından yalnızca bir ağaç kurtuldu.",
-        "Büyükannem iki savaştan ve bir selden sağ çıktı."
+        "Büyükannem iki savaştan ve bir selden sağ çıktı.",
+        "Telefonsuz on gün nasıl dayandın?",
+        "Süpermarket gelince pek az küçük dükkân ayakta kaldı."
       ],
       "synonyms": [],
       "antonyms": [
@@ -4250,13 +4394,17 @@
         "I {trust} her with my house keys.",
         "You can't {trust} the weather in April.",
         "He doesn't {trust} online shops.",
-        "The bird slowly began to {trust} the old man."
+        "The bird slowly began to {trust} the old man.",
+        "{Trust} me, this road is quicker.",
+        "She is the only person I {trust} completely."
       ],
       "examplesTr": [
         "Ona evimin anahtarlarını emanet edecek kadar güvenirim.",
         "Nisan havasına güven olmaz.",
         "İnternet mağazalarına güvenmez.",
-        "Kuş yavaş yavaş yaşlı adama güvenmeye başladı."
+        "Kuş yavaş yavaş yaşlı adama güvenmeye başladı.",
+        "Bana güven, bu yol daha kısa sürer.",
+        "Tamamen güvendiğim tek kişi o."
       ],
       "synonyms": [
         "rely on"
@@ -4298,13 +4446,17 @@
         "Learning the piano takes a lot of {effort}.",
         "She made an {effort} to smile.",
         "With a great {effort}, they pulled the boat onto the sand.",
-        "Thank you for all your {efforts} this year."
+        "Thank you for all your {efforts} this year.",
+        "Learning names takes {effort}, but people notice.",
+        "It isn't worth the {effort} to repair this chair."
       ],
       "examplesTr": [
         "Piyano öğrenmek çok çaba ister.",
         "Gülümsemek için çaba gösterdi.",
         "Büyük bir çabayla tekneyi kuma çektiler.",
-        "Bu yılki bütün çabalarınız için teşekkür ederim."
+        "Bu yılki bütün çabalarınız için teşekkür ederim.",
+        "İsimleri öğrenmek çaba ister ama insanlar bunu fark eder.",
+        "Bu sandalyeyi onarmak o kadar uğraşmaya değmez."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -4341,13 +4493,17 @@
         "Her {knowledge} of plants is amazing.",
         "You need a basic {knowledge} of French for this job.",
         "He shares his {knowledge} with younger workers.",
-        "To my {knowledge}, the shop opens at ten."
+        "To my {knowledge}, the shop opens at ten.",
+        "The quiz tests your general {knowledge}.",
+        "She left home without her parents' {knowledge}."
       ],
       "examplesTr": [
         "Bitkiler hakkındaki bilgisi inanılmaz.",
         "Bu iş için temel düzeyde Fransızca bilgisi gerekiyor.",
         "Bilgisini genç çalışanlarla paylaşır.",
-        "Bildiğim kadarıyla dükkân onda açılıyor."
+        "Bildiğim kadarıyla dükkân onda açılıyor.",
+        "Yarışma genel kültürünüzü ölçüyor.",
+        "Anne babasının haberi olmadan evden ayrıldı."
       ],
       "synonyms": [],
       "antonyms": [
@@ -4386,13 +4542,17 @@
         "In my {opinion}, the book is better than the film.",
         "Nobody asked for his {opinion}, but he gave it anyway.",
         "We have different {opinions} about money.",
-        "The doctor told me to get a second {opinion}."
+        "The doctor told me to get a second {opinion}.",
+        "What is your {opinion} of the new boss?",
+        "He changed his {opinion} after reading the report."
       ],
       "examplesTr": [
         "Bence kitap filmden daha iyi.",
         "Kimse fikrini sormadı ama o yine de söyledi.",
         "Para konusunda farklı görüşlerimiz var.",
-        "Doktor bana ikinci bir görüş almamı söyledi."
+        "Doktor bana ikinci bir görüş almamı söyledi.",
+        "Yeni patron hakkında ne düşünüyorsun?",
+        "Raporu okuyunca fikrini değiştirdi."
       ],
       "synonyms": [
         "view"
@@ -4432,13 +4592,17 @@
         "She works well under {pressure}.",
         "The {pressure} in the tyre is too low.",
         "There is a lot of {pressure} on young players to win.",
-        "The doctor checked my blood {pressure} twice."
+        "The doctor checked my blood {pressure} twice.",
+        "Don't put {pressure} on her; she needs time.",
+        "Water {pressure} is low on the top floor."
       ],
       "examplesTr": [
         "Baskı altında iyi çalışır.",
         "Lastiğin basıncı çok düşük.",
         "Genç oyuncuların üzerinde kazanmaları için büyük baskı var.",
-        "Doktor tansiyonumu iki kez ölçtü."
+        "Doktor tansiyonumu iki kez ölçtü.",
+        "Ona baskı yapma; zamana ihtiyacı var.",
+        "En üst katta su basıncı düşük."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -4473,13 +4637,17 @@
         "There is no {reason} to be afraid.",
         "What was the {reason} for the delay?",
         "He left early without giving a {reason}.",
-        "The main {reason} I moved here is the sea."
+        "The main {reason} I moved here is the sea.",
+        "For some {reason}, the lights are still on.",
+        "She had good {reasons} for leaving the club."
       ],
       "examplesTr": [
         "Korkmak için bir neden yok.",
         "Gecikmenin nedeni neydi?",
         "Neden belirtmeden erken ayrıldı.",
-        "Buraya taşınmamın asıl nedeni deniz."
+        "Buraya taşınmamın asıl nedeni deniz.",
+        "Nedense ışıklar hâlâ açık.",
+        "Kulüpten ayrılmak için haklı nedenleri vardı."
       ],
       "synonyms": [
         "cause"
@@ -4519,13 +4687,17 @@
         "Opening a restaurant is always a {risk}.",
         "Smoking increases the {risk} of heart disease.",
         "He took a {risk} and told the boss the truth.",
-        "Old wooden houses are at {risk} of fire."
+        "Old wooden houses are at {risk} of fire.",
+        "There is a {risk} of snow tonight.",
+        "Don't swim there. It's not worth the {risk}."
       ],
       "examplesTr": [
         "Restoran açmak her zaman bir risktir.",
         "Sigara içmek kalp hastalığı riskini artırır.",
         "Risk alıp patrona gerçeği söyledi.",
-        "Eski ahşap evler yangın tehlikesi altındadır."
+        "Eski ahşap evler yangın tehlikesi altındadır.",
+        "Bu gece kar yağma ihtimali var.",
+        "Orada yüzme. Bu riske değmez."
       ],
       "synonyms": [
         "danger"
@@ -4567,13 +4739,17 @@
         "It is a {tradition} to eat fish on this day.",
         "Every Friday we play cards. It is a family {tradition}.",
         "The village keeps its old {traditions} alive.",
-        "They broke with {tradition} and got married on a boat."
+        "They broke with {tradition} and got married on a boat.",
+        "By {tradition}, the youngest child lights the candle.",
+        "The town has a long {tradition} of making carpets."
       ],
       "examplesTr": [
         "Bu günde balık yemek bir gelenektir.",
         "Her cuma kart oynarız. Bu bir aile geleneğidir.",
         "Köy eski geleneklerini yaşatıyor.",
-        "Geleneği bozup bir teknede evlendiler."
+        "Geleneği bozup bir teknede evlendiler.",
+        "Geleneğe göre mumu en küçük çocuk yakar.",
+        "Kasabanın köklü bir halıcılık geleneği var."
       ],
       "synonyms": [
         "custom"
@@ -4614,13 +4790,17 @@
         "That meeting was a {waste} of time.",
         "The factory burns its {waste} at night.",
         "We put kitchen {waste} on the garden.",
-        "Buying a second umbrella was a {waste} of money."
+        "Buying a second umbrella was a {waste} of money.",
+        "It would be a {waste} to throw this bread away.",
+        "Plastic {waste} is killing the fish in this bay."
       ],
       "examplesTr": [
         "O toplantı zaman kaybıydı.",
         "Fabrika atıklarını geceleri yakıyor.",
         "Mutfak atıklarını bahçeye atıyoruz.",
-        "İkinci bir şemsiye almak para israfıydı."
+        "İkinci bir şemsiye almak para israfıydı.",
+        "Bu ekmeği atmak israf olur.",
+        "Plastik atıklar bu koydaki balıkları öldürüyor."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -4657,13 +4837,17 @@
         "I was so {embarrassed} when I forgot her name.",
         "He is {embarrassed} about his old car.",
         "She looked {embarrassed} when her phone rang in the theatre.",
-        "Don't be {embarrassed} to ask for help."
+        "Don't be {embarrassed} to ask for help.",
+        "He was too {embarrassed} to say that he couldn't read.",
+        "There was an {embarrassed} silence after the joke."
       ],
       "examplesTr": [
         "Adını unutunca çok utandım.",
         "Eski arabasından utanıyor.",
         "Tiyatroda telefonu çalınca mahcup oldu.",
-        "Yardım istemeye utanma."
+        "Yardım istemeye utanma.",
+        "Okuma bilmediğini söyleyemeyecek kadar utanıyordu.",
+        "Şakadan sonra utangaç bir sessizlik oldu."
       ],
       "synonyms": [
         "ashamed"
@@ -4704,13 +4888,17 @@
         "Your face is {familiar}. Have we met before?",
         "It was nice to hear a {familiar} voice in a foreign city.",
         "Are you {familiar} with this computer program?",
-        "The smell of the soup was strangely {familiar}."
+        "The smell of the soup was strangely {familiar}.",
+        "The song sounds {familiar}, but I can't remember its name.",
+        "She felt safe among {familiar} things."
       ],
       "examplesTr": [
         "Yüzün tanıdık geliyor. Daha önce tanışmış mıydık?",
         "Yabancı bir şehirde tanıdık bir ses duymak güzeldi.",
         "Bu bilgisayar programına aşina mısın?",
-        "Çorbanın kokusu tuhaf bir şekilde tanıdıktı."
+        "Çorbanın kokusu tuhaf bir şekilde tanıdıktı.",
+        "Şarkı tanıdık geliyor ama adını hatırlayamıyorum.",
+        "Bildiği eşyaların arasında kendini güvende hissetti."
       ],
       "synonyms": [],
       "antonyms": [
@@ -4749,13 +4937,17 @@
         "It isn't {necessary} to book a table.",
         "Take only the {necessary} things with you.",
         "I can stay longer if {necessary}.",
-        "Good shoes are {necessary} for this walk."
+        "Good shoes are {necessary} for this walk.",
+        "Is it really {necessary} to shout?",
+        "The doctor said that an operation wasn't {necessary}."
       ],
       "examplesTr": [
         "Masa ayırtmak gerekli değil.",
         "Yanına yalnızca gerekli şeyleri al.",
         "Gerekirse daha uzun kalabilirim.",
-        "Bu yürüyüş için iyi ayakkabılar gerekli."
+        "Bu yürüyüş için iyi ayakkabılar gerekli.",
+        "Bağırmak gerçekten gerekli mi?",
+        "Doktor ameliyata gerek olmadığını söyledi."
       ],
       "synonyms": [
         "needed"
@@ -4796,13 +4988,17 @@
         "He looks angry, but he is {actually} very kind.",
         "Did you {actually} meet the president?",
         "I thought it was salt, but it was {actually} sugar.",
-        "She said she was fine, but she was {actually} in a lot of pain."
+        "She said she was fine, but she was {actually} in a lot of pain.",
+        "I've never {actually} read the book; I saw the film.",
+        "{Actually}, I'd prefer tea, if you have some."
       ],
       "examplesTr": [
         "Kızgın görünür ama aslında çok naziktir.",
         "Gerçekten cumhurbaşkanıyla mı tanıştın?",
         "Tuz sandım ama aslında şekermiş.",
-        "İyi olduğunu söyledi ama aslında çok acı çekiyordu."
+        "İyi olduğunu söyledi ama aslında çok acı çekiyordu.",
+        "Kitabı aslında hiç okumadım; filmini izledim.",
+        "Aslında varsa çay tercih ederim."
       ],
       "synonyms": [
         "in fact"
@@ -4840,13 +5036,17 @@
         "I can {hardly} hear you. Speak louder.",
         "There is {hardly} any milk left.",
         "They {hardly} ever go out during the week.",
-        "She was so tired that she could {hardly} stand."
+        "She was so tired that she could {hardly} stand.",
+        "You've {hardly} eaten anything.",
+        "The town has {hardly} changed since the war."
       ],
       "examplesTr": [
         "Seni zar zor duyuyorum. Daha yüksek sesle konuş.",
         "Neredeyse hiç süt kalmadı.",
         "Hafta içi neredeyse hiç dışarı çıkmazlar.",
-        "O kadar yorgundu ki ayakta zor duruyordu."
+        "O kadar yorgundu ki ayakta zor duruyordu.",
+        "Neredeyse hiçbir şey yemedin.",
+        "Kasaba savaştan beri neredeyse hiç değişmedi."
       ],
       "synonyms": [
         "barely"

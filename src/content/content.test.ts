@@ -88,9 +88,9 @@ describe('answer options do not give the answer away', () => {
   })
 })
 
-it('every word outside the teaching trial has four contexts, each used once in the whole bank', () => {
+it('every word outside the teaching trial has six contexts, each used once in the whole bank', () => {
   const frozen = new Set(PAIRS.flat() as string[])
-  for (const w of content.words) if (!frozen.has(w.id)) expect(w.examples.length, w.id).toBeGreaterThanOrEqual(4)
+  for (const w of content.words) if (!frozen.has(w.id)) expect(w.examples.length, w.id).toBeGreaterThanOrEqual(6)
   const all = content.words.flatMap(w => [...w.examples, ...(w.transfer ? [w.transfer.text] : [])]).map(e => e.replace(/[{}]/g, ''))
   expect(new Set(all).size).toBe(all.length)
   // The words of the trial must not change while it runs.

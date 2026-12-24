@@ -192,3 +192,7 @@ Mark target forms in the content instead of guessing them from the spelling. Gue
 Keep the package from v0.16.0 (four sentences, Turkish lines, check question, scene, both voices) instead of adding thinner entries. A word without contexts cannot be taught by the current lesson.
 
 List accepted sentence orders by hand and test that the tiles can spell them. A general rule for moving adverbs would also accept wrong English.
+
+## v0.19.0 · One minimum for all words
+
+Give every word outside the trial six sentences, so reviews do not repeat the newer words' sentences sooner than those of older words. Append the new ones, because saved answers point to sentences by position.
