@@ -2,7 +2,7 @@
  "id": "bank-stories",
  "kind": "stories",
  "title": "Stories with your words",
- "version": 2,
+ "version": 3,
  "license": "Original LEXORA content, CC BY 4.0",
  "stories": [
   {
@@ -466,6 +466,66 @@
    ]
   },
   {
+   "id": "s-bank-one-shoe",
+   "level": "A1",
+   "title": "One Small Shoe",
+   "words": [
+    "live",
+    "snow",
+    "cry",
+    "shoe",
+    "thirsty",
+    "milk",
+    "chair",
+    "hospital",
+    "know",
+    "love"
+   ],
+   "paragraphs": [
+    "Emre and his mother {live} in a small house near the hospital. It is a cold night, and there is a lot of {snow}. His mother is a nurse, and she is at work.",
+    "Emre hears something at the door. Is it a baby? He can hear it {cry}. He opens the door, and there is a little grey cat on his {shoe}.",
+    "The cat is cold and {thirsty}. Emre gives her some warm {milk}. Then he puts an old coat on a {chair}, and the cat goes to sleep there.",
+    "At seven his mother comes home from the {hospital}. She looks at the cat, and she looks at Emre. \"I {know} what you want to ask,\" she says.",
+    "She takes something out of her bag. It is a box of cat food! \"I saw her at our door last night,\" she says. \"I {love} her too.\""
+   ],
+   "paragraphsTr": [
+    "Emre ve annesi hastanenin yakınında küçük bir evde yaşıyor. Soğuk bir gece ve çok kar var. Annesi hemşire, işte.",
+    "Emre kapıda bir şey duyuyor. Bebek mi? Ağladığını duyabiliyor. Kapıyı açıyor ve ayakkabısının üstünde küçük gri bir kedi var.",
+    "Kedi üşümüş ve susamış. Emre ona biraz ılık süt veriyor. Sonra bir sandalyeye eski bir palto koyuyor ve kedi orada uyuyor.",
+    "Saat yedide annesi hastaneden eve geliyor. Kediye bakıyor, sonra Emre'ye bakıyor. \"Ne sormak istediğini biliyorum,\" diyor.",
+    "Çantasından bir şey çıkarıyor. Bir kutu kedi maması! \"Onu dün gece kapımızda gördüm,\" diyor. \"Ben de onu seviyorum.\""
+   ],
+   "questions": [
+    {
+     "q": "What is at the door?",
+     "options": [
+      "A cat",
+      "A baby in a coat",
+      "His mother"
+     ],
+     "explanation": "There is a little grey cat on his shoe."
+    },
+    {
+     "q": "Where does the cat sleep?",
+     "options": [
+      "On a chair",
+      "In the snow",
+      "In Emre's bed"
+     ],
+     "explanation": "Emre puts a coat on a chair, and she sleeps there."
+    },
+    {
+     "q": "Why does his mother have cat food?",
+     "options": [
+      "She already knew about the cat",
+      "She has another cat at work",
+      "Emre asked for it"
+     ],
+     "explanation": "She saw the cat at their door last night."
+    }
+   ]
+  },
+  {
    "id": "s-bank-wrong-party",
    "level": "A2",
    "title": "The Wrong Party",
@@ -873,6 +933,66 @@
       "Stay at home"
      ],
      "explanation": "They are going to get off too early again."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-last-race",
+   "level": "A2",
+   "title": "The Slowest Winner",
+   "words": [
+    "climb",
+    "rich",
+    "win",
+    "wet",
+    "hurry",
+    "hurt",
+    "passenger",
+    "throw",
+    "smell",
+    "secret"
+   ],
+   "paragraphs": [
+    "Every spring there is a race to the top of Goat Hill. The runners have to {climb} six hundred steps. The winner gets a big cup and dinner with the {rich} man who pays for the race.",
+    "This year Leyla was sure she could {win}. She was in front when it began to rain. The steps were {wet}, and behind her somebody fell.",
+    "It was an old man with a blue bag. \"Don't stop! {Hurry}, you are first!\" he said. But his leg {hurt}, and he couldn't stand.",
+    "Leyla went back and gave him her arm. Three runners passed them. A bus stopped on the road, and a {passenger} opened the window. \"I can {throw} you my umbrella!\" she shouted.",
+    "They were the last two at the top. The old man opened his bag, and there was a wonderful {smell} of warm bread and cheese. \"Now I can tell you my {secret},\" he said. \"I pay for this race, and I hate dinner with fast people.\""
+   ],
+   "paragraphsTr": [
+    "Her bahar Keçi Tepesi'nin zirvesine bir yarış yapılır. Koşucular altı yüz basamak tırmanmak zorundadır. Kazanan büyük bir kupa ve yarışın parasını ödeyen zengin adamla bir akşam yemeği alır.",
+    "Bu yıl Leyla kazanabileceğinden emindi. Yağmur başladığında en öndeydi. Basamaklar ıslaktı ve arkasında biri düştü.",
+    "Mavi çantalı yaşlı bir adamdı. \"Durma! Acele et, birincisin!\" dedi. Ama bacağı acıyordu ve ayağa kalkamıyordu.",
+    "Leyla geri döndü ve ona koluyla destek oldu. Üç koşucu onları geçti. Yolda bir otobüs durdu ve bir yolcu pencereyi açtı. \"Size şemsiyemi atabilirim!\" diye bağırdı.",
+    "Zirveye en son onlar vardı. Yaşlı adam çantasını açtı, etrafa harika bir sıcak ekmek ve peynir kokusu yayıldı. \"Artık sana sırrımı söyleyebilirim,\" dedi. \"Bu yarışın parasını ben ödüyorum ve hızlı insanlarla yemek yemekten nefret ederim.\""
+   ],
+   "questions": [
+    {
+     "q": "Why did Leyla go back?",
+     "options": [
+      "Somebody needed help",
+      "She lost her umbrella on the steps",
+      "She was tired"
+     ],
+     "explanation": "An old man fell, and he couldn't stand."
+    },
+    {
+     "q": "Who was the old man?",
+     "options": [
+      "The man who pays for the race",
+      "A bus driver",
+      "The winner of last year's race"
+     ],
+     "explanation": "He tells her that he pays for the race."
+    },
+    {
+     "q": "What did the old man have in his bag?",
+     "options": [
+      "Bread and cheese",
+      "A big cup",
+      "An umbrella and dry shoes for Leyla"
+     ],
+     "explanation": "There was a smell of warm bread and cheese."
     }
    ]
   },
@@ -1339,6 +1459,66 @@
    ]
   },
   {
+   "id": "s-bank-two-cakes",
+   "level": "B1",
+   "title": "Two Cakes for One Wedding",
+   "words": [
+    "proud",
+    "afford",
+    "promise",
+    "disaster",
+    "blame",
+    "rescue",
+    "jealous",
+    "interrupt",
+    "apologise",
+    "warn"
+   ],
+   "paragraphs": [
+    "Marta was {proud} of her little bakery, but it was a hard year. She couldn't {afford} a new oven, and the old one was slow. So when a hotel ordered a wedding cake, she made a {promise}: it would be ready by Saturday at noon.",
+    "On Saturday morning she heard a crash. Her dog was sitting in the middle of the cake. It was a complete {disaster}.",
+    "She didn't {blame} the dog, because she had left the door open herself. There were three hours left. The only person who could {rescue} her was Oskar, the baker across the street, and they hadn't spoken for two years. People said he was {jealous} of her.",
+    "She ran across the street and began to explain. \"Sorry to {interrupt},\" he said, \"but I can see cake on your shoes. My oven is hot. Bring your eggs.\"",
+    "The cake left at five to twelve. Marta wanted to {apologise} for the two silent years, but Oskar shook his head. \"I have to {warn} you,\" he said. \"I've already told everyone that we are opening a shop together.\""
+   ],
+   "paragraphsTr": [
+    "Marta küçük fırınıyla gurur duyuyordu ama zor bir yıldı. Yeni bir fırın alacak parası yoktu, eskisi de yavaştı. Bu yüzden bir otel düğün pastası sipariş edince söz verdi: Pasta cumartesi öğlene hazır olacaktı.",
+    "Cumartesi sabahı bir gürültü duydu. Köpeği pastanın ortasında oturuyordu. Tam bir felaketti.",
+    "Köpeği suçlamadı, çünkü kapıyı kendisi açık bırakmıştı. Üç saat kalmıştı. Onu kurtarabilecek tek kişi karşı sokaktaki fırıncı Oskar'dı ve iki yıldır konuşmuyorlardı. İnsanlar onun Marta'yı kıskandığını söylüyordu.",
+    "Koşarak karşıya geçti ve anlatmaya başladı. \"Böldüğüm için kusura bakma,\" dedi Oskar, \"ama ayakkabılarındaki pastayı görebiliyorum. Fırınım sıcak. Yumurtalarını getir.\"",
+    "Pasta on ikiye beş kala yola çıktı. Marta iki sessiz yıl için özür dilemek istedi ama Oskar başını salladı. \"Seni uyarmam gerek,\" dedi. \"Birlikte bir dükkân açacağımızı herkese çoktan söyledim.\""
+   ],
+   "questions": [
+    {
+     "q": "Who left the door open?",
+     "options": [
+      "Marta",
+      "Oskar",
+      "Somebody from the hotel"
+     ],
+     "explanation": "She had left the door open herself."
+    },
+    {
+     "q": "How did Oskar know about the accident?",
+     "options": [
+      "He saw cake on her shoes",
+      "He heard the crash from across the street",
+      "The hotel called him"
+     ],
+     "explanation": "He says that he can see cake on her shoes."
+    },
+    {
+     "q": "What does Oskar want at the end?",
+     "options": [
+      "To work with Marta",
+      "To buy her old oven",
+      "To get half of the money for the cake"
+     ],
+     "explanation": "He has told everyone that they are opening a shop together."
+    }
+   ]
+  },
+  {
    "id": "s-bank-bridge",
    "level": "B2",
    "title": "The Bridge Nobody Finished",
@@ -1793,6 +1973,66 @@
       "They changed the winner"
      ],
      "explanation": "They invited him back for ten years."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-lighthouse-will",
+   "level": "B2",
+   "title": "The Lighthouse Nobody Wanted",
+   "words": [
+    "inherit",
+    "neglect",
+    "collapse",
+    "exaggerate",
+    "scarce",
+    "hesitate",
+    "conceal",
+    "withdraw",
+    "boost",
+    "deserve"
+   ],
+   "paragraphs": [
+    "Nora did not expect to {inherit} anything from an uncle she had met twice. Then a lawyer handed her the key to a lighthouse. Years of {neglect} had left it without paint, without glass and almost without a door.",
+    "The engineer warned her that the stairs might {collapse} under a heavy cat. He did not {exaggerate}, as she learned on the third step.",
+    "Money was {scarce}, and Nora had every reason to sell. Yet each time a buyer called, she would {hesitate} and say that she needed another week. In the village they thought she was raising the price.",
+    "Behind a loose brick she had found forty notebooks, which her uncle had tried to {conceal}. In them he had written the name of every boat that passed, and beside some names a small star. The oldest fisherman in the village explained the stars. Those were the nights when the electricity failed and he had turned the lamp by hand.",
+    "Nora decided to {withdraw} the lighthouse from sale. She read one page aloud at the harbour, and by evening eleven people had offered to help. The story gave the village a {boost} that no advert could have bought. \"He never told us,\" said the fisherman. \"He thought he did not {deserve} any thanks for turning a wheel.\""
+   ],
+   "paragraphsTr": [
+    "Nora, iki kez gördüğü bir amcadan miras kalacağını beklemiyordu. Sonra bir avukat ona bir deniz fenerinin anahtarını verdi. Yıllarca süren ihmal feneri boyasız, camsız ve neredeyse kapısız bırakmıştı.",
+    "Mühendis, merdivenlerin ağır bir kedinin altında bile çökebileceği konusunda onu uyardı. Üçüncü basamakta öğrendiği gibi, abartmıyordu.",
+    "Para kıttı ve Nora'nın satmak için her türlü nedeni vardı. Yine de her alıcı aradığında duraksıyor ve bir haftaya daha ihtiyacı olduğunu söylüyordu. Köydekiler onun fiyatı yükselttiğini sanıyordu.",
+    "Gevşek bir tuğlanın arkasında amcasının saklamaya çalıştığı kırk defter bulmuştu. Amcası oraya geçen her teknenin adını, bazı adların yanına da küçük bir yıldız yazmıştı. Yıldızların anlamını köyün en yaşlı balıkçısı açıkladı. Bunlar elektriğin kesildiği ve lambayı eliyle döndürdüğü gecelerdi.",
+    "Nora feneri satıştan çekmeye karar verdi. Limanda bir sayfayı yüksek sesle okudu ve akşama kadar on bir kişi yardım teklif etti. Bu hikâye köye hiçbir reklamın satın alamayacağı bir canlılık verdi. \"Bize hiç söylemedi,\" dedi balıkçı. \"Bir çarkı döndürdüğü için teşekkürü hak etmediğini düşünürdü.\""
+   ],
+   "questions": [
+    {
+     "q": "What did the stars in the notebooks mean?",
+     "options": [
+      "Nights when he turned the lamp by hand",
+      "Boats that had sunk near the village",
+      "Nights with clear skies"
+     ],
+     "explanation": "The electricity failed on those nights."
+    },
+    {
+     "q": "What did the villagers wrongly believe?",
+     "options": [
+      "That Nora wanted more money",
+      "That the uncle was a fisherman",
+      "That the lighthouse was already sold"
+     ],
+     "explanation": "They thought she was raising the price."
+    },
+    {
+     "q": "Why had the uncle kept silent?",
+     "options": [
+      "He saw nothing special in what he did",
+      "He was afraid of losing his job",
+      "He was angry with the village and its fishermen"
+     ],
+     "explanation": "He thought he did not deserve any thanks."
     }
    ]
   },
@@ -2318,6 +2558,66 @@
    ]
   },
   {
+   "id": "s-bank-silent-witness",
+   "level": "C1",
+   "title": "The Translator's Pause",
+   "words": [
+    "eloquent",
+    "entail",
+    "coincide",
+    "lenient",
+    "wary",
+    "linger",
+    "contemplate",
+    "outweigh",
+    "dispel",
+    "indispensable"
+   ],
+   "paragraphs": [
+    "For thirty years Ines had translated for judges, ministers and, once, a king. She was {eloquent} in four languages and almost silent in her own. Good translation, she used to say, should {entail} nothing but disappearing.",
+    "Her last case happened to {coincide} with her sixtieth birthday. An old shepherd was accused of moving a border stone, and the court was not in a {lenient} mood. Ines had learned to be {wary} of pity, so she kept her eyes on her notes.",
+    "Then the shepherd used a word that had no equivalent. In his dialect it meant both \"to steal\" and \"to carry something home\". She let the silence {linger}. The judge had already begun to {contemplate} the sentence.",
+    "Her duty was to choose one meaning and move on. That day the risk of a wrong choice seemed to {outweigh} the habit of a lifetime. \"Your Honour,\" she said, in her own voice, \"I cannot translate this. I can only explain it.\"",
+    "It took four minutes to {dispel} a misunderstanding that had lasted a year. The stone had fallen into the river, and he had put it back. Later a young colleague asked what made a translator {indispensable}. Ines thought of the shepherd. \"Knowing when not to disappear,\" she said."
+   ],
+   "paragraphsTr": [
+    "Ines otuz yıl boyunca yargıçlar, bakanlar ve bir keresinde bir kral için çeviri yapmıştı. Dört dilde güzel konuşur, kendi dilinde ise neredeyse susardı. İyi çeviri, derdi, yok olmaktan başka bir şey gerektirmemeli.",
+    "Son davası altmışıncı yaş gününe denk geldi. Yaşlı bir çoban sınır taşının yerini değiştirmekle suçlanıyordu ve mahkeme hoşgörülü bir havada değildi. Ines acımaya karşı temkinli olmayı öğrenmişti, bu yüzden gözlerini notlarından ayırmadı.",
+    "Sonra çoban karşılığı olmayan bir sözcük kullandı. Onun lehçesinde bu sözcük hem \"çalmak\" hem de \"bir şeyi eve taşımak\" demekti. Ines sessizliğin uzamasına izin verdi. Yargıç cezayı düşünmeye çoktan başlamıştı.",
+    "Görevi bir anlam seçip devam etmekti. O gün yanlış seçim yapma riski, bir ömürlük alışkanlıktan daha ağır basıyor gibiydi. \"Sayın Yargıç,\" dedi kendi sesiyle, \"bunu çeviremem. Yalnızca açıklayabilirim.\"",
+    "Bir yıldır süren bir yanlış anlamayı gidermek dört dakika sürdü. Taş nehre düşmüştü, o da yerine geri koymuştu. Daha sonra genç bir meslektaşı bir çevirmeni vazgeçilmez kılan şeyin ne olduğunu sordu. Ines çobanı düşündü. \"Ne zaman yok olmaman gerektiğini bilmek,\" dedi."
+   ],
+   "questions": [
+    {
+     "q": "What made the shepherd's word difficult?",
+     "options": [
+      "It had two meanings",
+      "It was too impolite to repeat in front of a judge",
+      "Ines had misheard it"
+     ],
+     "explanation": "In his dialect it meant both \"to steal\" and \"to carry something home\"."
+    },
+    {
+     "q": "What had the shepherd really done?",
+     "options": [
+      "He had returned the stone to its place",
+      "He had sold the stone",
+      "He had thrown the stone into the river"
+     ],
+     "explanation": "The stone had fallen into the river, and he had put it back."
+    },
+    {
+     "q": "How did Ines break her own rule?",
+     "options": [
+      "She spoke as herself",
+      "She chose the kinder meaning and moved on",
+      "She refused to work"
+     ],
+     "explanation": "She explained the word in her own voice instead of disappearing."
+    }
+   ]
+  },
+  {
    "id": "s-bank-critic",
    "level": "C2",
    "title": "The Critic",
@@ -2780,6 +3080,66 @@
       "He has forgotten the rule"
      ],
      "explanation": "He asks whether a chair is free."
+    }
+   ]
+  },
+  {
+   "id": "s-bank-wrong-platform",
+   "level": "C2",
+   "title": "The Wrong Platform",
+   "words": [
+    "lucid",
+    "trepidation",
+    "gregarious",
+    "taciturn",
+    "palpable",
+    "zealous",
+    "quell",
+    "inchoate",
+    "fortuitous",
+    "serendipity"
+   ],
+   "paragraphs": [
+    "Professor Albrecht had a {lucid} mind, a full diary and no friends worth mentioning. On platform nine he waited with some {trepidation}, for he was about to give the most important lecture of his life. The train that arrived was the wrong one, and he boarded it reading.",
+    "Opposite him sat a {gregarious} woman with a cello, who had befriended half the carriage before the first station. He was {taciturn} by nature and by policy. She offered him a plum anyway.",
+    "When the guard announced the coast, his panic was so {palpable} that the whole carriage fell silent. A {zealous} inspector demanded to see a valid ticket. It was the woman who managed to {quell} the quarrel, by playing eight bars of Bach at him.",
+    "There was no train back until morning. On the beach he tried to explain his theory to her, and found that it was still {inchoate}, a heap of footnotes in search of a sentence. She listened, and asked the one question no colleague had dared to ask: \"Why does it matter to you?\"",
+    "Years later, when the book was famous, interviewers liked to call that evening {fortuitous}. He disliked the word, and he distrusted {serendipity} as a lazy name for paying attention. \"The train was an accident,\" he would say. \"Taking the plum was not.\""
+   ],
+   "paragraphsTr": [
+    "Profesör Albrecht'in berrak bir zihni, dolu bir ajandası ve sözü edilmeye değer hiçbir arkadaşı yoktu. Dokuzuncu peronda biraz ürkerek bekliyordu, çünkü hayatının en önemli konferansını vermek üzereydi. Gelen tren yanlış trendi, o da kitabını okuyarak bindi.",
+    "Karşısında çellosuyla, ilk istasyona varmadan vagonun yarısıyla ahbap olmuş, insan canlısı bir kadın oturuyordu. Profesör hem doğası hem de ilkesi gereği az konuşurdu. Kadın yine de ona bir erik uzattı.",
+    "Görevli sahile yaklaştıklarını duyurunca profesörün paniği öylesine elle tutulur hâle geldi ki bütün vagon sustu. Gayretkeş bir denetçi geçerli bir bilet görmek istedi. Tartışmayı bastırmayı başaran, denetçiye Bach'tan sekiz ölçü çalan kadın oldu.",
+    "Sabaha kadar geri dönen tren yoktu. Kumsalda ona kuramını anlatmaya çalıştı ve kuramının hâlâ olgunlaşmamış, cümlesini arayan bir dipnot yığını olduğunu fark etti. Kadın dinledi ve hiçbir meslektaşının sormaya cesaret edemediği tek soruyu sordu: \"Bu senin için neden önemli?\"",
+    "Yıllar sonra kitap ünlenince röportajcılar o akşama talihli bir rastlantı demeyi seviyordu. O bu sözden hoşlanmazdı; mutlu tesadüfü de dikkat etmenin tembelce bir adı sayar, ona güvenmezdi. \"Tren bir kazaydı,\" derdi. \"Eriği almak değildi.\""
+   ],
+   "questions": [
+    {
+     "q": "Why did Albrecht end up on the coast?",
+     "options": [
+      "He got on the wrong train",
+      "He wanted to escape from the lecture",
+      "The guard gave him wrong information"
+     ],
+     "explanation": "The train that arrived was the wrong one, and he boarded it reading."
+    },
+    {
+     "q": "What did he discover on the beach?",
+     "options": [
+      "His theory was not yet formed",
+      "The woman had already read his book",
+      "He no longer cared about his subject"
+     ],
+     "explanation": "It was still inchoate, a heap of footnotes."
+    },
+    {
+     "q": "What does his last remark mean?",
+     "options": [
+      "He chose to be open to a stranger",
+      "He regrets the evening",
+      "Every part of that evening was pure luck"
+     ],
+     "explanation": "The train was chance, but accepting the plum was his decision."
     }
    ]
   }

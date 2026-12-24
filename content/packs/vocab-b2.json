@@ -2,7 +2,7 @@
   "id": "core-vocab-b2",
   "kind": "vocabulary",
   "title": "Core Vocabulary B2",
-  "version": 5,
+  "version": 6,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -5169,6 +5169,508 @@
           "Who opened the bakery in the city centre"
         ],
         "ex": 1
+      }
+    },
+    {
+      "id": "boost",
+      "word": "boost",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/buːst/",
+      "tr": "artırmak, canlandırmak",
+      "definition": "to increase or improve something",
+      "examples": [
+        "A short walk can {boost} your mood.",
+        "The new airport {boosted} tourism in the area.",
+        "Winning the first game {boosted} their confidence.",
+        "The shop {boosted} its sales by opening on Sundays.",
+        "Lower taxes did not {boost} the economy.",
+        "We need something to {boost} the signal in this room."
+      ],
+      "examplesTr": [
+        "Kısa bir yürüyüş ruh hâlini canlandırabilir.",
+        "Yeni havaalanı bölgedeki turizmi canlandırdı.",
+        "İlk maçı kazanmak özgüvenlerini artırdı.",
+        "Dükkân pazar günleri açılarak satışlarını artırdı.",
+        "Düşük vergiler ekonomiyi canlandırmadı.",
+        "Bu odada sinyali güçlendirecek bir şeye ihtiyacımız var."
+      ],
+      "synonyms": [
+        "increase"
+      ],
+      "antonyms": [
+        "reduce"
+      ],
+      "family": [
+        "boost (n)",
+        "booster (n)"
+      ],
+      "collocations": [
+        "boost sales",
+        "boost confidence"
+      ],
+      "check": {
+        "q": "How did the shop sell more?",
+        "options": [
+          "It opened on Sundays",
+          "It lowered its prices",
+          "It moved closer to the airport"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "collapse",
+      "word": "collapse",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/kəˈlæps/",
+      "tr": "çökmek, yıkılmak",
+      "definition": "to fall down suddenly, or to fail completely",
+      "examples": [
+        "The old roof {collapsed} under the snow.",
+        "The runner {collapsed} just before the finish.",
+        "Peace talks {collapsed} after two days.",
+        "The company {collapsed}, and five hundred people lost their jobs.",
+        "The tent {collapsed} on top of us in the night.",
+        "Without bees, many farms would {collapse}."
+      ],
+      "examplesTr": [
+        "Eski çatı karın altında çöktü.",
+        "Koşucu bitişten hemen önce yere yığıldı.",
+        "Barış görüşmeleri iki gün sonra çöktü.",
+        "Şirket battı ve beş yüz kişi işini kaybetti.",
+        "Çadır gece üstümüze çöktü.",
+        "Arılar olmasa birçok çiftlik çökerdi."
+      ],
+      "synonyms": [
+        "fall down"
+      ],
+      "antonyms": [],
+      "family": [
+        "collapse (n)"
+      ],
+      "collocations": [
+        "collapse under the weight",
+        "the roof collapsed"
+      ],
+      "check": {
+        "q": "What was too heavy for the roof?",
+        "options": [
+          "Snow",
+          "A tent",
+          "Two hundred people"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "conceal",
+      "word": "conceal",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/kənˈsiːl/",
+      "tr": "gizlemek, saklamak",
+      "definition": "to hide something carefully",
+      "examples": [
+        "She could not {conceal} her disappointment.",
+        "A painting {concealed} the door to the safe.",
+        "He {concealed} the letter under his shirt.",
+        "The report {concealed} the real cost of the project.",
+        "Thick fog {concealed} the ships.",
+        "They made no attempt to {conceal} their friendship."
+      ],
+      "examplesTr": [
+        "Hayal kırıklığını gizleyemedi.",
+        "Kasanın kapısını bir tablo gizliyordu.",
+        "Mektubu gömleğinin altına sakladı.",
+        "Rapor projenin gerçek maliyetini gizliyordu.",
+        "Yoğun sis gemileri gizliyordu.",
+        "Dostluklarını gizlemeye hiç çalışmadılar."
+      ],
+      "synonyms": [
+        "hide"
+      ],
+      "antonyms": [
+        "reveal"
+      ],
+      "family": [
+        "concealed (adj)"
+      ],
+      "collocations": [
+        "conceal the truth",
+        "conceal your feelings"
+      ],
+      "check": {
+        "q": "What was behind the painting?",
+        "options": [
+          "The way to a safe",
+          "An old letter",
+          "A window with a view of ships"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "deserve",
+      "word": "deserve",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/dɪˈzɜːv/",
+      "tr": "hak etmek",
+      "definition": "to have earned something because of what you did",
+      "examples": [
+        "After that week, you {deserve} a holiday.",
+        "The nurses {deserve} better pay.",
+        "He got the punishment he {deserved}.",
+        "Her idea {deserves} serious attention.",
+        "Nobody {deserves} to be treated like that.",
+        "They played badly and {deserved} to lose."
+      ],
+      "examplesTr": [
+        "O haftadan sonra tatili hak ediyorsun.",
+        "Hemşireler daha iyi maaşı hak ediyor.",
+        "Hak ettiği cezayı aldı.",
+        "Fikri ciddi ilgiyi hak ediyor.",
+        "Kimse böyle davranılmayı hak etmez.",
+        "Kötü oynadılar ve kaybetmeyi hak ettiler."
+      ],
+      "synonyms": [
+        "earn"
+      ],
+      "antonyms": [],
+      "family": [
+        "deserved (adj)",
+        "deserving (adj)"
+      ],
+      "collocations": [
+        "deserve a rest",
+        "deserve respect"
+      ],
+      "check": {
+        "q": "Why did the team lose?",
+        "options": [
+          "They played badly",
+          "They were too tired",
+          "The other team broke the rules"
+        ],
+        "ex": 5
+      }
+    },
+    {
+      "id": "exaggerate",
+      "word": "exaggerate",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ɪɡˈzædʒəreɪt/",
+      "tr": "abartmak",
+      "definition": "to make something seem bigger, better or worse than it is",
+      "examples": [
+        "My uncle always {exaggerates} the size of his fish.",
+        "I'm not {exaggerating}. There were spiders everywhere.",
+        "The newspapers {exaggerated} the danger.",
+        "He tends to {exaggerate} when he tells a story.",
+        "It would be hard to {exaggerate} the importance of sleep.",
+        "Don't {exaggerate}! It was only a small cut."
+      ],
+      "examplesTr": [
+        "Amcam tuttuğu balıkların boyunu hep abartır.",
+        "Abartmıyorum. Her yerde örümcek vardı.",
+        "Gazeteler tehlikeyi abarttı.",
+        "Hikâye anlatırken abartma eğilimindedir.",
+        "Uykunun önemini abartmak zordur.",
+        "Abartma! Yalnızca küçük bir kesikti."
+      ],
+      "synonyms": [
+        "overstate"
+      ],
+      "antonyms": [
+        "play down"
+      ],
+      "family": [
+        "exaggeration (n)",
+        "exaggerated (adj)"
+      ],
+      "collocations": [
+        "exaggerate the danger",
+        "slightly exaggerate"
+      ],
+      "check": {
+        "q": "How bad was the cut?",
+        "options": [
+          "Not serious",
+          "It needed a doctor",
+          "As bad as the newspapers said"
+        ],
+        "ex": 5
+      }
+    },
+    {
+      "id": "hesitate",
+      "word": "hesitate",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈhezɪteɪt/",
+      "tr": "tereddüt etmek, duraksamak",
+      "definition": "to stop for a moment before you act, because you are not sure",
+      "examples": [
+        "Don't {hesitate} to call me at any time.",
+        "She {hesitated} before opening the old box.",
+        "He {hesitated} for a second, and the bus left.",
+        "I {hesitate} to give advice about money.",
+        "Without {hesitating}, he jumped into the river.",
+        "Buyers are {hesitating} because prices may fall."
+      ],
+      "examplesTr": [
+        "Beni istediğin saatte aramaktan çekinme.",
+        "Eski kutuyu açmadan önce duraksadı.",
+        "Bir saniye duraksadı ve otobüs gitti.",
+        "Para konusunda tavsiye vermekten çekinirim.",
+        "Hiç tereddüt etmeden nehre atladı.",
+        "Fiyatlar düşebilir diye alıcılar tereddüt ediyor."
+      ],
+      "synonyms": [
+        "pause"
+      ],
+      "antonyms": [],
+      "family": [
+        "hesitation (n)",
+        "hesitant (adj)"
+      ],
+      "collocations": [
+        "hesitate to ask",
+        "hesitate for a moment"
+      ],
+      "check": {
+        "q": "Why are people waiting to buy?",
+        "options": [
+          "It may soon be cheaper",
+          "They have no money",
+          "The last bus has already left"
+        ],
+        "ex": 5
+      }
+    },
+    {
+      "id": "inherit",
+      "word": "inherit",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general",
+        "science"
+      ],
+      "ipa": "/ɪnˈherɪt/",
+      "tr": "miras almak, kalıtımla almak",
+      "definition": "to receive something from a person who has died, or from your parents' genes",
+      "examples": [
+        "He {inherited} the farm from his grandfather.",
+        "She {inherited} her mother's green eyes.",
+        "The new mayor {inherited} a lot of problems.",
+        "They {inherited} nothing but debts.",
+        "Who will {inherit} the piano?",
+        "Some diseases are {inherited}."
+      ],
+      "examplesTr": [
+        "Çiftlik ona büyükbabasından miras kaldı.",
+        "Yeşil gözlerini annesinden almış.",
+        "Yeni belediye başkanı bir sürü sorun devraldı.",
+        "Onlara borçtan başka bir şey kalmadı.",
+        "Piyano kime kalacak?",
+        "Bazı hastalıklar kalıtsaldır."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "inheritance (n)",
+        "inherited (adj)"
+      ],
+      "collocations": [
+        "inherit a house",
+        "inherit a fortune"
+      ],
+      "check": {
+        "q": "How did he get the farm?",
+        "options": [
+          "It belonged to his grandfather",
+          "He bought it cheaply",
+          "He won it in a card game"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "neglect",
+      "word": "neglect",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/nɪˈɡlekt/",
+      "tr": "ihmal etmek",
+      "definition": "to not give enough care or attention to someone or something",
+      "examples": [
+        "He {neglected} his garden, and weeds took over.",
+        "Don't {neglect} your health for your work.",
+        "The building had been {neglected} for years.",
+        "She was so busy that she {neglected} her friends.",
+        "The guard {neglected} his duty and fell asleep.",
+        "I {neglected} to mention that the lift is broken."
+      ],
+      "examplesTr": [
+        "Bahçesini ihmal etti ve her yeri yabani otlar kapladı.",
+        "İşin için sağlığını ihmal etme.",
+        "Bina yıllarca ihmal edilmişti.",
+        "O kadar meşguldü ki arkadaşlarını ihmal etti.",
+        "Nöbetçi görevini ihmal edip uyudu.",
+        "Asansörün bozuk olduğunu söylemeyi unuttum."
+      ],
+      "synonyms": [
+        "ignore"
+      ],
+      "antonyms": [
+        "look after"
+      ],
+      "family": [
+        "neglect (n)",
+        "neglected (adj)"
+      ],
+      "collocations": [
+        "neglect your health",
+        "neglect a duty"
+      ],
+      "check": {
+        "q": "What did the guard do wrong?",
+        "options": [
+          "He slept at work",
+          "He lost his keys",
+          "He was too busy to help a friend"
+        ],
+        "ex": 4
+      }
+    },
+    {
+      "id": "scarce",
+      "word": "scarce",
+      "pos": "adjective",
+      "level": "B2",
+      "categories": [
+        "science",
+        "business"
+      ],
+      "ipa": "/skeəs/",
+      "tr": "kıt, az bulunan",
+      "definition": "not enough and hard to find",
+      "examples": [
+        "Clean water is {scarce} in this region.",
+        "Jobs were {scarce} after the factory closed.",
+        "During the war, sugar became {scarce}.",
+        "Parking spaces are {scarce} in the old town.",
+        "Good translators are {scarce} and expensive.",
+        "Birds leave the forest when food is {scarce}."
+      ],
+      "examplesTr": [
+        "Bu bölgede temiz su kıttır.",
+        "Fabrika kapandıktan sonra iş bulmak zordu.",
+        "Savaş sırasında şeker kıtlaştı.",
+        "Eski şehirde park yeri az bulunur.",
+        "İyi çevirmenler az bulunur ve pahalıdır.",
+        "Yiyecek azalınca kuşlar ormanı terk eder."
+      ],
+      "synonyms": [
+        "rare"
+      ],
+      "antonyms": [
+        "plentiful"
+      ],
+      "family": [
+        "scarcity (n)",
+        "scarcely (adv)"
+      ],
+      "collocations": [
+        "scarce resources",
+        "become scarce"
+      ],
+      "check": {
+        "q": "Why was it hard to find work?",
+        "options": [
+          "A factory had shut down",
+          "There was a war",
+          "Nobody wanted to train new people"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "withdraw",
+      "word": "withdraw",
+      "pos": "verb",
+      "level": "B2",
+      "categories": [
+        "business",
+        "general"
+      ],
+      "ipa": "/wɪðˈdrɔː/",
+      "tr": "geri çekmek, çekilmek",
+      "definition": "to take something back, or to stop taking part in something",
+      "examples": [
+        "She {withdrew} fifty pounds from her account.",
+        "He {withdrew} from the race with a knee injury.",
+        "The company {withdrew} the toy after two accidents.",
+        "The army began to {withdraw} at dawn.",
+        "They have {withdrawn} their offer.",
+        "After the argument, he {withdrew} to his room."
+      ],
+      "examplesTr": [
+        "Hesabından elli sterlin çekti.",
+        "Dizindeki sakatlık yüzünden yarıştan çekildi.",
+        "Şirket iki kazadan sonra oyuncağı piyasadan çekti.",
+        "Ordu şafakta geri çekilmeye başladı.",
+        "Tekliflerini geri çektiler.",
+        "Tartışmadan sonra odasına çekildi."
+      ],
+      "synonyms": [
+        "pull out"
+      ],
+      "antonyms": [
+        "deposit"
+      ],
+      "family": [
+        "withdrew (v, past)",
+        "withdrawal (n)"
+      ],
+      "collocations": [
+        "withdraw money",
+        "withdraw from a race"
+      ],
+      "check": {
+        "q": "Why is the toy no longer sold?",
+        "options": [
+          "It wasn't safe",
+          "It cost fifty pounds",
+          "Children had lost interest in it"
+        ],
+        "ex": 2
       }
     }
   ]

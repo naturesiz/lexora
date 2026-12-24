@@ -13,7 +13,7 @@ const known = (...ids: string[]) => new Map(ids.map(id => [id, { introducedAt: 1
 
 describe('marked words of stories and dialogues', () => {
   it('names one bundled word per mark, in order, and never a word of the running trial', () => {
-    expect(marked).toHaveLength(78)
+    expect(marked).toHaveLength(84)
     const trial = new Set(PAIRS.flat() as string[])
     for (const { id, words, marks } of marked) {
       expect(marks.map(m => m.wordId), id).toEqual(words)

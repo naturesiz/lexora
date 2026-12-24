@@ -54,9 +54,10 @@ describe('reviews', () => {
   })
   it('custom words get marked examples and join the word pool', async () => {
     const p = await repo.createProfile('Ada', '#000')
-    await repo.addCustomWord(p.id, { word: 'serendipity', pos: 'noun', level: 'C1', categories: ['general'], tr: 'mutlu tesadüf', definition: 'a lucky accident', examples: ['Meeting her was pure serendipity.'], synonyms: [], antonyms: [] })
+    // The bank has this word too; the learner's own card must stay beside it.
+    const own = await repo.addCustomWord(p.id, { word: 'serendipity', pos: 'noun', level: 'C1', categories: ['general'], tr: 'mutlu tesadüf', definition: 'a lucky accident', examples: ['Meeting her was pure serendipity.'], synonyms: [], antonyms: [] })
     const words = await repo.allWordsFor(p.id)
-    const w = words.find((x) => x.word === 'serendipity')!
+    const w = words.find((x) => x.id === own.id)!
     expect(w.examples[0]).toBe('Meeting her was pure {serendipity}.')
   })
 })

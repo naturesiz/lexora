@@ -2,7 +2,7 @@
   "id": "core-vocab-a2",
   "kind": "vocabulary",
   "title": "Core Vocabulary A2",
-  "version": 5,
+  "version": 6,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -4969,6 +4969,492 @@
           "It is dark"
         ],
         "ex": 2
+      }
+    },
+    {
+      "id": "win",
+      "word": "win",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/wɪn/",
+      "tr": "kazanmak",
+      "definition": "to be the best or first in a game or race",
+      "examples": [
+        "Our team can {win} the game today.",
+        "She {won} a bike at the school party.",
+        "Who {won} the race?",
+        "He always {wins} when we play cards.",
+        "You can't {win} every time.",
+        "They {won} by one point in the last minute."
+      ],
+      "examplesTr": [
+        "Takımımız bugün maçı kazanabilir.",
+        "Okul partisinde bir bisiklet kazandı.",
+        "Yarışı kim kazandı?",
+        "Kâğıt oynadığımızda hep o kazanır.",
+        "Her seferinde kazanamazsın.",
+        "Son dakikada bir sayı farkla kazandılar."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "lose"
+      ],
+      "family": [
+        "won (v, past)",
+        "winner (n)"
+      ],
+      "collocations": [
+        "win a game",
+        "win a prize"
+      ],
+      "check": {
+        "q": "What did she get at the party?",
+        "options": [
+          "A bike",
+          "A cake",
+          "A pack of cards"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "climb",
+      "word": "climb",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "travel",
+        "daily"
+      ],
+      "ipa": "/klaɪm/",
+      "tr": "tırmanmak",
+      "definition": "to go up something, often with your hands and feet",
+      "examples": [
+        "The boys {climbed} a tall tree.",
+        "We {climbed} 300 steps to the top of the tower.",
+        "My cat can {climb} the curtains.",
+        "It is dangerous to {climb} this mountain in winter.",
+        "The baby is trying to {climb} out of bed.",
+        "He {climbed} over the wall to get his ball."
+      ],
+      "examplesTr": [
+        "Çocuklar uzun bir ağaca tırmandı.",
+        "Kulenin tepesine 300 basamak çıktık.",
+        "Kedim perdelere tırmanabiliyor.",
+        "Bu dağa kışın tırmanmak tehlikelidir.",
+        "Bebek yataktan tırmanıp çıkmaya çalışıyor.",
+        "Topunu almak için duvarın üstünden tırmandı."
+      ],
+      "synonyms": [
+        "go up"
+      ],
+      "antonyms": [],
+      "family": [
+        "climbed (v, past)",
+        "climber (n)"
+      ],
+      "collocations": [
+        "climb a tree",
+        "climb the stairs"
+      ],
+      "check": {
+        "q": "Why did he climb over the wall?",
+        "options": [
+          "To get his ball",
+          "To see the tower",
+          "A dog was behind him"
+        ],
+        "ex": 5
+      }
+    },
+    {
+      "id": "throw",
+      "word": "throw",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/θrəʊ/",
+      "tr": "atmak, fırlatmak",
+      "definition": "to send something through the air with your hand",
+      "examples": [
+        "{Throw} the ball to your little sister.",
+        "She {threw} a stone into the lake.",
+        "Don't {throw} away that old chair.",
+        "The children were {throwing} snow at each other.",
+        "He {threw} his keys on the table and sat down.",
+        "How far can you {throw} it?"
+      ],
+      "examplesTr": [
+        "Topu küçük kız kardeşine at.",
+        "Göle bir taş attı.",
+        "O eski sandalyeyi atma.",
+        "Çocuklar birbirlerine kar atıyordu.",
+        "Anahtarlarını masaya fırlattı ve oturdu.",
+        "Onu ne kadar uzağa atabilirsin?"
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "catch"
+      ],
+      "family": [
+        "threw (v, past)",
+        "thrown (v)"
+      ],
+      "collocations": [
+        "throw a ball",
+        "throw away"
+      ],
+      "check": {
+        "q": "What went into the lake?",
+        "options": [
+          "A stone",
+          "A ball",
+          "His keys and a chair"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "hurry",
+      "word": "hurry",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈhʌri/",
+      "tr": "acele etmek",
+      "definition": "to do something or go somewhere quickly",
+      "examples": [
+        "We must {hurry} or we'll miss the train.",
+        "She {hurried} home before the storm.",
+        "Don't {hurry}. We have lots of time.",
+        "He {hurried} through his homework and made mistakes.",
+        "{Hurry} up, your soup is getting cold!",
+        "People {hurry} past the old man every morning."
+      ],
+      "examplesTr": [
+        "Acele etmeliyiz, yoksa treni kaçırırız.",
+        "Fırtınadan önce aceleyle eve gitti.",
+        "Acele etme. Çok vaktimiz var.",
+        "Ödevini aceleyle yaptı ve hatalar yaptı.",
+        "Çabuk ol, çorban soğuyor!",
+        "İnsanlar her sabah yaşlı adamın yanından aceleyle geçiyor."
+      ],
+      "synonyms": [
+        "rush"
+      ],
+      "antonyms": [],
+      "family": [
+        "hurried (v, past)",
+        "in a hurry (phrase)"
+      ],
+      "collocations": [
+        "hurry up",
+        "hurry home"
+      ],
+      "check": {
+        "q": "Why did he make mistakes?",
+        "options": [
+          "He was too quick",
+          "His homework was long",
+          "He was ill and tired"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "hurt",
+      "word": "hurt",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/hɜːt/",
+      "tr": "acımak, incitmek",
+      "definition": "to cause pain, or to feel pain",
+      "examples": [
+        "My feet {hurt} after the long walk.",
+        "He {hurt} his back when he lifted the box.",
+        "Does your tooth still {hurt}?",
+        "These shoes {hurt} my toes.",
+        "I didn't want to {hurt} her feelings.",
+        "Luckily, nobody was {hurt} when the tree fell."
+      ],
+      "examplesTr": [
+        "Uzun yürüyüşten sonra ayaklarım ağrıyor.",
+        "Kutuyu kaldırırken belini incitti.",
+        "Dişin hâlâ ağrıyor mu?",
+        "Bu ayakkabılar ayak parmaklarımı acıtıyor.",
+        "Duygularını incitmek istemedim.",
+        "Neyse ki ağaç devrildiğinde kimse yaralanmadı."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hurt (adj)"
+      ],
+      "collocations": [
+        "hurt your back",
+        "hurt someone's feelings"
+      ],
+      "check": {
+        "q": "How did he hurt his back?",
+        "options": [
+          "He lifted a box",
+          "In an accident",
+          "His shoes were too small"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "rich",
+      "word": "rich",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/rɪtʃ/",
+      "tr": "zengin",
+      "definition": "having a lot of money",
+      "examples": [
+        "Her uncle is a very {rich} man.",
+        "They were not {rich}, but they were happy.",
+        "He got {rich} by selling shoes online.",
+        "Only {rich} people can buy a house here.",
+        "If I were {rich}, I would travel all year.",
+        "The {rich} old lady gave her house to the town."
+      ],
+      "examplesTr": [
+        "Amcası çok zengin bir adam.",
+        "Zengin değillerdi ama mutluydular.",
+        "İnternetten ayakkabı satarak zengin oldu.",
+        "Buradan yalnızca zenginler ev alabilir.",
+        "Zengin olsaydım bütün yıl gezerdim.",
+        "Zengin yaşlı kadın evini kasabaya bıraktı."
+      ],
+      "synonyms": [
+        "wealthy"
+      ],
+      "antonyms": [
+        "poor"
+      ],
+      "family": [
+        "riches (n)"
+      ],
+      "collocations": [
+        "a rich family",
+        "get rich"
+      ],
+      "check": {
+        "q": "How did he get his money?",
+        "options": [
+          "He sold shoes",
+          "His uncle died",
+          "He found it in an old house"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "wet",
+      "word": "wet",
+      "pos": "adjective",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/wet/",
+      "tr": "ıslak",
+      "definition": "covered in water or another liquid",
+      "examples": [
+        "My hair is still {wet} from the shower.",
+        "Be careful, the floor is {wet}.",
+        "We forgot the umbrella and got very {wet}.",
+        "Don't sit there, the paint is {wet}.",
+        "She hung the {wet} clothes in the garden.",
+        "It was the {wettest} summer for ten years."
+      ],
+      "examplesTr": [
+        "Duştan sonra saçım hâlâ ıslak.",
+        "Dikkat et, zemin ıslak.",
+        "Şemsiyeyi unuttuk ve çok ıslandık.",
+        "Oraya oturma, boya ıslak.",
+        "Islak çamaşırları bahçeye astı.",
+        "Son on yılın en yağışlı yazıydı."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "dry"
+      ],
+      "family": [
+        "wetter (adj)"
+      ],
+      "collocations": [
+        "wet clothes",
+        "get wet",
+        "wet paint"
+      ],
+      "check": {
+        "q": "Why did they get wet?",
+        "options": [
+          "They had no umbrella",
+          "They fell in a pool",
+          "The floor was dirty"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "secret",
+      "word": "secret",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈsiːkrət/",
+      "tr": "sır",
+      "definition": "something that only a few people know",
+      "examples": [
+        "Can you keep a {secret}?",
+        "Their wedding was a {secret} for a whole year.",
+        "She told me her {secret} on the bus.",
+        "The cook won't share the {secret} of his soup.",
+        "It is no {secret} that he wants to leave.",
+        "My little brother can't keep {secrets}."
+      ],
+      "examplesTr": [
+        "Sır tutabilir misin?",
+        "Düğünleri tam bir yıl sır olarak kaldı.",
+        "Sırrını bana otobüste söyledi.",
+        "Aşçı çorbasının sırrını paylaşmıyor.",
+        "Gitmek istediği bir sır değil.",
+        "Küçük kardeşim sır tutamaz."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "secretly (adv)",
+        "secret (adj)"
+      ],
+      "collocations": [
+        "keep a secret",
+        "tell a secret"
+      ],
+      "check": {
+        "q": "What won't the cook tell people?",
+        "options": [
+          "How he makes the soup",
+          "Where he lives",
+          "When he wants to leave the town"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "passenger",
+      "word": "passenger",
+      "pos": "noun",
+      "level": "A2",
+      "categories": [
+        "travel"
+      ],
+      "ipa": "/ˈpæsɪndʒə/",
+      "tr": "yolcu",
+      "definition": "a person who is travelling in a car, bus, train or plane but not driving it",
+      "examples": [
+        "The last {passenger} got off the bus.",
+        "All {passengers} must show their tickets.",
+        "There were only six {passengers} on the plane.",
+        "A {passenger} left her bag on the train.",
+        "The driver talked to the {passengers} all the way.",
+        "I was a {passenger}, so I could look at the mountains."
+      ],
+      "examplesTr": [
+        "Son yolcu otobüsten indi.",
+        "Bütün yolcular biletlerini göstermelidir.",
+        "Uçakta yalnızca altı yolcu vardı.",
+        "Bir yolcu çantasını trende unuttu.",
+        "Şoför yol boyunca yolcularla konuştu.",
+        "Yolcuydum, bu yüzden dağlara bakabildim."
+      ],
+      "synonyms": [
+        "traveller"
+      ],
+      "antonyms": [
+        "driver"
+      ],
+      "family": [
+        "passengers (n, plural)"
+      ],
+      "collocations": [
+        "bus passenger",
+        "passenger seat"
+      ],
+      "check": {
+        "q": "How full was the plane?",
+        "options": [
+          "Almost empty",
+          "There was one free seat",
+          "Six people had to stand"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "smell",
+      "word": "smell",
+      "pos": "verb",
+      "level": "A2",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/smel/",
+      "tr": "kokmak, koklamak",
+      "definition": "to have a smell, or to notice something with your nose",
+      "examples": [
+        "Your soup {smells} very good.",
+        "Can you {smell} smoke?",
+        "The room {smelled} of old books.",
+        "Dogs can {smell} things that we can't.",
+        "She {smelled} the milk and threw it away.",
+        "These flowers don't {smell} of anything."
+      ],
+      "examplesTr": [
+        "Çorban çok güzel kokuyor.",
+        "Duman kokusu alıyor musun?",
+        "Oda eski kitap kokuyordu.",
+        "Köpekler bizim alamadığımız kokuları alabilir.",
+        "Sütü kokladı ve attı.",
+        "Bu çiçekler hiç kokmuyor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "smell (n)",
+        "smelly (adj)"
+      ],
+      "collocations": [
+        "smell good",
+        "smell of"
+      ],
+      "check": {
+        "q": "What was wrong with the milk?",
+        "options": [
+          "It was too old",
+          "It was too hot",
+          "Somebody had put flowers in it"
+        ],
+        "ex": 4
       }
     }
   ]

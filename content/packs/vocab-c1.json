@@ -2,7 +2,7 @@
   "id": "core-vocab-c1",
   "kind": "vocabulary",
   "title": "Core Vocabulary C1",
-  "version": 5,
+  "version": 6,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -5124,6 +5124,502 @@
           "It isn't secure",
           "It has no key",
           "It opens only when the weather is dry"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "coincide",
+      "word": "coincide",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˌkəʊɪnˈsaɪd/",
+      "tr": "çakışmak, denk gelmek",
+      "definition": "to happen at the same time, or to be the same",
+      "examples": [
+        "My visit {coincided} with the spring festival.",
+        "Their holidays rarely {coincide}.",
+        "The launch was timed to {coincide} with the holidays.",
+        "For once, the interests of both sides {coincided}.",
+        "The drop in crime {coincided} with better street lighting.",
+        "Her account does not {coincide} with the facts."
+      ],
+      "examplesTr": [
+        "Ziyaretim bahar festivaline denk geldi.",
+        "Tatilleri nadiren aynı zamana denk gelir.",
+        "Lansman tatile denk gelecek şekilde ayarlandı.",
+        "İlk defa iki tarafın çıkarları örtüştü.",
+        "Suçtaki azalma, daha iyi sokak aydınlatmasıyla aynı döneme denk geldi.",
+        "Anlattıkları gerçeklerle örtüşmüyor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "coincidence (n)",
+        "coincidental (adj)"
+      ],
+      "collocations": [
+        "coincide with",
+        "interests coincide"
+      ],
+      "check": {
+        "q": "What is wrong with her account?",
+        "options": [
+          "It doesn't match the facts",
+          "It was written too late",
+          "It leaves out the festival"
+        ],
+        "ex": 5
+      }
+    },
+    {
+      "id": "contemplate",
+      "word": "contemplate",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈkɒntəmpleɪt/",
+      "tr": "üzerinde düşünmek, düşünüp taşınmak",
+      "definition": "to think about something seriously or for a long time",
+      "examples": [
+        "She is {contemplating} a move to the countryside.",
+        "He sat by the window, {contemplating} the sea.",
+        "They never {contemplated} selling the house.",
+        "The idea is too painful to {contemplate}.",
+        "Few people {contemplate} retirement at thirty.",
+        "The board is {contemplating} legal action."
+      ],
+      "examplesTr": [
+        "Kırsala taşınmayı düşünüyor.",
+        "Pencerenin yanında oturmuş, denizi seyrederek düşüncelere dalmıştı.",
+        "Evi satmayı akıllarından bile geçirmediler.",
+        "Bu fikir, üzerinde düşünülemeyecek kadar acı verici.",
+        "Otuz yaşında emekliliği düşünen az insan vardır.",
+        "Kurul yasal yollara başvurmayı düşünüyor."
+      ],
+      "synonyms": [
+        "consider"
+      ],
+      "antonyms": [],
+      "family": [
+        "contemplation (n)",
+        "contemplative (adj)"
+      ],
+      "collocations": [
+        "contemplate a move",
+        "contemplate the future"
+      ],
+      "check": {
+        "q": "What might she do?",
+        "options": [
+          "Leave the city",
+          "Take legal action",
+          "Retire at the age of thirty"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "dispel",
+      "word": "dispel",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/dɪˈspel/",
+      "tr": "gidermek, dağıtmak",
+      "definition": "to make a feeling or a false belief disappear",
+      "examples": [
+        "The results {dispelled} any doubts about the vaccine.",
+        "Her smile {dispelled} his fears at once.",
+        "This book {dispels} several myths about sharks.",
+        "The minister tried to {dispel} rumours of a crisis.",
+        "Morning sun {dispelled} the mist.",
+        "Nothing could {dispel} the tension in the room."
+      ],
+      "examplesTr": [
+        "Sonuçlar aşıyla ilgili bütün kuşkuları giderdi.",
+        "Gülümsemesi korkularını hemen dağıttı.",
+        "Bu kitap köpek balıkları hakkındaki birkaç efsaneyi çürütüyor.",
+        "Bakan kriz söylentilerini dağıtmaya çalıştı.",
+        "Sabah güneşi sisi dağıttı.",
+        "Odadaki gerginliği hiçbir şey dağıtamadı."
+      ],
+      "synonyms": [
+        "get rid of"
+      ],
+      "antonyms": [
+        "confirm"
+      ],
+      "family": [
+        "dispelled (v, past)"
+      ],
+      "collocations": [
+        "dispel a myth",
+        "dispel doubts"
+      ],
+      "check": {
+        "q": "What does the book do?",
+        "options": [
+          "It corrects false ideas",
+          "It tells a love story",
+          "It warns swimmers about sharks"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "eloquent",
+      "word": "eloquent",
+      "pos": "adjective",
+      "level": "C1",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈeləkwənt/",
+      "tr": "etkili konuşan, güzel ifade edilmiş",
+      "definition": "able to express ideas clearly and with strong effect",
+      "examples": [
+        "She gave an {eloquent} speech in defence of the forest.",
+        "He is more {eloquent} on paper than in person.",
+        "Her silence was {eloquent}.",
+        "The ruins are an {eloquent} reminder of the war.",
+        "Few lawyers are as {eloquent} as she is.",
+        "The letter was short but {eloquent}."
+      ],
+      "examplesTr": [
+        "Ormanı savunan etkili bir konuşma yaptı.",
+        "Yazarken, yüz yüze konuştuğundan daha etkilidir.",
+        "Sessizliği çok şey anlatıyordu.",
+        "Harabeler savaşın etkileyici bir hatırlatıcısıdır.",
+        "Çok az avukat onun kadar etkili konuşur.",
+        "Mektup kısa ama etkileyiciydi."
+      ],
+      "synonyms": [
+        "expressive"
+      ],
+      "antonyms": [
+        "inarticulate"
+      ],
+      "family": [
+        "eloquence (n)",
+        "eloquently (adv)"
+      ],
+      "collocations": [
+        "an eloquent speech",
+        "an eloquent silence"
+      ],
+      "check": {
+        "q": "How does he express himself best?",
+        "options": [
+          "In writing",
+          "On the phone",
+          "In front of a judge"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "entail",
+      "word": "entail",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic",
+        "business"
+      ],
+      "ipa": "/ɪnˈteɪl/",
+      "tr": "gerektirmek, beraberinde getirmek",
+      "definition": "to make something necessary, or to involve it",
+      "examples": [
+        "The job {entails} a lot of travel.",
+        "What exactly does the treatment {entail}?",
+        "Moving the statue would {entail} closing the bridge.",
+        "Freedom {entails} responsibility.",
+        "The plan {entails} considerable risk.",
+        "Nobody told her what the role would {entail}."
+      ],
+      "examplesTr": [
+        "Bu iş çok seyahat gerektiriyor.",
+        "Tedavi tam olarak neleri gerektiriyor?",
+        "Heykeli taşımak köprünün kapatılmasını gerektirir.",
+        "Özgürlük sorumluluğu da beraberinde getirir.",
+        "Plan önemli ölçüde risk içeriyor.",
+        "Görevin neleri gerektireceğini ona kimse söylemedi."
+      ],
+      "synonyms": [
+        "involve"
+      ],
+      "antonyms": [],
+      "family": [
+        "entailed (v, past)"
+      ],
+      "collocations": [
+        "entail a risk",
+        "entail costs"
+      ],
+      "check": {
+        "q": "What would happen if they moved the statue?",
+        "options": [
+          "The bridge would close",
+          "The job would be lost",
+          "Tourists would travel elsewhere"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "indispensable",
+      "word": "indispensable",
+      "pos": "adjective",
+      "level": "C1",
+      "categories": [
+        "business"
+      ],
+      "ipa": "/ˌɪndɪˈspensəbl/",
+      "tr": "vazgeçilmez",
+      "definition": "so important that you cannot manage without it",
+      "examples": [
+        "A good map is {indispensable} in these mountains.",
+        "She has made herself {indispensable} to the team.",
+        "Bees are {indispensable} to fruit farming.",
+        "No one is {indispensable}, not even the director.",
+        "His notes proved {indispensable} when the computer failed.",
+        "Trust is an {indispensable} part of teaching."
+      ],
+      "examplesTr": [
+        "Bu dağlarda iyi bir harita vazgeçilmezdir.",
+        "Ekip için kendini vazgeçilmez kıldı.",
+        "Arılar meyvecilik için vazgeçilmezdir.",
+        "Kimse vazgeçilmez değildir, müdür bile.",
+        "Bilgisayar bozulunca notlarının vazgeçilmez olduğu anlaşıldı.",
+        "Güven, öğretmenliğin vazgeçilmez bir parçasıdır."
+      ],
+      "synonyms": [
+        "essential"
+      ],
+      "antonyms": [
+        "dispensable"
+      ],
+      "family": [
+        "indispensably (adv)"
+      ],
+      "collocations": [
+        "an indispensable tool",
+        "become indispensable"
+      ],
+      "check": {
+        "q": "When did everybody need his notes?",
+        "options": [
+          "When the computer broke down",
+          "When the director left",
+          "After a walk in the mountains"
+        ],
+        "ex": 4
+      }
+    },
+    {
+      "id": "lenient",
+      "word": "lenient",
+      "pos": "adjective",
+      "level": "C1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈliːniənt/",
+      "tr": "hoşgörülü, yumuşak",
+      "definition": "not as strict as expected when punishing or judging",
+      "examples": [
+        "The judge was {lenient} because it was his first offence.",
+        "Grandparents are often more {lenient} than parents.",
+        "Critics called the sentence far too {lenient}.",
+        "She is {lenient} about spelling but not about facts.",
+        "The {lenient} rules were soon abused.",
+        "I was hoping for a more {lenient} examiner."
+      ],
+      "examplesTr": [
+        "İlk suçu olduğu için yargıç yumuşak davrandı.",
+        "Büyükanne ve büyükbabalar çoğu zaman anne babalardan daha hoşgörülüdür.",
+        "Eleştirenler cezayı fazlasıyla hafif buldu.",
+        "Yazım konusunda hoşgörülüdür ama bilgiler konusunda değil.",
+        "Gevşek kurallar kısa sürede kötüye kullanıldı.",
+        "Daha hoşgörülü bir sınav görevlisi umuyordum."
+      ],
+      "synonyms": [
+        "tolerant"
+      ],
+      "antonyms": [
+        "strict"
+      ],
+      "family": [
+        "leniency (n)",
+        "leniently (adv)"
+      ],
+      "collocations": [
+        "a lenient judge",
+        "a lenient sentence"
+      ],
+      "check": {
+        "q": "Why was the judge kind to him?",
+        "options": [
+          "He had no earlier offences",
+          "He was very old",
+          "The critics had written to the court"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "linger",
+      "word": "linger",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈlɪŋɡə/",
+      "tr": "oyalanmak, kalıp gitmemek",
+      "definition": "to stay somewhere longer than needed, or to take a long time to disappear",
+      "examples": [
+        "The smell of smoke {lingered} for days.",
+        "We {lingered} over our coffee until the café closed.",
+        "Doubts still {linger} about the deal.",
+        "She {lingered} at the door, hoping he would turn round.",
+        "The cough {lingered} long after the cold had gone.",
+        "Don't {linger} in the park after dark."
+      ],
+      "examplesTr": [
+        "Duman kokusu günlerce gitmedi.",
+        "Kafe kapanana kadar kahvemizin başında oyalandık.",
+        "Anlaşma konusunda hâlâ kuşkular var.",
+        "Dönüp bakar umuduyla kapıda oyalandı.",
+        "Soğuk algınlığı geçtikten çok sonra bile öksürük sürdü.",
+        "Hava karardıktan sonra parkta oyalanma."
+      ],
+      "synonyms": [
+        "stay"
+      ],
+      "antonyms": [
+        "vanish"
+      ],
+      "family": [
+        "lingering (adj)"
+      ],
+      "collocations": [
+        "linger over coffee",
+        "doubts linger"
+      ],
+      "check": {
+        "q": "What was left when the cold was over?",
+        "options": [
+          "A cough",
+          "A smell of smoke",
+          "Doubts about the doctor"
+        ],
+        "ex": 4
+      }
+    },
+    {
+      "id": "outweigh",
+      "word": "outweigh",
+      "pos": "verb",
+      "level": "C1",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˌaʊtˈweɪ/",
+      "tr": "ağır basmak",
+      "definition": "to be more important than something else",
+      "examples": [
+        "The benefits clearly {outweigh} the risks.",
+        "Her experience {outweighed} her lack of a degree.",
+        "Do the profits {outweigh} the damage to the river?",
+        "For him, comfort {outweighs} style.",
+        "The need for speed {outweighed} every other concern.",
+        "In the end, the good memories {outweigh} the bad."
+      ],
+      "examplesTr": [
+        "Yararları risklerinden açıkça ağır basıyor.",
+        "Deneyimi, diplomasının olmamasından ağır bastı.",
+        "Kâr, nehre verilen zarara değer mi?",
+        "Onun için rahatlık şıklıktan önemlidir.",
+        "Hız ihtiyacı bütün öbür kaygıların önüne geçti.",
+        "Sonunda iyi anılar kötülerden ağır basar."
+      ],
+      "synonyms": [
+        "exceed"
+      ],
+      "antonyms": [],
+      "family": [
+        "outweighed (v, past)"
+      ],
+      "collocations": [
+        "outweigh the risks",
+        "benefits outweigh costs"
+      ],
+      "check": {
+        "q": "Why did she get the position?",
+        "options": [
+          "She had useful experience",
+          "She had a good degree",
+          "She dressed with style"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "wary",
+      "word": "wary",
+      "pos": "adjective",
+      "level": "C1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈweəri/",
+      "tr": "temkinli, ihtiyatlı",
+      "definition": "careful because you think there may be a problem or danger",
+      "examples": [
+        "Be {wary} of offers that seem too good.",
+        "The cat is {wary} of strangers.",
+        "Investors have grown {wary} after two bad years.",
+        "She kept a {wary} eye on the dog.",
+        "He was {wary} of making promises.",
+        "They exchanged a {wary} look."
+      ],
+      "examplesTr": [
+        "Fazla iyi görünen tekliflere karşı temkinli ol.",
+        "Kedi yabancılara karşı temkinlidir.",
+        "İki kötü yıldan sonra yatırımcılar temkinli davranır oldu.",
+        "Gözünü köpekten ayırmadı.",
+        "Söz vermekten çekiniyordu.",
+        "Birbirlerine temkinli bir bakış attılar."
+      ],
+      "synonyms": [
+        "cautious"
+      ],
+      "antonyms": [
+        "trusting"
+      ],
+      "family": [
+        "warily (adv)",
+        "wariness (n)"
+      ],
+      "collocations": [
+        "wary of strangers",
+        "keep a wary eye"
+      ],
+      "check": {
+        "q": "Why are investors careful now?",
+        "options": [
+          "They have lost money before",
+          "They met a stranger",
+          "Somebody made them a promise"
         ],
         "ex": 2
       }

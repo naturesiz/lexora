@@ -228,3 +228,7 @@ Chosen because it combines the two effects with the best support, recall and spa
 The gaps of 1, 3 and 7 days are a product choice. A meta-analysis found equal and expanding gaps equivalent.
 
 Keep it apart from Learn and Nature, so neither changes. Store the days in the word state, because a hint or a mistake must survive leaving the session. Only the first answer of a later day counts as a review. A retry follows the shown answer.
+
+## v0.26.0 · Ten words per level
+
+New words are spread evenly over the levels, so every learner gets some, and the level tests keep their balance. The words of the running teaching trial and their examples are unchanged. Alternative word orders are listed only where they were checked by hand and the tiles can build them.

@@ -2,7 +2,7 @@
   "id": "core-vocab-c2",
   "kind": "vocabulary",
   "title": "Core Vocabulary C2",
-  "version": 6,
+  "version": 7,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -5157,6 +5157,508 @@
           "She says it four times a day"
         ],
         "ex": 1
+      }
+    },
+    {
+      "id": "fortuitous",
+      "word": "fortuitous",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/fɔːˈtjuːɪtəs/",
+      "tr": "rastlantısal, talihli",
+      "definition": "happening by chance, often with a good result",
+      "examples": [
+        "Their meeting on the train was entirely {fortuitous}.",
+        "The discovery was {fortuitous}: he had left a dish uncovered.",
+        "By a {fortuitous} accident, the letter was never sent.",
+        "The timing of the storm proved {fortuitous}.",
+        "It was no {fortuitous} success; they had planned it for years.",
+        "A {fortuitous} gap in the clouds let the pilot land."
+      ],
+      "examplesTr": [
+        "Trendeki karşılaşmaları tümüyle rastlantıydı.",
+        "Buluş rastlantı eseriydi: Bir kabı açık bırakmıştı.",
+        "Talihli bir kaza sonucu mektup hiç gönderilmedi.",
+        "Fırtınanın zamanlaması talihli çıktı.",
+        "Bu rastlantısal bir başarı değildi; yıllarca planlamışlardı.",
+        "Bulutlardaki talihli bir aralık pilotun inmesini sağladı."
+      ],
+      "synonyms": [
+        "accidental"
+      ],
+      "antonyms": [
+        "planned"
+      ],
+      "family": [
+        "fortuitously (adv)"
+      ],
+      "collocations": [
+        "a fortuitous meeting",
+        "fortuitous timing"
+      ],
+      "check": {
+        "q": "What helped the pilot?",
+        "options": [
+          "A sudden opening in the clouds",
+          "A change of plan",
+          "A letter from the airport"
+        ],
+        "ex": 5
+      }
+    },
+    {
+      "id": "gregarious",
+      "word": "gregarious",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ɡrɪˈɡeəriəs/",
+      "tr": "sokulgan, topluluğu seven",
+      "definition": "enjoying the company of other people",
+      "examples": [
+        "My {gregarious} aunt talks to everyone on the bus.",
+        "Penguins are {gregarious} birds.",
+        "He was {gregarious} in public and silent at home.",
+        "The job suits someone {gregarious} and patient.",
+        "Even the most {gregarious} guests had left by two.",
+        "She became less {gregarious} after the move."
+      ],
+      "examplesTr": [
+        "Sokulgan teyzem otobüste herkesle konuşur.",
+        "Penguenler topluluk hâlinde yaşayan kuşlardır.",
+        "Dışarıda sokulgan, evde sessizdi.",
+        "Bu iş sokulgan ve sabırlı birine uygun.",
+        "En sosyal konuklar bile ikiye kadar gitmişti.",
+        "Taşındıktan sonra daha az insan içine çıkar oldu."
+      ],
+      "synonyms": [
+        "sociable"
+      ],
+      "antonyms": [
+        "solitary"
+      ],
+      "family": [
+        "gregariously (adv)",
+        "gregariousness (n)"
+      ],
+      "collocations": [
+        "a gregarious host",
+        "gregarious animals"
+      ],
+      "check": {
+        "q": "How did he behave at home?",
+        "options": [
+          "He hardly spoke",
+          "He invited guests",
+          "He was patient with his aunt"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "inchoate",
+      "word": "inchoate",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ɪnˈkəʊət/",
+      "tr": "henüz oluşmamış, ham",
+      "definition": "just beginning and not yet clearly formed",
+      "examples": [
+        "The plan was still {inchoate}, a few lines on a napkin.",
+        "He felt an {inchoate} longing to be elsewhere.",
+        "From {inchoate} sketches came a cathedral.",
+        "Public anger was {inchoate} until she gave it words.",
+        "The movement was {inchoate}, without leaders or aims.",
+        "Her first novel is {inchoate} but full of energy."
+      ],
+      "examplesTr": [
+        "Plan hâlâ hamdı, peçeteye yazılmış birkaç satırdı.",
+        "Başka bir yerde olmaya dair belli belirsiz bir özlem duydu.",
+        "Ham taslaklardan bir katedral doğdu.",
+        "O dile getirene kadar halkın öfkesi biçimsizdi.",
+        "Hareket henüz oluşmamıştı; ne lideri ne de amacı vardı.",
+        "İlk romanı ham ama enerji dolu."
+      ],
+      "synonyms": [
+        "undeveloped"
+      ],
+      "antonyms": [
+        "fully formed"
+      ],
+      "family": [
+        "inchoately (adv)"
+      ],
+      "collocations": [
+        "an inchoate idea",
+        "inchoate feelings"
+      ],
+      "check": {
+        "q": "What did the movement lack?",
+        "options": [
+          "Leaders and goals",
+          "Energy and anger",
+          "A cathedral to meet in"
+        ],
+        "ex": 4
+      }
+    },
+    {
+      "id": "lucid",
+      "word": "lucid",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "academic"
+      ],
+      "ipa": "/ˈluːsɪd/",
+      "tr": "açık, berrak",
+      "definition": "expressed clearly, or able to think clearly",
+      "examples": [
+        "Her {lucid} explanation made the theory seem simple.",
+        "He had a fever but was {lucid} by morning.",
+        "The style is {lucid}, with never a wasted word.",
+        "In a rare {lucid} moment, she recognised her son.",
+        "Few judges write such {lucid} opinions.",
+        "I was barely {lucid} after two nights without sleep."
+      ],
+      "examplesTr": [
+        "Berrak anlatımı kuramı basit gösterdi.",
+        "Ateşi vardı ama sabaha doğru bilinci açıktı.",
+        "Üslubu berrak, tek bir sözcük bile boşa harcanmamış.",
+        "Ender görülen berrak bir anında oğlunu tanıdı.",
+        "Çok az yargıç böylesine açık kararlar yazar.",
+        "Uykusuz iki geceden sonra zihnim zar zor açıktı."
+      ],
+      "synonyms": [
+        "clear"
+      ],
+      "antonyms": [
+        "confused"
+      ],
+      "family": [
+        "lucidity (n)",
+        "lucidly (adv)"
+      ],
+      "collocations": [
+        "a lucid explanation",
+        "a lucid moment"
+      ],
+      "check": {
+        "q": "When did she know who her son was?",
+        "options": [
+          "In a rare clear moment",
+          "When her fever fell",
+          "After he explained the theory"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "palpable",
+      "word": "palpable",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈpælpəbl/",
+      "tr": "elle tutulur, açıkça hissedilen",
+      "definition": "so strong or obvious that you can almost touch it",
+      "examples": [
+        "The tension in the courtroom was {palpable}.",
+        "There was {palpable} relief when the plane landed.",
+        "Her excitement was {palpable} even on the phone.",
+        "The change of mood in the city is {palpable}.",
+        "A {palpable} silence followed his remark.",
+        "The effect was real but hardly {palpable}."
+      ],
+      "examplesTr": [
+        "Mahkeme salonundaki gerginlik elle tutulur gibiydi.",
+        "Uçak inince belirgin bir rahatlama oldu.",
+        "Heyecanı telefonda bile hissediliyordu.",
+        "Şehirdeki hava değişikliği açıkça hissediliyor.",
+        "Sözünün ardından elle tutulur bir sessizlik oldu.",
+        "Etki gerçekti ama neredeyse hissedilmiyordu."
+      ],
+      "synonyms": [
+        "tangible"
+      ],
+      "antonyms": [
+        "imperceptible"
+      ],
+      "family": [
+        "palpably (adv)"
+      ],
+      "collocations": [
+        "palpable tension",
+        "palpable relief"
+      ],
+      "check": {
+        "q": "How did people feel after the landing?",
+        "options": [
+          "Greatly relieved",
+          "Excited about the city",
+          "Too tense to say a word"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "quell",
+      "word": "quell",
+      "pos": "verb",
+      "level": "C2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/kwel/",
+      "tr": "bastırmak, yatıştırmak",
+      "definition": "to stop something, especially violence or a strong feeling",
+      "examples": [
+        "The police {quelled} the riot without firing a shot.",
+        "She took a deep breath to {quell} her panic.",
+        "His statement did little to {quell} the rumours.",
+        "Biscuits {quelled} the children's hunger until dinner.",
+        "The teacher {quelled} the noise with a glance.",
+        "Nothing could {quell} his curiosity."
+      ],
+      "examplesTr": [
+        "Polis isyanı tek kurşun atmadan bastırdı.",
+        "Paniğini bastırmak için derin bir nefes aldı.",
+        "Açıklaması söylentileri yatıştırmaya pek yaramadı.",
+        "Bisküviler çocukların açlığını akşam yemeğine kadar yatıştırdı.",
+        "Öğretmen gürültüyü tek bakışla susturdu.",
+        "Merakını hiçbir şey bastıramadı."
+      ],
+      "synonyms": [
+        "suppress"
+      ],
+      "antonyms": [
+        "provoke"
+      ],
+      "family": [
+        "quelled (v, past)"
+      ],
+      "collocations": [
+        "quell a riot",
+        "quell fears"
+      ],
+      "check": {
+        "q": "How did the teacher stop the noise?",
+        "options": [
+          "By looking at the class",
+          "By giving out biscuits",
+          "By calling the police"
+        ],
+        "ex": 4
+      }
+    },
+    {
+      "id": "serendipity",
+      "word": "serendipity",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˌserənˈdɪpəti/",
+      "tr": "güzel rastlantı, mutlu tesadüf",
+      "definition": "the luck of finding something good when you are not looking for it",
+      "examples": [
+        "By pure {serendipity}, she found the ring in a drain.",
+        "Many inventions owe more to {serendipity} than to planning.",
+        "We found the café through {serendipity} and a wrong turn.",
+        "Good libraries leave room for {serendipity}.",
+        "Their friendship began in a moment of {serendipity}.",
+        "He calls it skill; I call it {serendipity}."
+      ],
+      "examplesTr": [
+        "Tam bir güzel rastlantıyla yüzüğü bir su giderinde buldu.",
+        "Pek çok buluş, plandan çok güzel rastlantılara borçludur.",
+        "Kafeyi güzel bir rastlantı ve yanlış bir dönüş sayesinde bulduk.",
+        "İyi kütüphaneler güzel rastlantılara yer bırakır.",
+        "Dostlukları mutlu bir rastlantı anında başladı.",
+        "O buna beceri diyor, ben güzel rastlantı."
+      ],
+      "synonyms": [
+        "happy accident"
+      ],
+      "antonyms": [
+        "misfortune"
+      ],
+      "family": [
+        "serendipitous (adj)"
+      ],
+      "collocations": [
+        "pure serendipity",
+        "a moment of serendipity"
+      ],
+      "check": {
+        "q": "How did they find the café?",
+        "options": [
+          "They took a wrong turn",
+          "A friend had told them",
+          "They had planned it for weeks"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "taciturn",
+      "word": "taciturn",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈtæsɪtɜːn/",
+      "tr": "az konuşan, suskun",
+      "definition": "speaking very little",
+      "examples": [
+        "The {taciturn} farmer answered with a nod.",
+        "He grew {taciturn} after his wife's death.",
+        "She is {taciturn} in meetings but writes brilliantly.",
+        "Our {taciturn} guide spoke twice in three days.",
+        "Fame made him more {taciturn}, not less.",
+        "From a {taciturn} man, “not bad” is high praise."
+      ],
+      "examplesTr": [
+        "Suskun çiftçi başını sallayarak cevap verdi.",
+        "Karısının ölümünden sonra suskunlaştı.",
+        "Toplantılarda az konuşur ama harika yazar.",
+        "Az konuşan rehberimiz üç günde iki kez konuştu.",
+        "Ün onu daha az değil, daha çok suskunlaştırdı.",
+        "Az konuşan bir adamdan gelen “fena değil” büyük övgüdür."
+      ],
+      "synonyms": [
+        "reticent"
+      ],
+      "antonyms": [
+        "talkative"
+      ],
+      "family": [
+        "taciturnity (n)"
+      ],
+      "collocations": [
+        "a taciturn man",
+        "a taciturn reply"
+      ],
+      "check": {
+        "q": "How did the farmer reply?",
+        "options": [
+          "He only nodded",
+          "He wrote it down",
+          "With a long and friendly speech"
+        ],
+        "ex": 0
+      }
+    },
+    {
+      "id": "trepidation",
+      "word": "trepidation",
+      "pos": "noun",
+      "level": "C2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˌtrepɪˈdeɪʃn/",
+      "tr": "endişe, ürperti",
+      "definition": "worry or fear about something that is going to happen",
+      "examples": [
+        "She opened the envelope with {trepidation}.",
+        "He approached the horse with some {trepidation}.",
+        "Despite my {trepidation}, the dinner went well.",
+        "Villagers watched the river with growing {trepidation}.",
+        "There was no {trepidation} in her voice, only impatience.",
+        "The first day of school brings excitement and {trepidation}."
+      ],
+      "examplesTr": [
+        "Zarfı endişeyle açtı.",
+        "Ata biraz ürkerek yaklaştı.",
+        "Endişeme rağmen yemek iyi geçti.",
+        "Köylüler nehri giderek artan bir endişeyle izledi.",
+        "Sesinde endişe yoktu, yalnızca sabırsızlık vardı.",
+        "Okulun ilk günü hem heyecan hem endişe getirir."
+      ],
+      "synonyms": [
+        "apprehension"
+      ],
+      "antonyms": [
+        "confidence"
+      ],
+      "family": [],
+      "collocations": [
+        "with trepidation",
+        "a moment of trepidation"
+      ],
+      "check": {
+        "q": "What were the villagers afraid of?",
+        "options": [
+          "A flood",
+          "A wild horse",
+          "News from the school"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "zealous",
+      "word": "zealous",
+      "pos": "adjective",
+      "level": "C2",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈzeləs/",
+      "tr": "gayretli, aşırı hevesli",
+      "definition": "showing great energy and enthusiasm, sometimes too much",
+      "examples": [
+        "A {zealous} guard searched even my sandwich.",
+        "She is a {zealous} defender of old buildings.",
+        "New members are often the most {zealous}.",
+        "His {zealous} cleaning removed the paint as well.",
+        "They were {zealous} in collecting every last coin.",
+        "{Zealous} editing left the poem with four words."
+      ],
+      "examplesTr": [
+        "Gayretli bir güvenlik görevlisi sandviçimi bile aradı.",
+        "Eski binaların ateşli bir savunucusudur.",
+        "En hevesliler çoğu zaman yeni üyelerdir.",
+        "Aşırı hevesli temizliği boyayı da söktü.",
+        "Son kuruşa kadar toplamakta çok gayretliydiler.",
+        "Aşırı hevesli düzeltmeler şiiri dört kelimeyle bıraktı."
+      ],
+      "synonyms": [
+        "fervent"
+      ],
+      "antonyms": [
+        "apathetic"
+      ],
+      "family": [
+        "zeal (n)",
+        "zealously (adv)",
+        "zealot (n)"
+      ],
+      "collocations": [
+        "a zealous guard",
+        "overly zealous"
+      ],
+      "check": {
+        "q": "What was the result of his cleaning?",
+        "options": [
+          "The paint came off",
+          "A coin was found",
+          "The guard thanked him"
+        ],
+        "ex": 3
       }
     }
   ]
