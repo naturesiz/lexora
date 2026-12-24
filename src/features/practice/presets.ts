@@ -34,6 +34,21 @@ function grammarSet(levels: Cefr[], attempts: Attempt[], n: number, lang: Lang, 
   return ranked.slice(0, n).map((g) => grammarQuestion(g, lang))
 }
 
+/** Material not answered yet comes first, the learner's own level before its neighbours. After that, the longest unseen. */
+function freshest<T extends { level: Cefr }>(items: T[], level: Cefr | null, attempts: Attempt[], keys: (item: T) => string[]): T[] {
+  const last = new Map<string, number>()
+  for (const a of attempts) last.set(a.itemId, Math.max(last.get(a.itemId) ?? 0, a.at))
+  const seenAt = (item: T) => Math.min(...keys(item).map(k => last.get(k) ?? 0))
+  const own = near(level, 0)
+  return shuffle(items.filter(x => near(level).includes(x.level))).sort((a, b) => {
+    const [x, y] = [seenAt(a), seenAt(b)]
+    return Number(x > 0) - Number(y > 0) || Number(own.includes(b.level)) - Number(own.includes(a.level)) || x - y
+  })
+}
+const freshPassages = (level: Cefr | null, attempts: Attempt[]) =>
+  freshest(content.passages, level, attempts, p => p.questions.map((_, i) => `${p.id}#${i}`))
+const freshListening = (level: Cefr | null, attempts: Attempt[]) => freshest(content.listening, level, attempts, l => [l.id])
+
 function wordQuestions(ws: Word[], states: Map<string, WordState>, pool: Word[], lang: Lang, attempts: Attempt[], vocabularyOnly = false): Question[] {
   const recent = lastWordKinds(attempts)
   const qs = ws.map((w) => {
@@ -82,12 +97,11 @@ export function buildQuiz(params: URLSearchParams, d: QuizData): BuiltQuiz {
     const lv = d.profile.level[skill]
     if (skill === 'grammar') return { questions: grammarSet(near(lv), attempts, limit ?? 8, lang) }
     if (skill === 'reading') {
-      const ps = shuffle(content.passages.filter((p) => near(lv, 0).includes(p.level))).concat(shuffle(content.passages.filter((p) => near(lv).includes(p.level))))
-      const chosen = [...new Map(ps.map((p) => [p.id, p])).values()].slice(0, 2)
+      const chosen = freshPassages(lv, attempts).slice(0, 2)
       return { questions: chosen.flatMap((p) => p.questions.map((_, i) => readingQuestion(p, i, lang)).filter((q): q is Question => !!q)).slice(0, limit) }
     }
     if (skill === 'listening') {
-      const items = shuffle(content.listening.filter((l) => near(lv).includes(l.level))).slice(0, 6)
+      const items = freshListening(lv, attempts).slice(0, 6)
       const wordListen = sample(learned, 3).map((w) => firstAvailable(w, ['listening-sentence', 'listening-word'], { pool: words, lang }))
       return { questions: shuffle([...items.map((l) => listeningQuestion(l, lang)), ...wordListen]).slice(0, limit) }
     }
@@ -124,9 +138,9 @@ export function buildQuiz(params: URLSearchParams, d: QuizData): BuiltQuiz {
     const lv = d.profile.level
     const vocab = wordQuestions(sample(learned.length >= 5 ? learned : words.filter((w) => near(lv.vocabulary).includes(w.level)), 8), stateMap, words, lang, attempts)
     const gram = grammarSet(near(lv.grammar), attempts, 6, lang)
-    const passage = shuffle(content.passages.filter((p) => near(lv.reading).includes(p.level)))[0]
+    const passage = freshPassages(lv.reading, attempts)[0]
     const read = passage ? passage.questions.map((_, i) => readingQuestion(passage, i, lang)).filter((q): q is Question => !!q) : []
-    const listen = shuffle(content.listening.filter((l) => near(lv.listening).includes(l.level))).slice(0, 4).map((l) => listeningQuestion(l, lang))
+    const listen = freshListening(lv.listening, attempts).slice(0, 4).map((l) => listeningQuestion(l, lang))
     return { questions: [...shuffle([...vocab, ...gram, ...listen]), ...read], timeLimitMs: 10 * 60_000 }
   }
   return { questions: [] }

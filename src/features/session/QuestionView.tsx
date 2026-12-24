@@ -75,7 +75,7 @@ export function QuestionView({ q, onAnswer, onContinue, onUnavailable, onHeard, 
           </>
         )}
         {q.context && (
-          <div className={`q-context${q.kind === 'reading' ? ' q-context-passage' : ''}`}>
+          <div lang={q.kind === 'reading' ? 'en' : undefined} className={`q-context${q.kind === 'reading' ? ' q-context-passage' : ''}`}>
             {q.contextTitle && <div className="eyebrow" style={{ marginBottom: 8 }}>{q.contextTitle}</div>}
             {q.kind === 'reading' ? q.context.split('\n').map((x, i) => <p key={i}>{x}</p>) : q.context}
           </div>

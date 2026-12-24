@@ -2,7 +2,7 @@ import { newCard, review } from '../../engine/fsrs'
 import { expect, it } from 'vitest'
 import { CEFR_LEVELS, content } from '../../content'
 import { newProfile, newWordState } from '../../db/defaults'
-import { SKILLS } from '../../db/types'
+import { SKILLS, type Attempt, type Skill } from '../../db/types'
 import { buildDailyPlan } from '../../engine/dailyPlan'
 import { planRoute } from '../today/useDashboard'
 import { buildQuiz, type QuizData } from './presets'
@@ -54,4 +54,44 @@ it('keeps planned vocabulary on skill when listening is weakest and recall comes
     expect(q.skill).toBe('vocabulary')
     expect(['recall-typed', 'reverse-choice', 'word-formation']).toContain(q.kind)
   }
+})
+
+const answered = (itemId: string, skill: Skill, at: number): Attempt => ({ id: itemId + at, profileId: 'a', at, kind: 'reading', skill, itemId,
+  correct: true, ms: 1000, context: 'practice', updatedAt: at })
+const ask = (skill: Skill, attempts: Attempt[]) => buildQuiz(new URLSearchParams('preset=skill&skill=' + skill), { ...data, attempts }).questions
+
+it('offers every passage of the level before a neighbouring level or a repeat', () => {
+  for (const level of CEFR_LEVELS) {
+    data.profile.level.reading = level
+    const own = content.passages.filter(p => p.level === level).map(p => p.id)
+    const attempts: Attempt[] = []
+    const read: string[] = []
+    while (read.length + 2 <= own.length) {
+      const ids = [...new Set(ask('reading', attempts).map(q => q.itemId.split('#')[0]!))]
+      expect(ids).toHaveLength(2)
+      for (const id of ids) {
+        expect(own).toContain(id)
+        expect(read).not.toContain(id)
+        read.push(id)
+        for (const i of [0, 1]) attempts.push(answered(`${id}#${i}`, 'reading', read.length))
+      }
+    }
+    expect(own.length).toBeGreaterThanOrEqual(6)
+  }
+})
+
+it('repeats the longest unseen passages once everything near the level is read', () => {
+  data.profile.level.reading = 'A1'
+  const near = content.passages.filter(p => p.level === 'A1' || p.level === 'A2')
+  const attempts = near.flatMap((p, n) => p.questions.map((_, i) => answered(`${p.id}#${i}`, 'reading', 100 - n)))
+  const oldest = near.filter(p => p.level === 'A1').slice(-2).map(p => p.id).sort()
+  expect([...new Set(ask('reading', attempts).map(q => q.itemId.split('#')[0]))].sort()).toEqual(oldest)
+})
+
+it('prefers listening items that were not heard yet', () => {
+  data.profile.level.listening = 'B1'
+  const own = content.listening.filter(l => l.level === 'B1').map(l => l.id)
+  const heard = own.slice(0, 2)
+  const ids = ask('listening', heard.map(id => answered(id, 'listening', 1))).map(q => q.itemId)
+  expect(ids.sort()).toEqual(own.slice(2).sort())
 })

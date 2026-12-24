@@ -13,7 +13,8 @@ it('gives every built-in text its own recording key', () => {
   expect(audioKey('She was reluctant to go!')).not.toBe(audioKey('She was reluctant to go.'))
 })
 
-it('ships a playable recording in both accents for every text and nothing else', () => {
+// Opens every recording, so the time grows with the bank.
+it('ships a playable recording in both accents for every text and nothing else', { timeout: 30_000 }, () => {
   const expected = texts.map(audioKey).sort()
   // After changing content run scripts/audio/texts.mjs and make-audio.py.
   expect(index).toEqual(expected)

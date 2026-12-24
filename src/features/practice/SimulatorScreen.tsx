@@ -108,7 +108,7 @@ function Conversation({ sc, recall, onStart, onRecall }: { sc: Scenario; recall:
 function Bubble({ speaker, line, tr, autoPlay }: { speaker: string; line: string; tr?: string; autoPlay?: boolean }) {
   return (
     <div className="stack-sm" style={{ alignItems: 'flex-start' }}>
-      <span className="eyebrow">{speaker}</span>
+      <span lang="en" className="eyebrow">{speaker}</span>
       <div className="row" style={{ alignItems: 'flex-start', maxWidth: '90%' }}>
         <div className="card" style={{ padding: '12px 16px', fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)' }}>{stripBraces(line)}</div>
         <SpeakButton text={stripBraces(line)} autoPlay={autoPlay} />

@@ -196,3 +196,9 @@ List accepted sentence orders by hand and test that the tiles can spell them. A 
 ## v0.19.0 · One minimum for all words
 
 Give every word outside the trial six sentences, so reviews do not repeat the newer words' sentences sooner than those of older words. Append the new ones, because saved answers point to sentences by position.
+
+## v0.20.0 · Unread before random
+
+A text read twice tests memory of the text, not reading. Order passages and listening items by the attempts that already exist instead of adding a "read" flag, so backups and the schema stay the same.
+
+Keep two questions per passage, because the daily plan counts two passages of two questions.

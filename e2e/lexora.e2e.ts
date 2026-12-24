@@ -1044,3 +1044,28 @@ test('a story shows meanings in place and asks its words from memory on a later 
   await page.getByRole('link', { name: /The Travelling Umbrella/ }).waitFor()
   await expect(page.getByRole('heading', { name: 'Time to remember' })).toHaveCount(0)
 })
+
+test('reading offers new passages in the next session and keeps English titles in the Turkish interface', async ({ page }) => {
+  await page.goto('/#/settings')
+  await page.getByText('Türkçe', { exact: true }).click()
+  await expect(page.getByRole('heading', { name: 'Ayarlar' })).toBeVisible()
+  const passage = page.locator('.q-context-passage')
+  const read: string[] = []
+  for (let session = 0; session < 2; session++) {
+    await page.goto('/#/session/quiz?preset=skill&skill=reading')
+    for (let i = 0; i < 4; i++) {
+      await expect(page.getByText(i + '/4', { exact: true })).toBeVisible()
+      // "in" must become IN, not İN.
+      const title = await passage.locator('.eyebrow').innerText()
+      expect(title).not.toContain('İ')
+      if (i % 2 === 0) {
+        expect(read).not.toContain(title)
+        read.push(title)
+      }
+      await button(page, 'Bilmiyorum').click()
+      await button(page, 'Devam et').click()
+    }
+    await page.goto('/#/')
+  }
+  expect(read).toHaveLength(4)
+})

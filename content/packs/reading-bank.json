@@ -1,0 +1,789 @@
+{
+  "id": "bank-reading",
+  "kind": "reading",
+  "title": "Short Reads A1–C2",
+  "version": 1,
+  "license": "Original LEXORA content, CC BY 4.0",
+  "passages": [
+    {
+      "id": "r-a1-key",
+      "level": "A1",
+      "title": "The Key",
+      "text": "My grandmother is seventy years old and lives next to us. Every morning she gives food to the cats in her garden. This morning she can't open her door. She looks in her bag and under the plant, but the key isn't there. Then she laughs. The key is in her hand!",
+      "questions": [
+        {
+          "q": "Where is the key?",
+          "options": [
+            "In her hand",
+            "In her bag",
+            "Under the plant in the garden"
+          ],
+          "explanation": "'The key is in her hand!'"
+        },
+        {
+          "q": "Who eats in the garden every morning?",
+          "options": [
+            "Cats",
+            "Birds",
+            "The whole family"
+          ],
+          "explanation": "'Every morning she gives food to the cats in her garden.'"
+        }
+      ]
+    },
+    {
+      "id": "r-a1-note",
+      "level": "A1",
+      "title": "A Note on the Table",
+      "text": "Hi Mina, I am at work today. Your breakfast is on the table: bread, cheese and an egg. Please walk the dog before school. It is raining, so take the big umbrella. Your father is at home at five, and I am home at seven. We can cook dinner together. Love, Mum",
+      "questions": [
+        {
+          "q": "What does Mina do before school?",
+          "options": [
+            "She walks the dog",
+            "She cooks dinner",
+            "She works"
+          ],
+          "explanation": "'Please walk the dog before school.'"
+        },
+        {
+          "q": "Who comes home first?",
+          "options": [
+            "Her father",
+            "Her mother",
+            "Nobody comes home before eight o'clock"
+          ],
+          "explanation": "Father is home at five and Mum at seven."
+        }
+      ]
+    },
+    {
+      "id": "r-a1-bus",
+      "level": "A1",
+      "title": "The Wrong Bus",
+      "text": "Kerem is new in the city. He wants to go to the beach, so he takes the number 12 bus. The bus goes past a school, a hospital and many houses, but there is no sea. Kerem asks the driver. “The beach? That is bus 21,” the driver says. Kerem is sad, but the driver gives him a sweet.",
+      "questions": [
+        {
+          "q": "Which bus goes to the beach?",
+          "options": [
+            "Number 21",
+            "Number 12",
+            "Number 2"
+          ],
+          "explanation": "The driver says, 'That is bus 21.'"
+        },
+        {
+          "q": "What do we know about the driver?",
+          "options": [
+            "He is kind and helps people",
+            "He is angry",
+            "He is new in the city"
+          ],
+          "explanation": "He helps Kerem and gives him a sweet."
+        }
+      ]
+    },
+    {
+      "id": "r-a1-shop",
+      "level": "A1",
+      "title": "Open Seven Days",
+      "text": "Our shop is small, but it is open every day of the week. We sell bread, milk, fruit and flowers. The bread is warm at seven in the morning and again at four. On Sundays we close at two o'clock, because we eat with our families. Children: you can ask for a free apple!",
+      "questions": [
+        {
+          "q": "When can you buy warm bread?",
+          "options": [
+            "At four in the afternoon",
+            "At two on Sundays",
+            "At nine"
+          ],
+          "explanation": "'The bread is warm at seven in the morning and again at four.'"
+        },
+        {
+          "q": "Why does the shop close early on Sundays?",
+          "options": [
+            "The workers eat with their families",
+            "There is no bread",
+            "They go to the market"
+          ],
+          "explanation": "'…we close at two o'clock, because we eat with our families.'"
+        }
+      ]
+    },
+    {
+      "id": "r-a1-drum",
+      "level": "A1",
+      "title": "Two Brothers",
+      "text": "Ali and Can are brothers. Ali is tall and quiet. He likes books and long walks. Can is short, and he is never quiet. He sings in the shower, he dances in the kitchen and he plays the drums at night. Their neighbour is an old man. He likes Ali very much. He likes Can too, but not at night.",
+      "questions": [
+        {
+          "q": "What does Ali like?",
+          "options": [
+            "Reading books and going for long walks",
+            "Drums",
+            "Singing with his brother"
+          ],
+          "explanation": "'He likes books and long walks.'"
+        },
+        {
+          "q": "Why does the neighbour have a problem at night?",
+          "options": [
+            "Can plays the drums",
+            "Ali walks in the house",
+            "He can't find his books"
+          ],
+          "explanation": "Can 'plays the drums at night'."
+        }
+      ]
+    },
+    {
+      "id": "r-a2-umbrella",
+      "level": "A2",
+      "title": "The Yellow Umbrella",
+      "text": "Last month I left my yellow umbrella on a train. I was angry with myself, because it was a present from my sister. Yesterday it was raining, and I saw a girl with a yellow umbrella at the bus stop. I looked at it carefully and saw my name on it! The girl told me that she had found it at the station. She gave it back to me, and we waited for the bus together under it.",
+      "questions": [
+        {
+          "q": "Why was the umbrella important to the writer?",
+          "options": [
+            "His or her sister gave it",
+            "It was new",
+            "It cost a lot of money"
+          ],
+          "explanation": "'It was a present from my sister.'"
+        },
+        {
+          "q": "How did the writer know it was the same umbrella?",
+          "options": [
+            "There was a name on it",
+            "It was yellow",
+            "The girl said that it was from a train"
+          ],
+          "explanation": "'I looked at it carefully and saw my name on it!'"
+        }
+      ]
+    },
+    {
+      "id": "r-a2-chess",
+      "level": "A2",
+      "title": "Chess on Fridays",
+      "text": "Every Friday evening, the café on our corner puts chess boards on the tables. Anybody can come and play, and it is free if you buy a drink. At first only four old men came. Then a girl of eleven arrived with her own board and won every game. Now the café is full on Fridays, and the old men come early to get a table. They all want to play against her again.",
+      "questions": [
+        {
+          "q": "What must you do to play?",
+          "options": [
+            "Buy a drink",
+            "Pay for a game",
+            "Bring your own board"
+          ],
+          "explanation": "'It is free if you buy a drink.'"
+        },
+        {
+          "q": "Why do the old men come early now?",
+          "options": [
+            "There aren't enough tables for everybody",
+            "The café closes early",
+            "The girl has to go home"
+          ],
+          "explanation": "'Now the café is full on Fridays, and the old men come early to get a table.'"
+        }
+      ]
+    },
+    {
+      "id": "r-a2-rules",
+      "level": "A2",
+      "title": "Welcome to Lake House",
+      "text": "Thank you for choosing Lake House. Breakfast is from eight to ten in the garden, or in the kitchen if it rains. Please take off your shoes at the door, because the floors are old. You can use the bikes for free, but bring them back before dark. The lake looks beautiful, but it is very cold and deep, so children must never swim alone. If you need anything at night, ring the bell once. If you ring it twice, the dog will answer.",
+      "questions": [
+        {
+          "q": "Where do guests eat when the weather is bad?",
+          "options": [
+            "In the kitchen",
+            "In the garden",
+            "In their rooms"
+          ],
+          "explanation": "'…or in the kitchen if it rains.'"
+        },
+        {
+          "q": "What should you do with a bike in the evening?",
+          "options": [
+            "Return it before dark",
+            "Pay for it",
+            "Leave it by the lake for the next guest"
+          ],
+          "explanation": "'Bring them back before dark.'"
+        }
+      ]
+    },
+    {
+      "id": "r-a2-parrot",
+      "level": "A2",
+      "title": "A Bird That Talks Too Much",
+      "text": "My uncle has a green parrot called Biber. Biber listens to everything and forgets nothing. When the phone rings, he says “Hello, who is it?” in my aunt's voice. When my uncle comes home late, Biber shouts “Where were you?” One day a thief opened the kitchen window. “I can see you!” said Biber. The thief ran away so fast that he left his shoes behind. My uncle wears them in the garden now.",
+      "questions": [
+        {
+          "q": "What did Biber do when the thief came?",
+          "options": [
+            "He spoke",
+            "He flew away",
+            "He rang the phone in the kitchen"
+          ],
+          "explanation": "'\"I can see you!\" said Biber.'"
+        },
+        {
+          "q": "Where did the uncle's garden shoes come from?",
+          "options": [
+            "The thief left them",
+            "His wife bought them",
+            "He found them in a shop"
+          ],
+          "explanation": "The thief 'left his shoes behind', and the uncle wears them now."
+        }
+      ]
+    },
+    {
+      "id": "r-a2-market",
+      "level": "A2",
+      "title": "From Car to Bike",
+      "text": "For ten years Selin drove to work. The trip was only four kilometres, but it often took forty minutes because of the traffic. In spring her car broke down, and the repair was very expensive. A friend lent her a bike for a week. Now Selin gets to the office in fifteen minutes. She has sold the car and spent some of the money on good rain clothes. “I was afraid of the winter,” she says, “but I hated the traffic more.”",
+      "questions": [
+        {
+          "q": "Why did Selin first use a bike?",
+          "options": [
+            "Her car broke down",
+            "She wanted to be healthy",
+            "She couldn't find a place to park"
+          ],
+          "explanation": "'In spring her car broke down… A friend lent her a bike for a week.'"
+        },
+        {
+          "q": "What did she buy after she sold the car?",
+          "options": [
+            "Some good clothes for wet weather",
+            "A new bike",
+            "A smaller car"
+          ],
+          "explanation": "She 'spent some of the money on good rain clothes'."
+        }
+      ]
+    },
+    {
+      "id": "r-b1-library",
+      "level": "B1",
+      "title": "The Library of Things",
+      "text": "In our town the library has more than books. The Library of Things lends drills, tents, sewing machines and even a chocolate fountain. Members pay a small amount each year, and they can keep an item for a week. The idea came from a teacher who noticed that most people use a drill for only a few minutes in their whole lives. Volunteers check and clean everything before it goes out again. The biggest challenge is not theft, as many people expected, but space: people keep giving the library more things than it can store.",
+      "questions": [
+        {
+          "q": "What gave the teacher the idea?",
+          "options": [
+            "People rarely use the tools they own",
+            "Tools are often stolen",
+            "The town had no bookshop"
+          ],
+          "explanation": "The teacher 'noticed that most people use a drill for only a few minutes in their whole lives'."
+        },
+        {
+          "q": "What is the library's main problem?",
+          "options": [
+            "It receives too many things",
+            "Members break things",
+            "Nobody wants to be a volunteer there"
+          ],
+          "explanation": "'…but space: people keep giving the library more things than it can store.'"
+        }
+      ]
+    },
+    {
+      "id": "r-b1-walk",
+      "level": "B1",
+      "title": "Meetings on the Move",
+      "text": "Our manager recently replaced the Monday meeting with a walk. Instead of sitting around a table, we go round the park in groups of three. At first I thought it was a waste of time, because nobody could take notes. Now I look forward to it. People who hardly ever speak in the meeting room talk easily when they are walking, perhaps because nobody is looking at them. When it rains, we go back to the table, and it is quiet again.",
+      "questions": [
+        {
+          "q": "How did the writer's opinion change?",
+          "options": [
+            "It went from doubt to enjoyment",
+            "From interest to boredom",
+            "It did not change"
+          ],
+          "explanation": "'At first I thought it was a waste of time… Now I look forward to it.'"
+        },
+        {
+          "q": "Why may quiet people speak more on the walk?",
+          "options": [
+            "They don't feel watched",
+            "They walk alone",
+            "They have time to prepare notes first"
+          ],
+          "explanation": "'…perhaps because nobody is looking at them.'"
+        }
+      ]
+    },
+    {
+      "id": "r-b1-letter",
+      "level": "B1",
+      "title": "A Letter from 1974",
+      "text": "When workers replaced the floor of a village school, they discovered a letter under the wood. A ten-year-old girl called Hatice had written it in 1974. “If you find this,” it said, “please tell me if people live on the moon.” The head teacher decided to look for her. It took him three weeks and a lot of phone calls. Hatice, now a retired nurse, visited the school in May. She answered the children's questions for an hour and then read them the reply she had written to herself: “Not yet, but don't give up.”",
+      "questions": [
+        {
+          "q": "Where was the letter?",
+          "options": [
+            "Under the floor",
+            "In a book",
+            "In the head teacher's desk"
+          ],
+          "explanation": "'…they discovered a letter under the wood' of the floor."
+        },
+        {
+          "q": "What does Hatice's reply show about her?",
+          "options": [
+            "She is still a hopeful person",
+            "She regrets the letter",
+            "She forgot her question"
+          ],
+          "explanation": "'Not yet, but don't give up.'"
+        }
+      ]
+    },
+    {
+      "id": "r-b1-lunch",
+      "level": "B1",
+      "title": "Dear Neighbour",
+      "text": "I am writing about the smell from your kitchen. Every day at noon, your cooking comes through my window while I am trying to work. On Monday it was garlic and butter. On Tuesday it was fresh bread. Yesterday, I think, it was apple cake. I can't concentrate, and my own sandwich now makes me sad. I see only two possible solutions: you could keep your window closed, or you could tell me what time lunch is. I strongly prefer the second. Yours, Flat 7",
+      "questions": [
+        {
+          "q": "What does the writer really want?",
+          "options": [
+            "An invitation to lunch",
+            "A quieter building",
+            "A new window for the flat"
+          ],
+          "explanation": "The writer 'strongly prefers' to be told what time lunch is."
+        },
+        {
+          "q": "What is the tone of the letter?",
+          "options": [
+            "Friendly and funny",
+            "Angry",
+            "Formal and cold"
+          ],
+          "explanation": "It starts like an angry letter, but it praises the cooking."
+        }
+      ]
+    },
+    {
+      "id": "r-b1-sea",
+      "level": "B1",
+      "title": "One Hour of Quiet",
+      "text": "Some supermarkets now have a quiet hour. The music is turned off, the lights are lower and nobody makes announcements. It was created for customers with autism, who can find a normal shop painfully loud and bright. The shops soon noticed something they had not expected. Many other people, such as tired parents and older customers, started to come at that time as well. Sales during the quiet hour did not fall. Some branches have already increased it to a whole morning.",
+      "questions": [
+        {
+          "q": "Who was the quiet hour created for?",
+          "options": [
+            "People with autism",
+            "Parents",
+            "Workers who are tired of the music"
+          ],
+          "explanation": "'It was created for customers with autism.'"
+        },
+        {
+          "q": "What surprised the shops?",
+          "options": [
+            "Others came too",
+            "Sales fell",
+            "Customers asked for music again"
+          ],
+          "explanation": "'Many other people… started to come at that time as well.'"
+        }
+      ]
+    },
+    {
+      "id": "r-b2-map",
+      "level": "B2",
+      "title": "The Town That Wasn't There",
+      "text": "In the 1930s, two American mapmakers added an invented town, Agloe, to their map of New York State. It was a trap: if Agloe emerged on a rival's map, they could accuse that company of copying. Some years later it did appear on a map made by a large competitor. But the rival had a convincing defence. Someone had seen the name on the first map and, assuming it was real, had called a shop there the Agloe General Store. A false place had become, briefly, a true one.",
+      "questions": [
+        {
+          "q": "Why did the mapmakers invent the town?",
+          "options": [
+            "To catch copiers",
+            "To attract tourists",
+            "To fill an empty part of the map"
+          ],
+          "explanation": "'It was a trap' to reveal copying."
+        },
+        {
+          "q": "How could the rival defend itself?",
+          "options": [
+            "A real place with that name now existed",
+            "The map was much older",
+            "It had paid for the information"
+          ],
+          "explanation": "A shop had taken the name, so 'a false place had become, briefly, a true one'."
+        }
+      ]
+    },
+    {
+      "id": "r-b2-boredom",
+      "level": "B2",
+      "title": "In Defence of Boredom",
+      "text": "We have almost eliminated boredom. A queue, a lift, a red light: any empty moment is rapidly filled by a phone. Yet boredom may have its uses. In one experiment, people who first did a dull task, copying numbers from a phone book, later came up with more ideas than a group that had skipped it. The researchers' interpretation is that a bored mind starts to wander, and a wandering mind makes unusual connections. This doesn't mean that every dull meeting is secretly valuable. It does mean that we lose something when we never let our minds idle.",
+      "questions": [
+        {
+          "q": "What did the bored group do better in the experiment?",
+          "options": [
+            "Produce ideas",
+            "Copy numbers",
+            "Remember names from the phone book"
+          ],
+          "explanation": "They 'later came up with more ideas'."
+        },
+        {
+          "q": "Which statement would the writer accept?",
+          "options": [
+            "Some empty moments in the day are worth keeping",
+            "Dull meetings should be longer",
+            "Phones make people more creative"
+          ],
+          "explanation": "The writer says that 'we lose something when we never let our minds idle'."
+        }
+      ]
+    },
+    {
+      "id": "r-b2-repair",
+      "level": "B2",
+      "title": "The Right to Repair",
+      "text": "When a washing machine breaks, replacing it is often cheaper than mending it. Campaigners claim this is no accident: parts are hard to obtain, cases are glued shut and manuals are kept secret. New laws in several countries demand that manufacturers supply spare parts for years after a product is sold. Producers respond that repairs by amateurs could be dangerous, and that sealed cases keep out water. Both sides have a point. Still, it is significant that some firms which once resisted the change now advertise how easily their products can be opened.",
+      "questions": [
+        {
+          "q": "What do the new laws require?",
+          "options": [
+            "Spare parts must stay available",
+            "Repairs must be free",
+            "All cases must be sealed against water"
+          ],
+          "explanation": "Manufacturers must 'supply spare parts for years after a product is sold'."
+        },
+        {
+          "q": "What does the last sentence show?",
+          "options": [
+            "Being easy to repair now helps to sell a product",
+            "The laws have been abandoned",
+            "Sealed cases are the safest choice"
+          ],
+          "explanation": "Firms now 'advertise how easily their products can be opened'."
+        }
+      ]
+    },
+    {
+      "id": "r-b2-night",
+      "level": "B2",
+      "title": "Giving Back the Dark",
+      "text": "For a century, more light meant more safety and more progress. Now a few towns are choosing darkness. They have replaced white street lamps with warmer, weaker ones that point downwards, and some switch them off after midnight. The benefits are diverse: lower bills, better sleep, and fewer insects and birds confused by the glare. Residents feared that crime would rise, but the police in one town reported no significant change. The unexpected winner has been tourism. Visitors from the cities pay to see what their grandparents saw for nothing: the Milky Way.",
+      "questions": [
+        {
+          "q": "What were residents worried about?",
+          "options": [
+            "More crime",
+            "Higher bills",
+            "Too many tourists in the town"
+          ],
+          "explanation": "'Residents feared that crime would rise.'"
+        },
+        {
+          "q": "Why do visitors come?",
+          "options": [
+            "To see the stars",
+            "To study insects",
+            "To enjoy the cheaper hotels"
+          ],
+          "explanation": "They come to see the Milky Way."
+        }
+      ]
+    },
+    {
+      "id": "r-b2-review",
+      "level": "B2",
+      "title": "Five Stars",
+      "text": "I run a small hotel, and I have learned to be suspicious of perfect scores. A guest who gives five stars and writes “Great!” tells me nothing. The reviews I pin to the wall are the ones with four. “Lovely room, but the shower took ten minutes to get warm.” We adjusted the boiler the next day. Our worst review, a single star, said that the sea was too loud. I framed that one as well. Since then, at least three couples have told me it was the reason they booked.",
+      "questions": [
+        {
+          "q": "Which reviews are most useful to the writer?",
+          "options": [
+            "Those that mention a small problem",
+            "Those with five stars",
+            "Those from regular guests"
+          ],
+          "explanation": "Four-star reviews tell the owner what to fix."
+        },
+        {
+          "q": "What was the effect of the one-star review?",
+          "options": [
+            "It attracted guests",
+            "It closed the hotel",
+            "It made the owner change the rooms"
+          ],
+          "explanation": "'At least three couples have told me it was the reason they booked.'"
+        }
+      ]
+    },
+    {
+      "id": "r-c1-expert",
+      "level": "C1",
+      "title": "The Curse of Knowledge",
+      "text": "Ask an expert for directions and you may well get lost. Having made the journey a thousand times, she no longer notices the confusing junction, and so forgets to mention it. Psychologists call this the curse of knowledge: once we know something, we find it hard to imagine not knowing it. It hampers teachers, software designers and anyone who has ever written instructions for a tent. The remedy is mundane but effective. Rather than asking “Is this clear?”, which invites a polite yes, watch a beginner attempt the task in silence. Every hesitation marks a sentence you failed to write.",
+      "questions": [
+        {
+          "q": "Why might the expert's directions fail?",
+          "options": [
+            "She no longer sees what confuses a newcomer",
+            "She has forgotten the route",
+            "She hides the difficult parts"
+          ],
+          "explanation": "She 'no longer notices the confusing junction'."
+        },
+        {
+          "q": "What does the writer recommend?",
+          "options": [
+            "Observing a novice at work",
+            "Asking for honest opinions",
+            "Writing longer instructions for every task"
+          ],
+          "explanation": "'Watch a beginner attempt the task in silence.'"
+        }
+      ]
+    },
+    {
+      "id": "r-c1-seed",
+      "level": "C1",
+      "title": "Insurance in the Ice",
+      "text": "Deep inside a mountain on the Norwegian island of Spitsbergen lies a vault holding seeds from over a million samples of crops. It is often portrayed as a store for the end of the world, but its real purpose is more modest and more useful. Countries keep their own collections, and those can be lost to flood, war or simply a broken freezer. The vault holds the spare copies. The first withdrawal came in 2015, after the conflict in Syria cut researchers off from their seed bank near Aleppo. They regrew the samples elsewhere and later returned fresh seed to the ice.",
+      "questions": [
+        {
+          "q": "How does the writer correct the popular image of the vault?",
+          "options": [
+            "It exists as a backup for other collections",
+            "It is less secure than people assume",
+            "It has never been used"
+          ],
+          "explanation": "'Countries keep their own collections… The vault holds the spare copies.'"
+        },
+        {
+          "q": "What happened after the 2015 withdrawal?",
+          "options": [
+            "New seeds were sent back",
+            "The vault was moved",
+            "The Syrian bank reopened with the original samples"
+          ],
+          "explanation": "The researchers 'later returned fresh seed to the ice'."
+        }
+      ]
+    },
+    {
+      "id": "r-c1-queue",
+      "level": "C1",
+      "title": "What the Mirror Did",
+      "text": "Tenants of an office tower, so the story goes, were threatening to leave because the lifts were unbearably slow. Engineers proposed new motors at a daunting price. Someone else asked for mirrors beside the lift doors. The mirrors were installed, the protests abated, and the lifts were exactly as slow as before. Whether or not it happened quite like this, the tale survives because it captures something true: people rarely object to waiting as such; they object to having nothing to do. The engineers had solved the problem they were given. The mirrors solved the one that mattered.",
+      "questions": [
+        {
+          "q": "What did the mirrors change?",
+          "options": [
+            "How the wait felt",
+            "How fast the lifts moved",
+            "How many people used the lifts"
+          ],
+          "explanation": "The lifts were 'exactly as slow as before', but the protests abated."
+        },
+        {
+          "q": "How does the writer regard the story itself?",
+          "options": [
+            "Possibly untrue but revealing",
+            "Proven by careful records",
+            "Unfair to the engineers and best forgotten"
+          ],
+          "explanation": "'Whether or not it happened quite like this… it captures something true.'"
+        }
+      ]
+    },
+    {
+      "id": "r-c1-apology",
+      "level": "C1",
+      "title": "Sorry, but",
+      "text": "Public apologies follow a script so familiar that one can fill in the gaps. “If anyone was offended” shifts the fault to the offended. “Mistakes were made” conceals who made them. Such phrases are attractive to lawyers, since conceding guilt may prove expensive, yet they tend to provoke the very backlash they are meant to prevent. Studies of hospitals point in another direction. Where doctors were encouraged to admit errors candidly and explain what would change, some hospitals saw fewer lawsuits, not more. People, it seems, will forgive a mistake more readily than an evasion.",
+      "questions": [
+        {
+          "q": "What is wrong with \"Mistakes were made\"?",
+          "options": [
+            "It hides who is responsible",
+            "It admits too much guilt",
+            "It is a phrase only lawyers understand"
+          ],
+          "explanation": "The phrase 'conceals who made them'."
+        },
+        {
+          "q": "What did some hospitals experience after open apologies?",
+          "options": [
+            "A drop in legal claims",
+            "A loss of patients' trust",
+            "Higher costs for lawyers and insurance"
+          ],
+          "explanation": "'Some hospitals saw fewer lawsuits, not more.'"
+        }
+      ]
+    },
+    {
+      "id": "r-c1-ruin",
+      "level": "C1",
+      "title": "Leave It Alone",
+      "text": "A castle without a roof poses an awkward question. Rebuild it, and visitors will admire walls that no medieval mason ever touched. Leave it, and rain will slowly finish what the cannons began. The nineteenth century favoured confident restoration, and some of its inventions are now mistaken for the originals. Conservators today are more cautious. They bolster what is standing, make every addition discreetly visible and, above all, ensure that it can be undone. The principle rests on humility rather than on doubt about their skill: whoever comes next may know better.",
+      "questions": [
+        {
+          "q": "What do modern conservators insist on?",
+          "options": [
+            "Changes that can be reversed",
+            "Complete reconstruction",
+            "Additions that nobody will be able to detect"
+          ],
+          "explanation": "They 'ensure that it can be undone'."
+        },
+        {
+          "q": "Why does the writer mention humility?",
+          "options": [
+            "Later experts may understand the building better",
+            "Old masons were more skilled",
+            "Restoration is too expensive"
+          ],
+          "explanation": "'Whoever comes next may know better.'"
+        }
+      ]
+    },
+    {
+      "id": "r-c2-silence",
+      "level": "C2",
+      "title": "The Uses of Silence",
+      "text": "Interviewers learn early that the most productive question is often none at all. Faced with a pause, most of us rush to fill it, and what tumbles out in the third second is seldom what we had prepared for the first. A garrulous interviewer forfeits this advantage; so does one who cannot endure the discomfort of waiting. There is, admittedly, something faintly coercive about the technique, which exploits a courtesy, namely our unwillingness to leave another person stranded. Its more scrupulous practitioners therefore grant their subjects a corresponding right: to let the silence stand.",
+      "questions": [
+        {
+          "q": "Why is what people say after a pause valuable?",
+          "options": [
+            "It is less rehearsed",
+            "It is more polite",
+            "It is usually shorter than their first answer"
+          ],
+          "explanation": "It 'is seldom what we had prepared for the first' second."
+        },
+        {
+          "q": "What reservation does the writer express?",
+          "options": [
+            "The method takes advantage of good manners",
+            "The method rarely yields anything",
+            "Skilled interviewers have largely abandoned it"
+          ],
+          "explanation": "It 'exploits a courtesy'."
+        }
+      ]
+    },
+    {
+      "id": "r-c2-translator",
+      "level": "C2",
+      "title": "Faithful to What?",
+      "text": "Reviewers who extol a translation for being invisible pay it a double-edged compliment. The implication is that the translator's task is to vanish, as though the novel had seeped from one language into another unaided. Yet every page is a record of choices: whether to keep a joke or its timing, a rhyme or its sense. The translator who eschews all liberties may produce something accurate in each part and lifeless as a whole. Fidelity, on this view, is owed less to the words than to what the words were doing.",
+      "questions": [
+        {
+          "q": "What troubles the writer about calling a translation \"invisible\"?",
+          "options": [
+            "It ignores the translator's decisions",
+            "It is almost never true",
+            "It implies that the original was badly written"
+          ],
+          "explanation": "'Every page is a record of choices.'"
+        },
+        {
+          "q": "What does the final sentence claim?",
+          "options": [
+            "Effect matters more than literal wording",
+            "Accuracy should never be sacrificed",
+            "Translators ought to improve on weak originals"
+          ],
+          "explanation": "Fidelity is owed 'to what the words were doing'."
+        }
+      ]
+    },
+    {
+      "id": "r-c2-forecast",
+      "level": "C2",
+      "title": "The Prophet's Dilemma",
+      "text": "A warning that is heeded abolishes its own evidence. The engineer who insists on repairs before the dam cracks will never be able to point to the flood; her vindication is a non-event, and non-events draw no crowds. Worse, the expense remains conspicuous while the catastrophe has become hypothetical, so that prudence looks, in hindsight, like panic. Her counterpart who stayed silent, and was lucky, is commended for his composure. It follows that a society which rewards only visible rescues will be plentifully supplied with rescues.",
+      "questions": [
+        {
+          "q": "Why is it hard for the engineer to prove she was right?",
+          "options": [
+            "The disaster never took place",
+            "Her records were destroyed",
+            "The dam had already cracked when she spoke"
+          ],
+          "explanation": "'Her vindication is a non-event.'"
+        },
+        {
+          "q": "What is implied by the last sentence?",
+          "options": [
+            "Ignoring prevention makes emergencies common",
+            "Societies should hold more rescue exercises",
+            "Heroic rescues have become increasingly rare"
+          ],
+          "explanation": "If only rescues are rewarded, there will be plenty of crises that need them."
+        }
+      ]
+    },
+    {
+      "id": "r-c2-collector",
+      "level": "C2",
+      "title": "An Incomplete Set",
+      "text": "My uncle collected first editions with a fastidiousness that bordered on the devotional, and for forty years lacked a single volume of his favourite author. Dealers offered it to him twice. On both occasions he discovered, with evident relief, some blemish that ruled it out: a faded spine, an inscription. We put this down to parsimony. Only when I came to catalogue the shelves did a kinder explanation occur to me. A finished collection is an inventory. He had taken care to remain, to the last, a man still looking for something.",
+      "questions": [
+        {
+          "q": "Why, in the narrator's final view, did the uncle reject the book?",
+          "options": [
+            "He did not want his long search to be over",
+            "He could not afford the price",
+            "He knew that both were forgeries"
+          ],
+          "explanation": "He 'had taken care to remain… a man still looking for something'."
+        },
+        {
+          "q": "What detail first hints at his real motive?",
+          "options": [
+            "His relief at finding faults",
+            "His dislike of dealers",
+            "His habit of writing in books"
+          ],
+          "explanation": "He found each blemish 'with evident relief'."
+        }
+      ]
+    },
+    {
+      "id": "r-c2-plain",
+      "level": "C2",
+      "title": "Plain Speaking",
+      "text": "Politicians who pride themselves on plain speaking are seldom asked what, exactly, has been made plain. The manner is unmistakable: short words, a fist on the table, a sneer at erudite opponents. The message is that complexity is merely a euphemism for deceit. But a tax code or a treaty is not nebulous because experts wish it so; it is intricate because the world it governs is. To announce that a hard problem is simple may well be candid as to the speaker's convictions. As an account of the problem, it belongs with the other fictions.",
+      "questions": [
+        {
+          "q": "What does the writer say about complex laws?",
+          "options": [
+            "They are complex because reality is complex",
+            "They are designed to mislead",
+            "They should be rewritten"
+          ],
+          "explanation": "A tax code 'is intricate because the world it governs is'."
+        },
+        {
+          "q": "What is the writer's attitude to such politicians?",
+          "options": [
+            "Sceptical",
+            "Admiring",
+            "Indifferent to both their style and their claims"
+          ],
+          "explanation": "The writer groups their claims 'with the other fictions'."
+        }
+      ]
+    }
+  ]
+}
