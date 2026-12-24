@@ -6,7 +6,7 @@ import { allWordsFor, getStates, recordAnswer } from '../../db/repo'
 import type { AnswerResult, Question } from '../../engine/questions/types'
 import { examResult, expired } from '../../engine/sessionResults'
 import { DAY_MS } from '../../lib/date'
-import { EmptyState } from '../../components/ui'
+import { LevelBadge, EmptyState } from '../../components/ui'
 import { useLang, useProfile, useT } from '../../state/hooks'
 import { useSessionSave } from '../session/useSessionSave'
 import { QuestionView } from '../session/QuestionView'
@@ -98,7 +98,7 @@ export function QuizSession() {
   const count = left != null ? `${Math.floor(left / 60000)}:${String(Math.floor((left % 60000) / 1000)).padStart(2, '0')}` : `${i}/${quiz.questions.length}`
   return (
     <SessionFrame progress={i / quiz.questions.length} count={count}>
-      {q.level && <div className="row-between"><span className="stage-tag"><span className="dot" style={{ background: `var(--c-${q.skill})` }} />{t(`skill.${q.skill}`)}</span><span className="badge badge-level">{q.level}</span></div>}
+      {q.level && <div className="row-between"><span className="stage-tag"><span className="dot" style={{ background: `var(--c-${q.skill})` }} />{t(`skill.${q.skill}`)}</span><LevelBadge level={q.level} /></div>}
       {save.notice}
       <QuestionView key={q.uid} q={q} blocked={save.blocked}
         onHeard={() => setHeardId(q.uid)}

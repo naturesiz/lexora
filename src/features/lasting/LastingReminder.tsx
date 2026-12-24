@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ChevronRight, Repeat2 } from 'lucide-react'
+import { Tile } from '../../components/art'
 import { isRelearnDue } from '../../engine/relearn'
 import { dateKey } from '../../lib/date'
 import { useProfile, useT, useWordStates } from '../../state/hooks'
@@ -12,7 +13,7 @@ export function LastingReminder() {
   if (!n) return null
   return (
     <Link to="/lasting" className="list-row list-row-link">
-      <Repeat2 size={17} className="subtle" /><span className="grow">{t('lasting.reminder', { n })}</span><ChevronRight size={16} className="subtle" />
+      <Tile color="--c-success"><Repeat2 /></Tile><span className="grow">{t('lasting.reminder', { n })}</span><ChevronRight size={16} className="subtle" />
     </Link>
   )
 }

@@ -1,9 +1,12 @@
 import { writingTargets } from '../../engine/natureWriting'
 import { dateKey } from '../../lib/date'
+import type { ReactNode } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { BookOpen, Layers, Zap } from 'lucide-react'
 import { CATEGORIES, CEFR_LEVELS } from '../../content/schema'
 import { useProfile, useT } from '../../state/hooks'
+import { Art, Tile } from '../../components/art'
+import { CategoryIcon } from '../../components/CategoryIcon'
 import { PageHeader } from '../../components/ui'
 import { useDashboard } from '../today/useDashboard'
 import { natureRoute } from '../../engine/studyMode'
@@ -32,23 +35,29 @@ export function LearnScreen() {
       {p.settings.learningMode === 'nature' && writingTargets(words.words, states, dateKey()).length > 0 &&
         <Link className="btn btn-secondary btn-block" to="/session/writing">{t('writing.title')}</Link>}
       <div className="grid grid-2">
-        <section className="card card-pad-lg stack">
-          <div className="row"><BookOpen size={20} strokeWidth={1.7} /><h2 className="section-title">{t('today.newWords')}</h2></div>
-          <div className="row wrap" style={{ gap: 6 }}>
-            {STAGES.map((s, i) => <span key={s.key} className="badge">{i + 1}. {t(`stage.${s.key}` as 'stage.present')}</span>)}
+        <section className="card card-art">
+          <Art name="learn" />
+          <div className="card-body stack">
+            <div className="row"><Tile color="--c-accent"><BookOpen /></Tile><h2 className="section-title">{t('today.newWords')}</h2></div>
+            <div className="row wrap" style={{ gap: 6 }}>
+              {STAGES.map((s, i) => <span key={s.key} className="badge">{i + 1}. {t(`stage.${s.key}` as 'stage.present')}</span>)}
+            </div>
+            <div className="muted" style={{ fontSize: 'var(--text-sm)' }}>{next.slice(0, 6).map((w) => w.word).join(' · ') || (batch ? '' : t('method.complete'))}</div>
+            <button className="btn btn-primary btn-block" disabled={!batch} onClick={() => navigate( '/session/learn?n=' + batch)}>
+              {batch ? t('learn.startNew', { n: batch }) : t('method.complete')}
+            </button>
           </div>
-          <div className="muted" style={{ fontSize: 'var(--text-sm)' }}>{next.slice(0, 6).map((w) => w.word).join(' · ') || (batch ? '' : t('method.complete'))}</div>
-          <button className="btn btn-primary btn-block" disabled={!batch} onClick={() => navigate( '/session/learn?n=' + batch)}>
-            {batch ? t('learn.startNew', { n: batch }) : t('method.complete')}
-          </button>
         </section>
-        <section className="card card-pad-lg stack">
-          <div className="row"><Layers size={20} strokeWidth={1.7} /><h2 className="section-title">{t('today.due')}</h2></div>
-          {quick && <Link className="btn btn-secondary btn-block" to={natureRoute}>{t('plan.reason.natureReview')}</Link>}
-          <div className="stat-value">{due}</div>
-          <div className="row">
-            <button className="btn btn-primary grow" disabled={!due} onClick={() => navigate('/session/review')}><Layers /> {t('learn.flashcards')}</button>
-            <button className="btn btn-secondary grow" disabled={!due} onClick={() => navigate('/session/review?mode=quiz')}><Zap /> {t('learn.quizReview')}</button>
+        <section className="card card-art">
+          <Art name="review" />
+          <div className="card-body stack">
+            <div className="row"><Tile color="--c-info"><Layers /></Tile><h2 className="section-title">{t('today.due')}</h2></div>
+            {quick && <Link className="btn btn-secondary btn-block" to={natureRoute}>{t('plan.reason.natureReview')}</Link>}
+            <div className="stat-value">{due}</div>
+            <div className="row wrap">
+              <button className="btn btn-primary grow" disabled={!due} onClick={() => navigate('/session/review')}><Layers /> {t('learn.flashcards')}</button>
+              <button className="btn btn-secondary grow" disabled={!due} onClick={() => navigate('/session/review?mode=quiz')}><Zap /> {t('learn.quizReview')}</button>
+            </div>
           </div>
         </section>
       </div>
@@ -65,11 +74,11 @@ export function LearnScreen() {
 
       <section className="card">
         <div className="section-head"><h2 className="section-title">{t('nav.library')}</h2><Link to="/words">{t('common.seeAll')}</Link></div>
-        <div className="kmap" style={{ gridTemplateColumns: `minmax(120px, 1.4fr) repeat(${CEFR_LEVELS.length}, 1fr)` }}>
+        <div className="kmap" style={{ gridTemplateColumns: `minmax(120px, 1.9fr) repeat(${CEFR_LEVELS.length}, 1fr)` }}>
           <span />
           {CEFR_LEVELS.map((l) => <span key={l} className="kmap-head">{l}</span>)}
           {CATEGORIES.filter((c) => c !== 'grammar').map((c) => (
-            <Row key={c} label={t(`cat.${c}`)} cells={CEFR_LEVELS.map((l) => {
+            <Row key={c} label={<><CategoryIcon category={c} />{t(`cat.${c}`)}</>} cells={CEFR_LEVELS.map((l) => {
               const ws = words.words.filter((w) => w.level === l && w.categories.includes(c))
               const learned = ws.filter((w) => states.get(w.id)?.card).length
               return { total: ws.length, learned, to: `/words?cat=${c}&level=${l}` }
@@ -81,7 +90,7 @@ export function LearnScreen() {
   )
 }
 
-function Row({ label, cells }: { label: string; cells: Array<{ total: number; learned: number; to: string }> }) {
+function Row({ label, cells }: { label: ReactNode; cells: Array<{ total: number; learned: number; to: string }> }) {
   return (
     <>
       <span className="kmap-row-label">{label}</span>

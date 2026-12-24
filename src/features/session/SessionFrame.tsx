@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from 'react'
 import { X } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
+import { Art } from '../../components/art'
 import { ProgressBar, ConfirmDialog, SettingsButton } from '../../components/ui'
 import { useT } from '../../state/hooks'
 
@@ -33,7 +34,7 @@ export function SessionSummary({ title, lines, children, to = '/' }: { title: st
     <div className="session" style={{ justifyContent: 'center' }}>
       <div className="page page-narrow rise-in" style={{ width: '100%' }}>
         <div className="summary-hero">
-          <span className="avatar" style={{ width: 56, height: 56, background: 'var(--c-success-soft)', color: 'var(--c-success)' }}>✓</span>
+          <Art name="done" className="art-banner" />
           <h1 className="page-title">{title}</h1>
           {lines.map((l) => <p key={l} className="muted">{l}</p>)}
         </div>

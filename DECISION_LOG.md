@@ -232,3 +232,7 @@ Keep it apart from Learn and Nature, so neither changes. Store the days in the w
 ## v0.26.0 · Ten words per level
 
 New words are spread evenly over the levels, so every learner gets some, and the level tests keep their balance. The words of the running teaching trial and their examples are unchanged. Alternative word orders are listed only where they were checked by hand and the tiles can build them.
+
+## v0.27.0 · Pictures on every screen
+
+The lessons had drawn scenes while the rest of the app was text. The screens now use pictures from the same script kit, so the app has one style, works offline and needs no image service. Pictures are still, because motion belongs to the word scenes. The twenty trial words show no thumbnail in lists or on flashcards, so the comparison stays fair.

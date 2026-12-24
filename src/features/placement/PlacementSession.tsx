@@ -10,6 +10,7 @@ import { useLang, useProfile, useT } from '../../state/hooks'
 import { useSessionSave } from '../session/useSessionSave'
 import { QuestionView } from '../session/QuestionView'
 import { SessionFrame } from '../session/SessionFrame'
+import { Art } from '../../components/art'
 import { LevelBadge } from '../../components/ui'
 
 export function PlacementSession() {
@@ -79,6 +80,7 @@ export function PlacementSession() {
     return (
       <SessionFrame progress={0} confirmExit={false}>
         <div className="stack-lg rise-in">
+          <Art name="placement" className="art-banner" />
           <div className="stack-sm">
             <div className="eyebrow">{t('placement.title')}</div>
             <h1 className="page-title">{t('onboard.placementTitle')}</h1>

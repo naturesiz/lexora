@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ChevronRight, Lightbulb } from 'lucide-react'
+import { Tile } from '../../components/art'
 import { content } from '../../content/study'
 import { groupTexts, storyMarks } from '../../engine/storyRecall'
 import { useProfile, useT, useWordStates } from '../../state/hooks'
@@ -15,7 +16,7 @@ export function StoryReminder() {
   if (!story) return null
   return (
     <Link to={`/practice/stories/${story.id}`} className="list-row list-row-link">
-      <Lightbulb size={17} className="subtle" /><span className="grow">{story.title}</span>
+      <Tile color="--c-listening"><Lightbulb /></Tile><span className="grow">{story.title}</span>
       <span className="badge">{t('stories.due')}</span><ChevronRight size={16} className="subtle" />
     </Link>
   )

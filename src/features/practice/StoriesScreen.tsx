@@ -6,6 +6,7 @@ import { recordAnswer } from '../../db/repo'
 import { readingQuestion } from '../../engine/questions/generate'
 import { recallDue, storyMarks, storyTokens, type Token } from '../../engine/storyRecall'
 import { stripBraces } from '../../engine/text'
+import { Cover } from '../../components/art'
 import { LevelBadge, SpeakButton, TrReveal } from '../../components/ui'
 import { useLang, useProfile, useT } from '../../state/hooks'
 import { useSessionSave } from '../session/useSessionSave'
@@ -20,7 +21,7 @@ export default function StoriesScreen() {
   const t = useT()
   const story = content.stories.find((s) => s.id === id)
   if (story) return <StoryReader key={story.id} story={story} />
-  return <TextList items={content.stories} marksOf={storyMarks} path="/practice/stories" title={t('practice.stories')}
+  return <TextList art="stories" items={content.stories} marksOf={storyMarks} path="/practice/stories" title={t('practice.stories')}
     subtitle={t('practice.storiesSub')} preview={s => stripBraces(s.paragraphs[0] ?? '').slice(0, 110).replace(/[^\p{L}]*\s\S*$/u, '') + '…'} />
 }
 
@@ -59,6 +60,7 @@ function StoryText({ story, recall, hasMarks, onRecall, onStart }: {
   }, [story, qi, lang])
   return (
     <>
+      <Cover id={story.id} className="art-banner" />
       <article className="stack story-text">
         {story.paragraphs.map((para, i) => <Paragraph key={i} text={para} tokens={tokens[i] ?? []} tr={story.paragraphsTr?.[i]} />)}
       </article>

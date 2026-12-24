@@ -2,7 +2,8 @@ import { NatureRetention } from './NatureRetentionCard'
 import { TeachingTrial } from './TeachingTrialCard'
 import { GradeShadow } from './GradeShadowCard'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useEffect } from 'react'
+import { useEffect, type ReactNode } from 'react'
+import { BookOpen, Brain, Check, Eye, PenLine, Repeat2, RotateCcw } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { content } from '../../content/study'
 import { CATEGORIES, CEFR_LEVELS } from '../../content/schema'
@@ -10,6 +11,8 @@ import { loadProgress, saveSummary } from './loadProgress'
 import { SKILLS } from '../../db/types'
 import { learningScore } from '../../engine/learningScore'
 import { BarChart, CalendarHeatmap, Distribution, Legend, LineChart, RadarChart } from '../../components/charts'
+import { Art, LevelSteps } from '../../components/art'
+import { CategoryIcon } from '../../components/CategoryIcon'
 import { LevelBadge, NoData, PageHeader, Stat } from '../../components/ui'
 import { useProfile, useT, useWords } from '../../state/hooks'
 import * as A from './analytics'
@@ -44,16 +47,25 @@ export default function ProgressScreen() {
     <div className="page rise-in">
       <PageHeader title={t('progress.title')} subtitle={t('progress.subtitle')} />
 
+      <section className="card card-art hero">
+        <div className="card-body">
+          <div className="eyebrow">{t('progress.level')}</div>
+          {p.level.overall
+            ? <LevelSteps level={p.level.overall} label={`${t('progress.level')}: ${p.level.overall}`} />
+            : <p className="muted">{t('today.levelUnknown')}</p>}
+        </div>
+        <Art name="progress" className="art-right" />
+      </section>
+
       <section className="card card-pad-lg">
         <div className="grid grid-4" style={{ rowGap: 'var(--space-6)' }}>
-          <Stat value={totals.learned} label={t('progress.learned')} />
-          <Stat value={totals.learned ? totals.retained : '—'} label={t('progress.estimated')} help={t('progress.estimatedHelp')} />
-          <Stat value={totals.learned ? totals.active : '—'} label={t('progress.active')} help={t('progress.activeHelp')} />
-          <Stat value={totals.learned ? totals.passive : '—'} label={t('progress.passive')} help={t('progress.passiveHelp')} />
-          <Stat value={pct(retention)} label={t('progress.retention')} help={t('progress.retentionHelp')} />
-          <Stat value={pct(accuracy)} label={t('progress.accuracy')} />
-          <Stat value={due} label={t('progress.due')} />
-          <div><div className="stat-value">{p.level.overall ?? '—'}</div><div className="stat-label">{t('progress.level')}</div></div>
+          <Stat icon={<BookOpen />} color="--c-info" value={totals.learned} label={t('progress.learned')} />
+          <Stat value={totals.learned ? totals.retained : '—'} icon={<Brain />} color="--c-grammar" label={t('progress.estimated')} help={t('progress.estimatedHelp')} />
+          <Stat value={totals.learned ? totals.active : '—'} icon={<PenLine />} color="--c-accent" label={t('progress.active')} help={t('progress.activeHelp')} />
+          <Stat value={totals.learned ? totals.passive : '—'} icon={<Eye />} color="--c-listening" label={t('progress.passive')} help={t('progress.passiveHelp')} />
+          <Stat icon={<Repeat2 />} color="--c-success" value={pct(retention)} label={t('progress.retention')} help={t('progress.retentionHelp')} />
+          <Stat icon={<Check />} color="--c-success" value={pct(accuracy)} label={t('progress.accuracy')} />
+          <Stat icon={<RotateCcw />} color="--c-info" value={due} label={t('progress.due')} />
         </div>
       </section>
 
@@ -101,11 +113,11 @@ export default function ProgressScreen() {
 
       <section className="card">
         <div className="section-head"><h2 className="section-title">{t('progress.heatmap')}</h2><Link to="/practice/map">{t('practice.map')}</Link></div>
-        <div className="kmap" style={{ gridTemplateColumns: `minmax(110px, 1.4fr) repeat(${CEFR_LEVELS.length}, 1fr)` }}>
+        <div className="kmap" style={{ gridTemplateColumns: `minmax(110px, 1.9fr) repeat(${CEFR_LEVELS.length}, 1fr)` }}>
           <span />
           {CEFR_LEVELS.map((l) => <span key={l} className="kmap-head">{l}</span>)}
           {CATEGORIES.filter((c) => c !== 'grammar').map((c) => (
-            <HeatRow key={c} label={t(`cat.${c}`)} values={CEFR_LEVELS.map((l) => {
+            <HeatRow key={c} label={<><CategoryIcon category={c} />{t(`cat.${c}`)}</>} values={CEFR_LEVELS.map((l) => {
               const ws = words.words.filter((w) => w.level === l && w.categories.includes(c))
               const st = ws.map((w) => stateMap.get(w.id)).filter((s) => s?.introducedAt)
               if (!ws.length) return undefined
@@ -118,7 +130,7 @@ export default function ProgressScreen() {
       <div className="grid grid-2">
         <section className="card">
           <div className="section-head"><h2 className="section-title">{t('progress.weekly')}</h2></div>
-          {weeks.some((w) => w.value) ? <BarChart ariaLabel={t('progress.weekly')} bars={weeks.map((w) => ({ label: w.label, value: w.value }))} /> : <NoData />}
+          {weeks.some((w) => w.value) ? <BarChart ariaLabel={t('progress.weekly')} color="var(--c-accent)" bars={weeks.map((w) => ({ label: w.label, value: w.value }))} /> : <NoData />}
         </section>
         <section className="card">
           <div className="section-head"><h2 className="section-title">{t('progress.monthly')}</h2></div>
@@ -146,7 +158,7 @@ export default function ProgressScreen() {
   )
 }
 
-function HeatRow({ label, values }: { label: string; values: Array<number | null | undefined> }) {
+function HeatRow({ label, values }: { label: ReactNode; values: Array<number | null | undefined> }) {
   return (
     <>
       <span className="kmap-row-label">{label}</span>

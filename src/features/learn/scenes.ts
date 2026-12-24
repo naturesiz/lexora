@@ -1,3 +1,4 @@
+import { TRIAL_ORDER } from '../../engine/teachingTrial'
 import type { Word } from '../../content/schema'
 import type { UiLang } from '../../db/types'
 import { sceneEn } from '../../i18n/teaching/scenes.en'
@@ -667,3 +668,8 @@ export function sceneFor(word: Word) {
 export type SceneId = typeof scenes[number]["id"]
 
 export const sceneText = (id: SceneId, lang: UiLang) => (lang === 'tr' ? sceneTr : sceneEn)[id]
+
+/** Scene for a list or the back of a flashcard. Trial words stay without one, so both groups see only what their lesson shows. */
+export function sceneThumb(word: Word) {
+  return TRIAL_ORDER.includes(word.id) ? undefined : sceneFor(word)?.id
+}

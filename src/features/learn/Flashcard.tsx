@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react'
 import type { Word } from '../../content/schema'
-import { SpeakButton } from '../../components/ui'
+import { LevelBadge, SpeakButton } from '../../components/ui'
 import { useT } from '../../state/hooks'
+import { SceneThumb } from '../../components/art'
+import { sceneThumb } from './scenes'
 import { WordDetails } from './WordFace'
 
 export function Flashcard({ w, flipped, onFlip, autoPlay }: { w: Word; flipped: boolean; onFlip: () => void; autoPlay?: boolean }) {
   const t = useT()
+  const thumb = sceneThumb(w)
   const [hint, setHint] = useState(false)
   useEffect(() => setHint(false), [w.id])
   return (
@@ -29,8 +32,9 @@ export function Flashcard({ w, flipped, onFlip, autoPlay }: { w: Word; flipped: 
               <strong style={{ fontSize: 'var(--text-lg)' }}>{w.word}</strong>
               {w.ipa && <span className="subtle num">{w.ipa}</span>}
             </div>
-            <span className="badge badge-level">{w.level}</span>
+            <LevelBadge level={w.level} />
           </div>
+          {flipped && thumb && <SceneThumb id={thumb} className="" />}
           <WordDetails w={w} />
         </div>
       </div>

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
-import { BookText, ChevronRight, ClipboardCheck, Headphones, Map, MessagesSquare, Radar, Target, Wrench, Newspaper } from 'lucide-react'
+import { ChevronRight } from 'lucide-react'
+import { Art } from '../../components/art'
 import { content } from '../../content/study'
 import { CEFR_LEVELS } from '../../content/schema'
 import { PageHeader, LevelBadge } from '../../components/ui'
@@ -10,39 +11,35 @@ export default function PracticeScreen() {
   const p = useProfile()
   const lang = useLang()
   const modules = [
-    { to: '/practice/exam', icon: ClipboardCheck, title: t('practice.exam'), sub: t('practice.examSub') },
-    { to: '/practice/mistakes', icon: Wrench, title: t('practice.mistakes'), sub: t('practice.mistakesSub') },
-    { to: '/practice/radar', icon: Radar, title: t('practice.radar'), sub: t('practice.radarSub') },
-    { to: '/practice/map', icon: Map, title: t('practice.map'), sub: t('practice.mapSub') },
-    { to: '/practice/stories', icon: BookText, title: t('practice.stories'), sub: t('practice.storiesSub') },
-    { to: '/practice/sim', icon: MessagesSquare, title: t('practice.sim'), sub: t('practice.simSub') },
-  ]
+    { art: 'exam', to: '/practice/exam', title: t('practice.exam'), sub: t('practice.examSub') },
+    { art: 'mistakes', to: '/practice/mistakes', title: t('practice.mistakes'), sub: t('practice.mistakesSub') },
+    { art: 'radar', to: '/practice/radar', title: t('practice.radar'), sub: t('practice.radarSub') },
+    { art: 'map', to: '/practice/map', title: t('practice.map'), sub: t('practice.mapSub') },
+    { art: 'stories', to: '/practice/stories', title: t('practice.stories'), sub: t('practice.storiesSub') },
+    { art: 'sim', to: '/practice/sim', title: t('practice.sim'), sub: t('practice.simSub') },
+  ] as const
   const skills = [
-    { to: '/session/quiz?preset=skill&skill=grammar', icon: Target, title: t('practice.grammar'), color: 'var(--c-grammar)', level: p.level.grammar },
-    { to: '/session/quiz?preset=skill&skill=reading', icon: Newspaper, title: t('practice.reading'), color: 'var(--c-reading)', level: p.level.reading },
-    { to: '/session/quiz?preset=skill&skill=listening', icon: Headphones, title: t('practice.listening'), color: 'var(--c-listening)', level: p.level.listening },
-  ]
+    { art: 'grammar', title: t('practice.grammar') },
+    { art: 'reading', title: t('practice.reading') },
+    { art: 'listening', title: t('practice.listening') },
+  ] as const
   return (
     <div className="page rise-in">
       <PageHeader title={t('practice.title')} subtitle={t('practice.subtitle')} />
-      <div className="grid grid-3">
-        {skills.map(({ to, icon: Icon, title, color, level }) => (
-          <Link key={to} to={to} className="card card-interactive row">
-            <span className="avatar" style={{ width: 40, height: 40, background: `color-mix(in srgb, ${color} 14%, var(--c-surface))`, color }}><Icon size={19} strokeWidth={1.8} /></span>
-            <strong className="grow">{title}</strong>
-            <LevelBadge level={level} />
+      <div className="poster-grid">
+        {skills.map(({ art, title }) => (
+          <Link key={art} to={`/session/quiz?preset=skill&skill=${art}`} className="card card-interactive card-art poster">
+            <Art name={art} />
+            <div className="card-body"><div className="row-between"><strong>{title}</strong><LevelBadge level={p.level[art]} /></div></div>
           </Link>
         ))}
-      </div>
-      <div className="grid grid-2">
-        {modules.map(({ to, icon: Icon, title, sub }) => (
-          <Link key={to} to={to} className="card card-interactive row" style={{ alignItems: 'flex-start', gap: 'var(--space-4)' }}>
-            <Icon size={22} strokeWidth={1.6} style={{ marginTop: 2 }} />
-            <div className="grow stack-sm" style={{ gap: 2 }}>
+        {modules.map(({ art, to, title, sub }) => (
+          <Link key={to} to={to} className="card card-interactive card-art poster">
+            <Art name={art} />
+            <div className="card-body">
               <strong>{title}</strong>
               <span className="muted" style={{ fontSize: 'var(--text-sm)' }}>{sub}</span>
             </div>
-            <ChevronRight size={18} className="subtle" />
           </Link>
         ))}
       </div>
