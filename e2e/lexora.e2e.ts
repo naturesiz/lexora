@@ -1030,8 +1030,9 @@ test('a story shows meanings in place and asks its words from memory on a later 
   await expect(page.locator('.story-text')).toHaveCount(0)
   await button(page, 'Write your words from memory (2)').click()
   for (let i = 0; i < 2; i++) {
-    const lend = await page.getByText('I can _____ you mine').count()
-    await page.getByRole('textbox').fill(lend ? 'lend' : 'wrong')
+    await expect(page.getByText(`From memory · ${i + 1}/2`)).toBeVisible()
+    const prompt = await page.locator('.q-prompt').innerText()
+    await page.getByRole('textbox').fill(prompt.includes('I can _____ you mine') ? 'lend' : 'wrong')
     await button(page, 'Check').click()
     await button(page, 'Continue').click()
   }
