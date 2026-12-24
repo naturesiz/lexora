@@ -283,3 +283,11 @@ The trial words are unchanged. Not verified: physical iPad behavior and review b
 The 300 words added in v0.16.0 and v0.18.0 now have six example sentences, like the earlier ones. The two new sentences show another form, collocation or meaning. The first four are unchanged. Every word outside the teaching trial has at least six sentences, 3,538 in total, each with a Turkish line and recordings in both accents. A test keeps this minimum. There are 4,445 recorded texts, about 46 MB per accent; downloading them stays optional.
 
 The trial words are unchanged. Not verified: physical iPad behavior and review by a bilingual editor.
+
+## Reading (v0.20.0)
+
+There are 40 reading passages instead of 10: at least six per level, where A1 to B2 had one each. The 30 new ones have two questions each, about details, reasons and tone. They do not use the words of the running trial.
+
+Reading practice and the mixed exam offer unread passages of the learner's level first, then unread ones of the neighbouring levels, then the longest unseen. Before, the choice was random and repeated the same text. Listening practice follows the same order.
+
+The placement test draws from the same passages. Not verified: physical iPad behavior and review by a bilingual editor.
