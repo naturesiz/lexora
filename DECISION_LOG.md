@@ -178,3 +178,11 @@ Add the same number of words to each level, so a learner at any level gets new m
 Append the two extra sentences instead of replacing the first ones. Saved answers keep pointing to the sentences they were given for.
 
 Give new words scenes, although the trial is still running. They are not part of the comparison, and the trial words keep their old content.
+
+## v0.17.0 · Meet the words again, then write them later
+
+Rereading feels like knowing. Hide the text and ask for the words, and offer this before the text when the learner returns on a later day. Ask only words from the learner's own lessons.
+
+Plan the recall from existing attempts (`textId@wordId`) instead of a new table, so backups and old versions keep working. Keep it apart from FSRS: a story is extra practice and must not move a word's review date.
+
+Mark target forms in the content instead of guessing them from the spelling. Guessing missed irregular forms such as "forgot".

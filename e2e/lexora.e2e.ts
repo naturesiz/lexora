@@ -988,3 +988,59 @@ test('settings are one tap away on every main screen and keep it open', async ({
   await expect(page.getByRole('dialog')).toHaveCount(0)
   await expect(page.getByText('Add profile')).toBeVisible()
 })
+
+test('a story shows meanings in place and asks its words from memory on a later day', async ({ page }) => {
+  await page.evaluate(() => new Promise<void>((resolve, reject) => {
+    const open = indexedDB.open('lexora')
+    open.onerror = () => reject(open.error)
+    open.onsuccess = () => {
+      const tx = open.result.transaction('wordStates', 'readwrite')
+      const profileId = localStorage.getItem('lexora.activeProfile')!
+      const channel = { n: 0, correct: 0, ema: 0, lastAt: null }
+      const at = Date.now()
+      for (const wordId of ['lend', 'heavy']) tx.objectStore('wordStates').put({
+        profileId, wordId, status: 'learning', stage: 3, card: null, due: 9e15, favorite: false, introducedAt: at, updatedAt: at,
+        dna: { recognition: channel, recall: channel, listening: channel, usage: channel },
+      })
+      tx.oncomplete = () => { open.result.close(); resolve() }
+      tx.onerror = () => reject(tx.error)
+    }
+  }))
+  await page.goto('/#/practice/stories')
+  await page.reload()
+  await expect(page.getByRole('heading', { name: 'With your words' })).toBeVisible()
+  await page.getByRole('link', { name: /The Travelling Umbrella/ }).click()
+  await button(page, 'lend').click()
+  await expect(page.getByText('ödünç vermek')).toBeVisible()
+  await expect(page).toHaveURL(/s-bank-umbrella$/)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await button(page, 'Check your understanding').click()
+  for (const answer of ['She lived near the bus stop', "It was Zeynep's old one", 'Almost a year']) {
+    await page.locator('.options .option', { hasText: answer }).click()
+    await button(page, 'Continue').click()
+  }
+  await expect(button(page, 'Write your words from memory (2)')).toBeVisible()
+
+  await page.clock.setFixedTime(new Date(Date.now() + 86400000))
+  await page.goto('/#/')
+  await page.reload()
+  await page.getByRole('link', { name: /The Travelling Umbrella/ }).click()
+  // The text stays hidden until the words are written or the learner asks for it.
+  await expect(page.getByRole('heading', { name: 'What do you still remember?' })).toBeVisible()
+  await expect(page.locator('.story-text')).toHaveCount(0)
+  await button(page, 'Write your words from memory (2)').click()
+  for (let i = 0; i < 2; i++) {
+    await expect(page.getByText(`From memory · ${i + 1}/2`)).toBeVisible()
+    const prompt = await page.locator('.q-prompt').innerText()
+    await page.getByRole('textbox').fill(prompt.includes('I can _____ you mine') ? 'lend' : 'wrong')
+    await button(page, 'Check').click()
+    await button(page, 'Continue').click()
+  }
+  await expect(page.getByText('1 of 2 words written without help')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'heavy' })).toBeVisible()
+  await button(page, 'Show the text').click()
+  await expect(page.locator('.story-text')).toBeVisible()
+  await page.goto('/#/practice/stories')
+  await page.getByRole('link', { name: /The Travelling Umbrella/ }).waitFor()
+  await expect(page.getByRole('heading', { name: 'Time to remember' })).toHaveCount(0)
+})

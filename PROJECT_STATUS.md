@@ -257,3 +257,13 @@ The 283 earlier words outside the teaching trial have six example sentences inst
 The precache grew from 2652 to 3327 KiB because the scenes are part of it. All 2,920 texts have recordings, about 29 MB per accent, and downloading them stays optional.
 
 The new texts, scenes and recordings have not been reviewed by a bilingual editor. Physical iPad behavior is unverified.
+
+## Stories and dialogues with your words (v0.17.0)
+
+24 stories (four per level) and twelve branching dialogues (two per level) use 273 of the 453 words. They never use a word of the running trial. Every paragraph and line has a Turkish version, and the replies of the new dialogues have Turkish feedback.
+
+Target words are marked in the text. Tapping one shows its meaning under the paragraph instead of leaving the story. After the questions, the learner writes their own studied words into sentences of the text while the text is hidden. The same words are due again one day after reading, 7 days after the first recall and 21 days after the second. The lists put due texts first, then unread ones with the most studied words. Today shows the story that has waited longest.
+
+Recall answers are ordinary practice attempts: they update the word profile like a quiz and do not change the FSRS schedule. The storage schema is unchanged. Dialogue replies are shown in random order.
+
+There are 3,095 recorded texts, about 33 MB per accent. Not verified: physical iPad behavior, review by a bilingual editor, and the effect on retention.

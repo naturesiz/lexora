@@ -21,6 +21,7 @@ const L = {
     typeWord: 'Type the English word',
     fillBlank: 'Choose the word that completes the sentence',
     fillBlankTyped: 'Type the missing word',
+    fillBlankForm: 'Type the missing word in the form the sentence needs',
     comprehension: 'Read the sentence and answer',
     listenWord: 'Listen and choose the word you hear',
     listenSentence: 'Listen. Which word did you hear in the sentence?',
@@ -49,6 +50,7 @@ const L = {
     typeWord: 'İngilizce kelimeyi yaz',
     fillBlank: 'Cümleyi tamamlayan kelimeyi seç',
     fillBlankTyped: 'Eksik kelimeyi yaz',
+    fillBlankForm: 'Eksik kelimeyi cümleye uyan hâliyle yaz',
     comprehension: 'Cümleyi oku ve soruyu cevapla',
     listenWord: 'Dinle ve duyduğun kelimeyi seç',
     listenSentence: 'Dinle. Cümlede hangi kelimeyi duydun?',
@@ -241,6 +243,19 @@ export function clozeContext(w: Word, ctx: GenContext): Question | null {
     hint: `${parts.target[0]}${'·'.repeat(Math.max(0, parts.target.length - 1))}`,
     explanation: `${t.correctForm(parts.target)} ${t.means(w.word, w.tr)}`, audio: stripBraces(ex),
     translation: w.examplesTr?.[idx],
+  })
+}
+
+/** A word asked in the sentence of a story or dialogue. The learner gets the meaning and has to produce the form. */
+export function storyCloze(w: Word, sentence: string, ctx: GenContext): Question | null {
+  const parts = splitCloze(sentence)
+  if (!parts) return null
+  const t = L[ctx.lang]
+  return base(w, 'cloze-context', {
+    format: 'typed', instruction: t.fillBlankForm, prompt: blankOut(sentence), context: w.tr,
+    answer: parts.target, accept: [parts.target], near: nearWords(w, ctx.pool).filter(x => x !== parts.target.toLowerCase()),
+    hint: `${parts.target[0]}${'·'.repeat(Math.max(0, parts.target.length - 1))}`,
+    explanation: `${t.correctForm(parts.target)} ${t.means(w.word, w.tr)}`,
   })
 }
 

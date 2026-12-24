@@ -9,6 +9,7 @@ import { SKILLS } from '../../db/types'
 import { CEFR_LEVELS } from '../../content/schema'
 import { content } from '../../content/study'
 import { BackupReminder } from './BackupReminder'
+import { StoryReminder } from './StoryReminder'
 import type { TFn } from '../../i18n'
 
 const PLAN_ICON = { review: RotateCcw, learn: BookOpen, radar: Radar, skill: Target, mistakes: Wrench, placement: Gauge }
@@ -216,6 +217,7 @@ export function TodayScreen() {
                 <Target size={17} className="subtle" /><span className="grow">{d.grammarTopicFor.title}</span><LevelBadge level={d.grammarTopicFor.level} />
               </Link>
             )}
+            <StoryReminder />
             {content.stories[0] && (
               <Link to="/practice/stories" className="list-row list-row-link">
                 <BookText size={17} className="subtle" /><span className="grow">{t('practice.stories')}</span><ChevronRight size={16} className="subtle" />
