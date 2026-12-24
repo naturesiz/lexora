@@ -2,7 +2,7 @@
   "id": "core-vocab-b1",
   "kind": "vocabulary",
   "title": "Core Vocabulary B1",
-  "version": 5,
+  "version": 6,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -5066,6 +5066,489 @@
           "Enough for the whole week"
         ],
         "ex": 1
+      }
+    },
+    {
+      "id": "afford",
+      "word": "afford",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "daily",
+        "business"
+      ],
+      "ipa": "/əˈfɔːd/",
+      "tr": "parası yetmek, karşılayabilmek",
+      "definition": "to have enough money or time for something",
+      "examples": [
+        "We can't {afford} a new car this year.",
+        "How can she {afford} such an expensive flat?",
+        "He couldn't {afford} the bus, so he walked to school.",
+        "I can't {afford} to lose this job.",
+        "They saved for years to {afford} the trip.",
+        "Few students can {afford} to live in the centre."
+      ],
+      "examplesTr": [
+        "Bu yıl yeni bir arabaya paramız yetmez.",
+        "Bu kadar pahalı bir daireye parası nasıl yetiyor?",
+        "Otobüse parası yetmediği için okula yürüdü.",
+        "Bu işi kaybetmeyi göze alamam.",
+        "Geziye paraları yetsin diye yıllarca biriktirdiler.",
+        "Merkezde oturmaya az öğrencinin parası yeter."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "affordable (adj)"
+      ],
+      "collocations": [
+        "can't afford",
+        "afford a car",
+        "afford to wait"
+      ],
+      "check": {
+        "q": "Why did he walk to school?",
+        "options": [
+          "He had no money for the bus",
+          "He liked the exercise",
+          "The school was next to his flat"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "apologise",
+      "word": "apologise",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/əˈpɒlədʒaɪz/",
+      "tr": "özür dilemek",
+      "definition": "to say that you are sorry",
+      "examples": [
+        "He {apologised} for being late.",
+        "You should {apologise} to your sister.",
+        "The airline {apologised} and gave us a hotel room.",
+        "She never {apologises}, even when she is wrong.",
+        "I'd like to {apologise} for my dog's behaviour.",
+        "There is no need to {apologise}."
+      ],
+      "examplesTr": [
+        "Geç kaldığı için özür diledi.",
+        "Kız kardeşinden özür dilemelisin.",
+        "Havayolu özür diledi ve bize otel odası verdi.",
+        "Haksız olduğunda bile asla özür dilemez.",
+        "Köpeğimin davranışı için özür dilemek istiyorum.",
+        "Özür dilemene gerek yok."
+      ],
+      "synonyms": [
+        "say sorry"
+      ],
+      "antonyms": [],
+      "family": [
+        "apology (n)"
+      ],
+      "collocations": [
+        "apologise for",
+        "apologise to"
+      ],
+      "check": {
+        "q": "What did the passengers get from the airline?",
+        "options": [
+          "A room for the night",
+          "A free flight",
+          "Nothing at all, not even a letter"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "blame",
+      "word": "blame",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/bleɪm/",
+      "tr": "suçlamak, sorumlu tutmak",
+      "definition": "to say that someone or something is the reason for a problem",
+      "examples": [
+        "Don't {blame} me for the bad weather!",
+        "He {blamed} his brother for the broken window.",
+        "Doctors {blame} the illness on dirty water.",
+        "She {blames} herself, but it was an accident.",
+        "Everybody {blamed} the driver until they saw the film.",
+        "You can't {blame} them for being angry."
+      ],
+      "examplesTr": [
+        "Kötü hava için beni suçlama!",
+        "Kırılan cam için kardeşini suçladı.",
+        "Doktorlar hastalığın nedeni olarak kirli suyu gösteriyor.",
+        "Kendini suçluyor ama bu bir kazaydı.",
+        "Filmi görene kadar herkes şoförü suçladı.",
+        "Kızdıkları için onlara hak vermemek elde değil."
+      ],
+      "synonyms": [
+        "accuse"
+      ],
+      "antonyms": [
+        "praise"
+      ],
+      "family": [
+        "blame (n)"
+      ],
+      "collocations": [
+        "blame someone for",
+        "be to blame"
+      ],
+      "check": {
+        "q": "What caused the illness, according to the doctors?",
+        "options": [
+          "Dirty water",
+          "Bad weather",
+          "A broken window at night"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "interrupt",
+      "word": "interrupt",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˌɪntəˈrʌpt/",
+      "tr": "sözünü kesmek, bölmek",
+      "definition": "to stop someone while they are speaking or doing something",
+      "examples": [
+        "Please don't {interrupt} me while I'm speaking.",
+        "Sorry to {interrupt}, but there's a call for you.",
+        "The concert was {interrupted} by a power cut.",
+        "He {interrupts} everybody except his mother.",
+        "Rain {interrupted} the match three times.",
+        "She hates being {interrupted} when she reads."
+      ],
+      "examplesTr": [
+        "Ben konuşurken lütfen sözümü kesme.",
+        "Böldüğüm için özür dilerim ama size telefon var.",
+        "Konser elektrik kesintisiyle bölündü.",
+        "Annesi dışında herkesin sözünü keser.",
+        "Yağmur maçı üç kez böldü.",
+        "Okurken bölünmekten nefret eder."
+      ],
+      "synonyms": [
+        "disturb"
+      ],
+      "antonyms": [],
+      "family": [
+        "interruption (n)"
+      ],
+      "collocations": [
+        "interrupt a conversation",
+        "sorry to interrupt"
+      ],
+      "check": {
+        "q": "What stopped the concert for a while?",
+        "options": [
+          "The lights went out",
+          "It started to rain",
+          "A singer got a phone call"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "promise",
+      "word": "promise",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈprɒmɪs/",
+      "tr": "söz vermek",
+      "definition": "to say that you will certainly do something",
+      "examples": [
+        "I {promise} to call you every day.",
+        "He {promised} that he would be careful.",
+        "She {promised} her son a dog for his birthday.",
+        "Don't {promise} something you can't do.",
+        "They {promised} to finish the road by May.",
+        "Nobody can {promise} you good weather."
+      ],
+      "examplesTr": [
+        "Seni her gün arayacağıma söz veriyorum.",
+        "Dikkatli olacağına söz verdi.",
+        "Oğluna doğum günü için köpek sözü verdi.",
+        "Yapamayacağın bir şeye söz verme.",
+        "Yolu mayısa kadar bitireceklerine söz verdiler.",
+        "Sana kimse iyi hava sözü veremez."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "promise (n)",
+        "promising (adj)"
+      ],
+      "collocations": [
+        "promise to help",
+        "keep a promise"
+      ],
+      "check": {
+        "q": "What will the boy get for his birthday?",
+        "options": [
+          "A dog",
+          "A phone call",
+          "A trip in May"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "rescue",
+      "word": "rescue",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈreskjuː/",
+      "tr": "kurtarmak",
+      "definition": "to save someone from a dangerous situation",
+      "examples": [
+        "Firefighters {rescued} a family from the burning house.",
+        "A fisherman {rescued} the two swimmers.",
+        "They {rescue} dogs and find new homes for them.",
+        "It took ten hours to {rescue} the climbers.",
+        "She {rescued} my hat from the river.",
+        "Who will {rescue} us if the boat breaks down?"
+      ],
+      "examplesTr": [
+        "İtfaiyeciler bir aileyi yanan evden kurtardı.",
+        "Bir balıkçı iki yüzücüyü kurtardı.",
+        "Köpekleri kurtarıp onlara yeni yuva buluyorlar.",
+        "Dağcıları kurtarmak on saat sürdü.",
+        "Şapkamı nehirden kurtardı.",
+        "Tekne bozulursa bizi kim kurtaracak?"
+      ],
+      "synonyms": [
+        "save"
+      ],
+      "antonyms": [],
+      "family": [
+        "rescue (n)",
+        "rescuer (n)"
+      ],
+      "collocations": [
+        "rescue someone from",
+        "a rescue team"
+      ],
+      "check": {
+        "q": "What happens to the dogs?",
+        "options": [
+          "They get new homes",
+          "They work with firefighters",
+          "They are taught to swim"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "warn",
+      "word": "warn",
+      "pos": "verb",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/wɔːn/",
+      "tr": "uyarmak",
+      "definition": "to tell someone about a danger or a problem before it happens",
+      "examples": [
+        "The guide {warned} us about the hot sand.",
+        "I {warned} him, but he didn't listen.",
+        "A red light {warns} the driver when petrol is low.",
+        "My mother {warned} me not to walk there at night.",
+        "Scientists {warn} that the ice is melting faster.",
+        "The sign {warns} people about falling rocks."
+      ],
+      "examplesTr": [
+        "Rehber bizi sıcak kum konusunda uyardı.",
+        "Onu uyardım ama dinlemedi.",
+        "Benzin azalınca kırmızı bir ışık sürücüyü uyarır.",
+        "Annem gece orada yürümemem için beni uyardı.",
+        "Bilim insanları buzun daha hızlı eridiği konusunda uyarıyor.",
+        "Tabela insanları düşen kayalara karşı uyarıyor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "warning (n)"
+      ],
+      "collocations": [
+        "warn someone about",
+        "warn against"
+      ],
+      "check": {
+        "q": "What does the red light mean?",
+        "options": [
+          "There isn't much petrol",
+          "The road is closed",
+          "Rocks may fall on the car"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "proud",
+      "word": "proud",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/praʊd/",
+      "tr": "gururlu, gurur duyan",
+      "definition": "very pleased about something that you or someone close to you has done",
+      "examples": [
+        "Her parents are very {proud} of her.",
+        "He was {proud} of the table he had made.",
+        "I'm not {proud} of what I said.",
+        "The town is {proud} of its old bridge.",
+        "She was too {proud} to ask for help.",
+        "It was the {proudest} day of my life."
+      ],
+      "examplesTr": [
+        "Annesiyle babası onunla çok gurur duyuyor.",
+        "Yaptığı masayla gurur duyuyordu.",
+        "Söylediklerimle gurur duymuyorum.",
+        "Kasaba eski köprüsüyle gurur duyuyor.",
+        "Yardım isteyemeyecek kadar gururluydu.",
+        "Hayatımın en gurur verici günüydü."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "ashamed"
+      ],
+      "family": [
+        "pride (n)",
+        "proudly (adv)"
+      ],
+      "collocations": [
+        "proud of",
+        "proud parents"
+      ],
+      "check": {
+        "q": "Why didn't she ask anyone to help?",
+        "options": [
+          "She was too proud",
+          "She didn't need it",
+          "Nobody lived in the town"
+        ],
+        "ex": 4
+      }
+    },
+    {
+      "id": "jealous",
+      "word": "jealous",
+      "pos": "adjective",
+      "level": "B1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/ˈdʒeləs/",
+      "tr": "kıskanç",
+      "definition": "unhappy because someone has something that you want",
+      "examples": [
+        "He was {jealous} of his brother's success.",
+        "Our dog gets {jealous} when I hold the baby.",
+        "I'm so {jealous}! I've always wanted to see Japan.",
+        "She had no reason to be {jealous}.",
+        "A {jealous} neighbour cut down the tree.",
+        "They were never {jealous} of each other."
+      ],
+      "examplesTr": [
+        "Kardeşinin başarısını kıskanıyordu.",
+        "Bebeği kucağıma alınca köpeğimiz kıskanıyor.",
+        "Çok kıskandım! Japonya'yı hep görmek istemişimdir.",
+        "Kıskanması için bir neden yoktu.",
+        "Kıskanç bir komşu ağacı kesti.",
+        "Birbirlerini hiç kıskanmadılar."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "jealousy (n)",
+        "jealously (adv)"
+      ],
+      "collocations": [
+        "jealous of",
+        "get jealous"
+      ],
+      "check": {
+        "q": "When is the dog unhappy?",
+        "options": [
+          "When the baby gets attention",
+          "When it is alone",
+          "When a neighbour comes to visit"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "disaster",
+      "word": "disaster",
+      "pos": "noun",
+      "level": "B1",
+      "categories": [
+        "general",
+        "science"
+      ],
+      "ipa": "/dɪˈzɑːstə/",
+      "tr": "felaket",
+      "definition": "something very bad that causes a lot of damage or trouble",
+      "examples": [
+        "The flood was the worst {disaster} in our history.",
+        "My first cake was a complete {disaster}.",
+        "The country sent help after the {disaster}.",
+        "One small mistake can lead to {disaster}.",
+        "The party was nearly a {disaster}, but the music saved it.",
+        "Children learn what to do in a natural {disaster}."
+      ],
+      "examplesTr": [
+        "Sel, tarihimizdeki en büyük felaketti.",
+        "İlk pastam tam bir felaketti.",
+        "Ülke felaketten sonra yardım gönderdi.",
+        "Küçük bir hata felakete yol açabilir.",
+        "Parti az kalsın felaket oluyordu ama müzik onu kurtardı.",
+        "Çocuklar doğal afette ne yapacaklarını öğreniyor."
+      ],
+      "synonyms": [
+        "catastrophe"
+      ],
+      "antonyms": [
+        "success"
+      ],
+      "family": [
+        "disastrous (adj)"
+      ],
+      "collocations": [
+        "a natural disaster",
+        "end in disaster"
+      ],
+      "check": {
+        "q": "What made the party better in the end?",
+        "options": [
+          "The music",
+          "A large cake",
+          "Help from another country"
+        ],
+        "ex": 4
       }
     }
   ]

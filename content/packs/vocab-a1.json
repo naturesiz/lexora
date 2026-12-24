@@ -2,7 +2,7 @@
   "id": "core-vocab-a1",
   "kind": "vocabulary",
   "title": "Core Vocabulary A1",
-  "version": 5,
+  "version": 6,
   "license": "Original LEXORA content, CC BY 4.0",
   "items": [
     {
@@ -4985,6 +4985,478 @@
           "The new train"
         ],
         "ex": 3
+      }
+    },
+    {
+      "id": "live",
+      "word": "live",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/lɪv/",
+      "tr": "yaşamak, oturmak",
+      "definition": "to have your home in a place",
+      "examples": [
+        "I {live} in a small flat with my sister.",
+        "Where do your parents {live}?",
+        "He {lives} near the sea.",
+        "They {lived} in Spain for two years.",
+        "My uncle {lives} alone, but he has three cats.",
+        "Fish {live} in water."
+      ],
+      "examplesTr": [
+        "Kız kardeşimle küçük bir dairede yaşıyorum.",
+        "Annenle baban nerede oturuyor?",
+        "Deniz kenarında yaşıyor.",
+        "İki yıl İspanya'da yaşadılar.",
+        "Amcam yalnız yaşıyor ama üç kedisi var.",
+        "Balıklar suda yaşar."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "life (n)"
+      ],
+      "collocations": [
+        "live in a city",
+        "live with",
+        "live alone"
+      ],
+      "check": {
+        "q": "Who is in the uncle's house?",
+        "options": [
+          "He and his cats",
+          "His two sisters",
+          "His parents and a dog"
+        ],
+        "ex": 4
+      }
+    },
+    {
+      "id": "love",
+      "word": "love",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/lʌv/",
+      "tr": "sevmek",
+      "definition": "to like someone or something very much",
+      "examples": [
+        "I {love} my grandmother very much.",
+        "She {loves} chocolate cake.",
+        "We {love} walking by the river.",
+        "Do you {love} me, Dad?",
+        "He {loved} his first car, but it was very old.",
+        "Children {love} this park."
+      ],
+      "examplesTr": [
+        "Büyükannemi çok seviyorum.",
+        "Çikolatalı pastaya bayılır.",
+        "Nehir kıyısında yürümeyi çok severiz.",
+        "Beni seviyor musun, baba?",
+        "İlk arabasını çok severdi ama araba çok eskiydi.",
+        "Çocuklar bu parka bayılıyor."
+      ],
+      "synonyms": [
+        "like"
+      ],
+      "antonyms": [
+        "hate"
+      ],
+      "family": [
+        "love (n)",
+        "lovely (adj)"
+      ],
+      "collocations": [
+        "love music",
+        "love doing"
+      ],
+      "check": {
+        "q": "What was wrong with his first car?",
+        "options": [
+          "It was old",
+          "It was too small",
+          "He never drove it"
+        ],
+        "ex": 4
+      }
+    },
+    {
+      "id": "know",
+      "word": "know",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "general"
+      ],
+      "ipa": "/nəʊ/",
+      "tr": "bilmek, tanımak",
+      "definition": "to have information, or to have met someone",
+      "examples": [
+        "I {know} the answer to this question.",
+        "Do you {know} my brother?",
+        "She doesn't {know} his name.",
+        "They {know} a good place for lunch.",
+        "Nobody {knew} the old man in the photo.",
+        "I don't {know} where my glasses are."
+      ],
+      "examplesTr": [
+        "Bu sorunun cevabını biliyorum.",
+        "Erkek kardeşimi tanıyor musun?",
+        "Onun adını bilmiyor.",
+        "Öğle yemeği için iyi bir yer biliyorlar.",
+        "Fotoğraftaki yaşlı adamı kimse tanımıyordu.",
+        "Gözlüğümün nerede olduğunu bilmiyorum."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "knew (v, past)",
+        "knowledge (n)"
+      ],
+      "collocations": [
+        "know the answer",
+        "know a person"
+      ],
+      "check": {
+        "q": "Where can they go for lunch?",
+        "options": [
+          "To a good place",
+          "To the brother's house",
+          "Nowhere, it is late"
+        ],
+        "ex": 3
+      }
+    },
+    {
+      "id": "milk",
+      "word": "milk",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/mɪlk/",
+      "tr": "süt",
+      "definition": "a white drink that comes from cows",
+      "examples": [
+        "There is no {milk} in the fridge.",
+        "The baby drinks warm {milk} at night.",
+        "Do you want {milk} in your tea?",
+        "We buy {milk} from a farmer.",
+        "The cat is looking at my {milk}.",
+        "She put the {milk} on the table."
+      ],
+      "examplesTr": [
+        "Buzdolabında süt yok.",
+        "Bebek geceleri ılık süt içiyor.",
+        "Çayına süt ister misin?",
+        "Sütü bir çiftçiden alıyoruz.",
+        "Kedi sütüme bakıyor.",
+        "Sütü masaya koydu."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "milky (adj)"
+      ],
+      "collocations": [
+        "a glass of milk",
+        "cold milk"
+      ],
+      "check": {
+        "q": "What does the baby drink at night?",
+        "options": [
+          "Warm milk",
+          "Cold water",
+          "Tea with sugar"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "shoe",
+      "word": "shoe",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ʃuː/",
+      "tr": "ayakkabı",
+      "definition": "something that you wear on your foot",
+      "examples": [
+        "My left {shoe} is full of water.",
+        "She has red {shoes} for the party.",
+        "Take off your {shoes} at the door, please.",
+        "These {shoes} are too small for me.",
+        "The dog has my {shoe} in its mouth.",
+        "He cleans his {shoes} every Sunday."
+      ],
+      "examplesTr": [
+        "Sol ayakkabım su dolu.",
+        "Parti için kırmızı ayakkabıları var.",
+        "Lütfen ayakkabılarını kapıda çıkar.",
+        "Bu ayakkabılar bana küçük.",
+        "Köpeğin ağzında ayakkabım var.",
+        "Her pazar ayakkabılarını temizler."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shoes (n, plural)"
+      ],
+      "collocations": [
+        "new shoes",
+        "a pair of shoes",
+        "put on your shoes"
+      ],
+      "check": {
+        "q": "What is in the dog's mouth?",
+        "options": [
+          "A shoe",
+          "A small ball",
+          "Some bread"
+        ],
+        "ex": 4
+      }
+    },
+    {
+      "id": "chair",
+      "word": "chair",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/tʃeə/",
+      "tr": "sandalye",
+      "definition": "a thing for one person to sit on",
+      "examples": [
+        "There is a cat on my {chair}.",
+        "We need one more {chair} for Grandpa.",
+        "This {chair} is old, but it is strong.",
+        "Put your coat on the {chair}.",
+        "There are twenty {chairs} in the classroom.",
+        "He fell asleep in his {chair}."
+      ],
+      "examplesTr": [
+        "Sandalyemde bir kedi var.",
+        "Büyükbabam için bir sandalye daha lazım.",
+        "Bu sandalye eski ama sağlam.",
+        "Paltonu sandalyenin üstüne koy.",
+        "Sınıfta yirmi sandalye var.",
+        "Sandalyesinde uyuyakaldı."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "chairs (n, plural)"
+      ],
+      "collocations": [
+        "sit on a chair",
+        "an empty chair"
+      ],
+      "check": {
+        "q": "Who needs one more chair?",
+        "options": [
+          "Grandpa",
+          "The teacher",
+          "A cat with no home"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "snow",
+      "word": "snow",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily",
+        "science"
+      ],
+      "ipa": "/snəʊ/",
+      "tr": "kar",
+      "definition": "the soft white stuff that falls from the sky when it is very cold",
+      "examples": [
+        "There is a lot of {snow} in the garden.",
+        "The children play in the {snow} all day.",
+        "We can't drive today because of the {snow}.",
+        "The mountain is white with {snow}.",
+        "I can see a bird's feet in the {snow}.",
+        "The {snow} is gone, and the sun is out."
+      ],
+      "examplesTr": [
+        "Bahçede çok kar var.",
+        "Çocuklar bütün gün karda oynuyor.",
+        "Kar yüzünden bugün araba kullanamayız.",
+        "Dağ kardan bembeyaz.",
+        "Karda bir kuşun ayak izlerini görüyorum.",
+        "Kar gitti, güneş çıktı."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "snowy (adj)",
+        "snowman (n)"
+      ],
+      "collocations": [
+        "deep snow",
+        "play in the snow"
+      ],
+      "check": {
+        "q": "Why can't they drive today?",
+        "options": [
+          "There is snow",
+          "The car is old",
+          "They are playing all day"
+        ],
+        "ex": 2
+      }
+    },
+    {
+      "id": "hospital",
+      "word": "hospital",
+      "pos": "noun",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈhɒspɪtl/",
+      "tr": "hastane",
+      "definition": "a place where ill people go to get better",
+      "examples": [
+        "My mother works in a big {hospital}.",
+        "He is in {hospital} with a broken leg.",
+        "The {hospital} is next to the bus station.",
+        "We took her to the {hospital} at night.",
+        "There are two hundred beds in this {hospital}.",
+        "I was born in this {hospital}."
+      ],
+      "examplesTr": [
+        "Annem büyük bir hastanede çalışıyor.",
+        "Kırık bir bacakla hastanede yatıyor.",
+        "Hastane otobüs garının yanında.",
+        "Onu gece hastaneye götürdük.",
+        "Bu hastanede iki yüz yatak var.",
+        "Ben bu hastanede doğdum."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hospitals (n, plural)"
+      ],
+      "collocations": [
+        "go to hospital",
+        "in hospital"
+      ],
+      "check": {
+        "q": "What is wrong with him?",
+        "options": [
+          "His leg is broken",
+          "He can't sleep",
+          "He lost his bus ticket"
+        ],
+        "ex": 1
+      }
+    },
+    {
+      "id": "cry",
+      "word": "cry",
+      "pos": "verb",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/kraɪ/",
+      "tr": "ağlamak",
+      "definition": "to have water coming from your eyes, often because you are sad",
+      "examples": [
+        "The baby {cries} when she is hungry.",
+        "Please don't {cry}. It is only a film.",
+        "He {cried} when his dog died.",
+        "Why are you {crying}?",
+        "My mother always {cries} at weddings.",
+        "She wanted to {cry}, but she laughed."
+      ],
+      "examplesTr": [
+        "Bebek acıkınca ağlar.",
+        "Lütfen ağlama. Bu yalnızca bir film.",
+        "Köpeği ölünce ağladı.",
+        "Neden ağlıyorsun?",
+        "Annem düğünlerde hep ağlar.",
+        "Ağlamak istedi ama güldü."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "laugh"
+      ],
+      "family": [
+        "cried (v, past)"
+      ],
+      "collocations": [
+        "start to cry",
+        "cry for help"
+      ],
+      "check": {
+        "q": "When does the mother cry?",
+        "options": [
+          "At weddings",
+          "When she is hungry",
+          "After a sad film"
+        ],
+        "ex": 4
+      }
+    },
+    {
+      "id": "thirsty",
+      "word": "thirsty",
+      "pos": "adjective",
+      "level": "A1",
+      "categories": [
+        "daily"
+      ],
+      "ipa": "/ˈθɜːsti/",
+      "tr": "susamış",
+      "definition": "wanting to drink something",
+      "examples": [
+        "I am {thirsty}. Can I have some water?",
+        "The dog is {thirsty} after its walk.",
+        "Are you hungry or {thirsty}?",
+        "These flowers look {thirsty}.",
+        "We were tired and {thirsty}, but the shop was closed.",
+        "Salty food makes you {thirsty}."
+      ],
+      "examplesTr": [
+        "Susadım. Biraz su alabilir miyim?",
+        "Köpek yürüyüşten sonra susamış.",
+        "Aç mısın yoksa susadın mı?",
+        "Bu çiçekler susamış görünüyor.",
+        "Yorgun ve susamıştık ama dükkân kapalıydı.",
+        "Tuzlu yiyecek insanı susatır."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "thirst (n)"
+      ],
+      "collocations": [
+        "feel thirsty",
+        "very thirsty"
+      ],
+      "check": {
+        "q": "Why didn't they buy a drink?",
+        "options": [
+          "The shop was closed",
+          "They had no money",
+          "They were not thirsty"
+        ],
+        "ex": 4
       }
     }
   ]

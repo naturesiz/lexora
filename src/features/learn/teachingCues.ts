@@ -20,6 +20,15 @@ export function teachingCues(word: Word, lang: UiLang) {
 const MAX_TILES = 7
 // Only orders checked by hand. Moving an adverb is not safe in every sentence.
 export const OTHER_ORDERS: Record<string, string[]> = {
+  'There is no {milk} in the fridge.': ['In the fridge there is no milk'],
+  'There is a cat on my {chair}.': ['On my chair there is a cat'],
+  'There is a lot of {snow} in the garden.': ['In the garden there is a lot of snow'],
+  'The baby {cries} when she is hungry.': ['When she is hungry the baby cries'],
+  'Our team can {win} the game today.': ['Today our team can win the game'],
+  'My feet {hurt} after the long walk.': ['After the long walk my feet hurt'],
+  'Clean water is {scarce} in this region.': ['In this region clean water is scarce'],
+  'A good map is {indispensable} in these mountains.': ['In these mountains a good map is indispensable'],
+  'The old roof {collapsed} under the snow.': ['Under the snow the old roof collapsed'],
   'He {deliberately} ignored my message.': ['He ignored my message deliberately', 'Deliberately he ignored my message'],
   'My English is {gradually} getting better.': ['My English is getting better gradually', 'Gradually my English is getting better'],
   'I {sometimes} walk to work.': ['Sometimes I walk to work', 'I walk to work sometimes'],
