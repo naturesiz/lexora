@@ -237,7 +237,11 @@ New words are spread evenly over the levels, so every learner gets some, and the
 
 The lessons had drawn scenes while the rest of the app was text. The screens now use pictures from the same script kit, so the app has one style, works offline and needs no image service. Pictures are still, because motion belongs to the word scenes. The twenty trial words show no thumbnail in lists or on flashcards, so the comparison stays fair.
 
-## v0.28.0 · Check content at build time
+## v0.29.0 · Every word is marked in a text
+
+Occurring in a text was not enough: only marked words are asked again after a day, a week and three weeks. The test now checks for the mark. The Nature stories stay as they are, because changing them would change the Nature session.
+
+## v0.30.0 · Check content at build time
 
 The packs ship with the app and cannot change afterwards, so checking them on every start only cost time. An invalid pack now stops the build. Backups and imported words are still checked in the app.
 
