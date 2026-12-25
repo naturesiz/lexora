@@ -4,6 +4,7 @@ import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
+import { parsePack } from './src/content/parsePack.ts'
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as { version: string }
 
@@ -16,7 +17,18 @@ export default defineConfig({
   define: {
     __APP_VERSION__: JSON.stringify(version),
   },
+  // Large JSON opens faster through JSON.parse than as JavaScript source.
+  json: { stringify: true, namedExports: false },
   plugins: [
+    {
+      name: 'lexora-content',
+      enforce: 'pre',
+      // An invalid pack stops the build. The app itself then skips the check on every start.
+      transform: {
+        filter: { id: /content\/packs\/[^/]+\.json$/ },
+        handler: (code, id) => ({ code: JSON.stringify(parsePack(id, JSON.parse(code))), map: null }),
+      },
+    },
     react(),
     VitePWA({
       // "prompt": a new service worker waits until the user accepts the update.

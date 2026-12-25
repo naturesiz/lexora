@@ -343,7 +343,7 @@ A word that the learner had added to their own list before it joined the bank ke
 Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to every new recording.
 
 ## Pictures on every screen (v0.27.0)
-- 22 screen pictures and 108 covers, one for every story and dialogue, drawn by `scripts/scenes/covers.mjs`. They are part of the offline files (about 0.5 MB).
+- 22 screen pictures and 130 covers, one for every story and dialogue (98 stories, 32 dialogues), drawn by `scripts/scenes/covers.mjs`. They are part of the offline files (about 0.5 MB).
 - Today, Learn, Lasting, Practice, Progress, Dictionary, placement, profiles, session summaries and empty states use them. Word lists and the back of flashcards show the word's memory scene, except for the twenty trial words.
 - Level steps, day dots, coloured level badges and icon tiles.
 - Verified: 246 unit tests, 76 Chromium E2E cases, and screenshots at 820×1180, 1180×820 and 390×844 in light and at 820×1180 in dark. Not tested on a physical iPad.
@@ -355,3 +355,12 @@ The Real Life Simulator has 44 dialogues instead of 32, two more at each level. 
 39 words occurred only in texts without marked words, mainly the short Nature stories, so they were never asked again from a text. They are now in these dialogues. A test requires every word outside the teaching trial to be marked in a story or dialogue.
 
 Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to every new recording.
+
+## Faster start and a list that keeps its place (v0.30.0)
+Measured in Chromium with a four times slower processor, 400 studied words and 12,000 answers. These are not iPad timings.
+- Opening Today took 580–650 ms instead of 850–890 ms (medians of nine). First opening of the Dictionary took 90–360 ms instead of 800 ms.
+- The entry script is 568 kB instead of 661 kB. The content packs are validated when the app is built, so the app no longer carries or runs that check at start.
+- Screens of the tab bar load in the background once Today has settled and an offline copy is active.
+- A new screen opens at its top. Going back returns to the same place, and the Dictionary keeps its search, filter and length.
+- The update notice also appears on the Lasting tab. Radar words no longer run into their meanings. Progress periods and the category filter are translated.
+- Verified: 249 unit tests and 78 Chromium E2E cases. Not tested on a physical iPad. No change to learner data, the schedule or the words of the teaching trial.

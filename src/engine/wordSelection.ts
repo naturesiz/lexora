@@ -1,5 +1,5 @@
 import type { Category, Cefr, Word } from '../content/schema'
-import { CEFR_LEVELS } from '../content/schema'
+import { CEFR_LEVELS } from '../content/constants'
 import type { WordState } from '../db/types'
 
 // Older restores can have a started word labelled 'new'. Resume without rewriting stored data.

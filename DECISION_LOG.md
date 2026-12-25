@@ -240,3 +240,11 @@ The lessons had drawn scenes while the rest of the app was text. The screens now
 ## v0.29.0 · Every word is marked in a text
 
 Occurring in a text was not enough: only marked words are asked again after a day, a week and three weeks. The test now checks for the mark. The Nature stories stay as they are, because changing them would change the Nature session.
+
+## v0.30.0 · Check content at build time
+
+The packs ship with the app and cannot change afterwards, so checking them on every start only cost time. An invalid pack now stops the build. Backups and imported words are still checked in the app.
+
+Load Today before the first render. After a lazy screen has shown its empty fallback, React holds the content back for about 300 ms. Screens that are already loaded therefore render directly.
+
+Preload other screens only from the offline copy, and stop as soon as a new worker appears. A release removes the files of the previous version from the server and, once accepted, from the offline copy.

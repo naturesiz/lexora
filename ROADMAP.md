@@ -43,7 +43,7 @@ After audit phase 12, check the balance of typed and choice questions across lev
 1. **Content** — grow to ~600 words per level (A1–B2 first), 10+ grammar items per topic, 3+ passages and 10+ listening items per level (8 at A1–B2 and 10 at C1–C2). Calibrate placement item difficulty with real answer data. Before expanding the bank, keep JSON compatibility for multiple examples per word.
 2. **Deploy (Phase 12)** — static HTTPS host (Cloudflare Pages / Netlify / GitHub Pages). `npm run build` → `dist/`. Test Add to Home Screen on iPhone/iPad.
 3. **E2E tests** — Playwright flows: onboarding, learn loop, review, backup round-trip, offline reload. Quota-failure tests now cover learning and placement retry. Check mixed-deployment version handling whenever the worker generator changes.
-4. **Bundle size** — entry now 446.97 kB. Monitor the study chunk as vocabulary grows.
+4. **Bundle size** — entry now 568 kB (v0.30.0). The index of recordings and both interface languages are the next candidates. Monitor the study chunk as vocabulary grows.
 5. **FSRS personalisation** — optimise parameters per profile once ≥ 400 reviews exist.
 6. **Sync (Supabase)** — auth, `sync/` module, tombstones for deletes, conflict tests. Keep the local restore ownership check when adding remote merges.
 7. **AI integration** — optional provider interface: generated examples, mistake explanations, open-ended writing feedback, conversational simulator. Validate all outputs with content schemas.

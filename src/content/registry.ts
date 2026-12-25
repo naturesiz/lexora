@@ -1,6 +1,6 @@
-import {
-  packSchema, type ContentPack, type Word, type GrammarItem, type GrammarTopic,
-  type Passage, type ListeningItem, type Story, type Scenario, type Cefr, CEFR_LEVELS,
+import { CEFR_LEVELS } from './constants'
+import type {
+  Cefr, ContentPack, GrammarItem, GrammarTopic, ListeningItem, Passage, Scenario, Story, Word,
 } from './schema'
 
 export interface ContentRegistry {
@@ -16,18 +16,13 @@ export interface ContentRegistry {
   errors: string[]
 }
 
-export function buildRegistry(sources: Record<string, unknown>): ContentRegistry {
+/** The packs are validated and completed when the app is built (vite.config.ts), so opening it only collects them. */
+export function buildRegistry(sources: Record<string, ContentPack>): ContentRegistry {
   const reg: ContentRegistry = {
     packs: [], words: [], wordById: new Map(), grammarTopics: [], grammarItems: [],
     passages: [], listening: [], stories: [], scenarios: [], errors: [],
   }
-  for (const [path, data] of Object.entries(sources).sort(([a], [b]) => a.localeCompare(b))) {
-    const parsed = packSchema.safeParse(data)
-    if (!parsed.success) {
-      reg.errors.push(`${path}: ${parsed.error.issues.slice(0, 3).map((i) => `${i.path.join('.')} ${i.message}`).join('; ')}`)
-      continue
-    }
-    const pack = parsed.data
+  for (const [path, pack] of Object.entries(sources).sort(([a], [b]) => a.localeCompare(b))) {
     reg.packs.push(pack)
     switch (pack.kind) {
       case 'vocabulary':

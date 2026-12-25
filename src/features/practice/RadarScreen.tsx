@@ -38,8 +38,8 @@ export default function RadarScreen() {
                 return w ? (
                   <button key={x.wordId} className="list-row list-row-link" style={{ border: 0, background: 'none', width: '100%', textAlign: 'left' }} onClick={() => navigate(`/words/${x.wordId}`)}>
                     <i className="dot" style={{ background: color }} />
-                    <strong className="grow">{w.word}</strong>
-                    <span className="muted" style={{ fontSize: 'var(--text-sm)' }}>{w.tr}</span>
+                    <strong style={{ flex: 'none' }}>{w.word}</strong>
+                    <span className="muted grow" style={{ fontSize: 'var(--text-sm)', textAlign: 'right' }}>{w.tr}</span>
                     <span className="num" style={{ width: 44, textAlign: 'right', fontSize: 'var(--text-sm)' }}>{Math.round(x.r * 100)}%</span>
                   </button>
                 ) : null

@@ -88,7 +88,7 @@ export const tr: Record<StringKey, string> = {
   'common.back': 'Geri', 'common.next': 'İleri', 'common.done': 'Tamam', 'common.check': 'Kontrol et', 'common.skip': 'Bilmiyorum', 'common.min': 'dk',
   'common.words': 'kelime', 'common.seeAll': 'Tümü', 'common.notEnoughData': 'Henüz yeterli veri yok', 'common.listen': 'Dinle', 'common.hint': 'İpucu',
   'common.correct': 'Doğru', 'common.wrong': 'Tam değil', 'common.skipped': 'Sorun değil, birlikte bakalım', 'common.typo': 'Doğru — yazımına dikkat', 'common.answer': 'Doğru cevap', 'common.yourAnswer': 'Senin cevabın',
-  'common.confirm': 'Emin misin?', 'common.optional': 'isteğe bağlı', 'common.level': 'Seviye', 'common.all': 'Tümü', 'common.tryAgain': 'Tekrar dene', 'common.finish': 'Bitir',
+  'common.confirm': 'Emin misin?', 'common.optional': 'isteğe bağlı', 'common.level': 'Seviye', 'common.category': 'Kategori', 'common.days': '{n} gün', 'common.weeks': '{n} hafta', 'common.all': 'Tümü', 'common.tryAgain': 'Tekrar dene', 'common.finish': 'Bitir',
   'skill.vocabulary': 'Kelime', 'skill.grammar': 'Dilbilgisi', 'skill.reading': 'Okuma', 'skill.listening': 'Dinleme',
   'cat.general': 'Genel İngilizce', 'cat.daily': 'Günlük İngilizce', 'cat.academic': 'Akademik İngilizce', 'cat.business': 'İş İngilizcesi', 'cat.travel': 'Seyahat İngilizcesi',
   'cat.technology': 'Teknoloji', 'cat.science': 'Bilim', 'cat.ielts': 'IELTS', 'cat.toefl': 'TOEFL', 'cat.grammar': 'İngilizce Dilbilgisi',

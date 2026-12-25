@@ -6,7 +6,7 @@ import { useEffect, type ReactNode } from 'react'
 import { BookOpen, Brain, Check, Eye, PenLine, Repeat2, RotateCcw } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { content } from '../../content/study'
-import { CATEGORIES, CEFR_LEVELS } from '../../content/schema'
+import { CATEGORIES, CEFR_LEVELS } from '../../content/constants'
 import { loadProgress, saveSummary } from './loadProgress'
 import { SKILLS } from '../../db/types'
 import { learningScore } from '../../engine/learningScore'
@@ -76,11 +76,11 @@ export default function ProgressScreen() {
 
       <div className="grid grid-2">
         <section className="card">
-          <div className="section-head"><h2 className="section-title">{t('progress.growth')}</h2><span className="subtle" style={{ fontSize: 'var(--text-xs)' }}>30d</span></div>
+          <div className="section-head"><h2 className="section-title">{t('progress.growth')}</h2><span className="subtle" style={{ fontSize: 'var(--text-xs)' }}>{t('common.days', { n: 30 })}</span></div>
           {growth ? <LineChart ariaLabel={t('progress.growth')} series={[{ label: 'words', color: 'var(--c-vocabulary)', points: growth, area: true }]} /> : <NoData />}
         </section>
         <section className="card">
-          <div className="section-head"><h2 className="section-title">{t('progress.retentionTrend')}</h2><span className="subtle" style={{ fontSize: 'var(--text-xs)' }}>8w</span></div>
+          <div className="section-head"><h2 className="section-title">{t('progress.retentionTrend')}</h2><span className="subtle" style={{ fontSize: 'var(--text-xs)' }}>{t('common.weeks', { n: 8 })}</span></div>
           {trend ? <LineChart ariaLabel={t('progress.retentionTrend')} yMax={100} format={(v) => `${Math.round(v)}%`} series={[{ label: 'retention', color: 'var(--c-success)', points: trend }]} /> : <NoData />}
         </section>
       </div>
@@ -96,7 +96,7 @@ export default function ProgressScreen() {
               ]} />
               <Legend items={[
                 ...(p.level.overall ? [{ label: `${t('common.level')} (A1–C2)`, color: 'var(--c-text-3)' }] : []),
-                ...(hasSkillData ? [{ label: `${t('progress.accuracy')} · 30d`, color: 'var(--c-accent)' }] : []),
+                ...(hasSkillData ? [{ label: `${t('progress.accuracy')} · ${t('common.days', { n: 30 })}`, color: 'var(--c-accent)' }] : []),
               ]} />
             </>
           ) : <NoData />}

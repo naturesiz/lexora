@@ -7,7 +7,8 @@ it('defers reloads throughout lessons, placement and interactive practice', () =
   }
 })
 
-it('allows an explicit update on Today and Settings', () => {
+it('allows an explicit update on every main tab and in Settings', () => {
+  for (const tab of ['/learn', '/lasting', '/practice', '/progress', '/words']) expect(safeToReload(tab), tab).toBe(true)
   expect(safeToReload('/')).toBe(true)
   expect(safeToReload('/settings')).toBe(true)
 })

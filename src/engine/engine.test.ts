@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { content, CEFR_LEVELS } from '../content'
+import { content } from '../content'
+import { CEFR_LEVELS } from '../content/constants'
 import { newCard, review, retrievability, previewIntervals, RATING } from './fsrs'
 import { emptyDna, updateDna } from './dna'
 import { learningScore } from './learningScore'

@@ -7,7 +7,7 @@ import { BarChart, MemoryRadarViz } from '../../components/charts'
 import { planMinutes, planProgress, type PlanItem } from '../../engine/dailyPlan'
 import { planRoute, useDashboard } from './useDashboard'
 import { SKILLS } from '../../db/types'
-import { CEFR_LEVELS } from '../../content/schema'
+import { CEFR_LEVELS } from '../../content/constants'
 import { content } from '../../content/study'
 import { BackupReminder } from './BackupReminder'
 import { LastingReminder } from '../lasting/LastingReminder'
@@ -219,8 +219,8 @@ export function TodayScreen() {
                 <Tile color="--c-grammar"><Puzzle /></Tile><span className="grow">{d.grammarTopicFor.title}</span><LevelBadge level={d.grammarTopicFor.level} />
               </Link>
             )}
-            <LastingReminder />
-            <StoryReminder />
+            <LastingReminder states={d.states} />
+            <StoryReminder states={d.stateMap} />
             {content.stories[0] && (
               <Link to="/practice/stories" className="list-row list-row-link">
                 <Tile color="--c-reading"><BookText /></Tile><span className="grow">{t('practice.stories')}</span><ChevronRight size={16} className="subtle" />

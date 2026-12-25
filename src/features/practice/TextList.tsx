@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { CEFR_LEVELS, type Cefr } from '../../content/schema'
+import { CEFR_LEVELS } from '../../content/constants'
+import type { Cefr } from '../../content/schema'
 import { groupTexts, knownMarks, type Mark } from '../../engine/storyRecall'
 import { Cover, type ArtName } from '../../components/art'
 import { LevelBadge, PageHeader } from '../../components/ui'

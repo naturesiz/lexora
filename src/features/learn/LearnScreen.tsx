@@ -3,7 +3,7 @@ import { dateKey } from '../../lib/date'
 import type { ReactNode } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { BookOpen, Layers, Zap } from 'lucide-react'
-import { CATEGORIES, CEFR_LEVELS } from '../../content/schema'
+import { CATEGORIES, CEFR_LEVELS } from '../../content/constants'
 import { useProfile, useT } from '../../state/hooks'
 import { Art, Tile } from '../../components/art'
 import { CategoryIcon } from '../../components/CategoryIcon'
@@ -42,7 +42,7 @@ export function LearnScreen() {
             <div className="row wrap" style={{ gap: 6 }}>
               {STAGES.map((s, i) => <span key={s.key} className="badge">{i + 1}. {t(`stage.${s.key}` as 'stage.present')}</span>)}
             </div>
-            <div className="muted" style={{ fontSize: 'var(--text-sm)' }}>{next.slice(0, 6).map((w) => w.word).join(' · ') || (batch ? '' : t('method.complete'))}</div>
+            <div className="muted" style={{ fontSize: 'var(--text-sm)' }}>{next.slice(0, 6).map((w) => w.word).join(' · ') }</div>
             <button className="btn btn-primary btn-block" disabled={!batch} onClick={() => navigate( '/session/learn?n=' + batch)}>
               {batch ? t('learn.startNew', { n: batch }) : t('method.complete')}
             </button>

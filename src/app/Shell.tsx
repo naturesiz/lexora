@@ -4,6 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useProfile, useT } from '../state/hooks'
 import { Avatar, SettingsButton } from '../components/ui'
 import { db } from '../db/db'
+import { isDue } from '../db/repo'
 import { isRelearnDue } from '../engine/relearn'
 import { dateKey } from '../lib/date'
 import { useApp } from '../state/app'
@@ -25,18 +26,19 @@ export function Shell() {
   const { pathname } = useLocation()
   const openSettings = useApp(s => s.openSettings)
   const setActive = useApp((s) => s.setActiveProfile)
-  const due = useLiveQuery(
-    () => db.wordStates.where('[profileId+due]').between([p.id, 0], [p.id, Date.now()], true, true).filter((s) => s.status === 'review' || s.status === 'learning').count(),
-    [p.id],
-  )
-  const lasting = useLiveQuery(
-    () => db.wordStates.where('profileId').equals(p.id).filter(s => isRelearnDue(s, dateKey())).count(),
-    [p.id, pathname],
-  )
+  // One bulk read is faster than counting row by row with a cursor.
+  const counts = useLiveQuery(async () => {
+    const states = await db.wordStates.where('profileId').equals(p.id).toArray()
+    const now = Date.now(), today = dateKey(now)
+    return {
+      due: states.filter(s => isDue(s, now)).length,
+      lasting: states.filter(s => isRelearnDue(s, today)).length,
+    }
+  }, [p.id, pathname])
   const items = [
     { to: '/', icon: Home, label: t('nav.today'), end: true },
-    { to: '/learn', icon: BookOpen, label: t('nav.learn'), count: due || undefined },
-    { to: '/lasting', icon: Repeat2, label: t('nav.lasting'), count: lasting || undefined },
+    { to: '/learn', icon: BookOpen, label: t('nav.learn'), count: counts?.due || undefined },
+    { to: '/lasting', icon: Repeat2, label: t('nav.lasting'), count: counts?.lasting || undefined },
     { to: '/practice', icon: Compass, label: t('nav.practice') },
     { to: '/progress', icon: BarChart3, label: t('nav.progress') },
     { to: '/words', icon: Library, label: t('nav.words') },
