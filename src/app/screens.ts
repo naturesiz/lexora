@@ -49,16 +49,27 @@ export async function preloadFirst() {
   await TodayScreen.preload().catch(() => { /* The screen reports it. */ })
 }
 
+/**
+ * A new release removes the files of the old one, on the server and, once accepted, from the offline copy.
+ * A tab on the old version must therefore stop loading ahead as soon as a new worker appears.
+ */
+async function offlineCopyIsStable() {
+  const worker = navigator.serviceWorker?.controller
+  if (!worker) return false
+  const reg = await navigator.serviceWorker.getRegistration().catch(() => undefined)
+  return !!reg && reg.active === worker && !reg.installing && !reg.waiting
+}
+
 /** Loads the screens of the tab bar one by one once the first screen has settled, so a tab opens at once. */
 export function usePreload() {
   const signedIn = useApp(s => s.activeProfileId != null)
   useEffect(() => {
     if (!signedIn || !import.meta.env.PROD) return
     let i = 0
-    const step = () => {
-      // Only from the offline copy. On a first visit a release in between could have removed these files from the server.
-      if (!navigator.serviceWorker?.controller) return
-      void NEXT[i++]?.preload().catch(() => {}).then(() => { timer = setTimeout(step, PAUSE) })
+    const step = async () => {
+      if (!await offlineCopyIsStable()) return
+      await NEXT[i++]?.preload().catch(() => {})
+      if (i < NEXT.length) timer = setTimeout(step, PAUSE)
     }
     let timer = setTimeout(step, SETTLED)
     return () => { i = NEXT.length; clearTimeout(timer) }

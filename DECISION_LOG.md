@@ -243,4 +243,4 @@ The packs ship with the app and cannot change afterwards, so checking them on ev
 
 Load Today before the first render. After a lazy screen has shown its empty fallback, React holds the content back for about 300 ms. Screens that are already loaded therefore render directly.
 
-Preload other screens only from the offline copy. On a first visit a release in between can remove the old files from the server.
+Preload other screens only from the offline copy, and stop as soon as a new worker appears. A release removes the files of the previous version from the server and, once accepted, from the offline copy.
