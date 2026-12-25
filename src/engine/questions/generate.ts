@@ -104,9 +104,16 @@ function exampleIndex(w: Word, ctx: GenContext): number {
 const levelIdx = (l: Cefr) => CEFR_LEVELS.indexOf(l)
 
 /** Normalised Turkish senses: "meşgul; kalabalık" → {meşgul, kalabalık}. Used so two options never share a meaning. */
-function trSenses(tr: string): Set<string> {
-  return new Set(tr.toLocaleLowerCase('tr').replace(/\([^)]*\)/g, '').split(/[;,/]/).map((x) => x.trim()).filter(Boolean))
+function trSenses(tr: string): ReadonlySet<string> {
+  let senses = senseCache.get(tr)
+  if (!senses) {
+    senses = new Set(tr.toLocaleLowerCase('tr').replace(/\([^)]*\)/g, '').split(/[;,/]/).map((x) => x.trim()).filter(Boolean))
+    senseCache.set(tr, senses)
+  }
+  return senses
 }
+/** Every question compares its word with the whole bank, so each text is split only once. */
+const senseCache = new Map<string, ReadonlySet<string>>()
 
 /** Distractor words: same part of speech, closest level first, never the target or its synonyms. */
 export function distractorWords(target: Word, pool: Word[], n: number, rng: Rng = Math.random): Word[] {
