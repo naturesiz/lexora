@@ -2,7 +2,7 @@
   "id": "bank-reading",
   "kind": "reading",
   "title": "Short Reads A1–C2",
-  "version": 1,
+  "version": 2,
   "license": "Original LEXORA content, CC BY 4.0",
   "passages": [
     {
@@ -132,6 +132,84 @@
             "He can't find his books"
           ],
           "explanation": "Can 'plays the drums at night'."
+        }
+      ]
+    },
+    {
+      "id": "r-a1-pool",
+      "level": "A1",
+      "title": "Swimming Lessons",
+      "text": "Swimming lessons start on Monday. Children swim at four o'clock, and adults swim at six. Bring a towel and a bottle of water. You can't eat next to the pool, but there is a small café upstairs. The first lesson is free. Can't you swim? That's fine! Our teacher Rosa is very patient.",
+      "questions": [
+        {
+          "q": "Where can you eat?",
+          "options": [
+            "Upstairs",
+            "Next to the pool",
+            "In the water"
+          ],
+          "explanation": "You can't eat next to the pool, but there is a café upstairs."
+        },
+        {
+          "q": "Who are these lessons for?",
+          "options": [
+            "People who want to learn",
+            "Only children who go to school",
+            "Very good swimmers"
+          ],
+          "explanation": "'Can't you swim? That's fine!' Children and adults both have lessons."
+        }
+      ]
+    },
+    {
+      "id": "r-a1-soup",
+      "level": "A1",
+      "title": "Grandpa's Soup",
+      "text": "My grandfather makes soup on Saturdays. He puts potatoes, carrots and one onion in a big pot. Then he adds water and waits. He never uses a clock. “The soup talks to me,” he says. When the kitchen window is white and we can't see the garden, the soup is ready.",
+      "questions": [
+        {
+          "q": "How does Grandpa know that the soup is ready?",
+          "options": [
+            "He looks at the window",
+            "He looks at the clock",
+            "He asks his family to try it"
+          ],
+          "explanation": "The soup is ready when the window is white."
+        },
+        {
+          "q": "What is in the soup?",
+          "options": [
+            "Vegetables",
+            "Meat and rice",
+            "Fish from the market"
+          ],
+          "explanation": "Potatoes, carrots and an onion are vegetables."
+        }
+      ]
+    },
+    {
+      "id": "r-a1-photo",
+      "level": "A1",
+      "title": "An Old Photo",
+      "text": "This is a photo of my mother. She is six years old here, and she is sitting on a horse. She isn't smiling. The horse is big, and she is afraid. The man next to her is her uncle. Today my mother has three horses, and she rides every weekend. She still has the little red hat from the photo.",
+      "questions": [
+        {
+          "q": "How does the girl in the photo feel?",
+          "options": [
+            "She is afraid",
+            "She is happy",
+            "She is tired after a long day"
+          ],
+          "explanation": "'The horse is big, and she is afraid.'"
+        },
+        {
+          "q": "What is different today?",
+          "options": [
+            "She likes horses",
+            "She has a new red hat",
+            "She is afraid of her uncle"
+          ],
+          "explanation": "She has three horses and rides every weekend."
         }
       ]
     },
@@ -266,6 +344,84 @@
       ]
     },
     {
+      "id": "r-a2-lost",
+      "level": "A2",
+      "title": "Lost: One Grey Glove",
+      "text": "I lost a grey glove on Tuesday evening, probably between the station and the bakery. It is old and there is a small hole in it, so you won't get any money for it. But my sister made it, and she lives in Canada now. If you find it, please leave it at the bakery. They know me there. I buy two cakes every day, and I will happily buy one for you too.",
+      "questions": [
+        {
+          "q": "Why is the glove important to the writer?",
+          "options": [
+            "Because of the person who made it",
+            "Because it was expensive",
+            "Because it is new and very warm"
+          ],
+          "explanation": "'My sister made it, and she lives in Canada now.'"
+        },
+        {
+          "q": "What will you get if you bring it back?",
+          "options": [
+            "A cake",
+            "Some money",
+            "The other glove"
+          ],
+          "explanation": "The writer will buy a cake for the finder."
+        }
+      ]
+    },
+    {
+      "id": "r-a2-night",
+      "level": "A2",
+      "title": "Working at Night",
+      "text": "Selma drives a street-cleaning truck. She starts at eleven at night and finishes at seven in the morning. Her friends think it is a lonely job, but she doesn't agree. She knows the baker, two taxi drivers and a fox that crosses the same street at three o'clock. The best moment is sunrise. “For ten minutes the city is clean and empty,” she says, “and it's mine. Then everybody wakes up and drops things.”",
+      "questions": [
+        {
+          "q": "What does Selma think about her job?",
+          "options": [
+            "She enjoys it",
+            "It is too lonely for her",
+            "She wants to be a baker"
+          ],
+          "explanation": "She doesn't agree that it is lonely, and she loves the sunrise."
+        },
+        {
+          "q": "Why does the city change after sunrise?",
+          "options": [
+            "People make it dirty again",
+            "The street lights go off",
+            "Selma goes to work"
+          ],
+          "explanation": "'Then everybody wakes up and drops things.'"
+        }
+      ]
+    },
+    {
+      "id": "r-a2-email",
+      "level": "A2",
+      "title": "Change of Plan",
+      "text": "Hi everyone, I have good news and bad news. The bad news: the boat trip on Saturday is off, because there will be strong winds. The good news: the captain has given us a new date, 14 June, at the same price. If you can't come on that day, write to me before Friday and I will send your money back. If you can come, you don't need to do anything. Just bring a jacket. It gets cold on the water, even in June. Best, Owen",
+      "questions": [
+        {
+          "q": "Who has to write to Owen?",
+          "options": [
+            "People who can't come in June",
+            "Everybody in the group",
+            "People who haven't got a jacket for the trip"
+          ],
+          "explanation": "Only people who can't come on the new date should write."
+        },
+        {
+          "q": "Why isn't the trip on Saturday?",
+          "options": [
+            "The weather will be bad",
+            "The boat is broken",
+            "The price went up"
+          ],
+          "explanation": "There will be strong winds."
+        }
+      ]
+    },
+    {
       "id": "r-b1-library",
       "level": "B1",
       "title": "The Library of Things",
@@ -392,6 +548,84 @@
             "Customers asked for music again"
           ],
           "explanation": "'Many other people… started to come at that time as well.'"
+        }
+      ]
+    },
+    {
+      "id": "r-b1-phone",
+      "level": "B1",
+      "title": "A Week without a Phone",
+      "text": "When my phone fell into a lake, I decided not to replace it for a week. The first two days were terrible. I kept touching my empty pocket. On the third day I got lost, asked a stranger for help, and ended up drinking tea with his whole family. By Friday I had read two books and slept better than I had in years. I also missed my cousin's engagement party, because the invitation was only online. I have a phone again now, but it sleeps in the kitchen.",
+      "questions": [
+        {
+          "q": "What was one bad result of the week?",
+          "options": [
+            "The writer missed a family event",
+            "The writer slept badly",
+            "The writer had to buy an expensive new map"
+          ],
+          "explanation": "The invitation to the engagement party was only online."
+        },
+        {
+          "q": "What does the last sentence tell us?",
+          "options": [
+            "The writer now keeps some distance from the phone",
+            "The new phone is broken",
+            "The writer has moved to a different house"
+          ],
+          "explanation": "The phone stays in the kitchen at night, so it is not next to the bed."
+        }
+      ]
+    },
+    {
+      "id": "r-b1-tip",
+      "level": "B1",
+      "title": "The Two-Minute Rule",
+      "text": "Do you leave small jobs until they become big ones? Try this. If something takes less than two minutes, do it at once: wash the cup, answer the message, hang up the coat. The rule works because starting is usually harder than doing. But be careful. If you are in the middle of something important, a row of two-minute jobs can eat your whole morning. In that case, write them down and do them all together later.",
+      "questions": [
+        {
+          "q": "Why does the rule work, according to the text?",
+          "options": [
+            "Beginning is the hard part",
+            "Small jobs are fun",
+            "Most people work faster in the morning"
+          ],
+          "explanation": "'Starting is usually harder than doing.'"
+        },
+        {
+          "q": "When should you not follow the rule?",
+          "options": [
+            "When you are busy with something that matters",
+            "When you are at home",
+            "When the job takes only one minute"
+          ],
+          "explanation": "During important work you should write small jobs down for later."
+        }
+      ]
+    },
+    {
+      "id": "r-b1-statue",
+      "level": "B1",
+      "title": "The Dog at the Station",
+      "text": "Visitors to our station always ask about the bronze dog on platform two. His name was Bruno, and he belonged to nobody. In the winter of 1956, he began to meet the evening train. He walked beside passengers who were alone until they reached their door, and then he returned. Some people say that he had lost his owner and was looking for him. The old station master disagreed. “Bruno wasn't looking for anyone,” he used to say. “He had noticed that people walk more slowly when they are lonely.”",
+      "questions": [
+        {
+          "q": "What did Bruno do every evening?",
+          "options": [
+            "He walked people home",
+            "He slept on platform two",
+            "He waited for his owner to give him food"
+          ],
+          "explanation": "He walked beside passengers who were alone until they reached their door."
+        },
+        {
+          "q": "What did the station master believe?",
+          "options": [
+            "Bruno understood how people felt",
+            "Bruno was afraid of trains",
+            "Bruno wanted to find his owner"
+          ],
+          "explanation": "He thought the dog had noticed that people were lonely."
         }
       ]
     },
@@ -526,6 +760,84 @@
       ]
     },
     {
+      "id": "r-b2-free",
+      "level": "B2",
+      "title": "The Price of Free",
+      "text": "A museum in our city dropped its entrance fee last year, hoping to attract people who had never visited. Numbers rose by forty per cent, and the director was delighted until she looked at the postcodes. Most of the new visits came from the same people, who were simply coming more often. A smaller experiment turned out to matter more. The museum sent two buses on Sundays to districts with poor transport and served soup afterwards. It seems that the ticket had never been the real barrier.",
+      "questions": [
+        {
+          "q": "What did the postcodes reveal?",
+          "options": [
+            "The free entry had mostly helped existing visitors",
+            "Tourists had replaced local people",
+            "The number of visitors had fallen since the fee was dropped"
+          ],
+          "explanation": "Most of the new visits came from the same people coming more often."
+        },
+        {
+          "q": "What was probably the real barrier?",
+          "options": [
+            "Getting there and feeling welcome",
+            "The price of the postcards",
+            "A lack of interest in art"
+          ],
+          "explanation": "Buses and soup did what the free ticket could not."
+        }
+      ]
+    },
+    {
+      "id": "r-b2-sleep",
+      "level": "B2",
+      "title": "The Teenager Is Not Lazy",
+      "text": "Every autumn, parents accuse their teenagers of laziness, and every autumn the same research is quoted in reply. During the teenage years the body clock shifts, so that falling asleep before eleven becomes genuinely difficult. Schools that moved their first lesson from eight to nine reported fewer absences and, in some areas, fewer car accidents. The objections are practical rather than scientific: buses, sports clubs and parents who start work at eight. Nobody doubts that it would help. The question is whose morning should change.",
+      "questions": [
+        {
+          "q": "What are the arguments against a later start about?",
+          "options": [
+            "Organisation",
+            "Doubts about the research",
+            "The behaviour of teenagers at night"
+          ],
+          "explanation": "They are 'practical rather than scientific', such as buses and work."
+        },
+        {
+          "q": "What does the last sentence imply?",
+          "options": [
+            "Any solution will be inconvenient for someone",
+            "Teenagers should decide for themselves",
+            "The research needs to be repeated by the schools"
+          ],
+          "explanation": "If school starts later, buses, clubs or parents have to change instead."
+        }
+      ]
+    },
+    {
+      "id": "r-b2-smell",
+      "level": "B2",
+      "title": "Archive of Lost Smells",
+      "text": "Cecilia collects smells that are about to disappear. Her shelves hold the inside of an old telephone box, a coal cellar and the glue that used to hold school books together. She captures the air, has it analysed in a laboratory and then rebuilds it, molecule by molecule. Visitors react oddly. They look politely at old photographs, but a smell makes them talk, and sometimes weep. “A photograph shows you your grandmother's kitchen,” she says. “A smell puts you back in it, and you are four years old.”",
+      "questions": [
+        {
+          "q": "How do smells differ from photographs, according to Cecilia?",
+          "options": [
+            "They take you back into the past",
+            "They are easier to keep",
+            "They give more exact facts about a place"
+          ],
+          "explanation": "A photograph shows you the kitchen, but a smell 'puts you back in it'."
+        },
+        {
+          "q": "What does she do after capturing the air?",
+          "options": [
+            "She has it analysed and then recreates it",
+            "She sells it to visitors",
+            "She compares it with a photograph of the same room"
+          ],
+          "explanation": "A laboratory analyses it, and she rebuilds it 'molecule by molecule'."
+        }
+      ]
+    },
+    {
       "id": "r-c1-expert",
       "level": "C1",
       "title": "The Curse of Knowledge",
@@ -656,6 +968,84 @@
       ]
     },
     {
+      "id": "r-c1-average",
+      "level": "C1",
+      "title": "Nobody Is Average",
+      "text": "In the late 1940s, the American air force could not work out why its pilots kept losing control of new aircraft. The cockpits had been built around the average pilot of 1926, and it seemed obvious that pilots had simply grown. A young researcher, Gilbert Daniels, measured more than four thousand men and asked a different question: how many of them were close to the average on ten dimensions at once? The answer was none. A seat designed for the average man had been designed for nobody. The remedy, seats and pedals that can be moved, now strikes us as too obvious to need inventing.",
+      "questions": [
+        {
+          "q": "What did Daniels find?",
+          "options": [
+            "No single pilot matched the average in every way",
+            "Pilots had grown much taller",
+            "The measurements of 1926 had been faked"
+          ],
+          "explanation": "Not one of the men was close to the average on all ten dimensions."
+        },
+        {
+          "q": "What is the point of the last sentence?",
+          "options": [
+            "Good solutions soon look self-evident",
+            "Daniels received too much credit",
+            "Modern cockpits are badly designed"
+          ],
+          "explanation": "What had to be discovered then 'now strikes us as too obvious to need inventing'."
+        }
+      ]
+    },
+    {
+      "id": "r-c1-review",
+      "level": "C1",
+      "title": "A Reader's Report",
+      "text": "I read the manuscript in one sitting, which is not entirely a compliment: I was waiting for it to begin. The author writes elegant sentences and evidently knows her islands, their winds and their grudges. Yet for two hundred pages her characters do little but remember. Then, on page 211, the ferry fails to arrive, and the book finds its nerve. The last third is superb. My advice would be to publish it, provided that she is brave enough to start with the ferry.",
+      "questions": [
+        {
+          "q": "What is the reader's main criticism?",
+          "options": [
+            "The story starts too late",
+            "The style is clumsy",
+            "The author knows too little about her setting"
+          ],
+          "explanation": "The characters 'do little but remember' until page 211."
+        },
+        {
+          "q": "What does the reader recommend?",
+          "options": [
+            "Publishing it after a major cut",
+            "Rejecting it until she has written another book",
+            "Printing the manuscript exactly as it is"
+          ],
+          "explanation": "It should be published if she starts with the ferry, which means cutting most of what comes before."
+        }
+      ]
+    },
+    {
+      "id": "r-c1-thanks",
+      "level": "C1",
+      "title": "Against the Thank-You Email",
+      "text": "A colleague of mine ends every exchange with a message that says only “Thanks!”. Multiply it by forty people and five days, and we spend hours each week opening gratitude. An efficiency consultant would abolish it before lunch. I used to agree, until I spent a month in an office where nobody bothered. Nothing was slower, and nothing was wrong exactly, but every request began to feel like an order, and every answer like a favour nobody had noticed. The word carries almost no information. That, I have come to think, is its whole point.",
+      "questions": [
+        {
+          "q": "How did the writer's opinion change?",
+          "options": [
+            "From impatience to appreciation",
+            "From sympathy to anger",
+            "From confusion to indifference"
+          ],
+          "explanation": "The writer used to agree with abolishing it, and then saw what was missing without it."
+        },
+        {
+          "q": "What does the writer mean by the last sentence?",
+          "options": [
+            "The message matters socially, not practically",
+            "People should write longer emails",
+            "The word has lost its meaning through overuse"
+          ],
+          "explanation": "It says almost nothing, and shows that somebody noticed."
+        }
+      ]
+    },
+    {
       "id": "r-c2-silence",
       "level": "C2",
       "title": "The Uses of Silence",
@@ -782,6 +1172,84 @@
             "Indifferent to both their style and their claims"
           ],
           "explanation": "The writer groups their claims 'with the other fictions'."
+        }
+      ]
+    },
+    {
+      "id": "r-c2-footnote",
+      "level": "C2",
+      "title": "A Life in the Footnotes",
+      "text": "History has a habit of putting its most useful people in small print. For eleven years Miss A. Whitlock, “without whose patience these tables could not have been compiled”, appears at the foot of a great astronomer's pages, and then she does not. I went looking for the reason, half hoping for a scandal. What I found was a wage slip, a marriage certificate, and a rule that barred wives from the observatory. The tables after 1911 contain errors that the great man never noticed. He thanked her successor warmly, and by the wrong name.",
+      "questions": [
+        {
+          "q": "Why did Miss Whitlock vanish from the footnotes?",
+          "options": [
+            "She married and was not allowed to stay",
+            "She was caught in a scandal",
+            "She had made errors in the tables"
+          ],
+          "explanation": "A rule 'barred wives from the observatory'."
+        },
+        {
+          "q": "What does the final sentence convey?",
+          "options": [
+            "The astronomer never truly saw his assistants",
+            "The successor deserved no thanks",
+            "The astronomer was growing old and forgetful"
+          ],
+          "explanation": "His thanks were warm, but he did not even know the name."
+        }
+      ]
+    },
+    {
+      "id": "r-c2-weather",
+      "level": "C2",
+      "title": "Talking about the Weather",
+      "text": "Foreigners have long mocked the English for discussing the weather, as though the subject were rain. It is nothing of the kind. “Turned out nice again” is not a report, and anyone who replies with a correction, however accurate, has misread the instrument. The phrase is a hand held out palm upwards: it asks whether you are disposed to talk, and it allows you to decline without either party losing face. That it should require a subject on which disagreement is nearly impossible is not a failure of imagination. It is the design.",
+      "questions": [
+        {
+          "q": "What is the real purpose of such remarks?",
+          "options": [
+            "To offer contact without pressure",
+            "To exchange useful facts",
+            "To hide a dislike of strangers behind politeness"
+          ],
+          "explanation": "The phrase asks 'whether you are disposed to talk' and lets you decline."
+        },
+        {
+          "q": "What does the writer mean by 'misread the instrument'?",
+          "options": [
+            "Taken a social signal for a factual statement",
+            "Used a faulty thermometer",
+            "Judged the weather by the wrong season"
+          ],
+          "explanation": "Someone who corrects the remark has treated it as a report."
+        }
+      ]
+    },
+    {
+      "id": "r-c2-bridge",
+      "level": "C2",
+      "title": "The Bridge That Was Too Quiet",
+      "text": "When the old iron bridge was replaced, engineers were congratulated on having eliminated its notorious hum. Within a year the parish had petitioned for its return. The hum had told fishermen which way the wind was turning, and it had sent three generations of infants to sleep. No survey had recorded any of this, since the consultants had asked residents to list the bridge's defects, and the residents, being obliging people, had listed the noise. One gets the answers one's questions deserve. The new bridge is flawless, and visitors photograph it. Nobody has yet thought of anything to call it.",
+      "questions": [
+        {
+          "q": "Why had the survey missed the value of the hum?",
+          "options": [
+            "It had asked only about faults",
+            "Residents had refused to answer",
+            "The consultants had ignored the residents' replies"
+          ],
+          "explanation": "Residents were asked 'to list the bridge's defects', so they listed the noise."
+        },
+        {
+          "q": "What does the final sentence hint at?",
+          "options": [
+            "People feel no attachment to the new bridge",
+            "The new bridge will soon need a name for the maps",
+            "Visitors dislike the new bridge"
+          ],
+          "explanation": "Not even a nickname has been found, although it is flawless."
         }
       ]
     }

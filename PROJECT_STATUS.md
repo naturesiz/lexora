@@ -364,3 +364,9 @@ Measured in Chromium with a four times slower processor, 400 studied words and 1
 - A new screen opens at its top. Going back returns to the same place, and the Dictionary keeps its search, filter and length.
 - The update notice also appears on the Lasting tab. Radar words no longer run into their meanings. Progress periods and the category filter are translated.
 - Verified: 249 unit tests and 78 Chromium E2E cases. Not tested on a physical iPad. No change to learner data, the schedule or the words of the teaching trial.
+
+## More reading (v0.31.0)
+
+There are 58 reading passages instead of 40, three more at each level: notices, emails, short stories, a review, opinion and history. Each has two questions about details, reasons, tone or what the writer implies. They do not use the words of the running trial. Practice, the mixed exam and the placement test draw from them.
+
+Not verified: physical iPad behavior and review by a bilingual editor.

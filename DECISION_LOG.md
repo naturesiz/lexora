@@ -248,3 +248,7 @@ The packs ship with the app and cannot change afterwards, so checking them on ev
 Load Today before the first render. After a lazy screen has shown its empty fallback, React holds the content back for about 300 ms. Screens that are already loaded therefore render directly.
 
 Preload other screens only from the offline copy, and stop as soon as a new worker appears. A release removes the files of the previous version from the server and, once accepted, from the offline copy.
+
+## v0.31.0 · Split Turkish meanings once
+
+Each question compares the Turkish meanings of its word with the whole bank. The split is now kept in memory, because its cost grew with the bank and pushed a unit test over its time limit on CI. The questions do not change.
