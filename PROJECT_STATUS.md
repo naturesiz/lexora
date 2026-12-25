@@ -347,3 +347,11 @@ Not verified: physical iPad behavior and review by a bilingual editor. Nobody ha
 - Today, Learn, Lasting, Practice, Progress, Dictionary, placement, profiles, session summaries and empty states use them. Word lists and the back of flashcards show the word's memory scene, except for the twenty trial words.
 - Level steps, day dots, coloured level badges and icon tiles.
 - Verified: 246 unit tests, 76 Chromium E2E cases, and screenshots at 820×1180, 1180×820 and 390×844 in light and at 820×1180 in dark. Not tested on a physical iPad.
+
+## More dialogues (v0.29.0)
+
+The Real Life Simulator has 44 dialogues instead of 32, two more at each level. They cover small talk on a train, a shoe shop, a gym, a surprise party, a used car, a job call, a four-day week, a friend's essay, a reference, a rumour at work, an exhibition and a public apology. Each has a cover, feedback in both languages and recordings in both voices.
+
+39 words occurred only in texts without marked words, mainly the short Nature stories, so they were never asked again from a text. They are now in these dialogues. A test requires every word outside the teaching trial to be marked in a story or dialogue.
+
+Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to every new recording.
