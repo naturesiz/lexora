@@ -183,7 +183,7 @@ function TypedInput({ q, result, onSubmit, onHint }: { onHint: () => void; q: Qu
       <form className="typed" onSubmit={(e) => { e.preventDefault(); if (!result && value.trim()) check() }}>
         <input className={`input${state}`} value={value} onChange={(e) => setValue(e.target.value)} disabled={!!result}
           autoFocus autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} lang="en" aria-label={q.instruction} />
-        {!result && <button type="submit" className="btn btn-primary" style={{ height: 56 }} disabled={!value.trim()}>{t('common.check')}</button>}
+        {!result && <button type="submit" className="btn btn-primary" style={{ height: 56, flex: 'none' }} disabled={!value.trim()}>{t('common.check')}</button>}
       </form>
       <div role="status" className="muted">{!result && near && t('question.near', { word: near, n: q.answer.length })}</div>
       {!result && q.meaningHint && (

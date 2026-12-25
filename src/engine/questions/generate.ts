@@ -1,5 +1,5 @@
 import type { Cefr, GrammarItem, ListeningItem, Passage, Word } from '../../content/schema'
-import { CEFR_LEVELS } from '../../content/schema'
+import { CEFR_LEVELS } from '../../content/constants'
 import type { QuestionKind } from '../../db/types'
 import { uid } from '../../lib/id'
 import { pick, sample, shuffle, shuffleOptions, type Rng } from '../random'

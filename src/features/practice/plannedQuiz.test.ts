@@ -1,6 +1,7 @@
 import { newCard, review } from '../../engine/fsrs'
 import { expect, it } from 'vitest'
-import { CEFR_LEVELS, content } from '../../content'
+import { content } from '../../content'
+import { CEFR_LEVELS } from '../../content/constants'
 import { newProfile, newWordState } from '../../db/defaults'
 import { SKILLS, type Attempt, type Skill } from '../../db/types'
 import { buildDailyPlan } from '../../engine/dailyPlan'

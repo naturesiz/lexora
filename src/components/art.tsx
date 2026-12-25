@@ -1,5 +1,6 @@
 import type { CSSProperties, ReactNode } from 'react'
-import { CEFR_LEVELS, type Cefr } from '../content/schema'
+import { CEFR_LEVELS } from '../content/constants'
+import type { Cefr } from '../content/schema'
 
 /** Drawn by scripts/scenes/covers.mjs into public/art. */
 export type ArtName = 'morning' | 'afternoon' | 'evening' | 'done' | 'review' | 'learn' | 'radar' | 'exam' | 'mistakes' | 'map' | 'stories'

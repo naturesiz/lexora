@@ -236,3 +236,11 @@ New words are spread evenly over the levels, so every learner gets some, and the
 ## v0.27.0 · Pictures on every screen
 
 The lessons had drawn scenes while the rest of the app was text. The screens now use pictures from the same script kit, so the app has one style, works offline and needs no image service. Pictures are still, because motion belongs to the word scenes. The twenty trial words show no thumbnail in lists or on flashcards, so the comparison stays fair.
+
+## v0.28.0 · Check content at build time
+
+The packs ship with the app and cannot change afterwards, so checking them on every start only cost time. An invalid pack now stops the build. Backups and imported words are still checked in the app.
+
+Load Today before the first render. After a lazy screen has shown its empty fallback, React holds the content back for about 300 ms. Screens that are already loaded therefore render directly.
+
+Preload other screens only from the offline copy. On a first visit a release in between can remove the old files from the server.

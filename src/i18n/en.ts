@@ -86,7 +86,7 @@ export const en = {
   'common.back': 'Back', 'common.next': 'Next', 'common.done': 'Done', 'common.check': 'Check', 'common.skip': "I don't know", 'common.min': 'min',
   'common.words': 'words', 'common.seeAll': 'See all', 'common.notEnoughData': 'Not enough data yet', 'common.listen': 'Listen', 'common.hint': 'Hint',
   'common.correct': 'Correct', 'common.wrong': 'Not quite', 'common.skipped': 'No problem — here it is', 'common.typo': 'Correct — watch the spelling', 'common.answer': 'Answer', 'common.yourAnswer': 'You chose',
-  'common.confirm': 'Are you sure?', 'common.optional': 'optional', 'common.level': 'Level', 'common.all': 'All', 'common.tryAgain': 'Try again', 'common.finish': 'Finish',
+  'common.confirm': 'Are you sure?', 'common.optional': 'optional', 'common.level': 'Level', 'common.category': 'Category', 'common.days': '{n} days', 'common.weeks': '{n} weeks', 'common.all': 'All', 'common.tryAgain': 'Try again', 'common.finish': 'Finish',
   'skill.vocabulary': 'Vocabulary', 'skill.grammar': 'Grammar', 'skill.reading': 'Reading', 'skill.listening': 'Listening',
   'cat.general': 'General English', 'cat.daily': 'Daily English', 'cat.academic': 'Academic English', 'cat.business': 'Business English', 'cat.travel': 'Travel English',
   'cat.technology': 'Technology', 'cat.science': 'Science', 'cat.ielts': 'IELTS', 'cat.toefl': 'TOEFL', 'cat.grammar': 'English Grammar',

@@ -1,4 +1,5 @@
-import { CATEGORIES, CEFR_LEVELS, type Category, type Cefr, type Word } from '../../content/schema'
+import { CATEGORIES, CEFR_LEVELS } from '../../content/constants'
+import type { Category, Cefr, Word } from '../../content/schema'
 import type { CustomWord } from '../../db/types'
 import { parseCsv, toCsv } from '../../lib/csv'
 

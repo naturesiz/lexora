@@ -21,7 +21,7 @@ const set = useUpdates.setState
 
 // Restrict reloads to idle screens. Another tab activating a worker must never interrupt a lesson.
 export function safeToReload(path: string) {
-  return ['/', '/profiles', '/settings', '/learn', '/practice', '/progress', '/words'].includes(path)
+  return ['/', '/profiles', '/settings', '/learn', '/lasting', '/practice', '/progress', '/words'].includes(path)
 }
 
 export function startUpdates(onReady: () => void) {

@@ -1,8 +1,10 @@
 import { sceneFor, sceneThumb } from '../learn/scenes'
-import { useMemo, useRef, useState } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
+import { memo, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
+import { Link, useLocation, useSearchParams } from 'react-router-dom'
 import { Download, Plus, Search, Star, Upload } from 'lucide-react'
-import { CATEGORIES, CEFR_LEVELS, POS, type Category, type Cefr } from '../../content/schema'
+import { CATEGORIES, CEFR_LEVELS, POS } from '../../content/constants'
+import type { Category, Cefr, Word } from '../../content/schema'
+import type { WordState } from '../../db/types'
 import { addCustomWord, addCustomWords } from '../../db/repo'
 import { learningScore } from '../../engine/learningScore'
 import { SceneThumb } from '../../components/art'
@@ -15,8 +17,12 @@ import { normalizeAnswer } from '../../engine/text'
 import { type ImportIssue, readWordRows, wordsToCsv } from './wordImport'
 
 const PAGE_SIZE = 300
+const FIRST_ROWS = 30
 
 type Filter = 'scenes' | 'all' | 'favorites' | 'mine' | 'learning'
+
+/** The list as the learner left it, for the way back from a word. */
+let left: { visit: string; q: string; filter: Filter; limit: number } | undefined
 
 export default function WordsScreen() {
   const t = useT()
@@ -25,8 +31,12 @@ export default function WordsScreen() {
   const words = useWords(p.id)
   const states = useWordStates(p.id)
   const [params, setParams] = useSearchParams()
-  const [q, setQ] = useState('')
-  const [otherFilter, setFilter] = useState<Filter>('all')
+  const visit = p.id + useLocation().key
+  const [before] = useState(() => left?.visit === visit ? left : undefined)
+  const [typed, setTyped] = useState(before?.q ?? '')
+  // Typing stays fluent while the list follows.
+  const q = useDeferredValue(typed)
+  const [otherFilter, setFilter] = useState<Filter>(before?.filter ?? 'all')
   const [issues, setIssues] = useState<ImportIssue[]>([])
   const [importing, setImporting] = useState(false)
   const [adding, setAdding] = useState(false)
@@ -37,9 +47,10 @@ export default function WordsScreen() {
 
   const filter = params.get('scenes') === '1' ? 'scenes' : otherFilter
   const key = JSON.stringify([p.id, q, filter, level, cat])
-  const [page, setPage] = useState({ key, limit: PAGE_SIZE })
+  const [page, setPage] = useState({ key, limit: before?.limit ?? PAGE_SIZE })
   if (page.key !== key) setPage({ key, limit: PAGE_SIZE })
   const limit = page.limit
+  useEffect(() => { left = { visit, q, filter: otherFilter, limit } }, [visit, q, otherFilter, limit])
 
   const list = useMemo(() => {
     if (!words || !states) return []
@@ -104,7 +115,7 @@ export default function WordsScreen() {
       <div className="stack-sm">
         <div className="row" style={{ position: 'relative' }}>
           <Search size={18} className="subtle" style={{ position: 'absolute', left: 14 }} />
-          <input className="input" style={{ paddingLeft: 42 }} placeholder={t('words.search')} value={q} onChange={(e) => setQ(e.target.value)} aria-label={t('words.search')} type="search" />
+          <input className="input" style={{ paddingLeft: 42 }} placeholder={t('words.search')} value={typed} onChange={(e) => setTyped(e.target.value)} aria-label={t('words.search')} type="search" />
         </div>
         <div className="row wrap" style={{ gap: 6 }}>
           {(['all', 'scenes', 'favorites', 'learning', 'mine'] as const).map((f) => (
@@ -119,8 +130,8 @@ export default function WordsScreen() {
             <option value="">{t('common.level')}: {t('common.all')}</option>
             {CEFR_LEVELS.map((l) => <option key={l} value={l}>{l}</option>)}
           </select>
-          <select className="select" style={{ width: 'auto', minHeight: 32, height: 32, padding: '0 10px', fontSize: 14, borderRadius: 999 }} value={cat ?? ''} onChange={(e) => setParam('cat', e.target.value || null)} aria-label="Category">
-            <option value="">{t('common.all')}</option>
+          <select className="select" style={{ width: 'auto', minHeight: 32, height: 32, padding: '0 10px', fontSize: 14, borderRadius: 999 }} value={cat ?? ''} onChange={(e) => setParam('cat', e.target.value || null)} aria-label={t('common.category')}>
+            <option value="">{t('common.category')}: {t('common.all')}</option>
             {CATEGORIES.filter((c) => c !== 'grammar').map((c) => <option key={c} value={c}>{t(`cat.${c}`)}</option>)}
           </select>
           <span className="subtle num" style={{ fontSize: 'var(--text-xs)', marginLeft: 'auto' }}>{t('words.count', { n: list.length })}</span>
@@ -130,26 +141,7 @@ export default function WordsScreen() {
       <section className="card" style={{ paddingTop: 'var(--space-2)', paddingBottom: 'var(--space-2)' }}>
         {list.length === 0 ? <EmptyState>{t('words.none')}</EmptyState> : (
           <div className="list">
-            {list.slice(0, limit).map((w) => {
-              const s = states.get(w.id)
-              const thumb = sceneThumb(w)
-              const score = s?.introducedAt ? learningScore(s).score : null
-              return (
-                <Link key={w.id} to={`/words/${encodeURIComponent(w.id)}`} className="list-row list-row-link">
-                  {thumb && <SceneThumb id={thumb} />}
-                  <div className="grow" style={{ minWidth: 0 }}>
-                    <div className="row" style={{ gap: 8 }}>
-                      <strong>{w.word}</strong>
-                      {s?.favorite && <Star size={13} fill="var(--c-accent)" color="var(--c-accent)" />}
-                      {w.id.startsWith('u-') && <span className="badge">{t('words.mine')}</span>}
-                    </div>
-                    <div className="muted" style={{ fontSize: 'var(--text-sm)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{w.tr}</div>
-                  </div>
-                  {score != null && <span className="num subtle" style={{ fontSize: 'var(--text-xs)' }}>{score}</span>}
-                  <LevelBadge level={w.level} />
-                </Link>
-              )
-            })}
+            <WordRows list={list} states={states} limit={limit} />
             {limit < list.length && (
               <button className="btn btn-secondary" onClick={() => setPage({ key, limit: limit + PAGE_SIZE })}>{t('words.more')}</button>
             )}
@@ -160,6 +152,36 @@ export default function WordsScreen() {
     </div>
   )
 }
+
+/** The first screenful appears at once. React adds the rest in the background and stays ready for a tap. */
+const WordRows = memo(function WordRows({ list, states, limit }: { list: Word[]; states: Map<string, WordState>; limit: number }) {
+  const t = useT()
+  const shown = useDeferredValue(limit, FIRST_ROWS)
+  return (
+    <>
+      {list.slice(0, shown).map((w) => {
+        const s = states.get(w.id)
+        const thumb = sceneThumb(w)
+        const score = s?.introducedAt ? learningScore(s).score : null
+        return (
+          <Link key={w.id} to={`/words/${encodeURIComponent(w.id)}`} className="list-row list-row-link">
+            {thumb && <SceneThumb id={thumb} />}
+            <div className="grow" style={{ minWidth: 0 }}>
+              <div className="row" style={{ gap: 8 }}>
+                <strong>{w.word}</strong>
+                {s?.favorite && <Star size={13} fill="var(--c-accent)" color="var(--c-accent)" />}
+                {w.id.startsWith('u-') && <span className="badge">{t('words.mine')}</span>}
+              </div>
+              <div className="muted" style={{ fontSize: 'var(--text-sm)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{w.tr}</div>
+            </div>
+            {score != null && <span className="num subtle" style={{ fontSize: 'var(--text-xs)' }}>{score}</span>}
+            <LevelBadge level={w.level} />
+          </Link>
+        )
+      })}
+    </>
+  )
+})
 
 function AddWordDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   const t = useT()
@@ -184,7 +206,7 @@ function AddWordDialog({ open, onClose }: { open: boolean; onClose: () => void }
         <div className="grid grid-3" style={{ gridTemplateColumns: 'repeat(3, 1fr)', gap: 8 }}>
           <select className="select" value={f.pos} onChange={(e) => set('pos', e.target.value)} aria-label={t('words.form.pos')}>{POS.map((x) => <option key={x} value={x}>{t(`pos.${x}`)}</option>)}</select>
           <select className="select" value={f.level} onChange={(e) => set('level', e.target.value)} aria-label={t('common.level')}>{CEFR_LEVELS.map((l) => <option key={l}>{l}</option>)}</select>
-          <select className="select" value={f.category} onChange={(e) => set('category', e.target.value)} aria-label="Category">{CATEGORIES.filter((c) => c !== 'grammar').map((c) => <option key={c} value={c}>{t(`cat.${c}`)}</option>)}</select>
+          <select className="select" value={f.category} onChange={(e) => set('category', e.target.value)} aria-label={t('common.category')}>{CATEGORIES.filter((c) => c !== 'grammar').map((c) => <option key={c} value={c}>{t(`cat.${c}`)}</option>)}</select>
         </div>
         <div className="row" style={{ justifyContent: 'flex-end' }}>
           <button type="button" className="btn btn-ghost" onClick={onClose}>{t('common.cancel')}</button>

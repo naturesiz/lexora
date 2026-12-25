@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { ChevronRight } from 'lucide-react'
 import { Art } from '../../components/art'
 import { content } from '../../content/study'
-import { CEFR_LEVELS } from '../../content/schema'
+import { CEFR_LEVELS } from '../../content/constants'
 import { PageHeader, LevelBadge } from '../../components/ui'
 import { useLang, useProfile, useT } from '../../state/hooks'
 

@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { lazy, Suspense, useEffect, type ReactNode } from 'react'
+import { Suspense, useEffect, type ReactNode } from 'react'
 import { HashRouter, Navigate, Outlet, Route, Routes } from 'react-router-dom'
 import { ProfileContext, useActiveProfile } from '../state/hooks'
 import { useApp } from '../state/app'
@@ -10,32 +10,13 @@ import { useRecordingDownload } from './useRecordingDownload'
 import { SettingsPanel } from './SettingsPanel'
 import { PwaPrompt } from './PwaPrompt'
 import { db, requestPersistentStorage } from '../db/db'
+import {
+  ExamScreen, KnowledgeMapScreen, LastingScreen, LastingSession, LearnScreen, LearnSession, MistakeLab, NatureWriting,
+  OnboardingScreen, PlacementSession, PracticeScreen, ProgressScreen, QuizSession, RadarScreen, ReviewSession,
+  SettingsScreen, SimulatorScreen, StoriesScreen, TodayScreen, WelcomeScreen, WordScreen, WordsScreen, usePreload,
+} from './screens'
+import { ScrollMemory } from './ScrollMemory'
 import { ProfilesScreen } from '../features/profiles/ProfilesScreen'
-
-const OnboardingScreen = lazy(() => import('../features/profiles/OnboardingScreen').then(m => ({ default: m.OnboardingScreen })))
-const WelcomeScreen = lazy(() => import('../features/profiles/WelcomeScreen').then(m => ({ default: m.WelcomeScreen })))
-const TodayScreen = lazy(() => import('../features/today/TodayScreen').then(m => ({ default: m.TodayScreen })))
-const LearnScreen = lazy(() => import('../features/learn/LearnScreen').then(m => ({ default: m.LearnScreen })))
-const NatureWriting = lazy(() => import('../features/learn/NatureWriting'))
-const LearnSession = lazy(() => import('../features/learn/LearnSession').then(m => ({ default: m.LearnSession })))
-const ReviewSession = lazy(() => import('../features/learn/ReviewSession').then(m => ({ default: m.ReviewSession })))
-const PlacementSession = lazy(() => import('../features/placement/PlacementSession').then(m => ({ default: m.PlacementSession })))
-const QuizSession = lazy(() => import('../features/practice/QuizSession').then(m => ({ default: m.QuizSession })))
-
-// Secondary screens are code-split to keep first load fast.
-const LastingScreen = lazy(() => import('../features/lasting/LastingScreen'))
-const LastingSession = lazy(() => import('../features/lasting/LastingSession'))
-const PracticeScreen = lazy(() => import('../features/practice/PracticeScreen'))
-const MistakeLab = lazy(() => import('../features/practice/MistakeLab'))
-const RadarScreen = lazy(() => import('../features/practice/RadarScreen'))
-const KnowledgeMapScreen = lazy(() => import('../features/practice/KnowledgeMapScreen'))
-const ExamScreen = lazy(() => import('../features/practice/ExamScreen'))
-const StoriesScreen = lazy(() => import('../features/practice/StoriesScreen'))
-const SimulatorScreen = lazy(() => import('../features/practice/SimulatorScreen'))
-const ProgressScreen = lazy(() => import('../features/progress/ProgressScreen'))
-const WordsScreen = lazy(() => import('../features/words/WordsScreen'))
-const WordScreen = lazy(() => import('../features/words/WordScreen'))
-const SettingsScreen = lazy(() => import('../features/settings/SettingsScreen'))
 
 /** Guards routes that need an active profile; waits for IndexedDB before deciding. */
 function RequireProfile() {
@@ -61,11 +42,13 @@ function ActiveProfile({ children }: { children: ReactNode }) {
 
 export function App() {
   useEffect(() => { void requestPersistentStorage() }, [])
+  usePreload()
   return (
     <ErrorBoundary>
       <ActiveProfile>
         <HashRouter>
           <PwaPrompt />
+          <ScrollMemory />
           <Suspense fallback={null}>
             <Routes>
               <Route path="/profiles" element={<ProfilesScreen />} />

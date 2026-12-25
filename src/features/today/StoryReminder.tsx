@@ -2,17 +2,17 @@ import { Link } from 'react-router-dom'
 import { ChevronRight, Lightbulb } from 'lucide-react'
 import { Tile } from '../../components/art'
 import { content } from '../../content/study'
+import type { WordState } from '../../db/types'
 import { groupTexts, storyMarks } from '../../engine/storyRecall'
-import { useProfile, useT, useWordStates } from '../../state/hooks'
+import { useProfile, useT } from '../../state/hooks'
 import { useTextHistory } from '../practice/textHistory'
 
 /** The story that has waited longest for its words to be written from memory. */
-export function StoryReminder() {
+export function StoryReminder({ states }: { states: Map<string, WordState> }) {
   const t = useT()
   const p = useProfile()
-  const states = useWordStates(p.id)
   const history = useTextHistory(p.id)
-  const story = states && history && groupTexts(content.stories, storyMarks, states, history, Date.now()).due[0]
+  const story = history && groupTexts(content.stories, storyMarks, states, history, Date.now()).due[0]
   if (!story) return null
   return (
     <Link to={`/practice/stories/${story.id}`} className="list-row list-row-link">

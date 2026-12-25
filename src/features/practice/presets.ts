@@ -1,5 +1,6 @@
 import { content } from '../../content'
-import { CEFR_LEVELS, type Cefr, type Word } from '../../content/schema'
+import { CEFR_LEVELS } from '../../content/constants'
+import type { Cefr, Word } from '../../content/schema'
 import type { Attempt, Profile, Skill, WordState } from '../../db/types'
 import { lastWordKinds } from '../../engine/lastWordKinds'
 import { adaptiveReviewKinds } from '../../engine/learningLoop'

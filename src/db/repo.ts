@@ -172,11 +172,11 @@ export async function setSuspended(profileId: string, wordId: string, suspended:
   }))
 }
 
+export const isDue = (s: WordState, now: number) => (s.status === 'review' || s.status === 'learning') && s.due >= 0 && s.due <= now
+
 export async function dueStates(profileId: string, until = Date.now()): Promise<WordState[]> {
-  return db.wordStates
-    .where('[profileId+due]').between([profileId, 0], [profileId, until], true, true)
-    .filter((s) => s.status === 'review' || s.status === 'learning')
-    .toArray()
+  const rows = await db.wordStates.where('[profileId+due]').between([profileId, 0], [profileId, until], true, true).toArray()
+  return rows.filter(s => isDue(s, until))
 }
 
 /* ------------------------------------------------------------------ answers & reviews */

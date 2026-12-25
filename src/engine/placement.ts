@@ -1,5 +1,5 @@
 import type { Cefr } from '../content/schema'
-import { CEFR_LEVELS } from '../content/schema'
+import { CEFR_LEVELS } from '../content/constants'
 import type { Skill } from '../db/types'
 
 /**
