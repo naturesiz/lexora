@@ -252,3 +252,11 @@ Preload other screens only from the offline copy, and stop as soon as a new work
 ## v0.31.0 · Split Turkish meanings once
 
 Each question compares the Turkish meanings of its word with the whole bank. The split is now kept in memory, because its cost grew with the bank and pushed a unit test over its time limit on CI. The questions do not change.
+
+## v0.32.0 · Seven-day sets beside the Lasting tab
+
+The Lasting tab waits 1, 3 and 7 days and asks each word on its own. The owner asked for the same three words on seven days in a row, which needs a shared day for the group and content for each day. It is therefore a separate schedule (`WordState.week`), not another setting of the Lasting tab.
+
+Writing comes before the text of the day, because the text shows the answers. A missed word is repeated within the writing part for the same reason.
+
+The words of a group carry the same `group` key, so profile deletion, reset and backup need no new table.

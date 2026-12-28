@@ -125,3 +125,7 @@ On iPad, check that the backup file can be saved to Files from the installed app
 ## v0.25.0 follow-up
 
 On iPad, check the six tabs at enlarged text size and a full session offline. After ten delayed answers, compare the first-try result with Nature's day-one and day-seven recall before promoting the method.
+
+## v0.32.0 follow-up
+
+Decide whether a running seven-day set replaces the daily new words. Write a second set for each level. On iPad, check a full day offline. Have a bilingual editor read the 42 episodes.

@@ -1,6 +1,6 @@
 import { CEFR_LEVELS } from './constants'
 import type {
-  Cefr, ContentPack, GrammarItem, GrammarTopic, ListeningItem, Passage, Scenario, Story, Word,
+  Cefr, ContentPack, GrammarItem, GrammarTopic, ListeningItem, Passage, Scenario, Story, WeekSet, Word,
 } from './schema'
 
 export interface ContentRegistry {
@@ -13,6 +13,7 @@ export interface ContentRegistry {
   listening: ListeningItem[]
   stories: Story[]
   scenarios: Scenario[]
+  weeks: WeekSet[]
   errors: string[]
 }
 
@@ -20,7 +21,7 @@ export interface ContentRegistry {
 export function buildRegistry(sources: Record<string, ContentPack>): ContentRegistry {
   const reg: ContentRegistry = {
     packs: [], words: [], wordById: new Map(), grammarTopics: [], grammarItems: [],
-    passages: [], listening: [], stories: [], scenarios: [], errors: [],
+    passages: [], listening: [], stories: [], scenarios: [], weeks: [], errors: [],
   }
   for (const [path, pack] of Object.entries(sources).sort(([a], [b]) => a.localeCompare(b))) {
     reg.packs.push(pack)
@@ -40,6 +41,7 @@ export function buildRegistry(sources: Record<string, ContentPack>): ContentRegi
       case 'listening': reg.listening.push(...pack.items); break
       case 'stories': reg.stories.push(...pack.stories); break
       case 'scenarios': reg.scenarios.push(...pack.scenarios); break
+      case 'weeks': reg.weeks.push(...pack.sets); break
     }
   }
   const levelOrder = (l: Cefr) => CEFR_LEVELS.indexOf(l)

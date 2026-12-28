@@ -11,6 +11,7 @@ import { CEFR_LEVELS } from '../../content/constants'
 import { content } from '../../content/study'
 import { BackupReminder } from './BackupReminder'
 import { LastingReminder } from '../lasting/LastingReminder'
+import { WeekCard } from '../week/WeekCard'
 import { StoryReminder } from './StoryReminder'
 import type { TFn } from '../../i18n'
 
@@ -76,6 +77,8 @@ export function TodayScreen() {
         </div>
         <Art name={!next ? 'done' : hour < 12 ? 'morning' : hour < 18 ? 'afternoon' : 'evening'} />
       </section>
+
+      <WeekCard states={d.states} />
 
       <BackupReminder p={p} states={d.states} />
 

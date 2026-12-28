@@ -1,0 +1,633 @@
+{
+ "id": "weeks-core",
+ "kind": "weeks",
+ "title": "Seven-day sets",
+ "version": 1,
+ "license": "Original LEXORA content, CC BY 4.0",
+ "sets": [
+  {
+   "id": "w-little-key",
+   "level": "A1",
+   "title": "The Little Key",
+   "titleTr": "Küçük Anahtar",
+   "words": [
+    "key",
+    "garden",
+    "dark"
+   ],
+   "days": [
+    {
+     "text": "Mia has a new house. The house has a big {garden}. One evening it is {dark}, and she sees something small under a tree. It is an old {key}.",
+     "tr": "Mia'nın yeni bir evi var. Evin büyük bir bahçesi var. Bir akşam hava karanlık ve Mia bir ağacın altında küçük bir şey görüyor. Bu eski bir anahtar.",
+     "question": {
+      "q": "Where is the key?",
+      "options": [
+       "Under a tree",
+       "In the kitchen",
+       "On a table"
+      ],
+      "explanation": "She sees something small under a tree. It is an old key."
+     }
+    },
+    {
+     "text": "In the morning, Mia shows the {key} to her brother Tom. They try all the doors in the house, but it opens nothing. Then they look in the {garden} for an hour. It gets {dark}, and they go in.",
+     "tr": "Sabah Mia anahtarı kardeşi Tom'a gösteriyor. Evdeki bütün kapıları deniyorlar ama anahtar hiçbirini açmıyor. Sonra bir saat bahçeye bakıyorlar. Hava kararıyor ve içeri giriyorlar.",
+     "question": {
+      "q": "What does the key open in the house?",
+      "options": [
+       "Nothing",
+       "The front door",
+       "Tom's room"
+      ],
+      "explanation": "They try all the doors in the house, but it opens nothing."
+     }
+    },
+    {
+     "text": "It is raining today, so the {garden} is wet. Mia and Tom stay at home and look at old photos. In one photo, a woman has the same {key} in her hand. Behind her there is a small door in a {dark} wall.",
+     "tr": "Bugün yağmur yağıyor, bu yüzden bahçe ıslak. Mia ve Tom evde kalıp eski fotoğraflara bakıyor. Bir fotoğrafta bir kadının elinde aynı anahtar var. Arkasında, koyu renkli bir duvarda küçük bir kapı var.",
+     "question": {
+      "q": "What is behind the woman in the photo?",
+      "options": [
+       "A small door",
+       "A red car",
+       "A big dog"
+      ],
+      "explanation": "Behind her there is a small door."
+     }
+    },
+    {
+     "text": "The next day, they look for the small door. They walk to the end of the {garden} and move some old plants. Tom sees the {dark} wall and the little door. But the {key} is in the house, and dinner is ready.",
+     "tr": "Ertesi gün küçük kapıyı arıyorlar. Bahçenin sonuna yürüyüp birkaç eski bitkiyi kenara çekiyorlar. Tom koyu renkli duvarı ve küçük kapıyı görüyor. Ama anahtar evde ve akşam yemeği hazır.",
+     "question": {
+      "q": "Why don't they open the door now?",
+      "options": [
+       "The key is in the house",
+       "The door is too small",
+       "They don't like the door"
+      ],
+      "explanation": "They find the door, but the key is in the house."
+     }
+    },
+    {
+     "text": "After school, they run to the end of the {garden}. Mia puts the {key} in the door, and it opens. The little room is very {dark}. They need a light.",
+     "tr": "Okuldan sonra bahçenin sonuna koşuyorlar. Mia anahtarı kapıya takıyor ve kapı açılıyor. Küçük oda çok karanlık. Bir ışığa ihtiyaçları var.",
+     "question": {
+      "q": "What do they need?",
+      "options": [
+       "A light",
+       "A new key",
+       "A chair"
+      ],
+      "explanation": "The room is very dark, so they need a light."
+     }
+    },
+    {
+     "text": "Tom brings his phone, and now the room is not {dark}. They see a table, two chairs and a box of old books. There is a name on the box: Rose. Mia closes the door and puts the {key} in her bag. They walk back through the {garden} and talk about Rose.",
+     "tr": "Tom telefonunu getiriyor ve oda artık karanlık değil. Bir masa, iki sandalye ve bir kutu eski kitap görüyorlar. Kutunun üstünde bir isim var: Rose. Mia kapıyı kapatıp anahtarı çantasına koyuyor. Bahçeden geri yürüyor ve Rose hakkında konuşuyorlar.",
+     "question": {
+      "q": "What is in the box?",
+      "options": [
+       "Old books",
+       "Toys for a child",
+       "Shoes"
+      ],
+      "explanation": "They see a box of old books."
+     }
+    },
+    {
+     "text": "An old woman comes to the house today. Her name is Rose, and she lived here many years ago. Mia gives her the little {key}. They walk through the {garden} together and open the door. Rose has a lamp in her hand, so the room is not {dark}. She sits down, opens a book and smiles.",
+     "tr": "Bugün eve yaşlı bir kadın geliyor. Adı Rose ve yıllar önce burada yaşamış. Mia ona küçük anahtarı veriyor. Birlikte bahçeden yürüyüp kapıyı açıyorlar. Rose'un elinde bir lamba var, bu yüzden oda karanlık değil. Rose oturuyor, bir kitap açıyor ve gülümsüyor.",
+     "question": {
+      "q": "Who is Rose?",
+      "options": [
+       "She lived in the house before",
+       "She is Mia's teacher",
+       "She is Tom's mother"
+      ],
+      "explanation": "Rose lived in this house many years ago."
+     }
+    }
+   ]
+  },
+  {
+   "id": "w-strange-messages",
+   "level": "A2",
+   "title": "Strange Messages",
+   "titleTr": "Tuhaf Mesajlar",
+   "words": [
+    "message",
+    "neighbour",
+    "strange"
+   ],
+   "days": [
+    {
+     "text": "Leo lives in a flat on the third floor. On Monday morning he finds a {message} under his door. It says only: Thursday, seven o'clock. Leo thinks this is very {strange}. He asks his {neighbour} Mrs Hill, but she doesn't know anything.",
+     "tr": "Leo üçüncü katta bir dairede yaşıyor. Pazartesi sabahı kapısının altında bir mesaj buluyor. Yalnızca şu yazıyor: Perşembe, saat yedi. Leo bunun çok tuhaf olduğunu düşünüyor. Komşusu Bayan Hill'e soruyor ama o hiçbir şey bilmiyor.",
+     "question": {
+      "q": "What does Leo learn from the paper?",
+      "options": [
+       "A day and a time",
+       "The name of a new friend",
+       "An address"
+      ],
+      "explanation": "The paper says only: Thursday, seven o'clock."
+     }
+    },
+    {
+     "text": "On Tuesday there is a second {message}, and it asks him to bring a chair. Leo reads it twice and laughs. Then his {neighbour} comes out with a paper in her hand too. Hers asks for a cake, and that is even more {strange}.",
+     "tr": "Salı günü ikinci bir mesaj var ve ondan bir sandalye getirmesini istiyor. Leo mesajı iki kez okuyup gülüyor. Sonra komşusu da elinde bir kâğıtla dışarı çıkıyor. Onunki bir pasta istiyor ve bu daha da tuhaf.",
+     "question": {
+      "q": "What must Mrs Hill bring?",
+      "options": [
+       "A cake",
+       "A chair",
+       "A paper"
+      ],
+      "explanation": "Leo must bring a chair, and Mrs Hill must bring a cake."
+     }
+    },
+    {
+     "text": "Leo wants to know who writes these papers. He looks at the last {message} again and sees blue paint on it. Nobody in the building paints, so that is {strange}. Then he remembers that a new {neighbour} moved in last week.",
+     "tr": "Leo bu kâğıtları kimin yazdığını öğrenmek istiyor. Son mesaja yeniden bakıyor ve üzerinde mavi boya görüyor. Binada kimse boya yapmıyor, bu yüzden bu tuhaf. Sonra geçen hafta yeni bir komşunun taşındığını hatırlıyor.",
+     "question": {
+      "q": "What does Leo see on the paper?",
+      "options": [
+       "Blue paint",
+       "The name of a man",
+       "Coffee"
+      ],
+      "explanation": "He sees blue paint on the paper."
+     }
+    },
+    {
+     "text": "Leo goes up to the fifth floor and knocks. He hears a {strange} noise inside, like a heavy table on the floor. The new {neighbour} opens the door a little and says he is busy. Before the door closes, Leo sees a {message} on the table, ready for the next flat.",
+     "tr": "Leo beşinci kata çıkıp kapıyı çalıyor. İçeriden tuhaf bir ses duyuyor, yerde sürüklenen ağır bir masa gibi. Yeni komşu kapıyı biraz aralayıp meşgul olduğunu söylüyor. Kapı kapanmadan önce Leo masanın üstünde, sıradaki daire için hazır bir mesaj görüyor.",
+     "question": {
+      "q": "How does Leo know that the new man writes the papers?",
+      "options": [
+       "He sees another one on the table",
+       "The man tells him in the evening",
+       "Mrs Hill tells him"
+      ],
+      "explanation": "He sees another paper on the table, ready for the next flat."
+     }
+    },
+    {
+     "text": "On Wednesday Leo tells Mrs Hill everything. She doesn't think it is {strange} any more. She says that the man is new here and perhaps wants to meet every {neighbour}. That evening they write a {message} for him: we will be there.",
+     "tr": "Çarşamba günü Leo her şeyi Bayan Hill'e anlatıyor. Bayan Hill bunu artık tuhaf bulmuyor. Adamın burada yeni olduğunu ve belki de bütün komşularla tanışmak istediğini söylüyor. O akşam ona bir mesaj yazıyorlar: Orada olacağız.",
+     "question": {
+      "q": "What does Mrs Hill think?",
+      "options": [
+       "The man wants to meet people",
+       "The man is angry with everyone",
+       "The man needs money"
+      ],
+      "explanation": "She thinks he is new and wants to meet the people in the building."
+     }
+    },
+    {
+     "text": "It is Thursday, and Leo carries a chair up the stairs. He sees people from every floor, and each of them has a {message} in their hand. One {neighbour} has some orange juice, and another has a guitar. It feels {strange} but nice to walk up together.",
+     "tr": "Bugün perşembe ve Leo merdivenlerden yukarı bir sandalye taşıyor. Her kattan insan görüyor ve hepsinin elinde bir mesaj var. Bir komşuda portakal suyu, bir başkasında gitar var. Birlikte yukarı yürümek tuhaf ama güzel geliyor.",
+     "question": {
+      "q": "Who goes up the stairs?",
+      "options": [
+       "People from every floor",
+       "Only Leo",
+       "Leo and his family"
+      ],
+      "explanation": "He sees people from every floor."
+     }
+    },
+    {
+     "text": "At seven o'clock the man opens his door, and the walls inside are bright blue. He was too shy to knock, so he sent a {message} to everyone. They eat cake, listen to the guitar and talk until ten. Leo goes home happy because he now knows every {neighbour} by name. A quiet evening alone feels {strange} to him now.",
+     "tr": "Saat yedide adam kapısını açıyor ve içerideki duvarlar parlak mavi. Kapıları çalmaya utandığı için herkese bir mesaj göndermiş. Pasta yiyor, gitar dinliyor ve ona kadar konuşuyorlar. Leo artık her komşusunu adıyla tanıdığı için eve mutlu dönüyor. Tek başına sessiz bir akşam ona artık tuhaf geliyor.",
+     "question": {
+      "q": "Why did the man write to everyone?",
+      "options": [
+       "He was too shy to knock",
+       "He lost his phone",
+       "The building was noisy"
+      ],
+      "explanation": "He was too shy to knock on the doors."
+     }
+    }
+   ]
+  },
+  {
+   "id": "w-first-page",
+   "level": "B1",
+   "title": "The First Page",
+   "titleTr": "İlk Sayfa",
+   "words": [
+    "deadline",
+    "manage",
+    "nervous"
+   ],
+   "days": [
+    {
+     "text": "Elif has just joined the school magazine, and her first job is to interview a famous cook. The {deadline} is next Monday, so she has seven days. She has never interviewed anyone before, and she feels {nervous}. Still, she {manages} to write ten good questions before bed.",
+     "tr": "Elif okul dergisine yeni katıldı ve ilk görevi ünlü bir aşçıyla röportaj yapmak. Son teslim tarihi gelecek pazartesi, yani yedi günü var. Daha önce hiç kimseyle röportaj yapmadı ve gergin hissediyor. Yine de yatmadan önce on iyi soru yazmayı başarıyor.",
+     "question": {
+      "q": "Why is this job hard for Elif?",
+      "options": [
+       "She has never done an interview",
+       "She doesn't like the famous cook",
+       "She has no questions"
+      ],
+      "explanation": "She has never interviewed anyone before."
+     }
+    },
+    {
+     "text": "On Tuesday she calls the restaurant, but nobody answers. She tries four times and finally {manages} to speak to the cook's assistant. The cook is travelling until Saturday, only two days before the {deadline}. Elif tries not to sound {nervous} and asks for ten minutes on Saturday.",
+     "tr": "Salı günü restoranı arıyor ama kimse açmıyor. Dört kez deniyor ve sonunda aşçının yardımcısıyla konuşmayı başarıyor. Aşçı cumartesiye kadar seyahatte, yani son teslim tarihinden yalnızca iki gün önce dönüyor. Elif gergin görünmemeye çalışarak cumartesi için on dakika istiyor.",
+     "question": {
+      "q": "What is the problem?",
+      "options": [
+       "The cook is away until Saturday",
+       "The cook doesn't give interviews",
+       "The restaurant is closed for good"
+      ],
+      "explanation": "The cook is travelling until Saturday."
+     }
+    },
+    {
+     "text": "Her friend Can offers to help her practise. He plays the cook and gives very short answers, which makes her {nervous}. After an hour she {manages} to keep the conversation going without looking at her notes. Can asks about the {deadline}, and she says that she will write everything on Sunday.",
+     "tr": "Arkadaşı Can, pratik yapmasına yardım etmeyi teklif ediyor. Aşçıyı oynuyor ve çok kısa cevaplar veriyor, bu da Elif'i geriyor. Bir saat sonra Elif notlarına bakmadan konuşmayı sürdürmeyi başarıyor. Can son teslim tarihini soruyor, Elif de her şeyi pazar günü yazacağını söylüyor.",
+     "question": {
+      "q": "How does Can help?",
+      "options": [
+       "He pretends to be the cook",
+       "He writes the questions for her",
+       "He calls the restaurant"
+      ],
+      "explanation": "Can plays the cook, so Elif can practise."
+     }
+    },
+    {
+     "text": "On Thursday the editor sends everyone some bad news. The printer needs the pages early, so the {deadline} is now Sunday evening. Elif reads this on the bus and gets so {nervous} that she misses her stop. She doesn't know how she will {manage} everything in one day.",
+     "tr": "Perşembe günü editör herkese kötü bir haber gönderiyor. Matbaanın sayfalara erken ihtiyacı var, bu yüzden son teslim tarihi artık pazar akşamı. Elif bunu otobüste okuyor ve o kadar geriliyor ki ineceği durağı kaçırıyor. Her şeyi bir günde nasıl yöneteceğini bilmiyor.",
+     "question": {
+      "q": "What has changed?",
+      "options": [
+       "She has less time",
+       "She must interview another cook",
+       "The magazine is cancelled"
+      ],
+      "explanation": "The pages are needed on Sunday evening instead of Monday."
+     }
+    },
+    {
+     "text": "On Friday she makes a new plan. She uses old articles about the cook and {manages} to finish the introduction before the interview. With half a page ready, she is less {nervous}. If tomorrow goes well, she can still meet the {deadline}.",
+     "tr": "Cuma günü yeni bir plan yapıyor. Aşçı hakkındaki eski yazıları kullanıp girişi röportajdan önce bitirmeyi başarıyor. Yarım sayfa hazır olunca daha az gergin. Yarın iyi geçerse son teslim tarihine hâlâ yetişebilir.",
+     "question": {
+      "q": "What does she do before the interview?",
+      "options": [
+       "She writes the introduction",
+       "She asks for more time",
+       "She meets the cook"
+      ],
+      "explanation": "She finishes the introduction by using old articles."
+     }
+    },
+    {
+     "text": "On Saturday the cook arrives late and looks tired. Elif's hands shake, but he says that he was {nervous} before his first interview too. They talk for an hour instead of ten minutes, and she {manages} to ask every question. On the way home she remembers the {deadline} and starts writing on the bus.",
+     "tr": "Cumartesi günü aşçı geç geliyor ve yorgun görünüyor. Elif'in elleri titriyor ama aşçı, ilk röportajından önce kendisinin de gergin olduğunu söylüyor. On dakika yerine bir saat konuşuyorlar ve Elif her soruyu sormayı başarıyor. Eve dönerken son teslim tarihini hatırlıyor ve otobüste yazmaya başlıyor.",
+     "question": {
+      "q": "What does the cook tell Elif?",
+      "options": [
+       "He once felt the same way",
+       "He has only ten minutes",
+       "He doesn't like her questions"
+      ],
+      "explanation": "He says that he was nervous before his first interview too."
+     }
+    },
+    {
+     "text": "On Sunday Elif's laptop stops working at four o'clock. She borrows her mother's computer, types fast and {manages} to finish the article at half past seven. She sends it thirty minutes before the {deadline}. The editor answers at once, but Elif is too {nervous} to open the e-mail. Can opens it for her and starts to laugh. Her story will be on the first page.",
+     "tr": "Pazar günü saat dörtte Elif'in dizüstü bilgisayarı bozuluyor. Annesinin bilgisayarını ödünç alıyor, hızlı yazıyor ve yazıyı yedi buçukta bitirmeyi başarıyor. Yazıyı teslim saatinden otuz dakika önce gönderiyor. Editör hemen cevap veriyor ama Elif e-postayı açamayacak kadar gergin. E-postayı onun yerine Can açıyor ve gülmeye başlıyor. Yazısı ilk sayfada olacak.",
+     "question": {
+      "q": "What is the good news?",
+      "options": [
+       "Her story goes on the first page",
+       "She gets a new laptop",
+       "She has one more week"
+      ],
+      "explanation": "The editor will put her story on the first page."
+     }
+    }
+   ]
+  },
+  {
+   "id": "w-street-festival",
+   "level": "B2",
+   "title": "A Street Without Cars",
+   "titleTr": "Arabasız Sokak",
+   "words": [
+    "budget",
+    "postpone",
+    "convince"
+   ],
+   "days": [
+    {
+     "text": "Every summer, Harbour Street closes to traffic for one day and fills with music. This year the city has cut the {budget} by half. Some members of the committee want to {postpone} the festival until next year. Nadia, who runs the bookshop, is sure she can {convince} them to go ahead.",
+     "tr": "Her yaz Harbour Sokağı bir günlüğüne trafiğe kapanır ve müzikle dolar. Bu yıl belediye bütçeyi yarıya indirdi. Komitenin bazı üyeleri festivali gelecek yıla ertelemek istiyor. Kitapçıyı işleten Nadia, onları devam etmeye ikna edebileceğinden emin.",
+     "question": {
+      "q": "Why do some members want to wait a year?",
+      "options": [
+       "There is less money",
+       "There are no musicians",
+       "The street is being repaired"
+      ],
+      "explanation": "The city has cut the money for the festival by half."
+     }
+    },
+    {
+     "text": "Nadia starts with the numbers. The stage alone takes up forty per cent of the {budget}, so she asks a school whether it could lend its own. The head teacher is hard to {convince} because a window was broken last year. He {postpones} his decision until he has seen a safety plan.",
+     "tr": "Nadia rakamlarla başlıyor. Yalnızca sahne bütçenin yüzde kırkını alıyor, bu yüzden bir okula kendi sahnesini ödünç verip veremeyeceğini soruyor. Geçen yıl bir pencere kırıldığı için müdürü ikna etmek zor. Müdür, bir güvenlik planı görene kadar kararını erteliyor.",
+     "question": {
+      "q": "What does the head teacher want to see first?",
+      "options": [
+       "A safety plan",
+       "A list of bands",
+       "A new window"
+      ],
+      "explanation": "He will not decide until he has seen a safety plan."
+     }
+    },
+    {
+     "text": "She spends the evening writing the plan with Omar, a retired firefighter. He warns her that they cannot {postpone} the question of insurance any longer. It would take a quarter of what is left in the {budget}. Still, only a professional plan will {convince} the school.",
+     "tr": "Akşamı, emekli bir itfaiyeci olan Omar'la planı yazarak geçiriyor. Omar, sigorta konusunu daha fazla erteleyemeyecekleri konusunda onu uyarıyor. Sigorta, bütçede kalanın dörtte birini alacak. Yine de okulu yalnızca profesyonel bir plan ikna eder.",
+     "question": {
+      "q": "What does Omar say about insurance?",
+      "options": [
+       "They must deal with it now",
+       "They do not need it",
+       "The school should pay for it"
+      ],
+      "explanation": "Omar warns that the question cannot wait any longer."
+     }
+    },
+    {
+     "text": "The school agrees, but then the main band cancels. The drummer has broken an arm, so the group has {postponed} all its concerts. There is no money in the {budget} for another famous name. Omar {convinces} Nadia that local musicians would draw just as many people.",
+     "tr": "Okul kabul ediyor ama bu kez de ana grup iptal ediyor. Davulcunun kolu kırılmış, bu yüzden grup bütün konserlerini ertelemiş. Bütçede başka bir ünlü isim için para yok. Omar, Nadia'yı yerel müzisyenlerin de en az o kadar insan çekeceğine ikna ediyor.",
+     "question": {
+      "q": "How will they replace the band?",
+      "options": [
+       "With local musicians",
+       "With another famous band",
+       "With recorded music"
+      ],
+      "explanation": "Omar suggests local musicians, who would draw just as many people."
+     }
+    },
+    {
+     "text": "Posters go up, and forty musicians apply within three days. Choosing is harder than expected, so the committee {postpones} the final list until Friday. Nadia has to {convince} two members that a children's choir deserves the main stage. Because the school's stage costs nothing, the {budget} finally looks healthy.",
+     "tr": "Afişler asılıyor ve üç gün içinde kırk müzisyen başvuruyor. Seçim beklenenden zor, bu yüzden komite son listeyi cumaya erteliyor. Nadia, iki üyeyi bir çocuk korosunun ana sahneyi hak ettiğine ikna etmek zorunda. Okulun sahnesi ücretsiz olduğu için bütçe sonunda sağlıklı görünüyor.",
+     "question": {
+      "q": "Why does the money look better now?",
+      "options": [
+       "The stage is free",
+       "The musicians have paid",
+       "The city has sent more"
+      ],
+      "explanation": "The school's stage costs nothing."
+     }
+    },
+    {
+     "text": "On the day before the festival, heavy rain is forecast. Several shop owners call Nadia and beg her to {postpone} the event. She checks the {budget} and finds just enough for twenty large tents. It takes her until midnight to {convince} everyone that rain will not ruin the day.",
+     "tr": "Festivalden bir gün önce şiddetli yağmur bekleniyor. Birkaç dükkân sahibi Nadia'yı arayıp etkinliği ertelemesi için yalvarıyor. Nadia bütçeyi kontrol ediyor ve tam yirmi büyük çadıra yetecek kadar para buluyor. Yağmurun günü mahvetmeyeceğine herkesi ikna etmesi gece yarısını buluyor.",
+     "question": {
+      "q": "How does Nadia prepare for the rain?",
+      "options": [
+       "She pays for tents",
+       "She moves the event indoors",
+       "She chooses another day"
+      ],
+      "explanation": "She finds just enough money for twenty large tents."
+     }
+    },
+    {
+     "text": "The rain stops at ten, and by noon the street is full. The choir sings first, and even the head teacher dances. When everything has been paid, the {budget} shows a small profit for the first time. Nobody wants to {postpone} the next festival. The mayor says that the crowd has {convinced} her, and the city will pay its full share again.",
+     "tr": "Yağmur onda duruyor ve öğlene kadar sokak doluyor. Önce koro söylüyor, müdür bile dans ediyor. Her şey ödendiğinde bütçe ilk kez küçük bir kâr gösteriyor. Kimse bir sonraki festivali ertelemek istemiyor. Belediye başkanı, kalabalığın kendisini ikna ettiğini ve belediyenin payını yeniden tam ödeyeceğini söylüyor.",
+     "question": {
+      "q": "What does the mayor decide?",
+      "options": [
+       "The city will pay in full again",
+       "The festival will move",
+       "The street will stay closed to cars"
+      ],
+      "explanation": "The city will pay its full share again."
+     }
+    }
+   ]
+  },
+  {
+   "id": "w-salt-battery",
+   "level": "C1",
+   "title": "The Salt Battery",
+   "titleTr": "Tuz Pili",
+   "words": [
+    "setback",
+    "viable",
+    "disclose"
+   ],
+   "days": [
+    {
+     "text": "Three engineers have spent four years on a battery made from salt instead of rare metals. It works in the laboratory, but investors want proof that it is commercially {viable}. The latest test ended in a fire, their most serious {setback} so far. Mara, who leads the team, must decide how much to {disclose} at tomorrow's meeting.",
+     "tr": "Üç mühendis, nadir metaller yerine tuzdan yapılan bir pil üzerinde dört yıl çalıştı. Pil laboratuvarda çalışıyor ama yatırımcılar ticari olarak uygulanabilir olduğuna dair kanıt istiyor. Son test bir yangınla bitti; bu, şimdiye kadarki en ciddi aksilikleri. Ekibi yöneten Mara, yarınki toplantıda ne kadarını açıklayacağına karar vermek zorunda.",
+     "question": {
+      "q": "What does Mara have to decide?",
+      "options": [
+       "How much to tell the investors",
+       "Whether to use rare metals",
+       "Who caused the fire"
+      ],
+      "explanation": "She must decide how much to say about the fire at the meeting."
+     }
+    },
+    {
+     "text": "Her colleague Jonas argues that the fire was minor and need not be mentioned. Mara disagrees, because investors who discover a {setback} on their own rarely forgive it. She {discloses} the test results in full, including the photographs. To her surprise, nobody doubts that the project is {viable}. They only ask what caused the fire.",
+     "tr": "Meslektaşı Jonas, yangının küçük olduğunu ve söz edilmesine gerek olmadığını savunuyor. Mara aynı fikirde değil, çünkü bir aksiliği kendileri keşfeden yatırımcılar bunu nadiren affeder. Fotoğraflar dahil test sonuçlarının tamamını açıklıyor. Şaşırtıcı biçimde kimse projenin uygulanabilir olduğundan şüphe etmiyor. Yalnızca yangına neyin yol açtığını soruyorlar.",
+     "question": {
+      "q": "Why does Mara mention the fire?",
+      "options": [
+       "Hiding it could cost her their trust",
+       "The investors had already heard about it",
+       "Jonas asked her to"
+      ],
+      "explanation": "She believes that investors rarely forgive bad news they discover on their own."
+     }
+    },
+    {
+     "text": "The cause turns out to be a cheap seal that melts above sixty degrees. A better seal costs nine times as much, and at that price the design is no longer {viable}. Jonas calls it another {setback}, whereas Mara calls it a question of patience. A supplier offers a cheaper material but refuses to {disclose} what it is made of.",
+     "tr": "Nedenin, altmış derecenin üzerinde eriyen ucuz bir conta olduğu ortaya çıkıyor. Daha iyi bir conta dokuz kat pahalı ve o fiyatla tasarım artık uygulanabilir değil. Jonas buna bir aksilik daha diyor, Mara ise sabır meselesi. Bir tedarikçi daha ucuz bir malzeme öneriyor ama neyden yapıldığını açıklamayı reddediyor.",
+     "question": {
+      "q": "What is wrong with the better seal?",
+      "options": [
+       "It is far too expensive",
+       "It melts too easily",
+       "Nobody knows what is in it"
+      ],
+      "explanation": "The better seal costs nine times as much."
+     }
+    },
+    {
+     "text": "Mara does not want to depend on a material that nobody will explain. The supplier finally agrees to {disclose} the formula, provided that the team promises to keep it secret. The lawyers need three weeks for the contract, a {setback} that pushes the next test into winter. Meanwhile, Jonas calculates that the battery would be {viable} for city buses, which need less power than lorries.",
+     "tr": "Mara, kimsenin açıklamadığı bir malzemeye bağımlı olmak istemiyor. Tedarikçi, ekip gizli tutacağına söz verirse formülü açıklamayı sonunda kabul ediyor. Avukatların sözleşme için üç haftaya ihtiyacı var; bu aksilik bir sonraki testi kışa itiyor. Bu arada Jonas, pilin kamyonlardan daha az güç gerektiren şehir otobüsleri için uygulanabilir olacağını hesaplıyor.",
+     "question": {
+      "q": "What does the supplier ask for in return?",
+      "options": [
+       "A promise of secrecy",
+       "A higher price",
+       "A share of the company"
+      ],
+      "explanation": "The team has to promise to keep the formula secret."
+     }
+    },
+    {
+     "text": "The new seal survives eighty degrees, then ninety. A journalist hears about it and presses the company to {disclose} the figures before they have been checked. Mara declines, because in her experience every {setback} begins with someone in a hurry. One good week, she tells her team, does not make a product {viable}.",
+     "tr": "Yeni conta önce seksen, sonra doksan dereceye dayanıyor. Bir gazeteci bunu duyuyor ve şirketi, rakamları kontrol edilmeden açıklamaya zorluyor. Mara reddediyor, çünkü deneyimine göre her aksilik acele eden biriyle başlar. Ekibine, bir iyi haftanın bir ürünü uygulanabilir yapmadığını söylüyor.",
+     "question": {
+      "q": "Why does Mara refuse the journalist?",
+      "options": [
+       "The figures are still unchecked",
+       "The test has failed",
+       "The supplier has forbidden any contact"
+      ],
+      "explanation": "The journalist wants the figures before they have been checked."
+     }
+    },
+    {
+     "text": "An independent laboratory reports in March. It confirms that the battery is safe and, for city buses, economically {viable}. The one {setback} is that it loses power faster than expected in severe cold. The team {discloses} this on the first page of its own report rather than in a footnote.",
+     "tr": "Bağımsız bir laboratuvar mart ayında raporunu veriyor. Pilin güvenli ve şehir otobüsleri için ekonomik olarak uygulanabilir olduğunu doğruluyor. Tek aksilik, şiddetli soğukta beklenenden hızlı güç kaybetmesi. Ekip bunu bir dipnotta değil, kendi raporunun ilk sayfasında açıklıyor.",
+     "question": {
+      "q": "What weakness does the laboratory find?",
+      "options": [
+       "The battery performs worse in severe cold",
+       "The battery can catch fire",
+       "The battery is too heavy for buses"
+      ],
+      "explanation": "It loses power faster than expected in severe cold."
+     }
+    },
+    {
+     "text": "Two cities order the battery, and one of them is known for its mild winters. At the signing, an investor admits that the report about the fire was what persuaded her. She trusts a team that is willing to {disclose} its worst day. Jonas keeps the melted seal on his desk as a reminder of that first {setback}. Nobody asks any more whether the idea is {viable}.",
+     "tr": "İki şehir pili sipariş ediyor ve bunlardan biri ılıman kışlarıyla tanınıyor. İmza sırasında bir yatırımcı, kendisini ikna edenin yangın hakkındaki rapor olduğunu itiraf ediyor. En kötü gününü açıklamaya istekli bir ekibe güveniyor. Jonas, o ilk aksiliğin hatırası olarak erimiş contayı masasında tutuyor. Artık kimse fikrin uygulanabilir olup olmadığını sormuyor.",
+     "question": {
+      "q": "What persuaded the investor?",
+      "options": [
+       "The team's honesty about the fire",
+       "The low price of the battery",
+       "The orders from two cities"
+      ],
+      "explanation": "She trusts a team that is open about its worst day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "w-empty-frame",
+   "level": "C2",
+   "title": "The Empty Frame",
+   "titleTr": "Boş Çerçeve",
+   "words": [
+    "conundrum",
+    "corroborate",
+    "brazen"
+   ],
+   "days": [
+    {
+     "text": "On Sunday night a small portrait vanished from a museum whose alarms never rang. The theft was {brazen}, for the empty frame had been hung back on the wall, perfectly straight. Inspector Vale faced a {conundrum}, since nobody could have left the building unseen. The night guard swore he had heard nothing, but no one could {corroborate} his account.",
+     "tr": "Pazar gecesi, alarmları hiç çalmayan bir müzeden küçük bir portre kayboldu. Hırsızlık pervasızcaydı, çünkü boş çerçeve dümdüz biçimde yeniden duvara asılmıştı. Müfettiş Vale içinden çıkılmaz bir sorunla karşı karşıyaydı, çünkü kimse görülmeden binadan çıkmış olamazdı. Gece bekçisi hiçbir şey duymadığına yemin etti ama kimse anlattıklarını doğrulayamadı.",
+     "question": {
+      "q": "What made the case so puzzling?",
+      "options": [
+       "Nobody could have left without being seen",
+       "The alarms had rung twice",
+       "The frame was missing as well"
+      ],
+      "explanation": "Nobody could have left the building unseen, yet the portrait was gone."
+     }
+    },
+    {
+     "text": "Vale began with the guard's story. The coffee machine had recorded a purchase at 2.14, which seemed to {corroborate} his claim that he had been in the canteen. Yet the lift had moved a minute later, and that only deepened the {conundrum}. Somebody had been {brazen} enough to ride it while the guard stirred his coffee.",
+     "tr": "Vale, bekçinin anlattıklarıyla başladı. Kahve makinesi 2.14'te bir satış kaydetmişti; bu, bekçinin kantinde olduğu iddiasını doğruluyor gibiydi. Ne var ki asansör bir dakika sonra hareket etmişti ve bu, bilmeceyi yalnızca derinleştirdi. Birisi, bekçi kahvesini karıştırırken asansöre binecek kadar pervasızdı.",
+     "question": {
+      "q": "What did Vale learn about the lift?",
+      "options": [
+       "It moved while the guard was in the canteen",
+       "It had been out of order all night",
+       "The guard had used it at 2.14"
+      ],
+      "explanation": "The lift moved a minute after the guard had bought his coffee."
+     }
+    },
+    {
+     "text": "The curator, Dr Lind, offered a theory before anyone had asked for one. She blamed a collector whose {brazen} offers for the portrait had been refused three times. It was a neat answer to the {conundrum}, perhaps too neat. Vale noted that Lind had no letter or e-mail to {corroborate} it.",
+     "tr": "Küratör Dr. Lind, daha kimse sormadan bir teori öne sürdü. Portre için yaptığı arsızca teklifler üç kez reddedilen bir koleksiyoncuyu suçladı. Bu, bilmeceye düzgün bir cevaptı, belki de fazla düzgün. Vale, Lind'in bunu doğrulayacak bir mektubu ya da e-postası olmadığını not etti.",
+     "question": {
+      "q": "How did Vale react to the theory?",
+      "options": [
+       "She was sceptical",
+       "She was fully persuaded",
+       "She refused to listen"
+      ],
+      "explanation": "Vale found the answer perhaps too neat and noted the lack of evidence."
+     }
+    },
+    {
+     "text": "The collector laughed and handed over his correspondence. His letters {corroborated} part of Lind's story, for he had indeed made three offers. The replies, however, posed a fresh {conundrum}, because the last one, signed by Lind, had accepted. It was a {brazen} contradiction of everything she had told the police.",
+     "tr": "Koleksiyoncu güldü ve yazışmalarını teslim etti. Mektupları Lind'in anlattıklarının bir kısmını doğruluyordu, çünkü gerçekten üç teklif yapmıştı. Ancak cevaplar yeni bir bilmece doğurdu, çünkü Lind'in imzasını taşıyan sonuncusu teklifi kabul ediyordu. Bu, polise anlattığı her şeyle pervasızca çelişiyordu.",
+     "question": {
+      "q": "What did the last reply show?",
+      "options": [
+       "Lind had agreed to sell",
+       "The collector had given up",
+       "The guard had been bribed"
+      ],
+      "explanation": "The last reply, signed by Lind, had accepted the offer."
+     }
+    },
+    {
+     "text": "Shown the letter, Lind claimed that her signature had been forged. A handwriting expert could neither {corroborate} her claim nor rule it out. What troubled Vale was a simpler {conundrum}, namely why a thief would hang the frame back on the wall. It took someone who loved order, or someone {brazen} enough to enjoy the joke.",
+     "tr": "Mektup kendisine gösterilince Lind, imzasının taklit edildiğini iddia etti. Bir el yazısı uzmanı bu iddiayı ne doğrulayabildi ne de dışlayabildi. Vale'i rahatsız eden daha basit bir bilmeceydi: Bir hırsız çerçeveyi neden yeniden duvara asardı? Bunu ancak düzeni seven ya da bu şakadan keyif alacak kadar pervasız biri yapardı.",
+     "question": {
+      "q": "What did Vale keep asking herself?",
+      "options": [
+       "Why the thief had put the frame back",
+       "Who had forged the signature",
+       "Where the expert had trained"
+      ],
+      "explanation": "She wondered why a thief would hang the frame back on the wall."
+     }
+    },
+    {
+     "text": "Vale returned to the museum and took the frame down. Behind its backing board she found the portrait itself, a hiding place so {brazen} that nobody had thought to look. That solved half of the {conundrum}, since nothing had ever left the building. Fingerprints on the board would surely {corroborate} what she already suspected.",
+     "tr": "Vale müzeye döndü ve çerçeveyi indirdi. Arka levhasının ardında portrenin kendisini buldu; saklama yeri o kadar pervasızcaydı ki kimse bakmayı akıl etmemişti. Bu, bilmecenin yarısını çözdü, çünkü binadan hiçbir şey çıkmamıştı. Levhadaki parmak izleri, zaten şüphelendiği şeyi mutlaka doğrulayacaktı.",
+     "question": {
+      "q": "Where was the portrait?",
+      "options": [
+       "In its own frame, behind the board",
+       "In the collector's house",
+       "In the lift"
+      ],
+      "explanation": "It was hidden behind the backing board of its own frame."
+     }
+    },
+    {
+     "text": "The fingerprints were Lind's. She had meant to carry the painting out once the police had gone, and to sell it in secret. The coffee machine {corroborated} the guard's story to the minute. Asked why she had straightened the frame, Lind replied that she could not bear a crooked picture. It was the least {brazen} detail of the crime, and the one that gave her away. Vale closed the file and wished that every {conundrum} had such a tidy culprit.",
+     "tr": "Parmak izleri Lind'indi. Polis gittikten sonra tabloyu dışarı çıkarıp gizlice satmayı planlamıştı. Kahve makinesi, bekçinin anlattıklarını dakikası dakikasına doğruladı. Çerçeveyi neden düzelttiği sorulduğunda Lind, eğri bir tabloya dayanamadığını söyledi. Bu, suçun en az pervasız ayrıntısı ve onu ele veren ayrıntıydı. Vale dosyayı kapattı ve her bilmecenin bu kadar düzenli bir suçlusu olmasını diledi.",
+     "question": {
+      "q": "What gave Lind away?",
+      "options": [
+       "Her love of order",
+       "The collector's laugh",
+       "The guard's coffee"
+      ],
+      "explanation": "She had straightened the frame because she could not bear a crooked picture."
+     }
+    }
+   ]
+  }
+ ]
+}

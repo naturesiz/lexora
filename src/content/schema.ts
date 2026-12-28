@@ -191,7 +191,27 @@ export const scenariosPackSchema = z.object({
   scenarios: z.array(scenarioSchema),
 })
 
+/** Three words and one short text for each of the seven days. Every text marks each word once with {braces}. */
+export const weekSetSchema = z.object({
+  id: z.string(),
+  level: cefrSchema,
+  title: z.string(),
+  titleTr: z.string(),
+  words: z.array(z.string()).length(3),
+  days: z.array(z.object({ text: z.string().min(1), tr: z.string().min(1), question: comprehensionQuestionSchema })).length(7),
+})
+export type WeekSet = z.infer<typeof weekSetSchema>
+
+export const weeksPackSchema = z.object({
+  id: z.string(),
+  kind: z.literal('weeks'),
+  title: z.string(),
+  version: z.number().int(),
+  license: z.string(),
+  sets: z.array(weekSetSchema),
+})
+
 export const packSchema = z.discriminatedUnion('kind', [
-  vocabPackSchema, grammarPackSchema, readingPackSchema, listeningPackSchema, storiesPackSchema, scenariosPackSchema,
+  vocabPackSchema, grammarPackSchema, readingPackSchema, listeningPackSchema, storiesPackSchema, scenariosPackSchema, weeksPackSchema,
 ])
 export type ContentPack = z.infer<typeof packSchema>

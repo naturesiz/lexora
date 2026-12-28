@@ -3,6 +3,7 @@ import type { WordState } from '../db/types'
 import { clozeContext, recallTyped, type GenContext } from './questions/generate'
 import type { Question } from './questions/types'
 import { TRIAL_ORDER } from './teachingTrial'
+import { WEEK_DAYS } from './week'
 import { freshWords, rankFresh } from './wordSelection'
 
 /** Early sessions ask for the word itself, later ones for its form in a sentence. */
@@ -22,5 +23,5 @@ export function relearnCandidates(
 }
 
 export function canRelearn(w: Word, s: WordState | undefined) {
-  return !TRIAL_ORDER.includes(w.id) && !s?.relearn && s?.status !== 'suspended'
+  return !TRIAL_ORDER.includes(w.id) && !s?.relearn && !(s?.week && s.week.days.length < WEEK_DAYS) && s?.status !== 'suspended'
 }
