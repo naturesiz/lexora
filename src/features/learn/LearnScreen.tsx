@@ -12,6 +12,7 @@ import { useDashboard } from '../today/useDashboard'
 import { natureRoute } from '../../engine/studyMode'
 import { STAGES } from '../../engine/learningLoop'
 import { TRIAL_ORDER } from '../../engine/teachingTrial'
+import { WeekCard } from '../week/WeekCard'
 import { isUnfinished } from '../../engine/wordSelection'
 
 export function LearnScreen() {
@@ -34,6 +35,7 @@ export function LearnScreen() {
       <PageHeader title={t('learn.title')} subtitle={t('learn.subtitle')} />
       {p.settings.learningMode === 'nature' && writingTargets(words.words, states, dateKey()).length > 0 &&
         <Link className="btn btn-secondary btn-block" to="/session/writing">{t('writing.title')}</Link>}
+      <WeekCard states={dashboard.states} />
       <div className="grid grid-2">
         <section className="card card-art">
           <Art name="learn" />

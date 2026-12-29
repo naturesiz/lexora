@@ -55,10 +55,13 @@ export class LexoraDB extends Dexie {
     this.version(7).stores({}).upgrade(() => {
       // relearn is set only when the learner adds a word to the Lasting tab.
     })
+    this.version(8).stores({}).upgrade(() => {
+      // week is set only when the learner starts a seven-day set.
+    })
   }
 }
 
-export const DB_SCHEMA_VERSION = 7
+export const DB_SCHEMA_VERSION = 8
 
 export let db = new LexoraDB()
 

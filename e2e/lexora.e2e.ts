@@ -1146,3 +1146,78 @@ test('the Lasting tab teaches chosen words, asks until recalled and returns on a
   await expect(page.getByText(/2\/4 days/)).toHaveCount(2)
   await expect(page.getByText('Not enough data yet · 2/10 answers')).toBeVisible()
 })
+
+test('a seven-day set asks the same three words every day and moves on after the seventh', async ({ page }) => {
+  test.setTimeout(60_000)
+  page.setDefaultTimeout(8_000)
+  const pack = (file: string) => JSON.parse(readFileSync(`content/packs/${file}.json`, 'utf8'))
+  const set = pack('weeks-core').sets.find((s: { id: string }) => s.id === 'w-little-key')
+  const words: { word: string; tr: string; examples: string[] }[] = pack('vocab-a1').items.filter((w: { id: string }) => set.words.includes(w.id))
+  const plain = (s: string) => s.replace(/[{}]/g, '')
+  const sentences: string[] = set.days.flatMap((d: { text: string }) => plain(d.text).split(/(?<=[.!?])\s+/))
+  const known = new Map<string, string>()
+  await page.getByRole('link', { name: /3 words, 7 days/ }).click()
+  await button(page, 'Start: key, garden, dark').click()
+  const start = Date.now()
+  for (let day = 1; day <= 7; day++) {
+    if (day > 1) {
+      await page.clock.setFixedTime(new Date(start + (day - 1) * 86400000))
+      await page.goto('/#/')
+      await page.reload()
+      await page.getByRole('link', { name: new RegExp(`3 words, 7 days.*Day ${day}`) }).click()
+      await button(page, `Start day ${day}`).click()
+    }
+    const summary = page.getByRole('heading', { name: day === 7 ? 'Set completed' : `Day ${day} is done` })
+    const tag = page.locator('.stage-tag')
+    let missed = day !== 2
+    for (let i = 0; i < 40; i++) {
+      await expect(summary.or(tag)).toBeVisible()
+      if (await summary.isVisible()) break
+      if (/Meet/.test(await tag.innerText())) {
+        const word = await page.locator('.present-word').innerText()
+        await button(page, 'Continue').click()
+        await expect(page.locator('.present-word', { hasText: word })).toHaveCount(0)
+        continue
+      }
+      const read = button(page, 'Check your understanding')
+      if (await read.isVisible()) {
+        await expect(page.locator('.story-word')).toHaveCount(3)
+        await read.click()
+        await page.getByRole('group').getByText(set.days[day - 1].question.options[0], { exact: true }).click()
+      } else if (await page.locator('.typed input').isVisible()) {
+        const prompt = await page.locator('.q-prompt').innerText()
+        const [before, after] = prompt.split('_____')
+        const sentence = after === undefined ? '' : sentences.find(s => s.startsWith(before!) && s.endsWith(after))!
+        const answer = after === undefined ? words.find(w => w.tr === prompt)!.word : sentence.slice(before!.length, sentence.length - after.length)
+        await page.locator('.typed input').fill(missed ? answer : 'zzz')
+        await button(page, 'Check').click()
+        missed = true
+      } else if (await page.locator('.token').first().isVisible()) {
+        const tokens = await page.locator('.token').allInnerTexts()
+        const sentence = words.flatMap(w => w.examples.map(plain)).find(e => e.split(' ').sort().join() === [...tokens].sort().join())!
+        for (const word of sentence.split(' ')) await page.locator('.tokens:not(.tokens-answer) .token').getByText(word, { exact: true }).first().click()
+        await button(page, 'Check').click()
+      } else {
+        // A wrong choice shows the answer and comes back later in the session.
+        const key = (await page.locator('.q-instruction, .q-context, .q-prompt').allInnerTexts()).join('|')
+        const answer = known.get(key)
+        const options = page.locator('.option .grow')
+        await (answer ? options.getByText(answer, { exact: true }) : options.first()).click()
+        known.set(key, await page.locator('.option.correct .grow').innerText())
+      }
+      await button(page, 'Continue').click()
+      await expect(page.locator('.feedback')).toHaveCount(0)
+    }
+    await expect(summary).toBeVisible()
+    await expect(page.getByText(`At the first try · ${day === 2 ? 2 : 3}/3`)).toBeVisible()
+    await page.locator('.btn-primary').click()
+    if (day === 1) {
+      await expect(page.getByText('The next day opens tomorrow.')).toBeVisible()
+      await expect(button(page, 'Start day 2')).toHaveCount(0)
+    }
+  }
+  await expect(page.getByText('At the first try on later days 17/18')).toBeVisible()
+  await expect(button(page, 'Start: key, garden, dark')).toHaveCount(0)
+  await expect(button(page, 'Start: neighbour, message, strange').or(button(page, 'Start: message, neighbour, strange'))).toBeVisible()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+})

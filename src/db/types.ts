@@ -84,6 +84,18 @@ export interface Relearn {
   cue?: string
 }
 
+/** One word of a seven-day set (engine/week.ts). Days are local calendar keys. */
+export interface WeekProgress {
+  /** The ids of the three words that are studied together, joined with "+". */
+  group: string
+  /** One entry per finished day. `first`: written on the first try, without a hint. */
+  days: { day: string; first: boolean }[]
+  /** Last day the word was written from memory. */
+  wrote?: string
+  /** Last day with a mistake or a hint while writing it from memory. */
+  missed?: string
+}
+
 export type WordStatus = 'new' | 'learning' | 'review' | 'suspended'
 
 export interface WordState {
@@ -97,6 +109,8 @@ export interface WordState {
   technique?: 'standard' | 'plan-1'
   /** Set while the word is in the Lasting tab and kept after it is finished. Absent before v0.25. */
   relearn?: Relearn
+  /** Set while the word is in a seven-day set and kept after the set is finished. Absent before v0.32. */
+  week?: WeekProgress
   status: WordStatus
   /** Index of the next step in the in-session learning loop (see engine/learningLoop.ts). */
   stage: number

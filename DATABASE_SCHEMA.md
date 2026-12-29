@@ -59,3 +59,7 @@ Keep stores and indexes unchanged. Word states may carry optional `natureStreak`
 ## Version 7
 
 Keep stores and indexes unchanged. Word states may carry optional `relearn`: `sessions` (local day and whether the first try succeeded), `missed` (last day with a mistake or hint) and `cue` (the learner's own link). It is set only in the Lasting tab. Export schema 7 and accept schemas 1–7. Earlier clients cannot import version 7 backups.
+
+## Version 8
+
+Keep stores and indexes unchanged. Word states may carry optional `week`: `group` (the three word ids joined with `+`), `days` (local day and whether the first try succeeded), `wrote` (last day written from memory) and `missed` (last day with a mistake or hint). It is set only by a seven-day set. Export schema 8 and accept schemas 1–8. Earlier clients cannot import version 8 backups.

@@ -370,3 +370,13 @@ Measured in Chromium with a four times slower processor, 400 studied words and 1
 There are 58 reading passages instead of 40, three more at each level: notices, emails, short stories, a review, opinion and history. Each has two questions about details, reasons, tone or what the writer implies. They do not use the words of the running trial. Practice, the mixed exam and the placement test draw from them.
 
 Not verified: physical iPad behavior and review by a bilingual editor.
+
+## Seven-day sets (v0.32.0)
+
+A new screen teaches the same three words on seven study days and then offers the next three. Each level has one set with its own story in seven episodes, so there are 42 short texts with a Turkish translation, a question and recordings in both voices. After the first day every session starts by writing the words from memory, then shows the new episode and ends with an exercise that changes every day. The seventh day asks the words in sentences of the last episode before it is read.
+
+Only one set runs at a time and one day opens per calendar day. A missed day moves the rest back. When the sets with a story are used up, three words from the dictionary continue with dictionary sentences and without a story. The first written answer of a later day counts as an FSRS review.
+
+Today and Learn link to the set. The daily plan, Nature and the Lasting tab are unchanged, so the set comes on top of the daily new words. Words of the teaching trial are never used.
+
+Checked with unit tests and a Chromium E2E run through all seven days on desktop and iPhone 13 sizes. Not verified: physical iPad behavior and review by a bilingual editor. Nobody has listened to the new recordings.

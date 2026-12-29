@@ -13,7 +13,7 @@ import { db, requestPersistentStorage } from '../db/db'
 import {
   ExamScreen, KnowledgeMapScreen, LastingScreen, LastingSession, LearnScreen, LearnSession, MistakeLab, NatureWriting,
   OnboardingScreen, PlacementSession, PracticeScreen, ProgressScreen, QuizSession, RadarScreen, ReviewSession,
-  SettingsScreen, SimulatorScreen, StoriesScreen, TodayScreen, WelcomeScreen, WordScreen, WordsScreen, usePreload,
+  SettingsScreen, SimulatorScreen, StoriesScreen, TodayScreen, WeekScreen, WeekSession, WelcomeScreen, WordScreen, WordsScreen, usePreload,
 } from './screens'
 import { ScrollMemory } from './ScrollMemory'
 import { ProfilesScreen } from '../features/profiles/ProfilesScreen'
@@ -61,10 +61,12 @@ export function App() {
                 <Route path="/session/review" element={<ReviewSession />} />
                 <Route path="/session/quiz" element={<QuizSession />} />
                 <Route path="/session/lasting" element={<LastingSession />} />
+                <Route path="/session/week" element={<WeekSession />} />
                 <Route element={<Shell />}>
                   <Route index element={<TodayScreen />} />
                   <Route path="/learn" element={<LearnScreen />} />
                   <Route path="/lasting" element={<LastingScreen />} />
+                  <Route path="/week" element={<WeekScreen />} />
                   <Route path="/practice" element={<PracticeScreen />} />
                   <Route path="/practice/mistakes" element={<MistakeLab />} />
                   <Route path="/practice/radar" element={<RadarScreen />} />

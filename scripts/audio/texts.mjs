@@ -11,6 +11,7 @@ const words = of('vocabulary', 'items')
 const single = new Set(words.map(w => w.word))
 const list = spokenTexts({
   words, listening: of('listening', 'items'), stories: of('stories', 'stories'), scenarios: of('scenarios', 'scenarios'),
+  weeks: of('weeks', 'sets'),
 }).map(text => ({ key: audioKey(text), text, word: single.has(text) }))
 
 const keys = new Set(list.map(x => x.key))

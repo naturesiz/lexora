@@ -1,4 +1,7 @@
-import { PAIRS } from '../engine/teachingTrial'
+import { PAIRS, TRIAL_ORDER } from '../engine/teachingTrial'
+import { stripBraces } from '../engine/text'
+import { dayMarks } from '../engine/week'
+import { CEFR_LEVELS } from './constants'
 import { content } from './index'
 
 describe('content translations', () => {
@@ -75,6 +78,7 @@ describe('answer options do not give the answer away', () => {
     ['reading', () => content.passages.flatMap(p => p.questions.map(q => q.options))],
     ['listening', () => content.listening.map(x => x.options)],
     ['stories', () => content.stories.flatMap(s => s.questions.map(q => q.options))],
+    ['seven-day sets', () => content.weeks.flatMap(s => s.days.map(d => d.question.options))],
   ] as const)('the longest option is about as often right as chance: %s', (_, sets) => {
     expect(share(sets())).toBeGreaterThan(0.2)
     expect(share(sets())).toBeLessThan(0.42)
@@ -104,4 +108,25 @@ it('offers twenty listening texts at every level, half of them longer than a sen
     expect(items.filter(l => l.audio.split(' ').length >= 18).length, level).toBeGreaterThanOrEqual(10)
   }
   expect(new Set(content.listening.map(l => l.audio)).size).toBe(content.listening.length)
+})
+
+it('gives every level a seven-day set, with each word marked once a day in a sentence of its own', () => {
+  const used = content.weeks.flatMap(s => s.words)
+  expect(new Set(used).size).toBe(used.length)
+  expect(CEFR_LEVELS.filter(l => !content.weeks.some(s => s.level === l))).toEqual([])
+  for (const s of content.weeks) {
+    for (const id of s.words) {
+      expect(content.wordById.get(id)?.level, id).toBe(s.level)
+      expect(TRIAL_ORDER).not.toContain(id)
+    }
+    s.days.forEach((d, i) => {
+      const marks = dayMarks(s, i, content.wordById)
+      const label = `${s.id} ${i + 1}`
+      expect(marks.map(m => m.wordId).sort(), label).toEqual([...s.words].sort())
+      expect(new Set(marks.map(m => stripBraces(m.sentence))).size, label).toBe(3)
+      expect(new Set(d.question.options).size, label).toBe(3)
+      // The gap must not be readable elsewhere in its sentence.
+      for (const m of marks) expect(m.sentence.replace(/\{.*\}/, '').toLowerCase(), label).not.toContain(m.wordId.replace(/e$/, ''))
+    })
+  }
 })

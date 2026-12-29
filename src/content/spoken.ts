@@ -2,7 +2,7 @@
  * Texts that ship with a recording, and the file name each one gets.
  * Kept free of runtime imports: `scripts/audio/texts.mjs` loads this file directly in Node.
  */
-import type { ListeningItem, Scenario, Story, Word } from './schema'
+import type { ListeningItem, Scenario, Story, WeekSet, Word } from './schema'
 
 /** Played by the voice preview in Settings (same text in every interface language). */
 export const VOICE_SAMPLE = 'Morning. It’s a beautiful morning, isn’t it?'
@@ -31,14 +31,16 @@ interface Spoken {
   listening: Pick<ListeningItem, 'audio'>[]
   stories: Pick<Story, 'paragraphs'>[]
   scenarios: Pick<Scenario, 'nodes'>[]
+  weeks: Pick<WeekSet, 'days'>[]
 }
 
-export function spokenTexts({ words, listening, stories, scenarios }: Spoken): string[] {
+export function spokenTexts({ words, listening, stories, scenarios, weeks }: Spoken): string[] {
   return [...new Set([
     VOICE_SAMPLE,
     ...words.flatMap(w => [w.word, ...w.examples, ...(w.transfer ? [w.transfer.text] : [])]),
     ...listening.map(x => x.audio),
     ...stories.flatMap(x => x.paragraphs),
     ...scenarios.flatMap(x => Object.values(x.nodes).map(n => n.line)),
+    ...weeks.flatMap(x => x.days.map(d => d.text)),
   ].map(spokenText))]
 }

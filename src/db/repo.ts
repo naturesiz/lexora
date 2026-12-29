@@ -8,6 +8,7 @@ import { uid } from '../lib/id'
 import { dateKey } from '../lib/date'
 import { reviewGrade } from './reviewGrade'
 import { relearnAfter } from '../engine/relearn'
+import { finishDay, weekAfter, weekIds } from '../engine/week'
 import { updateDna } from '../engine/dna'
 import { newCard, retrievability, review as fsrsReview, type ReviewRating } from '../engine/fsrs'
 import type { AnswerResult, Question } from '../engine/questions/types'
@@ -300,6 +301,44 @@ export async function answerRelearn(profileId: string, q: Question, r: AnswerRes
     await patchState(profileId, wordId, () => ({ relearn: relearnAfter(relearn, recalled, today) }))
     if (rating) await reviewWord(profileId, wordId, rating, r.ms)
     else if (context === 'learn' && recalled) await graduateWord(profileId, wordId, missed ? 2 : 3)
+  })
+}
+
+/* ------------------------------------------------------------------ seven-day sets */
+
+async function patchWeek(profileId: string, group: string, change: (s: WordState) => WordState['week']) {
+  await db.transaction('rw', db.wordStates, async () => {
+    for (const id of weekIds(group)) await patchState(profileId, id, s => ({ week: change(s) }))
+  })
+}
+
+export const startWeek = (profileId: string, group: string) => patchWeek(profileId, group, () => ({ group, days: [] }))
+
+/** Leaves the review schedule and answers of the words untouched. */
+export const stopWeek = (profileId: string, group: string) =>
+  patchWeek(profileId, group, s => s.week?.group === group ? undefined : s.week)
+
+/** `day` is the date the session started, so a session past midnight still counts as one day. */
+export const finishWeekDay = (profileId: string, group: string, day = dateKey()) =>
+  patchWeek(profileId, group, s => s.week?.group === group ? finishDay(s.week, day) : s.week)
+
+/**
+ * One answer of a seven-day set. Only writing from memory counts for FSRS, and only its first answer of a later day.
+ * Everything after it, on the first day also the teaching card, has already shown the word.
+ */
+export async function answerWeek(profileId: string, q: Question, r: AnswerResult, writing: boolean, today = dateKey()) {
+  const wordId = q.wordId
+  if (!wordId) return recordAnswer(profileId, q, r, 'practice')
+  const { card, week } = await getState(profileId, wordId)
+  const recalled = r.correct && !r.hintUsed
+  const again = !week?.days.length || week.missed === today || week.wrote === today
+  const context = !card ? 'learn' : writing && !again ? 'review' : 'practice'
+  const rating = context === 'review' ? await reviewGrade(profileId, q, r) : null
+  await recordAnswer(profileId, q, r, context, async () => {
+    if (!writing || !week) return
+    await patchState(profileId, wordId, () => ({ week: weekAfter(week, recalled, today) }))
+    if (rating) await reviewWord(profileId, wordId, rating, r.ms)
+    else if (context === 'learn' && recalled) await graduateWord(profileId, wordId, week.missed === today ? 2 : 3)
   })
 }
 

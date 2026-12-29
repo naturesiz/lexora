@@ -30,6 +30,8 @@ export const LearnSession = screen(() => import('../features/learn/LearnSession'
 export const ReviewSession = screen(() => import('../features/learn/ReviewSession').then(m => m.ReviewSession))
 export const QuizSession = screen(() => import('../features/practice/QuizSession').then(m => m.QuizSession))
 export const LastingSession = screen(() => import('../features/lasting/LastingSession').then(m => m.default))
+export const WeekScreen = screen(() => import('../features/week/WeekScreen').then(m => m.default))
+export const WeekSession = screen(() => import('../features/week/WeekSession').then(m => m.default))
 export const NatureWriting = screen(() => import('../features/learn/NatureWriting').then(m => m.default))
 export const MistakeLab = screen(() => import('../features/practice/MistakeLab').then(m => m.default))
 export const RadarScreen = screen(() => import('../features/practice/RadarScreen').then(m => m.default))
